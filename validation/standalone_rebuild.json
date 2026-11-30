@@ -4,7 +4,7 @@
   "dataset_validation": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.",
   "isolated_validation": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.",
   "standalone_byte_identical": true,
-  "compared_files": 1023,
+  "compared_files": 1024,
   "coverage": {
     "all_active_categories_reviewed_items": 762,
     "author_verified_text_items": 22,
