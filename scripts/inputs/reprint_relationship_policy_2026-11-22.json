@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-22",
+  "source": "Author instructions in current research chat.",
+  "field": "suspected_reprint_of",
+  "date_rule": "Later year points to earlier year. Same-year pairs allowed: less complete metadata points to more complete metadata. This is a record convention, not within-year chronology.",
+  "same_year_completeness_fields": [
+    "short_title",
+    "ustc_id",
+    "format",
+    "languages",
+    "elements_books"
+  ],
+  "equal_score_tie_break": "Lexicographically smaller item_id is the target.",
+  "same_year_exceptions": [
+    {
+      "item_id": "9D1KT8",
+      "earlier_item_id": "bib-94",
+      "reason": "Prior author-confirmed actual reprint direction takes precedence over metadata heuristic."
+    }
+  ],
+  "suppressed_pairs": [
+    {
+      "item_ids": [
+        "bib-93",
+        "9D1KT8"
+      ],
+      "reason": "Superseded inferred cluster edge conflicts with author-corrected Forestani relationship9D1KT8→bib-94; do not reintroduce it by reversing."
+    },
+    {
+      "item_ids": [
+        "Paris_1565",
+        "Paris_1565a"
+      ],
+      "reason": "Author confirms different works: Forcadel EuclidVII–IX and Archimedes equilibrium; remove imported unrelated-work link."
+    }
+  ]
+}

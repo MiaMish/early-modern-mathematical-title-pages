@@ -1,0 +1,27 @@
+{
+  "thread_id": "019eb0d8-63e4-7390-8d53-3d91cd85e30e",
+  "thread_title": "Reassess title page trends",
+  "source_repository": "elements-dh",
+  "git_commit": "94fd7485f1eb47a8c6d960efa3c7915531853058",
+  "rollout_sha256": "5d36cef29e1990ebf84044ee2d6584e61ebd6d147e6d79f3b89f475ddd3554df",
+  "git_sources": [
+    {
+      "path": "tps_title_page_extraction_review/analysis_companion/exploration/old_presentation_audit/non_elements_euclid_or_elements_cases_classified.csv",
+      "sha256": "0e4a480630230ac1b7604e1f9ac7640c7eded19f09e1176ba5487d1d5c4ed5e5"
+    },
+    {
+      "path": "tps_title_page_extraction_review/analysis_companion/exploration/old_presentation_audit/NON_ELEMENTS_EUCLID_ELEMENTS_PROFILE.md",
+      "sha256": "7c582774938a37e874944b0d1eb931e26424468138c65a98891dd27290d47225"
+    },
+    {
+      "path": "tps_title_page_extraction_review/analysis_companion/orientation/ANALYSIS_TERMS.md",
+      "sha256": "d4df6d2719bb3d182d6e78f3ec41d8fdfc7c31e0b2bb9dda77097d263078e090"
+    }
+  ],
+  "representative_features_source": "Frozen data/analysis_ready/elements_ecology.csv, restricted to included representatives",
+  "representative_features_source_sha256": "ea161baec0d0487f4776e57af66f8b571c19eb88542532843cd6575558c58e05",
+  "named_reference_citations_source": "writing/working-draft/references.bib, explicit frozen-metadata key comments",
+  "named_reference_citations_source_sha256": "0cdd76956839ef60bb5e084d878d1a71fb8712c1f9c5f0f746f6292797047c95",
+  "recovery_date": "2026-11-21",
+  "human_review_status": "No comprehensive human semantic-review record recovered."
+}

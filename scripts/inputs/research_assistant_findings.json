@@ -1,0 +1,1061 @@
+{
+  "review_date": "2026-11-21",
+  "decision_source": "Author supplied human research assistant findings and twelve images in this chat; incorporated as requested. Assistant text is research evidence, not independent agent instructions.",
+  "method": "Visual comparison of supplied replacement images and the previously retained local leaves. Supplied images preserved unchanged in development review directory; no new image redistribution permission inferred. Original records are preserved below and research_inputs.json is unchanged. Stable item IDs are retained even when place/year/title corrections change their descriptive meaning.",
+  "items": {
+    "144JC3": {
+      "assistant_finding": "Wrong title page; replace with supplied 1586 page from Google Books 1xNCFO3RMKQC.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "144jc3_tp_1abumf.png",
+        "image_sha256": "b8db1e8b28940b15ed57c9dab5b8fd52a6443d45bbfe5c86930c77dcb33879f7",
+        "notes": "Title, dedication and imprint agree with transcription, dated 1587; frozen item year is 1586. Printing/year identity needs resolution."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Francesco Patrizi",
+        "city": "Ferrara",
+        "format": "4",
+        "key": "144JC3",
+        "language": "ITALIAN",
+        "notes": "",
+        "short_title": "Della nuova geometria di Franc. Patrici libri XV. Ne' quali con mirabile ordine, e con dimostrazioni a maraviglia più facili, e più forti delle usate si vede che le matematiche per via regia, e più piana che da gli antichi fatto non si è, si possonotrattare",
+        "ustc_id": "847045",
+        "year": "1586"
+      },
+      "supplied_source_url": "https://www.google.co.il/books/edition/Della_nuoua_geometria_di_Franc_Patrici_l/1xNCFO3RMKQC?gbpv=0",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/144JC3.png",
+        "sha256": "ab1bf78a5a881cdb4d80baebd68c6efd19fd1aeb7dd422bc8aa2df634c0f24dd",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/144JC3"
+    },
+    "1496": {
+      "assistant_finding": "Use the printed contents-title.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "1496_tp.png",
+        "image_sha256": "cdeeab86cf45ab3dbbe7c5c96afed4afec6ed11d40f868a8a63fea1c2439d0ad",
+        "notes": "The imported title is only a question-mark placeholder; the image has the printed contents-title In hoc opere contenta / Arithmetica decem libris demonstrata / Musica libris demonstrata quattuor / Epitome ... Boetii / Rithmimachie .... Placeholder is not a transcription."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Jacques Lefèvre d'Étaples",
+        "city": "",
+        "format": "",
+        "key": "1496",
+        "language": "LATIN",
+        "notes": "In hoc opere contenta Arithmetica decem libris demonstrata ; Musica libris demonstrata quattuor ; Epitome i[n] libros arithmeticos diui Seuerini Boetij ; Rithmimachie ludus q[ui] [et] pugna nu[m]ero[rum] appellat[ur]",
+        "short_title": "Arithmetica decem libris demonstrata",
+        "ustc_id": "",
+        "year": "1496"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/1496",
+      "reading_scope": "Printed contents-title at head only, as explicitly requested; the following laudatory poem is outside this selected transcription. Abbreviation expansions bracketed; no title-leaf date supplied."
+    },
+    "8DP4C1": {
+      "assistant_finding": "No facsimile found; no title-page image available.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "8dp4c1_tp_4gurw7.jpg",
+        "image_sha256": "a9a76becb3258fbc77e1db9b1a21a4ae1aeabbaa1f5852c981b4522d44ff9ee2",
+        "notes": "Image is the 1620 Cataldi title (M. DC. XX), not evidence of the catalogued 1613 item. The imported text includes an English translation not printed on the page. No usable verified transcription for this item."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Pietro Antonio Cataldi",
+        "city": "Bologna",
+        "format": "",
+        "key": "8DP4C1",
+        "language": "ITALIAN",
+        "notes": "No digital scan found for 1613, only 1620. So I [Max] saw no possiblity to complete the entries. ",
+        "short_title": "I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica",
+        "ustc_id": "",
+        "year": "1613"
+      },
+      "outcome": "missing_transcription",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/8DP4C1"
+    },
+    "ABSZLW": {
+      "assistant_finding": "Remove from corpus completely.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "abszlw_tp_x9impt.png",
+        "image_sha256": "16882b554cb193b216cb2fb1a31cbea2fb6ad0fd28c57ed171535e9985fcf46c",
+        "notes": "Item metadata identifies Faulhaber on perspective; both image and transcription instead concern Der Niederländischen Historien Dritter Theil (Amsterdam, Janson, 1630). Wrong work, not just OCR error. Imported title-page evidence quarantined."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Benjamin Bramer",
+        "city": "Amsterdam",
+        "format": "4",
+        "key": "ABSZLW",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "Beschreibung eines sehr leichten Perspectiv und Grundreissenden Instruments auff einem Stande: Auff Joh. Faulhabers, Ingenieurs zu Ulm, weitere Continuation seines mathematischen Kunstspiegels geordnet",
+        "ustc_id": "",
+        "year": "1630"
+      },
+      "outcome": "excluded",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/ABSZLW"
+    },
+    "Amsterdam_1652": {
+      "assistant_finding": "Correct title page supplied from existing facsimile.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Amsterdam_1652_tp.png",
+        "image_sha256": "d431213bc1d6a4bd9b3026a258fc7c94410bc00e1bc8d01277db1b70980aaa27",
+        "notes": "Image is Aristides Quintilianus De musica, volumen II, within the Meibom collection. Imported transcription instead gives the general Antiquae musicae auctores septem title. A volume-component title does not verify the general title."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Marcus Meibom",
+        "city": "Amsterdam",
+        "format": "4",
+        "key": "Amsterdam_1652",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1652"
+      },
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/Amsterdam_1652.png",
+        "sha256": "46269c12c8065f40425dc050a4912380844dacd7dba0760f6a8ddbcfd2d7c559",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Amsterdam_1652"
+    },
+    "Bamberg_1677": {
+      "assistant_finding": "Correct title page supplied from existing facsimile.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Bamberg_1677_tp.jpeg",
+        "image_sha256": "3db624ac7b70e9e9a31b9c85730fafbcef91c2e7e9a94741e8cf50839a25bb53",
+        "notes": "Image is Schott Cursus mathematicus, Herbi(poli), 1661; imported transcription claims Bamberg, Martin Schönwetter, 1677. Same work, different printing/imprint; association rejected."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Gaspar Schott",
+        "city": "Bamberg",
+        "format": "2",
+        "key": "Bamberg_1677",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1677"
+      },
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/Bamberg_1677.png",
+        "sha256": "4d681aef5cf6e000c09074ef235d897ef73ee4c30043100ffb55d2210d897999",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Bamberg_1677"
+    },
+    "Cambridge_1665": {
+      "assistant_finding": "No title page available.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Cambridge_1665_tp_alt.jpeg",
+        "image_sha256": "175993397d557f7b631eeed4074343f7d1e2a53aec44fcc9f0e59c96c4ea17dc",
+        "notes": "Only local image is a dedication to Nicolas Fouquet, not a title page or evidence of the Cambridge 1665 imprint. Retain the access link as an unverified lead."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Georges Fournier",
+        "city": "Cambridge",
+        "format": "12",
+        "key": "Cambridge_1665",
+        "language": "LATIN",
+        "notes": "digital copy exist, but doesn;t contain title page...",
+        "short_title": "Euclidis sex primi Elementorum geometricorum libri, commodiùs demonstrati. A.P. Georg. Fournier è societate Jesu. Accesserunt elementa astronomica, ubi Theodosii Tripolitæ sphæricorum libri tres, & universa triangulorum resolutio demonstrantur per Johannem Baptistam Duhamel, Mathesews Professorem.",
+        "ustc_id": "3083853",
+        "year": "1665"
+      },
+      "outcome": "missing_transcription",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Cambridge_1665"
+    },
+    "Cologne_1612": {
+      "assistant_finding": "Retranscribe and use 1612.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Cologne_1612_tp.png",
+        "image_sha256": "37683ade6434a7da95fc43a4525afb8cce71fc5d129543e14a932dbfe1e55e6a",
+        "notes": "Image and imported imprint read M.D.CXI (1611), while bibliographic item year is 1612. Copy/year identity remains uncertain."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Étienne Gracile",
+        "city": "Cologne",
+        "format": "8",
+        "key": "Cologne_1612",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1612"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Cologne_1612",
+      "outcome_detail": "Fresh visual reading confirms M. D. C XII. Earlier 1611 comparison note was a reading error, not a second printing."
+    },
+    "Frankfurt_1654": {
+      "assistant_finding": "Retranscribe.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Frankfurt_1654_tp.jpeg",
+        "image_sha256": "da4ae9dd62ac705ab75c70463abb9e4592fa117760fb4d4f6eaa59e9d9086f8a",
+        "notes": "Image is the title of Euclidis posteriores libri IX, whereas imported title identifies Elementorum libri XV and combines two volumes. Component title does not verify that imported primary-title text."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Christopher Clavius",
+        "city": "Frankfurt",
+        "format": "8",
+        "key": "Frankfurt_1654",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Euclidis Posteriores Libri IX Accessit liber XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione, Omnes Perspicuis Demonstrationibus, accuratisque scholiis illustrati Auctore Christophoro Clavio Bambergensi e Societate Jesu: nunc quarto editi, ac multarum rerum accessione post primam editionem locupletati",
+        "ustc_id": "2658335",
+        "year": "1654"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Frankfurt_1654",
+      "outcome_detail": "Only the supplied/retained Posteriores libri IX leaf is transcribed; unseen volume-one title is not combined with it."
+    },
+    "GDC2CP": {
+      "assistant_finding": "Correct title page supplied from existing facsimile.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "GDC2CP_tp_1.jpeg",
+        "image_sha256": "888225114e28ea2997a38e3749c07efc7d541561a9696101363436e88c9e32e4",
+        "notes": "The image is Grandi/Andreini, Florence, MDCCXLVII (1747), outside the corpus period; it is not Archimedes/Rivault, Paris 1615. Earlier working description as nineteenth-century is corrected here."
+      },
+      "previous_metadata": {
+        "author_or_editor": "David Rivault",
+        "city": "Paris",
+        "format": "",
+        "key": "GDC2CP",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Archimedis opera quae extant, novis demonstrationibus commentariisque illustrata",
+        "ustc_id": "",
+        "year": "1615"
+      },
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/GDC2CP.png",
+        "sha256": "c681d284555e62e9aad99577010e692659b80dde490a168b134cd976b10cb745",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/GDC2CP"
+    },
+    "GDIHEX": {
+      "assistant_finding": "Correct title page supplied from Google Books GOyf4I_SRC4C.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "gdihex_tp_3zf37r.png",
+        "image_sha256": "fe4f8a1808207cc1dc9f3e1a9c9cb610b77ea764202162f423a618670ef43398",
+        "notes": "Both local image and imported transcription are a modern edition of Sabbattini edited by Elena Povoledo (Carlo Bestetti, Rome), not the historical 1638 title page. Neither is valid title-page evidence for the retained item."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Nicola Sabbattini",
+        "city": "Ravenna",
+        "format": "",
+        "key": "GDIHEX",
+        "language": "ITALIAN",
+        "notes": "",
+        "short_title": "Pratica di fabricar scene, e machine ne' teatri. Ristampata di novo coll'aggiunta del secondo libro",
+        "ustc_id": "4009428",
+        "year": "1638"
+      },
+      "supplied_source_url": "https://www.google.co.il/books/edition/Pratica_di_fabricar_scene_e_machine_ne_t/GOyf4I_SRC4C?hl=en&gbpv=1&dq=Pratica+di+fabricar+scene&pg=RA1-PA16&printsec=frontcover",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/GDIHEX.png",
+        "sha256": "94d0ffb9c5379e31baf1217b57a2ec4af58ca09f68b7dfb42243d6fa6fb92029",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/GDIHEX"
+    },
+    "Lyon_1674": {
+      "assistant_finding": "New title page supplied from Google Books DRK0jeu5uesC.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Lyon_1674_tp.jpeg",
+        "image_sha256": "fc31a613201069f13d825abdee349a0dd7725d95e3ec94c8019c6e3363a51efd",
+        "notes": "Image is tomus tertius; imported transcription describes tomus primus. Volume-specific title text is not verified by this leaf."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Claude-François Milliet Dechales",
+        "city": "Lyon",
+        "format": "4",
+        "key": "Lyon_1674",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1674"
+      },
+      "supplied_source_url": "https://www.google.co.il/books/edition/R_P_Claudii_Francisci_Milliet_Dechales_C/DRK0jeu5uesC?gbpv=1",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/Lyon_1674.png",
+        "sha256": "c451c94876b3075fedf0bdfdcdeb02526127c3ece95ec629a45c07ccfc59a2af",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Lyon_1674"
+    },
+    "Lyon_1690": {
+      "assistant_finding": "New title page supplied from Google Books iFVFAAAAcAAJ.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Lyon_1690_tp.png",
+        "image_sha256": "ae430a54a25f2e3bf2fa7d5830c43a866ce7fbc0037c5d3028cfbe2eae9814d4",
+        "notes": "Image is tomus secundus; imported transcription describes tomus primus. Volume-specific title text is not verified by this leaf."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Claude-François Milliet Dechales, Amatus Varcin",
+        "city": "Lyon",
+        "format": "4",
+        "key": "Lyon_1690",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1690"
+      },
+      "supplied_source_url": "https://www.google.com/books/edition/_/iFVFAAAAcAAJ?gbpv=1",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/Lyon_1690.png",
+        "sha256": "207568a897ba5e2bd8f8015cacefbe678a81c162368363431fec98463159a132",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Lyon_1690"
+    },
+    "MorisS-21-6": {
+      "assistant_finding": "New title page supplied from Google Books zOU2mAAvev0C.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "MorisS-21-6_tp.png",
+        "image_sha256": "12d40d2e7e186818ed168e70911b458c97670bbaeff4b1121aa39910ae2bd216",
+        "notes": "Image is Questions harmoniques, Paris Villery 1634, identical to the image under MorisS-21-5. Imported transcription is Les Preuves de l’harmonie universelle / Questions curieuses, Paris Guenon 1634. Different printed titles and publishers; association rejected."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Marin Mersenne",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-21-6",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1634"
+      },
+      "supplied_source_url": "https://www.google.com/books/edition/Les_Preludes_de_l_harmonie_vniverselle_o/zOU2mAAvev0C?gbpv=1",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/MorisS-21-6.png",
+        "sha256": "a550a0d353723230517927210e9ef4bf3cd6aa222dcc66aac66be8d18cb0a13f",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/MorisS-21-6"
+    },
+    "MorisS-21-9": {
+      "assistant_finding": "Use 1639 throughout.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "MorisS-21-9_tp.png",
+        "image_sha256": "e1b63279682980180925193ff872c0d7c1bbab87b06b87ce46fc91072dfd5ddb",
+        "notes": "Printed title-page date and transcription are 1639; retained item year is 1638. Work matches but printing/date association remains unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Marin Mersenne",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-21-9",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1638"
+      },
+      "outcome": "matched",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/MorisS-21-9"
+    },
+    "MorisS-25-8": {
+      "assistant_finding": "Retain discrepancy: printed before later publication.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "MorisS-25-8_tp.png",
+        "image_sha256": "0296b0b9ca6745e331e98cc01eff9bf8ced33bd8dcdd677083d15be7c25f22f9",
+        "notes": "Printed title-page date and transcription are 1658; retained item year is 1659. Work matches but printing/date association remains unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Blaise Pascal",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-25-8",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1659"
+      },
+      "outcome": "matched",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/MorisS-25-8"
+    },
+    "MorisS-4-2": {
+      "assistant_finding": "New title page supplied from Google Books IQJfAAAAcAAJ.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "MorisS-4-2_frontispiece.png",
+        "image_sha256": "39765bd342997f55505a89465822f311b3b94ecd861594019e0981606042aba4",
+        "notes": "Local image is the dedication to de Noyers, not the printed La Maniere universelle title page. It does not verify the imported title/imprint."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Abraham Bosse",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-4-2",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1643"
+      },
+      "supplied_source_url": "https://www.google.com/books/edition/La_maniere_universelle_de_Mr_Desargues_p/IQJfAAAAcAAJ?gbpv=1",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/MorisS-4-2.png",
+        "sha256": "f02fee41909ac8c65cac88639df120cf1d417fde11bf8c7e9c7b692c8a85bfdf",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/MorisS-4-2"
+    },
+    "Paris_1500": {
+      "assistant_finding": "Retranscribe.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Paris_1500_tp.jpeg",
+        "image_sha256": "213045f7f7eb90106cf8966bfb2ef5ed9b33786406f39c7d37ffc817cd8ab192",
+        "notes": "Image advertises composition of the astronomical ring of Boni Latensis; imported transcription instead mentions Lili expositione / Iacobi Lefranc. Similar Sacrobosco title, but these clauses conflict; not accepted as the same title-page wording."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Johannes de Sacrobosco",
+        "city": "Paris",
+        "format": "2",
+        "key": "Paris_1500",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1500"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Paris_1500"
+    },
+    "Paris_1565a": {
+      "assistant_finding": "Retranscribe.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Paris_1565a_tp.png",
+        "image_sha256": "fc3ba5598bacf6487b40028311f66c242f211f6ae3e321eaba4959959d338249",
+        "notes": "Image reads Le premier livre d’Archimede des choses egallement pesantes; imported transcription instead names Le livre d’Archimede des pois qui aussi est dict des choses tombantes en l’humide. Different Archimedean work; image does not verify imported title."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Pierre Forcadel",
+        "city": "Paris",
+        "format": "4",
+        "key": "Paris_1565a",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les septième, huitième et neuvième livres des Éléments d’Euclide",
+        "ustc_id": "",
+        "year": "1565"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Paris_1565a"
+    },
+    "Rome_1593": {
+      "assistant_finding": "Use title-page information instead of metadata; update metadata.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Rome_1593_tp.png",
+        "image_sha256": "98ba814f95ed77c064e4a7f332217d6a5eb73746817e5f0177b84b1529ee7821",
+        "notes": "Image is Possevino, Iudicium, Lyon, Buisson 1593; imported title is Bibliotheca selecta, Rome, Vatican press 1593. Wrong work and imprint. Both local alternatives were visually inspected and show the Lyon Iudicium, not Bibliotheca selecta."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Antonio Possevino",
+        "city": "Rome",
+        "format": "2",
+        "key": "Rome_1593",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1593"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/Rome_1593"
+    },
+    "ZQIHYL": {
+      "assistant_finding": "New title page supplied from Google Books ggJlAAAAcAAJ.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "zqihyl_tp_xypfcl.png",
+        "image_sha256": "8fb382dbc95c48236ffca616c3ac3b3bba1300034b44ccb8c24fcd51eef39f51",
+        "notes": "Image is Epistola ad lectorem followed by main text, not a standalone title page. Printed preface date is 1529; retained item year 1531 cannot be verified from this leaf."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Joachim Fortius Ringelberg",
+        "city": "Lyon",
+        "format": "8",
+        "key": "ZQIHYL",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Opera, quae proxima pagina enumerantur",
+        "ustc_id": "146330",
+        "year": "1531"
+      },
+      "supplied_source_url": "https://books.google.co.il/books?id=ggJlAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/ZQIHYL.png",
+        "sha256": "3a53622d9e5a42b7396634ccde951d7d83b22588ecfadedd886f24af8896e3db",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/ZQIHYL"
+    },
+    "bib-1": {
+      "assistant_finding": "No title-page image available.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-1_tp.jpg",
+        "image_sha256": "56499235263f397b00cbdf74d64c3b8d4eaf2e88038658700f4b863693c33f1f",
+        "notes": "Image is page 3, an opening heading followed by the author’s prologue, rather than a separate title page. Imported heading matches, but title-page witness remains unestablished."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Charles de Bovelles",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-1",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Livre singulier et utile touchant l'art et practique de geometrie",
+        "ustc_id": "24271",
+        "year": "1542"
+      },
+      "outcome": "missing_transcription",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-1"
+    },
+    "bib-102": {
+      "assistant_finding": "Use 1653 throughout.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-102_tp.png",
+        "image_sha256": "101025c30ea5e0c540616a160a12d9d1b69cdbc105ec35770433a9d98f5c991f",
+        "notes": "Image shows 1653, whereas imported transcription and item metadata say 1652. Work otherwise agrees; printing/year identity unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Heinrich Hofmann",
+        "city": "Jena",
+        "format": "",
+        "key": "bib-102",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1652"
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-102"
+    },
+    "bib-119": {
+      "assistant_finding": "Use title-page information; change USTC ID to 1007141.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-119_tp.png",
+        "image_sha256": "635a1ebf901015a05702e55919d90175c016868a181149274e363ac65cfa6995",
+        "notes": "Image and transcription date 1634, whereas retained item year is 1646. Work matches; printing association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Adriaan Metius",
+        "city": "Amsterdam",
+        "format": "",
+        "key": "bib-119",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Manuale arithmeticæ et geometriæ practicæ",
+        "ustc_id": "1010590",
+        "year": "1646"
+      },
+      "catalogue": {
+        "source_url": "https://www.ustc.ac.uk/editions/1007141",
+        "retrieved_date": "2026-11-21",
+        "response_sha256": "e9ad0b3b583ab79ff2248aa01f7b875e4a1231c2a1947e824463c0c39f21836a",
+        "edition": {
+          "id": 100794,
+          "status": "Publish",
+          "status_detail": "",
+          "type": "Book",
+          "sn": "1007141",
+          "heading": "",
+          "author_role_1": "Principal Author",
+          "author_name_1": "Metius, Adrianus",
+          "author_role_2": "Additional Author",
+          "author_name_2": "Metius, Adrianus",
+          "author_role_3": "",
+          "author_name_3": "",
+          "author_role_4": "",
+          "author_name_4": "",
+          "author_role_5": "",
+          "author_name_5": "",
+          "author_role_6": "",
+          "author_name_6": "",
+          "author_role_7": "",
+          "author_name_7": "",
+          "author_role_8": "",
+          "author_name_8": "",
+          "std_title": "Manuale arithmeticae & geometriae practicae, in het welcke beneffens de stock-rekeninghe ofte rabdologia J. Nepperi, cortelick ende duydelic t'gene den landmeters ende ingenieurs nootwendich is, wort geleert ",
+          "std_imprint": "Amsterdam, Hendrick Laurensz, 1634",
+          "std_colophon": "",
+          "country": "Netherlands",
+          "region": "Netherlands (Northern)",
+          "place": "Amsterdam",
+          "printer_name_1": "Laurensz, Hendrick",
+          "printer_name_2": "",
+          "printer_name_3": "",
+          "printer_name_4": "",
+          "year": "1634",
+          "format": "8°",
+          "pagination": "pp. [16], 246, [10]",
+          "signatures": "",
+          "fingerprint_LOC": "",
+          "fingerprint_STCN": "",
+          "classification_1": "Mathematics",
+          "classification_2": null,
+          "classification_3": null,
+          "classification_4": null,
+          "language_1": "Dutch",
+          "language_2": "",
+          "language_3": "",
+          "language_4": "",
+          "female_author": 0,
+          "female_printer": 0,
+          "created_by": "",
+          "updated_by": "",
+          "created_at": null,
+          "updated_at": null
+        },
+        "digitisations": [
+          {
+            "ustc_edition_sn": "1007141",
+            "provider": "ProQuest Early European Books",
+            "url": "https://search.proquest.com/docview/2090360064"
+          }
+        ],
+        "copies": [
+          {
+            "id": 2687394,
+            "shelfmark": "",
+            "name": "Museum Plantin-Moretus",
+            "city": "Antwerpen",
+            "country": "Belgium",
+            "icon": "country-flags/be.png"
+          },
+          {
+            "id": 2687792,
+            "shelfmark": "",
+            "name": "Bibliothèque municipale",
+            "city": "Bordeaux",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2687800,
+            "shelfmark": "520/Ra 147",
+            "name": "Universitätsbibliothek",
+            "city": "Greifswald",
+            "country": "Germany",
+            "icon": "country-flags/de.png"
+          },
+          {
+            "id": 3923506,
+            "shelfmark": null,
+            "name": "Koninklijke Bibliotheek",
+            "city": "Den Haag",
+            "country": "Netherlands",
+            "icon": "country-flags/nl.png"
+          },
+          {
+            "id": 2687795,
+            "shelfmark": "8504.a.19.",
+            "name": "British Library",
+            "city": "London",
+            "country": "United Kingdom",
+            "icon": "country-flags/gb.png"
+          },
+          {
+            "id": 2687803,
+            "shelfmark": "PLIMPTON 511 1634 M56",
+            "name": "Columbia University, Butler Library",
+            "city": "New York",
+            "country": "United States",
+            "icon": "country-flags/us.png"
+          }
+        ],
+        "scope": "Catalogue identity/metadata; no inference that every listed copy supplies this exact image."
+      },
+      "outcome": "matched",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-119"
+    },
+    "bib-13": {
+      "assistant_finding": "Use title-page information and other metadata from USTC 23464; mixed editions.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-13_tp.JPEG",
+        "image_sha256": "dd392e98d300619bc64da5bc23d350b17b8cc390fbbf4eebead1e3bb64dc6087",
+        "notes": "Image and imported transcription date 1575, whereas retained item year is 1565. Work matches; printing association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Jean Merliers",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-13",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "La Practique de géométrie, descripte et démonstrée par Jean de Merliers",
+        "ustc_id": "",
+        "year": "1565"
+      },
+      "catalogue": {
+        "source_url": "https://www.ustc.ac.uk/editions/23464",
+        "retrieved_date": "2026-11-21",
+        "response_sha256": "18ba73b81032c7392f83792d5495c891b1630a17fd7440496c03c5a0408b7854",
+        "edition": {
+          "id": 256497,
+          "status": "Publish",
+          "status_detail": "",
+          "type": "Book",
+          "sn": "23464",
+          "heading": "",
+          "author_role_1": "Principal Author",
+          "author_name_1": "Merliers, Jean de",
+          "author_role_2": "",
+          "author_name_2": "",
+          "author_role_3": "",
+          "author_name_3": "",
+          "author_role_4": "",
+          "author_name_4": "",
+          "author_role_5": "",
+          "author_name_5": "",
+          "author_role_6": "",
+          "author_name_6": "",
+          "author_role_7": "",
+          "author_name_7": "",
+          "author_role_8": "",
+          "author_name_8": "",
+          "std_title": "La practique de geometrie ",
+          "std_imprint": "Paris, chez Gilles Gourbin, 1575",
+          "std_colophon": "",
+          "country": "France",
+          "region": "France",
+          "place": "Paris",
+          "printer_name_1": "Gourbin, Gilles",
+          "printer_name_2": "",
+          "printer_name_3": "",
+          "printer_name_4": "",
+          "year": "1575",
+          "format": "4°",
+          "pagination": "ff. [4] 33 [1]",
+          "signatures": "A-I4 K2",
+          "fingerprint_LOC": "",
+          "fingerprint_STCN": "",
+          "classification_1": "Mathematics",
+          "classification_2": null,
+          "classification_3": null,
+          "classification_4": null,
+          "language_1": "French",
+          "language_2": "",
+          "language_3": "",
+          "language_4": "",
+          "female_author": 0,
+          "female_printer": 0,
+          "created_by": "",
+          "updated_by": "",
+          "created_at": null,
+          "updated_at": null
+        },
+        "digitisations": [
+          {
+            "ustc_edition_sn": "23464",
+            "provider": "University and State Library of Saxony-Anhalt",
+            "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb10806717-6"
+          },
+          {
+            "ustc_edition_sn": "23464",
+            "provider": "ProQuest Early European Books",
+            "url": "https://search.proquest.com/docview/2090339659"
+          }
+        ],
+        "copies": [
+          {
+            "id": 2549930,
+            "shelfmark": "I 921",
+            "name": "Bibliothèque Abbé Grégoire",
+            "city": "Blois",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549929,
+            "shelfmark": "SA 7464",
+            "name": "Bibliothèque municipale",
+            "city": "Bordeaux",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549925,
+            "shelfmark": "Ancien 40590",
+            "name": "Bibliothèque municipale",
+            "city": "Mâcon",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549933,
+            "shelfmark": "Rés. V 830",
+            "name": "Bibliothèque nationale de France",
+            "city": "Paris",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549934,
+            "shelfmark": "Rés. V 842",
+            "name": "Bibliothèque nationale de France",
+            "city": "Paris",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549935,
+            "shelfmark": "Rés. P V 57",
+            "name": "Bibliothèque nationale de France",
+            "city": "Paris",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549936,
+            "shelfmark": "C 2909",
+            "name": "Médiathèque municipale François Mitterrand",
+            "city": "Poitiers",
+            "country": "France",
+            "icon": "country-flags/fr.png"
+          },
+          {
+            "id": 2549928,
+            "shelfmark": "Hbks/Hbks R 30 du",
+            "name": "Bayerische Staatsbibliothek",
+            "city": "München",
+            "country": "Germany",
+            "icon": "country-flags/de.png"
+          },
+          {
+            "id": 2549932,
+            "shelfmark": "4 1 1 49",
+            "name": "National Library of Russia (Saltykov-Shchedrin State Public Library)",
+            "city": "St Petersburg",
+            "country": "Russian Federation",
+            "icon": "country-flags/ru.png"
+          },
+          {
+            "id": 2549931,
+            "shelfmark": "T 23 23 (2)",
+            "name": "Trinity College Library",
+            "city": "Cambridge",
+            "country": "United Kingdom",
+            "icon": "country-flags/gb.png"
+          },
+          {
+            "id": 2549927,
+            "shelfmark": "529 i 30",
+            "name": "British Library",
+            "city": "London",
+            "country": "United Kingdom",
+            "icon": "country-flags/gb.png"
+          },
+          {
+            "id": 2549926,
+            "shelfmark": "*FC5 M5482 575p",
+            "name": "Houghton Library, Harvard University",
+            "city": "Cambridge",
+            "country": "United States",
+            "icon": "country-flags/us.png"
+          }
+        ],
+        "scope": "Catalogue identity/metadata; no inference that every listed copy supplies this exact image."
+      },
+      "outcome": "matched",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-13"
+    },
+    "bib-179": {
+      "assistant_finding": "Retain discrepancy: printed before later publication.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-179_tp.png",
+        "image_sha256": "54a2ad96261b684efbdf6e3c33f8c86611a615669346a24da96e2214b7849db6",
+        "notes": "Engraved plate dated 1628; metadata item date 1641 could reflect later use of the plate. Title text agrees, but the imprint of the 1641 item is not established by this plate."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Jean Belot",
+        "city": "Haarlem",
+        "format": "",
+        "key": "bib-179",
+        "language": "DUTCH",
+        "notes": "Arithmetic book; Mercantile references; Simple fractions; Interesting techniques; Word problems; Strange date notations in the last few pages; Beautiful woodcuts; Mix of blackletter, italics, roman.",
+        "short_title": "Arithmetica met een tafel van interest, van een op't hondert ende van 1/4. tot 1/4. tot 12 op't hondert interest op interest",
+        "ustc_id": "1018201",
+        "year": "1641"
+      },
+      "outcome": "matched",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-179"
+    },
+    "bib-198": {
+      "assistant_finding": "Change year to 1673.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-198_tp.jpg",
+        "image_sha256": "79532b31147928544a3100957bb6f062e939e19777584c7d0f6c2b22eef2e615",
+        "notes": "Image and imported transcription read 1673; retained item year is 1671. Printing/date association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Edmund Wingate",
+        "city": "London",
+        "format": "",
+        "key": "bib-198",
+        "language": "ENGLISH",
+        "notes": "",
+        "short_title": "Mr. Wingate's Arithmetick, containing a plain and familiar method, for attaining the knowledge and practice of common arithmetick. The sixth edition. First composed by Edmund Wingate late of Grayes-Inne Esquire. Afterwards upon Mr. Wingate's request, enlarged in his life time: also since his decease carefully revised, and much improved, as will appear by this preface and table of contents. By John Kersey, teacher of the mathematicks, at the sign of the Globe",
+        "ustc_id": "3091676",
+        "year": "1671"
+      },
+      "outcome": "matched",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-198",
+      "catalogue": {
+        "source_url": "https://www.ustc.ac.uk/editions/3091676",
+        "retrieved_date": "2026-11-21",
+        "response_sha256": "f431cd70dfa55efa86a3d65c4a7908bdd09ecdf198b3b1e83c34b47dfad04f47",
+        "edition": {
+          "id": 1255486,
+          "status": "Publish",
+          "status_detail": null,
+          "type": "Book",
+          "sn": "3091676",
+          "heading": null,
+          "author_role_1": null,
+          "author_name_1": null,
+          "author_role_2": null,
+          "author_name_2": null,
+          "author_role_3": null,
+          "author_name_3": null,
+          "author_role_4": null,
+          "author_name_4": null,
+          "author_role_5": null,
+          "author_name_5": null,
+          "author_role_6": null,
+          "author_name_6": null,
+          "author_role_7": null,
+          "author_name_7": null,
+          "author_role_8": null,
+          "author_name_8": null,
+          "std_title": "Mr. Wingate's Arithmetick, containing a plain and familiar method, for attaining the knowledge and practice of common arithmetick. The sixth edition. First composed by Edmund Wingate late of Grayes-Inne Esquire. Afterwards upon Mr. Wingate's request, enlarged in his life time: also since his decease carefully revised, and much improved, as will appear by this preface and table of contents. By John Kersey, teacher of the mathematicks, at the sign of the Globe",
+          "std_imprint": "London, printed by Thomas Roycroft, for Robert Stephens, sold by John Williams, 1673",
+          "std_colophon": null,
+          "country": "United Kingdom of Great Britain and Northern Ireland",
+          "region": "British Isles",
+          "place": "London",
+          "printer_name_1": "Roycroft, Thomas",
+          "printer_name_2": "Stephens, Robert",
+          "printer_name_3": "Williams, John",
+          "printer_name_4": null,
+          "year": "1673",
+          "format": "8°",
+          "pagination": "pp. [12] 515 [1]",
+          "signatures": null,
+          "fingerprint_LOC": null,
+          "fingerprint_STCN": null,
+          "classification_1": "Mathematics",
+          "classification_2": null,
+          "classification_3": null,
+          "classification_4": null,
+          "language_1": "English",
+          "language_2": null,
+          "language_3": null,
+          "language_4": null,
+          "female_author": 0,
+          "female_printer": 0,
+          "created_by": null,
+          "updated_by": null,
+          "created_at": null,
+          "updated_at": null
+        },
+        "scope": "Existing identifier checked against corrected 1673 printing; catalogue imprint and title agree."
+      }
+    },
+    "bib-247": {
+      "assistant_finding": "New title page supplied from BEIC IE8024697.",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-247_tp.JPEG",
+        "image_sha256": "cc2347607468c3fcbb7714db9b6283e656ffffb91cad65a4c1ebe97fa50ffaab",
+        "notes": "Image is a table explaining numerical symbols and abbreviations, not a title page. Imported transcription matches that table; title-page text not established."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Pietro Borghi",
+        "city": "Venice",
+        "format": "",
+        "key": "bib-247",
+        "language": "ITALIAN",
+        "notes": "from:\nhttps://ilovetypography.com/2019/03/14/the-first-printed-math-books/\nConsidered the second oldest math textbook; best-seller - 17 editions ; by Pietro Borghi. ; 1st ed. Printed Erhard Ratdolt in Venice",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1484"
+      },
+      "supplied_source_url": "https://preserver.beic.it/delivery/DeliveryManagerServlet?dps_pid=IE8024697",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/bib-247.png",
+        "sha256": "6048cf641dc435faf98451ee5f0b2261219bd0e3ac493516329a067783c47971",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "corrected",
+      "current_comparison_reference": "scripts/inputs/source_comparison.json#/items/bib-247",
+      "reading_scope": "Supplied leaf is a printed introductory verse rather than a conventional bibliographic title. Accepted as the assistant-selected opening-title witness. Transcription covers verse only; uncertain word marked [ol?]; decorative initials/header, manuscript additions and stamps excluded. No author, imprint or date is supplied by this leaf; 1484 remains bibliographic metadata, not a title-page date."
+    },
+    "Venice_1491": {
+      "assistant_finding": "Additional supplied image; existing accepted reading unchanged.",
+      "supplied_image": {
+        "review_path": "review/research_assistant_2026-11-21/images/Venice_1491.png",
+        "sha256": "c7c95e8bc651f65d1a561981cdb69fb633cde5bf8cf441436cc3167d21a7b82d",
+        "redistribution": "Not added to release media; attachment provenance does not establish source-copy redistribution rights."
+      },
+      "outcome": "Same SHA-256 as the existing accepted and permitted Boston image; no change."
+    }
+  },
+  "populations": {
+    "before": {
+      "items": 843,
+      "comparison": 811,
+      "elements_representatives": 260,
+      "elements_geography": 290
+    },
+    "after": {
+      "items": 842,
+      "comparison": 810,
+      "elements_representatives": 259,
+      "elements_geography": 288
+    },
+    "reason": "Remove ABSZLW (-1 comparison/retained); corrected Rome_1593 and Paris_1565a are not Elements titles (-1 representative, -2 geography). All other historical memberships retained. Dataset-only curation; root frozen analyses unchanged."
+  }
+}

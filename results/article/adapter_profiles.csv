@@ -1,0 +1,116 @@
+profile_id,profile_label,extent,item_ids,place_ids,region_ids,earliest_year,latest_year
+profile_0025e77e83e2428b,Marinus Neapolitanus,single_city,T4DFPF,place_fb2cdf9a194b394a,swiss_lands,1558,1558
+profile_006f509ccb86c2c6,Georges Fournier,two_regions,Cambridge_1665; London_1654; Paris_1643b; Paris_1644a; Paris_1654; Paris_1654a,place_2032f2f8767db8fe; place_2fd95429758cb7f6; place_ee8cb716aec4df76,england; france,1643,1665
+profile_02ca05911f284d3e,Giovanni Alfonso Borelli,single_region,Pisa_1658; Rome_1679; Rome_1695,place_3a5487d85516b7c1; place_cb44cf392744d165,italy,1658,1695
+profile_03452bcec3878656,Jonas Moore,single_city,London_1680–81,place_2fd95429758cb7f6,england,1680,1680
+profile_043f8936afcf60a1,Claude Richard,single_city,Antwerp_1645,place_d868fedaeb7e1799,low_countries,1645,1645
+profile_05916625ad89aca6,Johannes Scheubel,two_regions,Augsburg_1555; Basel_1550,place_821aea3f9607c908; place_fb2cdf9a194b394a,german_lands; swiss_lands,1550,1555
+profile_080ec56cc52e0940,Simon Marius,single_city,Ansbach_1610,place_081812eaf9a38dc5,german_lands,1610,1610
+profile_0a88876712cb1bac,Pedro Ambrosio Ondériz,single_city,Madrid_1585,place_a155812d6814063c,iberia,1585,1585
+profile_0a92b0c321d9b269,Valentin Naboth,single_city,Cologne_1556,place_2c8d33366efcc63c,german_lands,1556,1556
+profile_1038704807ac0242,Frans van Schooten,single_region,Amsterdam_1662; Leiden_1617,place_3205a9fac41f067f; place_825f96d5ecdb8021,low_countries,1617,1662
+profile_1211fc058c933fcc,Isaac Barrow,two_regions,Cambridge_1655; Cambridge_1657; London_1659; London_1660; London_1678; London_1685; London_1686; London_1687; London_1705; Osnabrück_1676,place_03bfe07684b6406a; place_2fd95429758cb7f6; place_ee8cb716aec4df76,england; german_lands,1655,1705
+profile_1331c45456c9289f,Giovanni Ricci,single_city,Bologna_1651; Bologna_1651a; Bologna_1686,place_d0732809d104cc18,italy,1651,1686
+profile_16bf8f77319d80d7,"Joachim Kammermeister, Georg Joachim Rhäticus",single_city,Leipzig_1549,place_7a2b92ab2d5cd541,german_lands,1549,1549
+profile_175dc400d01612fc,Florimond du Puy,single_city,Paris_1612,place_2032f2f8767db8fe,france,1612,1612
+profile_17cb8bed2779eb92,Luca Pacioli,single_city,Venice_1509,place_f97bdbdda419ba8d,italy,1509,1509
+profile_183f302ebb28fb04,Anton Ernst Burckhard von Pirckenstein,single_region,Lübeck_and_Frankfurt_1699; Vienna_1694,place_09309c7f804d4a4d; place_b66f033c7a4bfb35; place_dff939d093a51d77,german_lands,1694,1699
+profile_1b7bca992ac9e7c1,Joannes Sthen,single_city,Wittenberg_1564,place_76fab3abc2227ee8,german_lands,1564,1564
+profile_1ba8fb6fc81cc791,D. Joanni Franciso Polo,single_city,Bologna_1684,place_d0732809d104cc18,italy,1684,1684
+profile_1ff63b1e9927602a,Guiseppe Auria,single_city,Rome_1591; Rome_1609,place_cb44cf392744d165,italy,1591,1609
+profile_22c4c56f2728b195,Claas Janszen Vooght,single_city,Amsterdam_1695,place_3205a9fac41f067f,low_countries,1695,1695
+profile_2642ad4a63559af4,Nasir al-Din al-Tusi,single_city,Rome_1594,place_cb44cf392744d165,italy,1594,1594
+profile_2b55c20b49544634,"Christopher Clavius, Christoph Grienberger",single_city,Rome_1629; Rome_1655,place_cb44cf392744d165,italy,1629,1655
+profile_2da08f920a7d72fb,"Jacques Peletier, Jean de Tournes",single_city,Geneva_1611; Geneva_1628,place_4e671d402bbcff03,swiss_lands,1611,1628
+profile_38a65e246e1e8824,Charles Malapert de Mons,single_city,Douai_1620; Douai_1625; Douai_1633,place_081df5729dc041e1,low_countries,1620,1633
+profile_3db93f24e8f469c6,Leonardo Fioravanti,single_city,Naples_1679,place_f4caef00e98759b2,italy,1679,1679
+profile_42a26b8a7912260c,Josias Rihel (?),single_city,Strasbourg_1538; Strasbourg_1559,place_ccfb0935d5defa3a,german_lands,1538,1559
+profile_436a784545cc1976,Honorat de Meynier,single_city,Paris_1624; Paris_1652,place_2032f2f8767db8fe,france,1624,1652
+profile_44fec511128bbb7d,Ignazio Danti,single_city,Florence_1573,place_0197a97f9d431f70,italy,1573,1573
+profile_474b0945d65fe662,Henry Briggs,single_city,London_1620,place_2fd95429758cb7f6,england,1620,1620
+profile_49f52ef2354a4787,André Tacquet,two_regions,Amsterdam_1683; Amsterdam_1701b; Antwerp_1654; Antwerp_1665; Antwerp_1672; Padua_1694; WWE4ON,place_161311082323ac87; place_3205a9fac41f067f; place_a93158e39133612a; place_d868fedaeb7e1799,italy; low_countries,1654,1701
+profile_4b69d8c4536d8c12,Pierre de Montdoré,single_city,Paris_1551a; Paris_1552,place_2032f2f8767db8fe,france,1551,1552
+profile_4b850f677b6a41ed,"John Leeke, George Serle",single_city,London_1661,place_2fd95429758cb7f6,england,1661,1661
+profile_4ca23ad06fd2a65a,Claude Hardy,single_city,Paris_1625,place_2032f2f8767db8fe,france,1625,1625
+profile_4e813f5e5c7b8dca,Ambrosius Lacher,single_city,Frankfurt_1506,place_dff939d093a51d77,german_lands,1506,1506
+profile_50caecb58b49f900,Martinus Erici Gestrinius,single_city,Uppsala_1642,place_79b341254a4dd285,scandinavia,1642,1642
+profile_52055edf9eaa09ed,Sebastián Fernández de Medrano,single_city,Brussels_1688; Brussels_1701,place_251e36de143906c0,low_countries,1688,1701
+profile_53036088f0e763d8,"Antonio de Nájera, Juan de la Rocha",single_city,Madrid_1665,place_a155812d6814063c,iberia,1665,1665
+profile_536eecf07888b54f,Christian Herlin,single_city,Basel_1537; Basel_1546; Basel_1558,place_fb2cdf9a194b394a,swiss_lands,1537,1558
+profile_53bf141259e75f2c,Niccolò Tartaglia,single_city,Venice_1543; Venice_1565; Venice_1569; Venice_1585; Venice_1586,place_f97bdbdda419ba8d,italy,1543,1586
+profile_54cf98f6536c0ca0,"Federico Commandino, Valerio Spacciuoli",single_region,Pesaro_1619; Pesaro_1619a; Urbino_1575,place_0bc21329679fa59d; place_c34fbc0dd3d6a57d,italy,1575,1619
+profile_5509d3418f90dd0f,"Jan Pietersz Dou, Sebastian Curtius",single_city,Amsterdam_1618; Amsterdam_1634,place_3205a9fac41f067f,low_countries,1618,1634
+profile_5682224260ddec10,Pietro Paolo Caravaggi,single_city,Milan_1671; Milan_1702,place_700d623a8572392b,italy,1671,1702
+profile_578cb0634c7ac4e4,Antonio Possevino,two_regions,Cologne_1607a; Venice_1603,place_2c8d33366efcc63c; place_f97bdbdda419ba8d,german_lands; italy,1603,1607
+profile_593b8eca1c0730e5,Christoffer Dybvad,single_region,Arnhem_1603; Arnhem_1605; Arnhem_1605a; Lyon_1603,place_7ef484480d540b97; place_825f96d5ecdb8021,low_countries,1603,1605
+profile_5949e6bad6d0be99,Gilles François Gottignies,single_city,ZQA6JR,place_cb44cf392744d165,italy,1669,1669
+profile_5e072252dd7c4b35,Pierre Le Mardelé,single_region,Lyon_1645; Lyon_1646; Paris_1622; Paris_1632a,place_2032f2f8767db8fe; place_aba4380f0cdf7c6a,france,1622,1646
+profile_5ea16f1dd2b7cd0c,Vitale Giordano da Bitonto,single_city,Rome_1680,place_cb44cf392744d165,italy,1680,1680
+profile_5ebe3c489afea10b,John Keill,single_city,Oxford_1701,place_1418bff78e91d842,england,1701,1701
+profile_6212974ae0d32afc,Jean Prestet,single_city,Paris_1675,place_2032f2f8767db8fe,france,1675,1675
+profile_6365f5288429ae41,"Jacques Rohault, Claude Clerselier",single_city,Paris_1682a,place_2032f2f8767db8fe,france,1682,1682
+profile_647e29c1531b9ffd,Thomas Rudd,single_city,London_1651,place_2fd95429758cb7f6,england,1651,1651
+profile_6781c40d25940b6a,Marin Mersenne (?),single_city,Paris_1626a,place_2032f2f8767db8fe,france,1626,1626
+profile_6b4034040d02b135,Simon Grynaeus,single_city,Basel_1533,place_fb2cdf9a194b394a,swiss_lands,1533,1533
+profile_6d1da31d49efbc79,"Claude-François Milliet Dechales, Amatus Varcin",single_city,Lyon_1690,place_aba4380f0cdf7c6a,france,1690,1690
+profile_6d8e08c37218e10c,Jacobo Kresa,single_city,Brussels_1689,place_251e36de143906c0,low_countries,1689,1689
+profile_6ea7af957667ac19,Johann Lanz,two_regions,Bologna_1629; Ingolstadt_1617,place_37df49a3fde81854; place_d0732809d104cc18,german_lands; italy,1617,1629
+profile_7220a77cfbe73289,Unidentified adapter (Basel Boethius 1546/1570),single_city,Basel_1546a; Basel_1570,place_fb2cdf9a194b394a,swiss_lands,1546,1570
+profile_726127e14d410495,Johannes de Sacrobosco,single_city,Paris_1500; Paris_1507; Paris_1511; Paris_1516a; Paris_1527; Paris_1531; Paris_1538,place_2032f2f8767db8fe,france,1500,1538
+profile_7f20f749ab83db30,Caterino Doino,single_region,Ferrara_1628; Venice_1641; Venice_1647,place_e43f23901930a2d2; place_f97bdbdda419ba8d,italy,1628,1647
+profile_881cd45e9a5c0b39,Gaspar Schott,single_region,Bamberg_1677; Frankfurt_1674; Würzburg_1661,place_4608f473a0459978; place_d87bbba40456f5a5; place_dff939d093a51d77,german_lands,1661,1677
+profile_8897745856e39b92,Denis Henrion,single_region,Paris_1615; Paris_1621; Paris_1623; Paris_1630; Paris_1631; Paris_1632; Rouen_1649; Rouen_1676; Rouen_and_Paris_1677; Rouen_and_Paris_1683; Rouen_and_Paris_1685,place_2032f2f8767db8fe; place_faa311f00af54684,france,1615,1685
+profile_9879ca6fb6374cf6,Pierre de la Ramée,single_city,Paris_1545; Paris_1549; Paris_1558a,place_2032f2f8767db8fe,france,1545,1558
+profile_9e5465f0ae46cd0f,François de Foix-Candale,two_regions,Cologne_1602; Paris_1566; Paris_1578; Paris_1602,place_2032f2f8767db8fe; place_2c8d33366efcc63c,france; german_lands,1566,1602
+profile_9eaf51fc056c99ff,"Albrecht Dürer, Joachim Camerarius",single_city,JTZKPV,place_2032f2f8767db8fe,france,1532,1532
+profile_a2f95d15c0080b12,"André Tacquet, William Whiston",single_city,Cambridge_1703,place_ee8cb716aec4df76,england,1703,1703
+profile_a6e287294b913e0d,Conrad Dasypodius,single_city,Strasbourg_1557; Strasbourg_1564; Strasbourg_1564a; Strasbourg_1564b; Strasbourg_1570; Strasbourg_1570a; Strasbourg_1571; Strasbourg_1571a; Strasbourg_1572,place_ccfb0935d5defa3a,german_lands,1557,1572
+profile_a715b60e20a361ad,Porpora,single_city,Naples_1702,place_f4caef00e98759b2,italy,1702,1702
+profile_a887d94f17ff3231,Jacob Willemsz,two_regions,Amsterdam_1660; Hamburg_1633; Hamburg_1638,place_3205a9fac41f067f; place_f7b86edd31804c39,german_lands; low_countries,1633,1660
+profile_a891a8331a828131,Samuel Reyher,single_region,Kiel_Hamburg_and_Leipzig_1697; Kiel_and_Leipzig_1699,place_7a2b92ab2d5cd541; place_d5b4a27282994fef; place_f7b86edd31804c39,german_lands,1697,1699
+profile_a9114e7779528e4f,"Johannes Vögelin, Johann Alexander Brassicanus",single_city,TTORPR,place_b66f033c7a4bfb35,german_lands,1528,1528
+profile_ab48841d020c7e80,Pierre Bourdín,single_city,Paris_1643,place_2032f2f8767db8fe,france,1643,1643
+profile_ae1ad648cf5c694b,Jacques-Alexandre Le Tenneur,single_city,Paris_1640,place_2032f2f8767db8fe,france,1640,1640
+profile_aed756f3492c9333,Pierre Hérigone,single_city,Paris_1634; Paris_1639; Paris_1644; Paris_1644b,place_2032f2f8767db8fe,france,1634,1644
+profile_af851c38a8082422,Bartolomeo Zamberti,two_regions,GY5QLD; Venice_1505; Venice_1510,place_f97bdbdda419ba8d; place_fb2cdf9a194b394a,italy; swiss_lands,1505,1537
+profile_b01230b5c738fa58,"Christopher Clavius, Christoph Grienberger, Jacobus Honoratus Durandus",single_city,Graz_1636,place_21c66f1c684fc2da,german_lands,1636,1636
+profile_b0b98a93400a30a0,Jean de la Pène,two_regions,Leiden_1599; Paris_1557a; Paris_1557b; Paris_1604,place_2032f2f8767db8fe; place_825f96d5ecdb8021,france; low_countries,1557,1604
+profile_b6c22f1b35c7716a,Jean Errard,single_city,Paris_1598a; Paris_1605; Paris_1629,place_2032f2f8767db8fe,france,1598,1629
+profile_b6f77e32514423ea,Lucas Brunn,single_city,Nuremberg_1625,place_acdf3ddcba1b64b2,german_lands,1625,1625
+profile_bc09c2034b5274fc,Rodorigo de Zamorano,single_city,Seville_1576,place_7e7af850ce55340f,iberia,1576,1576
+profile_bdb80c88e192e4d9,Jan Pietersz Dou,single_region,Amsterdam_1616; Amsterdam_1626; Amsterdam_1700b; Amsterdam_1701; Leiden_1606; Leiden_1607; Rotterdam_1632; Rotterdam_1647; Rotterdam_1661; Rotterdam_1681; Utrecht_1647,place_3205a9fac41f067f; place_81810fa93421a129; place_825f96d5ecdb8021; place_c8b7d7846a861227,low_countries,1606,1701
+profile_bdefa64e7e440dcb,Claude-François Milliet Dechales,three_plus_regions,Amsterdam_1700; Lausanne_1683; London_1696; Lyon_1660; Lyon_1672; Lyon_1674; Lyon_1675; Oxford_1685; Oxford_London_1700; Paris_1677a; Paris_1682; Paris_1683; Paris_1690,place_1418bff78e91d842; place_2032f2f8767db8fe; place_2fd95429758cb7f6; place_3205a9fac41f067f; place_5ec75af2b4a32ba1; place_aba4380f0cdf7c6a,england; france; low_countries; swiss_lands,1660,1700
+profile_c07e8a6ba9d5c127,David Gregory,single_city,Oxford_1703,place_1418bff78e91d842,england,1703,1703
+profile_c3608b48b9b4eead,Christian Melder,single_region,Leiden_and_Amsterdam_1673,place_3205a9fac41f067f; place_825f96d5ecdb8021,low_countries,1673,1673
+profile_c38e0cd539d7fde3,"Henry Billingsley, John Dee",single_city,London_1570,place_2fd95429758cb7f6,england,1570,1570
+profile_c4c4019e4cb20a6a,Jacques Rohault,single_city,The_Hague_1690,place_e7bd6fbd5ec64616,low_countries,1690,1690
+profile_c5a69d414cf43249,Angelo Caiani,single_city,Rome_1545; Rome_1545a,place_cb44cf392744d165,italy,1545,1545
+profile_ca1ff0c9662dda94,Francesco Maurolico,single_region,Messina_1558; Venice_1575,place_ecefe9ccdcebc6a0; place_f97bdbdda419ba8d,italy,1558,1575
+profile_cfebdf2d3a122b76,Wilhelm Xylander,single_city,Basel_1562,place_fb2cdf9a194b394a,swiss_lands,1562,1562
+profile_d1fc6c755facb813,Giorgio Valla,single_city,IC4Y79; Venice_1498a,place_f97bdbdda419ba8d,italy,1498,1501
+profile_d8ee27ebb484174b,"Conrad Dasypodius, Christian Herlin",single_city,Strasbourg_1566,place_ccfb0935d5defa3a,german_lands,1566,1566
+profile_d8f27f832ac017a2,Christopher Clavius,two_regions,Cologne_1591; Frankfurt_1607; Frankfurt_1654; Mainz_1611_1612; Rome_1574; Rome_1589; Rome_1603,place_280264e0b0e25bce; place_2c8d33366efcc63c; place_cb44cf392744d165; place_dff939d093a51d77,german_lands; italy,1574,1654
+profile_d909cd325ca4e1fe,Roland Fréart,single_city,Le_Mans_1663,place_5616bd51e21a027c,france,1663,1663
+profile_daed339770d41d4d,Conrad Dasypodius (?),single_city,Strasbourg_1599,place_ccfb0935d5defa3a,german_lands,1599,1599
+profile_dbd8fcd23368f033,Marin Mersenne,single_city,Paris_1644c,place_2032f2f8767db8fe,france,1644,1644
+profile_dbda45d5ecc59e24,Didier Dounot,single_city,Paris_1609; Paris_1610; Paris_1613,place_2032f2f8767db8fe,france,1609,1613
+profile_dcbb7896f61fc399,Edmund Scarburgh,single_city,Oxford_1705,place_1418bff78e91d842,england,1705,1705
+profile_df8c27694379d2fa,Jacques Lefèvre d'Étaples,single_city,Paris_1516,place_2032f2f8767db8fe,france,1516,1516
+profile_e0775d93cde364d4,Vincenzio Viviani,single_city,Florence_1690,place_0197a97f9d431f70,italy,1690,1690
+profile_e1263869f089f463,Elias Astorinus,single_region,Naples_1701; Siena_1691,place_5832aef5a9f6a6d6; place_f4caef00e98759b2,italy,1691,1701
+profile_e2f7df80ee463abd,"Claude-François Milliet Dechales, Reeve Williams",single_city,London_1685a; London_1703,place_2fd95429758cb7f6,england,1685,1703
+profile_e583790def9891f3,Marcus Meibom,single_city,Amsterdam_1652,place_3205a9fac41f067f,low_countries,1652,1652
+profile_e752467248d660a4,Federico Commandino,single_city,Pesaro_1572,place_c34fbc0dd3d6a57d,italy,1572,1572
+profile_eabc4dc564634a2f,Ambrosius Rhode,single_city,Wittenberg_1609; Wittenberg_1634; Wittenberg_1661,place_76fab3abc2227ee8,german_lands,1609,1661
+profile_ec0af3387e8536c2,Bernard Lamy,single_city,Paris_1685,place_2032f2f8767db8fe,france,1685,1685
+profile_f085e71de8772993,Luis Carducci,single_city,Alcala_1637,place_85ce38bbf244f11c,iberia,1637,1637
+profile_f1aadefc0d719f7d,Jacques Ozanam,two_regions,Amsterdam_1697; Paris_1693; Paris_1697,place_2032f2f8767db8fe; place_3205a9fac41f067f,france; low_countries,1693,1697
+profile_f2a7a6313328c944,Pierre Forcadel,single_city,Paris_1564; Paris_1565; Paris_1566a; Paris_1566b,place_2032f2f8767db8fe,france,1564,1566
+profile_f2cb5f69ddcefed7,Honoré Fabri,single_city,Lyon_1669,place_aba4380f0cdf7c6a,france,1669,1669
+profile_f4cd89c52bf7b404,Henrick Coets,single_region,Amsterdam_1702; Leiden_1691; Leiden_1692,place_3205a9fac41f067f; place_825f96d5ecdb8021,low_countries,1691,1702
+profile_f4f1aacd9ac76df7,Antoine Arnauld,single_city,Paris_1667,place_2032f2f8767db8fe,france,1667,1667
+profile_f8e4678bab563bbc,"Joachim Kammermeister, Moritz Valentin Steinmetz",single_city,Leipzig_1577,place_7a2b92ab2d5cd541,german_lands,1577,1577
+profile_f8f7c7f9bf892a02,Jacques Peletier,two_regions,Geneva_1610; Lyon_1557,place_4e671d402bbcff03; place_aba4380f0cdf7c6a,france; swiss_lands,1557,1610
+profile_f95849e0d20d4f65,Étienne Gracile,single_city,Cologne_1612,place_2c8d33366efcc63c,german_lands,1612,1612
+profile_fa30fa15f9eb7b3f,Oronce Finé,single_city,Paris_1536; Paris_1544; Paris_1551,place_2032f2f8767db8fe,france,1536,1551
+profile_fec31d755eb5bdf5,"Jean Magnien, Étienne Gracile",two_regions,Cologne_1564; Cologne_1580; Cologne_1587; Cologne_1600; Cologne_1607; Cologne_1627; Paris_1557; Paris_1558; Paris_1573; Paris_1598,place_2032f2f8767db8fe; place_2c8d33366efcc63c,france; german_lands,1557,1627

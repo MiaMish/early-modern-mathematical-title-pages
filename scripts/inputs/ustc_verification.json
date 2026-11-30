@@ -1,0 +1,5372 @@
+{
+  "review_date": "2026-11-21",
+  "scope": {
+    "bibliography": "writing/working-draft/references.bib",
+    "manuscript": "writing/working-draft/main.tex",
+    "selection": "Keys cited by main.tex, including citation commands in editorial todos and nocite; four-digit publication year < 1700. Citation-key suffixes are not dates.",
+    "cited_pre_1700_keys": 98
+  },
+  "method": "Live public USTC searches and full edition records; match title, year, place, imprint and volume. Existing copy links used to disambiguate where possible. No frozen inputs or corpus memberships changed.",
+  "items": {
+    "Paris_1536": {
+      "ustc_id": "182158",
+      "source_url": "https://www.ustc.ac.uk/editions/182158"
+    },
+    "Strasbourg_1566": {
+      "ustc_id": "611271",
+      "source_url": "https://www.ustc.ac.uk/editions/611271"
+    },
+    "Strasbourg_1570a": {
+      "ustc_id": "654429",
+      "source_url": "https://www.ustc.ac.uk/editions/654429"
+    },
+    "Paris_1609": {
+      "ustc_id": "6026094",
+      "source_url": "https://www.ustc.ac.uk/editions/6026094"
+    },
+    "Paris_1610": {
+      "ustc_id": "6017315",
+      "source_url": "https://www.ustc.ac.uk/editions/6017315"
+    },
+    "Paris_1613": {
+      "ustc_id": "6010567",
+      "source_url": "https://www.ustc.ac.uk/editions/6010567"
+    },
+    "Vienna_1694": {
+      "ustc_id": "2672940",
+      "source_url": "https://www.ustc.ac.uk/editions/2672940"
+    },
+    "Lübeck_and_Frankfurt_1699": {
+      "ustc_id": "2683395",
+      "source_url": "https://www.ustc.ac.uk/editions/2683395"
+    },
+    "Paris_1640": {
+      "ustc_id": "6034194",
+      "source_url": "https://www.ustc.ac.uk/editions/6034194"
+    },
+    "Paris_1624": {
+      "ustc_id": "6002545",
+      "source_url": "https://www.ustc.ac.uk/editions/6002545"
+    },
+    "Ansbach_1610": {
+      "ustc_id": "2080687",
+      "source_url": "https://www.ustc.ac.uk/editions/2080687"
+    },
+    "London_1651": {
+      "ustc_id": "3067003",
+      "source_url": "https://www.ustc.ac.uk/editions/3067003"
+    },
+    "Siena_1691": {
+      "ustc_id": "1701936",
+      "source_url": "https://www.ustc.ac.uk/editions/1701936"
+    },
+    "Paris_1622": {
+      "ustc_id": "6002412",
+      "source_url": "https://www.ustc.ac.uk/editions/6002412"
+    },
+    "Paris_1632a": {
+      "ustc_id": "6032167",
+      "source_url": "https://www.ustc.ac.uk/editions/6032167"
+    },
+    "Lyon_1645": {
+      "ustc_id": "6905250",
+      "source_url": "https://www.ustc.ac.uk/editions/6905250"
+    },
+    "London_1661": {
+      "ustc_id": "3080063",
+      "source_url": "https://www.ustc.ac.uk/editions/3080063"
+    },
+    "London_1685a": {
+      "ustc_id": "3111755",
+      "source_url": "https://www.ustc.ac.uk/editions/3111755"
+    },
+    "Oxford_1685": {
+      "ustc_id": "3109932",
+      "source_url": "https://www.ustc.ac.uk/editions/3109932"
+    },
+    "Rome_1574": {
+      "ustc_id": "828480",
+      "source_url": "https://www.ustc.ac.uk/editions/828480"
+    },
+    "Rome_1589": {
+      "ustc_id": "828484",
+      "source_url": "https://www.ustc.ac.uk/editions/828484"
+    },
+    "Rome_1603": {
+      "ustc_id": "4036646",
+      "source_url": "https://www.ustc.ac.uk/editions/4036646"
+    },
+    "Rome_1629": {
+      "ustc_id": "4002025",
+      "source_url": "https://www.ustc.ac.uk/editions/4002025"
+    },
+    "Rome_1655": {
+      "ustc_id": "1716296",
+      "source_url": "https://www.ustc.ac.uk/editions/1716296"
+    },
+    "Cologne_1591": {
+      "ustc_id": "654843",
+      "source_url": "https://www.ustc.ac.uk/editions/654843"
+    },
+    "Cologne_1607": {
+      "ustc_id": "2133553",
+      "source_url": "https://www.ustc.ac.uk/editions/2133553"
+    },
+    "Cologne_1627": {
+      "ustc_id": "2020353",
+      "source_url": "https://www.ustc.ac.uk/editions/2020353"
+    },
+    "Frankfurt_1654": {
+      "ustc_id": "2658335",
+      "source_url": "https://www.ustc.ac.uk/editions/2658335"
+    },
+    "Graz_1636": {
+      "ustc_id": "2113792",
+      "source_url": "https://www.ustc.ac.uk/editions/2113792"
+    },
+    "Amsterdam_1662": {
+      "ustc_id": "1844002",
+      "source_url": "https://www.ustc.ac.uk/editions/1844002"
+    },
+    "London_1620": {
+      "ustc_id": "3009476",
+      "source_url": "https://www.ustc.ac.uk/editions/3009476"
+    },
+    "Naples_1679": {
+      "ustc_id": "1741730",
+      "source_url": "https://www.ustc.ac.uk/editions/1741730"
+    },
+    "Urbino_1575": {
+      "ustc_id": "828481",
+      "source_url": "https://www.ustc.ac.uk/editions/828481"
+    },
+    "Pesaro_1572": {
+      "ustc_id": "828478",
+      "source_url": "https://www.ustc.ac.uk/editions/828478"
+    },
+    "Pesaro_1619a": {
+      "ustc_id": "4024834",
+      "source_url": "https://www.ustc.ac.uk/editions/4024834"
+    },
+    "Pesaro_1619": {
+      "ustc_id": "4026539",
+      "source_url": "https://www.ustc.ac.uk/editions/4026539"
+    },
+    "Basel_1550": {
+      "ustc_id": "654850",
+      "source_url": "https://www.ustc.ac.uk/editions/654850"
+    },
+    "Augsburg_1555": {
+      "ustc_id": "628009",
+      "source_url": "https://www.ustc.ac.uk/editions/628009"
+    },
+    "Paris_1565": {
+      "ustc_id": "30234",
+      "source_url": "https://www.ustc.ac.uk/editions/30234"
+    },
+    "Paris_1566a": {
+      "ustc_id": "59412",
+      "source_url": "https://www.ustc.ac.uk/editions/59412"
+    },
+    "Strasbourg_1564a": {
+      "ustc_id": "654433",
+      "source_url": "https://www.ustc.ac.uk/editions/654433"
+    },
+    "Strasbourg_1564b": {
+      "ustc_id": "687748",
+      "source_url": "https://www.ustc.ac.uk/editions/687748"
+    },
+    "Wittenberg_1634": {
+      "ustc_id": "2022190",
+      "source_url": "https://www.ustc.ac.uk/editions/2022190"
+    },
+    "Wittenberg_1661": {
+      "ustc_id": "2589624",
+      "source_url": "https://www.ustc.ac.uk/editions/2589624"
+    },
+    "Leiden_1617": {
+      "ustc_id": "1028043",
+      "source_url": "https://www.ustc.ac.uk/editions/1028043"
+    },
+    "Cambridge_1655": {
+      "ustc_id": "3067707",
+      "source_url": "https://www.ustc.ac.uk/editions/3067707"
+    },
+    "London_1659": {
+      "ustc_id": "3073895",
+      "source_url": "https://www.ustc.ac.uk/editions/3073895"
+    },
+    "London_1660": {
+      "ustc_id": "3078383",
+      "source_url": "https://www.ustc.ac.uk/editions/3078383"
+    },
+    "Osnabrück_1676": {
+      "ustc_id": "2614425",
+      "source_url": "https://www.ustc.ac.uk/editions/2614425"
+    },
+    "London_1678": {
+      "ustc_id": "3096677",
+      "source_url": "https://www.ustc.ac.uk/editions/3096677"
+    },
+    "London_1685": {
+      "ustc_id": "3110616",
+      "source_url": "https://www.ustc.ac.uk/editions/3110616"
+    },
+    "London_1686": {
+      "ustc_id": "3107650",
+      "source_url": "https://www.ustc.ac.uk/editions/3107650"
+    },
+    "London_1687": {
+      "ustc_id": "3113673",
+      "source_url": "https://www.ustc.ac.uk/editions/3113673"
+    },
+    "Brussels_1688": {
+      "ustc_id": "1536597",
+      "source_url": "https://www.ustc.ac.uk/editions/1536597"
+    },
+    "Ingolstadt_1617": {
+      "ustc_id": "2133554",
+      "source_url": "https://www.ustc.ac.uk/editions/2133554"
+    },
+    "Bologna_1629": {
+      "ustc_id": "4000588",
+      "source_url": "https://www.ustc.ac.uk/editions/4000588"
+    },
+    "Antwerp_1645": {
+      "ustc_id": "1004036",
+      "source_url": "https://www.ustc.ac.uk/editions/1004036"
+    },
+    "Douai_1620": {
+      "ustc_id": "1117810",
+      "source_url": "https://www.ustc.ac.uk/editions/1117810"
+    },
+    "Douai_1625": {
+      "ustc_id": "1118280",
+      "source_url": "https://www.ustc.ac.uk/editions/1118280"
+    },
+    "Douai_1633": {
+      "ustc_id": "1118719",
+      "source_url": "https://www.ustc.ac.uk/editions/1118719"
+    },
+    "Antwerp_1654": {
+      "ustc_id": "1534374",
+      "source_url": "https://www.ustc.ac.uk/editions/1534374"
+    },
+    "Antwerp_1665": {
+      "ustc_id": "1534375",
+      "source_url": "https://www.ustc.ac.uk/editions/1534375"
+    },
+    "Antwerp_1672": {
+      "ustc_id": "1534376",
+      "source_url": "https://www.ustc.ac.uk/editions/1534376"
+    },
+    "Amsterdam_1683": {
+      "ustc_id": "1818927",
+      "source_url": "https://www.ustc.ac.uk/editions/1818927"
+    },
+    "Paris_1643": {
+      "ustc_id": "6036795",
+      "source_url": "https://www.ustc.ac.uk/editions/6036795"
+    },
+    "Lyon_1660": {
+      "ustc_id": "6154776",
+      "source_url": "https://www.ustc.ac.uk/editions/6154776"
+    },
+    "Lyon_1672": {
+      "ustc_id": "6154713",
+      "source_url": "https://www.ustc.ac.uk/editions/6154713"
+    },
+    "Lyon_1675": {
+      "ustc_id": "6078994",
+      "source_url": "https://www.ustc.ac.uk/editions/6078994"
+    },
+    "Paris_1677a": {
+      "ustc_id": "6134758",
+      "source_url": "https://www.ustc.ac.uk/editions/6134758"
+    },
+    "Paris_1682": {
+      "ustc_id": "6088268",
+      "source_url": "https://www.ustc.ac.uk/editions/6088268"
+    },
+    "Paris_1683": {
+      "ustc_id": "6124211",
+      "source_url": "https://www.ustc.ac.uk/editions/6124211"
+    },
+    "Lyon_1690": {
+      "ustc_id": "6153070",
+      "source_url": "https://www.ustc.ac.uk/editions/6153070"
+    },
+    "Paris_1690": {
+      "ustc_id": "6130081",
+      "source_url": "https://www.ustc.ac.uk/editions/6130081"
+    },
+    "London_1696": {
+      "ustc_id": "3130905",
+      "source_url": "https://www.ustc.ac.uk/editions/3130905"
+    },
+    "Venice_1505": {
+      "ustc_id": "828471",
+      "source_url": "https://www.ustc.ac.uk/editions/828471"
+    },
+    "Paris_1566": {
+      "ustc_id": "158119",
+      "source_url": "https://www.ustc.ac.uk/editions/158119"
+    },
+    "Paris_1578": {
+      "ustc_id": "141560",
+      "source_url": "https://www.ustc.ac.uk/editions/141560"
+    },
+    "Cologne_1602": {
+      "ustc_id": "2000272",
+      "source_url": "https://www.ustc.ac.uk/editions/2000272"
+    },
+    "Venice_1510": {
+      "ustc_id": "828470",
+      "source_url": "https://www.ustc.ac.uk/editions/828470"
+    },
+    "Venice_1509": {
+      "ustc_id": "828472",
+      "source_url": "https://www.ustc.ac.uk/editions/828472"
+    },
+    "Paris_1639": {
+      "ustc_id": "6029224",
+      "source_url": "https://www.ustc.ac.uk/editions/6029224"
+    },
+    "Strasbourg_1564": {
+      "ustc_id": "654434",
+      "source_url": "https://www.ustc.ac.uk/editions/654434"
+    },
+    "Paris_1564": {
+      "ustc_id": "23241",
+      "source_url": "https://www.ustc.ac.uk/editions/23241"
+    },
+    "Paris_1652": {
+      "ustc_id": "6090759",
+      "source_url": "https://www.ustc.ac.uk/editions/6090759"
+    },
+    "Frankfurt_1607": {
+      "ustc_id": "2027482",
+      "source_url": "https://www.ustc.ac.uk/editions/2027482"
+    },
+    "Wittenberg_1609": {
+      "ustc_id": "2093245",
+      "source_url": "https://www.ustc.ac.uk/editions/2093245"
+    },
+    "Paris_1693": {
+      "ustc_id": "6102823",
+      "source_url": "https://www.ustc.ac.uk/editions/6102823"
+    },
+    "Paris_1697": {
+      "ustc_id": "6165625",
+      "source_url": "https://www.ustc.ac.uk/editions/6165625"
+    }
+  },
+  "citations": {
+    "fine1536": {
+      "item_id": "Paris_1536",
+      "status": "verified",
+      "ustc_id": "182158",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius1566": {
+      "item_id": "Strasbourg_1566",
+      "status": "verified",
+      "ustc_id": "611271",
+      "basis": "BSB10139475 in stored source-copy link equals USTC digitisation; distinguishes shorter record 708854. Same identifier for dasypodius-and-herlin1566."
+    },
+    "dasypodius1570a": {
+      "item_id": "Strasbourg_1570a",
+      "status": "verified",
+      "ustc_id": "654429",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius1599": {
+      "item_id": "Strasbourg_1599",
+      "status": "unresolved",
+      "candidate_ids": [],
+      "basis": "No exact Strasbourg 1599 Euclidis elementum primum found using Euclid*, Euclidis, elementum and Dasypodius searches. Author requested that this remain unresolved; no identifier assigned.",
+      "author_decision_date": "2026-11-21"
+    },
+    "dounot1609": {
+      "item_id": "Paris_1609",
+      "status": "verified",
+      "ustc_id": "6026094",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dounot1610": {
+      "item_id": "Paris_1610",
+      "status": "verified",
+      "ustc_id": "6017315",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dounot1613": {
+      "item_id": "Paris_1613",
+      "status": "verified",
+      "ustc_id": "6010567",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "von-pirckenstein1694": {
+      "item_id": "Vienna_1694",
+      "status": "verified",
+      "ustc_id": "2672940",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "von-pirckenstein1699": {
+      "item_id": "Lübeck_and_Frankfurt_1699",
+      "status": "verified",
+      "ustc_id": "2683395",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "le-tennur1640": {
+      "item_id": "Paris_1640",
+      "status": "verified",
+      "ustc_id": "6034194",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "de-meynier1624": {
+      "item_id": "Paris_1624",
+      "status": "verified",
+      "ustc_id": "6002545",
+      "basis": "Unique matching title/year/place. USTC gives s.n.; bibliography gives Julien Jacquin. Publisher not changed."
+    },
+    "de-meynier1652": {
+      "item_id": "Paris_1652",
+      "status": "verified",
+      "candidate_ids": [
+        "6090759",
+        "6124895"
+      ],
+      "basis": "Same title/year/place; s.n. versus T. Jolly. Author explicitly selected this identifier on 2026-11-21; alternatives retained for the USTC duplicate-record inquiry.",
+      "ustc_id": "6090759",
+      "selection_method": "author_selected",
+      "author_decision_date": "2026-11-21"
+    },
+    "forcadel1564": {
+      "item_id": "Paris_1564",
+      "status": "verified",
+      "candidate_ids": [
+        "23241",
+        "47204"
+      ],
+      "basis": "Same title and publishers; explicit 1564 versus supplied [1564]. Author explicitly selected this identifier on 2026-11-21; alternatives retained for the USTC duplicate-record inquiry.",
+      "ustc_id": "23241",
+      "selection_method": "author_selected",
+      "author_decision_date": "2026-11-21"
+    },
+    "marius1610": {
+      "item_id": "Ansbach_1610",
+      "status": "verified",
+      "ustc_id": "2080687",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "rudd1651": {
+      "item_id": "London_1651",
+      "status": "verified",
+      "ustc_id": "3067003",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "astorinus1691": {
+      "item_id": "Siena_1691",
+      "status": "verified",
+      "ustc_id": "1701936",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "le-mardele1622": {
+      "item_id": "Paris_1622",
+      "status": "verified",
+      "ustc_id": "6002412",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "le-mardele1632": {
+      "item_id": "Paris_1632a",
+      "status": "verified",
+      "ustc_id": "6032167",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "le-mardele1645": {
+      "item_id": "Lyon_1645",
+      "status": "verified",
+      "ustc_id": "6905250",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "le-mardele1646": {
+      "item_id": "Lyon_1646",
+      "status": "unresolved",
+      "candidate_ids": [],
+      "basis": "No exact Lyon 1646 Le Mardele match using Euclid*, Euclide, Mardele and Mardelé searches. Author requested that this remain unresolved; no identifier assigned.",
+      "author_decision_date": "2026-11-21"
+    },
+    "le-tenneur1640": {
+      "item_id": "Paris_1640",
+      "status": "verified",
+      "ustc_id": "6034194",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "leeke-and-serle1661": {
+      "item_id": "London_1661",
+      "status": "verified",
+      "ustc_id": "3080063",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales-and-williams1685": {
+      "item_id": "London_1685a",
+      "status": "verified",
+      "ustc_id": "3111755",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales1685": {
+      "item_id": "Oxford_1685",
+      "status": "verified",
+      "ustc_id": "3109932",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius1574": {
+      "item_id": "Rome_1574",
+      "status": "verified",
+      "ustc_id": "828480",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius1589": {
+      "item_id": "Rome_1589",
+      "status": "verified",
+      "ustc_id": "828484",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius1603": {
+      "item_id": "Rome_1603",
+      "status": "verified",
+      "ustc_id": "4036646",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius1629": {
+      "item_id": "Rome_1629",
+      "status": "verified",
+      "ustc_id": "4002025",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius-and-grienberger1629": {
+      "item_id": "Rome_1629",
+      "status": "verified",
+      "ustc_id": "4002025",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius-and-grienberger1655": {
+      "item_id": "Rome_1655",
+      "status": "verified",
+      "ustc_id": "1716296",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius1591": {
+      "item_id": "Cologne_1591",
+      "status": "verified",
+      "ustc_id": "654843",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "magnien-and-gracile1607": {
+      "item_id": "Cologne_1607",
+      "status": "verified",
+      "ustc_id": "2133553",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "magnien-and-gracile1627": {
+      "item_id": "Cologne_1627",
+      "status": "verified",
+      "ustc_id": "2020353",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius1607": {
+      "item_id": "Frankfurt_1607",
+      "status": "verified",
+      "candidate_ids": [
+        "2027482",
+        "2027435"
+      ],
+      "basis": "Same title, imprint and pagination; distinct VD17 records. Author explicitly selected this identifier on 2026-11-21; alternatives retained for the USTC duplicate-record inquiry.",
+      "ustc_id": "2027482",
+      "selection_method": "author_selected",
+      "author_decision_date": "2026-11-21"
+    },
+    "clavius1654": {
+      "item_id": "Frankfurt_1654",
+      "status": "verified",
+      "ustc_id": "2658335",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius-et-al1636": {
+      "item_id": "Graz_1636",
+      "status": "verified",
+      "ustc_id": "2113792",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "van-schooten1662": {
+      "item_id": "Amsterdam_1662",
+      "status": "verified",
+      "ustc_id": "1844002",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "briggs1620": {
+      "item_id": "London_1620",
+      "status": "verified",
+      "ustc_id": "3009476",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "fioravanti1679": {
+      "item_id": "Naples_1679",
+      "status": "verified",
+      "ustc_id": "1741730",
+      "basis": "Stored title transcription agrees with USTC printer Novello de Bonis and adds Sumptibus Cosmi Fioravanti; bibliography publisher retained."
+    },
+    "commandino-and-spacciuoli1575": {
+      "item_id": "Urbino_1575",
+      "status": "verified",
+      "ustc_id": "828481",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "commandino1572": {
+      "item_id": "Pesaro_1572",
+      "status": "verified",
+      "ustc_id": "828478",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "commandino-and-spacciuoli1619a": {
+      "item_id": "Pesaro_1619a",
+      "status": "verified",
+      "ustc_id": "4024834",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "commandino-and-spacciuoli1619b": {
+      "item_id": "Pesaro_1619",
+      "status": "verified",
+      "ustc_id": "4026539",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "scheubel1550": {
+      "item_id": "Basel_1550",
+      "status": "verified",
+      "ustc_id": "654850",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "scheubel1555": {
+      "item_id": "Augsburg_1555",
+      "status": "verified",
+      "ustc_id": "628009",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "forcadel1565": {
+      "item_id": "Paris_1565",
+      "status": "verified",
+      "ustc_id": "30234",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "forcadel1566": {
+      "item_id": "Paris_1566a",
+      "status": "verified",
+      "ustc_id": "59412",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius1564a": {
+      "item_id": "Strasbourg_1564a",
+      "status": "verified",
+      "ustc_id": "654433",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius1564b": {
+      "item_id": "Strasbourg_1564b",
+      "status": "verified",
+      "ustc_id": "687748",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius1564c": {
+      "item_id": "Strasbourg_1564b",
+      "status": "verified",
+      "ustc_id": "687748",
+      "basis": "Author explicitly supplied 687748 on 2026-11-21; alias of dasypodius1564b, not a fourth 1564 publication."
+    },
+    "rhode1609": {
+      "item_id": "Wittenberg_1609",
+      "status": "verified",
+      "candidate_ids": [
+        "2093245",
+        "2119139"
+      ],
+      "basis": "Same title, imprint and pagination; distinct VD17 records. Author explicitly selected this identifier on 2026-11-21; alternatives retained for the USTC duplicate-record inquiry.",
+      "ustc_id": "2093245",
+      "selection_method": "author_selected",
+      "author_decision_date": "2026-11-21"
+    },
+    "rhode1634": {
+      "item_id": "Wittenberg_1634",
+      "status": "verified",
+      "ustc_id": "2022190",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "rhode1661": {
+      "item_id": "Wittenberg_1661",
+      "status": "verified",
+      "ustc_id": "2589624",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "van-schooten1617": {
+      "item_id": "Leiden_1617",
+      "status": "verified",
+      "ustc_id": "1028043",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1655": {
+      "item_id": "Cambridge_1655",
+      "status": "verified",
+      "ustc_id": "3067707",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1659": {
+      "item_id": "London_1659",
+      "status": "verified",
+      "ustc_id": "3073895",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1660": {
+      "item_id": "London_1660",
+      "status": "verified",
+      "ustc_id": "3078383",
+      "basis": "Stored source-copy ProQuest 2248494297 is the exact digitisation in USTC 3078383; excludes 3078384 (different pagination and ESTC record)."
+    },
+    "barrow1676": {
+      "item_id": "Osnabrück_1676",
+      "status": "verified",
+      "ustc_id": "2614425",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1678": {
+      "item_id": "London_1678",
+      "status": "verified",
+      "ustc_id": "3096677",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1685": {
+      "item_id": "London_1685",
+      "status": "verified",
+      "ustc_id": "3110616",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1686": {
+      "item_id": "London_1686",
+      "status": "verified",
+      "ustc_id": "3107650",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "barrow1687": {
+      "item_id": "London_1687",
+      "status": "verified",
+      "ustc_id": "3113673",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "de-medrano1688": {
+      "item_id": "Brussels_1688",
+      "status": "verified",
+      "ustc_id": "1536597",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius-and-herlin1566": {
+      "item_id": "Strasbourg_1566",
+      "status": "verified",
+      "ustc_id": "611271",
+      "basis": "Alias of dasypodius1566; stored BSB10139475 matches USTC digitisation."
+    },
+    "lanz1617": {
+      "item_id": "Ingolstadt_1617",
+      "status": "verified",
+      "ustc_id": "2133554",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "lanz1629": {
+      "item_id": "Bologna_1629",
+      "status": "verified",
+      "ustc_id": "4000588",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "clavius-grienberger-and-durandus1636": {
+      "item_id": "Graz_1636",
+      "status": "verified",
+      "ustc_id": "2113792",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "richard1645": {
+      "item_id": "Antwerp_1645",
+      "status": "verified",
+      "ustc_id": "1004036",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "malapert-de-mons1620": {
+      "item_id": "Douai_1620",
+      "status": "verified",
+      "ustc_id": "1117810",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "malapert-de-mons1625": {
+      "item_id": "Douai_1625",
+      "status": "verified",
+      "ustc_id": "1118280",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "malapert-de-mons1633": {
+      "item_id": "Douai_1633",
+      "status": "verified",
+      "ustc_id": "1118719",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "tacquet1654": {
+      "item_id": "Antwerp_1654",
+      "status": "verified",
+      "ustc_id": "1534374",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "tacquet1665": {
+      "item_id": "Antwerp_1665",
+      "status": "verified",
+      "ustc_id": "1534375",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "tacquet1672": {
+      "item_id": "Antwerp_1672",
+      "status": "verified",
+      "ustc_id": "1534376",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "tacquet1683": {
+      "item_id": "Amsterdam_1683",
+      "status": "verified",
+      "ustc_id": "1818927",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "bourdin1643": {
+      "item_id": "Paris_1643",
+      "status": "verified",
+      "ustc_id": "6036795",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "fournier1654a": {
+      "item_id": "Paris_1654a",
+      "status": "unresolved",
+      "candidate_ids": [
+        "6057825"
+      ],
+      "basis": "Title, language and imprint agree; USTC omits Fournier and says 12°, dataset says Octavo. Author requested that this remain unresolved; no identifier assigned.",
+      "author_decision_date": "2026-11-21"
+    },
+    "dechales1660": {
+      "item_id": "Lyon_1660",
+      "status": "verified",
+      "ustc_id": "6154776",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales1672": {
+      "item_id": "Lyon_1672",
+      "status": "verified",
+      "ustc_id": "6154713",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales1674": {
+      "item_id": "Lyon_1674",
+      "status": "unresolved",
+      "candidate_ids": [
+        "6157801"
+      ],
+      "basis": "Bibliography specifies Cursus tome I; catalogue specifies Tractatus I and separately lists Tractatus II and III. Author requested that this remain unresolved; no identifier assigned.",
+      "author_decision_date": "2026-11-21"
+    },
+    "dechales1675": {
+      "item_id": "Lyon_1675",
+      "status": "verified",
+      "ustc_id": "6078994",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales1677": {
+      "item_id": "Paris_1677a",
+      "status": "verified",
+      "ustc_id": "6134758",
+      "basis": "USTC 6134758 matches specific title and E. Michallet imprint; generic 6110024 supplies no publisher or Dechales attribution."
+    },
+    "dechales1682": {
+      "item_id": "Paris_1682",
+      "status": "verified",
+      "ustc_id": "6088268",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales1683a": {
+      "item_id": "Paris_1683",
+      "status": "verified",
+      "ustc_id": "6124211",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dechales1690a": {
+      "item_id": "Lyon_1690",
+      "status": "verified",
+      "ustc_id": "6153070",
+      "basis": "Author authorized suffix assignment if manuscript does not distinguish. Both keys appear together in the same note; a assigned Lyon, tome I (the volume containing Euclid). 1558787 is catalogued as Leiden and does not match Lyon."
+    },
+    "dechales1690b": {
+      "item_id": "Paris_1690",
+      "status": "verified",
+      "ustc_id": "6130081",
+      "basis": "Author authorized suffix assignment if manuscript does not distinguish. Both keys appear together in the same note; b assigned Paris."
+    },
+    "dechales1696": {
+      "item_id": "London_1696",
+      "status": "verified",
+      "ustc_id": "3130905",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "zamberti1505": {
+      "item_id": "Venice_1505",
+      "status": "verified",
+      "ustc_id": "828471",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "de-foix-and-de-candalle1566": {
+      "item_id": "Paris_1566",
+      "status": "verified",
+      "ustc_id": "158119",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "de-foix-and-de-candalle1578": {
+      "item_id": "Paris_1578",
+      "status": "verified",
+      "ustc_id": "141560",
+      "basis": "USTC imprint includes Lyon printer Jean de Tournes and Paris seller Jacques du Puys; stored Paris title transcription explicitly names Jacques du Puys. Bibliography publisher retained, not silently corrected."
+    },
+    "de-foix-and-de-candalle1602a": {
+      "item_id": "Cologne_1602",
+      "status": "verified",
+      "ustc_id": "2000272",
+      "basis": "Author authorized suffix assignment if manuscript does not distinguish. Both keys appear together in the same note; a assigned Cologne and b Paris. Paris USTC identification remains pending."
+    },
+    "de-foix-and-de-candalle1602b": {
+      "item_id": "Paris_1602",
+      "status": "unresolved",
+      "candidate_ids": [
+        "6000135"
+      ],
+      "basis": "Paris transcription says Lutetiae Parisiorum, while candidate is Lyon, Jean de Tournes. Not equated. Author requested that this remain unresolved; no identifier assigned.",
+      "author_decision_date": "2026-11-21"
+    },
+    "zamberti1510": {
+      "item_id": "Venice_1510",
+      "status": "verified",
+      "ustc_id": "828470",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "pacioli1509": {
+      "item_id": "Venice_1509",
+      "status": "verified",
+      "ustc_id": "828472",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "herigone1639": {
+      "item_id": "Paris_1639",
+      "status": "verified",
+      "ustc_id": "6029224",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "dasypodius1564": {
+      "item_id": "Strasbourg_1564",
+      "status": "verified",
+      "ustc_id": "654434",
+      "basis": "Matching work/title, publication year, place and available imprint; volume or language distinguishes other same-year records."
+    },
+    "ozanam1693": {
+      "item_id": "Paris_1693",
+      "status": "verified",
+      "candidate_ids": [
+        "6102823",
+        "6116559"
+      ],
+      "basis": "Two Cours records for Paris, Jombert 1693. Author explicitly selected this identifier on 2026-11-21; alternatives retained for the USTC duplicate-record inquiry.",
+      "ustc_id": "6102823",
+      "selection_method": "author_selected",
+      "author_decision_date": "2026-11-21"
+    },
+    "ozanam1697": {
+      "item_id": "Paris_1697",
+      "status": "verified",
+      "candidate_ids": [
+        "6124381",
+        "6165625",
+        "6165626",
+        "6165627",
+        "6165628"
+      ],
+      "basis": "Multiple Paris Jombert Cours records; 6124381 explicitly specifies t. 1. Author explicitly selected this identifier on 2026-11-21; alternatives retained for the USTC duplicate-record inquiry.",
+      "ustc_id": "6165625",
+      "selection_method": "author_selected",
+      "author_decision_date": "2026-11-21"
+    }
+  },
+  "records": {
+    "182158": {
+      "ustc_id": "182158",
+      "url": "https://www.ustc.ac.uk/editions/182158",
+      "title": "In sex priores libros geometricorum elementorum Euclidis demonstrationes",
+      "imprint": "Paris, apud Simon de Colines, 1536",
+      "year": "1536",
+      "place": "Paris",
+      "format": "2°",
+      "pagination": "pp. [8] 174 [2]",
+      "authors": [
+        "Finé, Oronce",
+        "Euclides",
+        "Zamberti, Bartolomeo"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "182158",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb10139491-0"
+        },
+        {
+          "ustc_edition_sn": "182158",
+          "provider": "HathiTrust Digital Library",
+          "url": "http://hdl.handle.net/2027/ucm.5320272017"
+        },
+        {
+          "ustc_edition_sn": "182158",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090303322"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00010590-001"
+        },
+        {
+          "catalogue": "FB",
+          "reference": "70626"
+        },
+        {
+          "catalogue": "Moreau",
+          "reference": "V 163"
+        },
+        {
+          "catalogue": "Renouard",
+          "reference": "(Colines) 262"
+        }
+      ]
+    },
+    "611271": {
+      "ustc_id": "611271",
+      "url": "https://www.ustc.ac.uk/editions/611271",
+      "title": "Analyseis geometricae sex librorum euclidis. Primi et quinti factae a' Christiano herlino: reliquae una cum commentariis, et scho-liis perbrevibus in eosdem sex libros geometricos: à cunrado dasypodio. Cum indice pro scholia Argentinensi.",
+      "imprint": "[Strasbourg], excudebat Josias Rihel, 1566",
+      "year": "1566",
+      "place": "Strasbourg",
+      "format": "2°",
+      "pagination": "ff. [4] XCVIII [1]",
+      "authors": [
+        "Euclides",
+        "Dasypodius, Konrad",
+        "Herlin, Christian",
+        "Sturm, Johannes"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "611271",
+          "provider": "Austrian National Library",
+          "url": "http://data.onb.ac.at/ABO/+Z184169709"
+        },
+        {
+          "ustc_edition_sn": "611271",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10139475-6"
+        },
+        {
+          "ustc_edition_sn": "611271",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10139477-7"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4150"
+        }
+      ]
+    },
+    "654429": {
+      "ustc_id": "654429",
+      "url": "https://www.ustc.ac.uk/editions/654429",
+      "title": "Propositiones. Elementorum. 15. Opticortum. Catoptricorum. Harmonicorum. Et apparentiarum. Per cunradum dasypodium.",
+      "imprint": "Strasbourg, apud Christian Müller (I) (heirs of), 1570",
+      "year": "1570",
+      "place": "Strasbourg",
+      "format": "8°",
+      "pagination": "ff. [8] 81 (=84) 87 (=91) ",
+      "authors": [
+        "Euclides",
+        "Dasypodius, Konrad"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "654429",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10994221-0"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4138"
+        }
+      ]
+    },
+    "6026094": {
+      "ustc_id": "6026094",
+      "url": "https://www.ustc.ac.uk/editions/6026094",
+      "title": "Les Elémens de la géométrie d'Euclides, traduicts et restitués à leur ancienne bréveté, selon l'ordre de Théon, ausquels ont esté adjoustez les quatorze et quinziesme d'Ipsicles, le tout par Dounot,",
+      "imprint": "Paris, Jacques Le Roy, 1609",
+      "year": "1609",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "pp. [ ] 1-26489-139",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6017315": {
+      "ustc_id": "6017315",
+      "url": "https://www.ustc.ac.uk/editions/6017315",
+      "title": "Les Elémens de la géométrie d'Euclides, traduicts et restitués à leur ancienne bréveté, selon l'ordre de Théon, ausquels ont esté adjoustez les quatorze et quinziesme d'Ipsicles, le tout par Dounot,",
+      "imprint": "Paris, Jacques Le Roy, 1610",
+      "year": "1610",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "pp. [ ] 1-264 89-139fig.",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6010567": {
+      "ustc_id": "6010567",
+      "url": "https://www.ustc.ac.uk/editions/6010567",
+      "title": "Les Elémens de la géométrie d'Euclides traduicts et restitués à leur ancienne bréveté, selon l'ordre de Théon, ausquels ont esté adjoustez les quatorze et quinziesme d'Ipsicles le tout par Dounot 2e édition",
+      "imprint": "Paris, Jacques Le Roy, 1613",
+      "year": "1613",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "pp. [ ] 272",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6010567",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090315979"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00001837-001"
+        }
+      ]
+    },
+    "2672940": {
+      "ustc_id": "2672940",
+      "url": "https://www.ustc.ac.uk/editions/2672940",
+      "title": "Teutsch-Redender Euclides, Oder Acht Bücher Von Denen Anfängen Der Meß-Kunst: Auff eine neue und gantz leichte Art, Zu Nutzen Allen Generalen, Ingeniern, Künstlern und Handwerckern In Teutscher Sprach eingerichtet und bewiesen, Durch A.E.B.V.P.",
+      "imprint": "Wienn, Fievet, 1694",
+      "year": "1694",
+      "place": "Wien",
+      "format": "4°",
+      "pagination": "pp. [8] 375 [8]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2672940",
+          "provider": "Münchener DigitalisierungsZentrum",
+          "url": "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10215850-6"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "3:302223U"
+        }
+      ]
+    },
+    "2683395": {
+      "ustc_id": "2683395",
+      "url": "https://www.ustc.ac.uk/editions/2683395",
+      "title": "Teutsch-Redender Euclides, oder Acht Bücher Von Denen Anfängen der Mess=Kunst: Auff eine neue und gantz leichte Art, zu Nutzen, allen Generalen, Ingeniern, Natur- und Warheit-Kündigern, Bau-Meistern, Künstlern und Handwerckern in Teutscher Sprach eingerichtet und bewiesen",
+      "imprint": "Lübeck, Franckfurt, Wiedemeyer, 1699",
+      "year": "1699",
+      "place": "Lübeck",
+      "format": "4°",
+      "pagination": "pp. [4] 375 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2683395",
+          "provider": "SLUB Dresden",
+          "url": "http://digital.slub-dresden.de/id454544537"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "39:121058P"
+        }
+      ]
+    },
+    "6034194": {
+      "ustc_id": "6034194",
+      "url": "https://www.ustc.ac.uk/editions/6034194",
+      "title": "Traité des quantitez incomensurables [\"sic\"], où sont décidées plusieurs belles questions des nombres rationaux et irrationaux, les erreurs de Stevin réfutées et le dizième livre d'Euclide illustré de nouveles [\"sic\"] demonstrations plus faciles... Avec u",
+      "imprint": "Paris, Louis Boulanger et Augustin Courbé, 1640",
+      "year": "1640",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "pp. XII, 291 [1]",
+      "authors": [
+        "Le Tenneur, Jacques-Alexandre"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6002545": {
+      "ustc_id": "6002545",
+      "url": "https://www.ustc.ac.uk/editions/6002545",
+      "title": "Paradoxes de Meynier, contre les mathématiciens qui abusent la jeunesse ensemble les definitions, théorèmes et maximes d'Euclide, archimede, Proclus, Sacrobosco et Aristote. Avec un abrégé des reigles de la Géométrie et des principales maximes et règles d",
+      "imprint": "Paris, s.n., 1624",
+      "year": "1624",
+      "place": "Paris",
+      "format": "16°",
+      "pagination": "pp. [8] 32 [9] 23 91 [5] [8] 88 [8] 34 [6] 24 [6] 58 [8] 73 [1] [8] 33 [3]",
+      "authors": [],
+      "digitisations": [],
+      "references": []
+    },
+    "6090759": {
+      "ustc_id": "6090759",
+      "url": "https://www.ustc.ac.uk/editions/6090759",
+      "title": "Paradoxes contre les mathématiciens qui abusent la jeunesse, ensemble les définitions, théorèmes et maximes d'Euclides, d'Archimèdes, de Proclus, de Sacrobosco et d'Aristote",
+      "imprint": "Paris, s.n., 1652",
+      "year": "1652",
+      "place": "Paris",
+      "format": "12°",
+      "pagination": null,
+      "authors": [
+        "Meynier, Honorat de"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6124895": {
+      "ustc_id": "6124895",
+      "url": "https://www.ustc.ac.uk/editions/6124895",
+      "title": "Paradoxes contre les mathématiciens qui abusent la jeunesse, ensemble les définitions, théorèmes et maximes d'Euclides, d'Archimèdes, de Proclus, de Sacrobosco et d'Aristote",
+      "imprint": "Paris, T. Jolly, 1652",
+      "year": "1652",
+      "place": "Paris",
+      "format": "12°",
+      "pagination": null,
+      "authors": [
+        "Meynier, Honorat de"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "23241": {
+      "ustc_id": "23241",
+      "url": "https://www.ustc.ac.uk/editions/23241",
+      "title": "Les six premiers livres des elements ",
+      "imprint": "Paris, chez Jérôme de Marnef et Guillaume Cavellat, 1564",
+      "year": "1564",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "ff. [2]1 190",
+      "authors": [
+        "Euclides",
+        "Forcadel, Pierre"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "Adams",
+          "reference": "no. E 1016"
+        },
+        {
+          "catalogue": "Cavellat",
+          "reference": "no. 355"
+        },
+        {
+          "catalogue": "Du Verdier",
+          "reference": "pp. QQ1v, p. 1010"
+        },
+        {
+          "catalogue": "FB",
+          "reference": "19074"
+        },
+        {
+          "catalogue": "Girard 2",
+          "reference": "no. 1382"
+        },
+        {
+          "catalogue": "Peach, Poitiers",
+          "reference": "pp. 263-264 no. 701"
+        },
+        {
+          "catalogue": "St. Geneviève, Scientific",
+          "reference": "no. 645"
+        }
+      ]
+    },
+    "47204": {
+      "ustc_id": "47204",
+      "url": "https://www.ustc.ac.uk/editions/47204",
+      "title": "Les six premiers livres des elements ",
+      "imprint": "Paris, chez Jérôme de Marnef et Guillaume Cavellat, [1564]",
+      "year": "1564",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "ff. [2] 190",
+      "authors": [
+        "Euclides",
+        "Forcadel, Pierre"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "FB",
+          "reference": "19075"
+        }
+      ]
+    },
+    "2080687": {
+      "ustc_id": "2080687",
+      "url": "https://www.ustc.ac.uk/editions/2080687",
+      "title": "Die Ersten Sechs Bücher Elementorum Euclidis : In welchen die Anfäng und Gründe der Geometria ordenlich gelehret, und gründtlich erwiesen werden , Mit sonderm Fleiß und Mühe auß Griechischer in unsere Hohe deutsche Sprach übergesetzet ... und aigentliches",
+      "imprint": "Ansbach, gedruckt durch Paul Böheim, 1610",
+      "year": "1610",
+      "place": "Ansbach",
+      "format": "4°",
+      "pagination": "pp. [10], 165, [2]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2080687",
+          "provider": "University of Wroclaw",
+          "url": "http://www.bibliotekacyfrowa.pl/publication/64766"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 17",
+          "reference": "39:124547Q"
+        }
+      ]
+    },
+    "3067003": {
+      "ustc_id": "3067003",
+      "url": "https://www.ustc.ac.uk/editions/3067003",
+      "title": "Euclides Elements of geometry: the first VI books: in a compendious form contracted and demonstrated. By Captain Thomas Rudd, chiefe engineer to his late Majesty. Whereunto is added, the mathematicall preface of Mr. John Dee.",
+      "imprint": "London, printed by Robert Leybourne and William Leybourne, for Richard Tomlins and Robert Boydell, 1651",
+      "year": "1651",
+      "place": "London",
+      "format": "4°",
+      "pagination": "pp. [126] 259 [1]",
+      "authors": [
+        "Rudd, Thomas",
+        "Dee, John"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3067003",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2248567719"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R234863"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3396"
+        }
+      ]
+    },
+    "1701936": {
+      "ustc_id": "1701936",
+      "url": "https://www.ustc.ac.uk/editions/1701936",
+      "title": "Elementa Euclidis ad usum Novae Academiae nobilium Senensium nova methodo, & succinctè demonstrata per Eliam Astorinum Carmelita Consentinum. Ad ser.mum principem Ioannem Gastonem ab Etruria",
+      "imprint": "Senis, apud Bonettos typis Publici, 1691",
+      "year": "1691",
+      "place": "Siena",
+      "format": "12°",
+      "pagination": "pp. XVIII, 380 [13] plates",
+      "authors": [
+        "Euclides",
+        "Astorini, Elia",
+        "Lorenzini, Antonio",
+        "Danieli, Daniele"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "SBN",
+          "reference": "BVEE032012"
+        }
+      ]
+    },
+    "6002412": {
+      "ustc_id": "6002412",
+      "url": "https://www.ustc.ac.uk/editions/6002412",
+      "title": "Les quinze livres des elements geometriques d'Euclide / Traduicts de Grec en François , et augmentez de plusieurs figures et demonstrationspar P. le Mardele.",
+      "imprint": "Paris, chez Denis Moreau, 1622",
+      "year": "1622",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "pp. [24] 1065 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6032167": {
+      "ustc_id": "6032167",
+      "url": "https://www.ustc.ac.uk/editions/6032167",
+      "title": "Les Quinze livres des éléments géométriques d'Euclide, traduicts de grec en françois par P. Le Mardelé, Seconde édition",
+      "imprint": "Paris, Denis Moreau, 1632",
+      "year": "1632",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "pp. 2069 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6032167",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090347159"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "hin-wel-all-00009765-001"
+        }
+      ]
+    },
+    "6905250": {
+      "ustc_id": "6905250",
+      "url": "https://www.ustc.ac.uk/editions/6905250",
+      "title": "Les quinze livres des éléments géométriques",
+      "imprint": "Lyon, chez Simon Rigaud, 1645",
+      "year": "1645",
+      "place": "Lyon",
+      "format": "8°",
+      "pagination": "pp. [16] 1169 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "3080063": {
+      "ustc_id": "3080063",
+      "url": "https://www.ustc.ac.uk/editions/3080063",
+      "title": "Euclid's elements of geometry. In xv. books: with a supplement of divers propositions and corollaries. To which is added, a treatise of regular solids, by Campane and Flussas. Likewise Euclid's data: and Marinus his preface thereunto annexed. Also a treatise of the divisions of superficies, ascribed to Machomet Bagdedine, but published by Commandine, at the request of John Dee of London; whose preface to the said treatise declares it to be the worke of",
+      "imprint": "London, printed, by Robert Leybourne and William Leybourne, for Richard Tomlins, 1661",
+      "year": "1661",
+      "place": "London",
+      "format": "2°",
+      "pagination": "pp. [50] 207 [1] 177-650 [2]",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3080063",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240865663"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R217918"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3398A"
+        }
+      ]
+    },
+    "3111755": {
+      "ustc_id": "3111755",
+      "url": "https://www.ustc.ac.uk/editions/3111755",
+      "title": "The elements of Euclid, explained and demonstrated in a new and most easie method. With the uses of each proposition in all the parts of the mathematicks· By Claude Francois Milliet D'Chales. a Jesuite. Done out of French, corrected and augmented, and illustrated with nine copper plates, and the effigies of Euclid, by Reeve Williams, philomath.",
+      "imprint": "London, printed for Philip Lea, 1685",
+      "year": "1685",
+      "place": "London",
+      "format": "12°",
+      "pagination": "pp. [12] 391 [3] [2] 9",
+      "authors": [
+        "Dechales, Claude-François Milliet"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3111755",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240857871"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R10241"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3399"
+        }
+      ]
+    },
+    "3109932": {
+      "ustc_id": "3109932",
+      "url": "https://www.ustc.ac.uk/editions/3109932",
+      "title": "The elements of Euclid explain'd, in a new, but most easie method, together with the use of every proposition through all parts of the mathematicks. Written in French, by that excellent mathematician, F. Claud. Francis Milliet de Chales, of the Society of Jesus. And now carefully done into English, and purg'd from a multitude of errors, which had escap'd in the original.",
+      "imprint": "Oxford, printed by Leonard Lichfield, for Anthony Stephens, 1685",
+      "year": "1685",
+      "place": "Oxford",
+      "format": "8°",
+      "pagination": "pp. [4] 380",
+      "authors": [
+        "Dechales, Claude-François Milliet"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3109932",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240945394"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R21479"
+        },
+        {
+          "catalogue": "Wing-2",
+          "reference": "E3400"
+        }
+      ]
+    },
+    "828480": {
+      "ustc_id": "828480",
+      "url": "https://www.ustc.ac.uk/editions/828480",
+      "title": "Elementorum libri XV. Accessit XVI de solidorum regularium comparatione. Omnes perspicuis demonstrationibus, accuratisque scholiis illustrati",
+      "imprint": "Roma, apud Vincenzo Accolti, 1574",
+      "year": "1574",
+      "place": "Roma",
+      "format": "8°",
+      "pagination": "2 pt.",
+      "authors": [
+        "Euclides",
+        "Clavius, Christophorus"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "828480",
+          "provider": "HathiTrust Digital Library",
+          "url": "http://hdl.handle.net/2027/ucm.5316864701"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18360"
+        }
+      ]
+    },
+    "828484": {
+      "ustc_id": "828484",
+      "url": "https://www.ustc.ac.uk/editions/828484",
+      "title": "Elementorum libri XV. Accessit XVI De solidorum regularium cuiuslibet intra quodlibet comparatione. Omnes perspicuis demonstrationibus accuratisque scholiis illustrati, nunc iterum editi, ac multarum rerum accessione locupletati",
+      "imprint": "Roma, apud Bartolomeo Grassi : apud Santi & C., 1589",
+      "year": "1589",
+      "place": "Roma",
+      "format": "8°",
+      "pagination": "2 pt.",
+      "authors": [
+        "Euclides",
+        "Clavius, Christophorus"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18364"
+        }
+      ]
+    },
+    "4036646": {
+      "ustc_id": "4036646",
+      "url": "https://www.ustc.ac.uk/editions/4036646",
+      "title": "Elementorum libri 15, accessit Liber XVI. De solidorum regularium cuiuslibet intra quodlibet comparatione. Omnes perspicvis demonstrationibvs, accuratisq[ue] scholijs illustrati: nunc quarto editi, ac multarum rerum accessione post primum editio",
+      "imprint": "Romae, apud Aloyisium Zannettum, 1603",
+      "year": "1603",
+      "place": "Roma",
+      "format": "8°",
+      "pagination": "pp. [128] 940 [4]",
+      "authors": [
+        "Euclides",
+        "Clavius, Christoporus"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "4036646",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090349936"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000142536-6 "
+        },
+        {
+          "catalogue": "EEB",
+          "reference": "hin-wel-all-00009584-001"
+        },
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "UBOE 082071"
+        }
+      ]
+    },
+    "4002025": {
+      "ustc_id": "4002025",
+      "url": "https://www.ustc.ac.uk/editions/4002025",
+      "title": "Euclidis sex primi elementorum geometricorum libri cum parte undecimi; ex maioribus Clavii commentariis in commodiorem formam contracti. Rerumque mathematicarum Christophori Grienbergeri e Societate Iesu opusculum primum",
+      "imprint": "Roma, apud haeredem Bartholomaei Zanneti, 1629",
+      "year": "1629",
+      "place": "Roma",
+      "format": null,
+      "pagination": "pp. [12] 202 [2]",
+      "authors": [
+        "Grienberger, Christoph"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "SBN",
+          "reference": "CFIE 024347"
+        }
+      ]
+    },
+    "1716296": {
+      "ustc_id": "1716296",
+      "url": "https://www.ustc.ac.uk/editions/1716296",
+      "title": "Euclidis sex primi elementorum geometricorum libri cum parte vndecimi ex maioribus Clavuii commentarijs in commodiorem formam contracti. Rerumque mathematicarum Christophori Grienbergeri Oenohallensis è Societate Iesu opusculum primum. Accessere Isaaci Monachi In sex eosdem libros scholia",
+      "imprint": "Romae, typis Nicolai Angeli Tinassij, sumptibus Dominici Grialdi, 1655",
+      "year": "1655",
+      "place": "Roma",
+      "format": "12°",
+      "pagination": "pp. [12] 331 [5]",
+      "authors": [
+        "Clavius, Christophorus",
+        "Euclides",
+        "Argyros, Isaak",
+        "Grienberger, Christoph"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "SBN",
+          "reference": "CFIE004426"
+        }
+      ]
+    },
+    "654843": {
+      "ustc_id": "654843",
+      "url": "https://www.ustc.ac.uk/editions/654843",
+      "title": "Evclidis elementorum libri XV. Acceßit XVI. De solidorum regularium cuius libet intra quodlibet comparatione. Omnes perspicuis demonstrationibus, accuratisque scholiis illustrati, ac multarum rerum accessione locupletati: nunc tertio editi, summaque diligentia recogniti, atque emendati",
+      "imprint": "Köln, [Venezia], expensis Giovanni Battista Ciotti, 1591",
+      "year": "1591",
+      "place": "Venezia",
+      "format": "2°",
+      "pagination": "pp. [16] 359 [2] 355 [2] [40] ",
+      "authors": [
+        "Euclides",
+        "Clavius, Christoph",
+        "H.G.F."
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "654843",
+          "provider": "e-rara",
+          "url": "https://doi.org/10.3931/e-rara-15504"
+        },
+        {
+          "ustc_edition_sn": "654843",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00015050-1"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4161"
+        }
+      ]
+    },
+    "2133553": {
+      "ustc_id": "2133553",
+      "url": "https://www.ustc.ac.uk/editions/2133553",
+      "title": "Euclidis Elementorum Libri XV Accessit Liber XVI. De Quinque Solidorum Regularium inter se comparatione, Ad Exemplaria R. P. Christophori Clavii e Societ. Jesu, [et] aliorum collati, emendati [et] aucti",
+      "imprint": "Köln, Goswin Cholinus, 1607",
+      "year": "1607",
+      "place": "Köln",
+      "format": "8°",
+      "pagination": "pp. [8], 230, [2]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2133553",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10235944-4"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "12:632825H"
+        }
+      ]
+    },
+    "2020353": {
+      "ustc_id": "2020353",
+      "url": "https://www.ustc.ac.uk/editions/2020353",
+      "title": "Euclidis Elementorum Libri XV Accessit liber XVI. De Quinque solidorum Regularium inter se comparatione, Ad Exemplaria R.P. Christophori Clavii e Societ. Jesu, [et] aliorum hac postrema editione collati, emendati [et] aucti",
+      "imprint": "Köln, Peter Cholinus, 1627",
+      "year": "1627",
+      "place": "Köln",
+      "format": "8°",
+      "pagination": "pp. 238",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2020353",
+          "provider": "SLUB Saxon State and University Library Dresden",
+          "url": "http://digital.slub-dresden.de/ppn278177794"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 17",
+          "reference": "23:622923V"
+        }
+      ]
+    },
+    "2027482": {
+      "ustc_id": "2027482",
+      "url": "https://www.ustc.ac.uk/editions/2027482",
+      "title": "Euclidis Elementorum Libri XV Accessit liber XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione , Omnes Perspicuis Demonstrationibus, accuratisque scholiis illustrati ... Auctore Christophoro Clavio Bambergensi e Societate Jesu",
+      "imprint": "Frankfurt am Main, Jonas Rosa [et] Nikolaus Hoffmann (the Elder), 1607",
+      "year": "1607",
+      "place": "Frankfurt am Main",
+      "format": "8°",
+      "pagination": "pp. [128], 671, 680",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "39:124493M"
+        }
+      ]
+    },
+    "2027435": {
+      "ustc_id": "2027435",
+      "url": "https://www.ustc.ac.uk/editions/2027435",
+      "title": "Euclidis Elementorum Libri XV Accessit liber XVI. De Solidorum Regularium cuiusliber intra quodlibet comparatione , Omnes Perspicuis Demonstrationibus, accuratisque scholiis illustrati ... Auctore Christophoro Clavio Bambergensi e Societate Jesu",
+      "imprint": "Frankfurt am Main, Jonas Rosa [et] Nikolaus Hoffmann (the Elder), 1607",
+      "year": "1607",
+      "place": "Frankfurt am Main",
+      "format": "8°",
+      "pagination": "pp. [128], 671, 680",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2027435",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10235941-8"
+        },
+        {
+          "ustc_edition_sn": "2027435",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090352769"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "hin-wel-all-00009400-001"
+        },
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 17",
+          "reference": "39:114943C"
+        }
+      ]
+    },
+    "2658335": {
+      "ustc_id": "2658335",
+      "url": "https://www.ustc.ac.uk/editions/2658335",
+      "title": "Euclidis Posteriores Libri IX Accessit liber XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione, Omnes Perspicuis Demonstrationibus, accuratisque scholiis illustrati Auctore Christophoro Clavio Bambergensi e Societate Jesu: nunc quarto editi, ac multarum rerum accessione post primam editionem locupletati",
+      "imprint": "Francofurti, Rosa, 1654",
+      "year": "1654",
+      "place": "Frankfurt am Main",
+      "format": "8°",
+      "pagination": "pp. 680",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2658335",
+          "provider": "Bayerische Staatsbibliothek, München",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10235959-1"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "23:324624P"
+        }
+      ]
+    },
+    "2113792": {
+      "ustc_id": "2113792",
+      "url": "https://www.ustc.ac.uk/editions/2113792",
+      "title": "Euclidis Sex Primi Elementorum Geometricorum Libri Cum Parte Undecimi , Ex maioribus Clavii commentariis in commodiorem formam contracti Per P. Christophorum Grienbergerum e Societate Jesu Acceßit, item ferme ex Clavio Brevis Trigonometria planorum, cum T",
+      "imprint": "Graz, Ernst Widmanstetter (heirs of), 1636",
+      "year": "1636",
+      "place": "Graz",
+      "format": "12°",
+      "pagination": null,
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2113792",
+          "provider": "Münchener DigitalisierungsZentrum",
+          "url": "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10235957-6"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "Swedish BBBM",
+          "reference": "SJ 1019"
+        },
+        {
+          "catalogue": "VD 17",
+          "reference": "12:632897U"
+        }
+      ]
+    },
+    "1844002": {
+      "ustc_id": "1844002",
+      "url": "https://www.ustc.ac.uk/editions/1844002",
+      "title": "De 15 boecken der elementen",
+      "imprint": "Amsterdam, J. van Leest, 1662",
+      "year": "1662",
+      "place": "Amsterdam",
+      "format": "12°",
+      "pagination": null,
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1844002",
+          "provider": "Leiden University Libraries",
+          "url": "https://books.google.nl/books?id=tYgf9NvGwggC"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "STCN",
+          "reference": "093617801"
+        }
+      ]
+    },
+    "3009476": {
+      "ustc_id": "3009476",
+      "url": "https://www.ustc.ac.uk/editions/3009476",
+      "title": "Eukleidou stoichei⁻on biblia īg [13]. = Elementorum Euclidis libri tredecim. Secundum vetera exemplaria restituti. Ex versione Latina Federici Commandini aliquam multis in locis castigata.",
+      "imprint": "London, excudebat William Jones, 1620",
+      "year": "1620",
+      "place": "London",
+      "format": "2°",
+      "pagination": "pp. [4], 250, [2]",
+      "authors": [
+        "Euclid."
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3009476",
+          "provider": "EEBO - ProQuest",
+          "url": "https://search.proquest.com/docview/2240866662"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "S121362"
+        },
+        {
+          "catalogue": "STC",
+          "reference": "10559"
+        }
+      ]
+    },
+    "1741730": {
+      "ustc_id": "1741730",
+      "url": "https://www.ustc.ac.uk/editions/1741730",
+      "title": "Euclidis Elementorum libri sex. Ex traditione Federici Commandini",
+      "imprint": "Neapoli, Typis Novelli de Bonis Typograph. Archiep., 1679",
+      "year": "1679",
+      "place": "Napoli",
+      "format": "12°",
+      "pagination": "pp. [14] 264 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1741730",
+          "provider": "Google Books",
+          "url": "http://books.google.com/books?vid=IBNN:BNA01001462593"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000142537-4"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "UM1E024211"
+        }
+      ]
+    },
+    "828481": {
+      "ustc_id": "828481",
+      "url": "https://www.ustc.ac.uk/editions/828481",
+      "title": "De gli elementi d'Euclide libri quindici. Con gli scholii antichi",
+      "imprint": "Urbino, in casa di Federico Commandino appresso Domenico Frisolino, 1575",
+      "year": "1575",
+      "place": "Urbino",
+      "format": "2°",
+      "pagination": "ff. [8] 278",
+      "authors": [
+        "Euclides",
+        "Commandino, Federico"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "828481",
+          "provider": "Museo Galileo: Institute and Museum of the History of Science",
+          "url": "http://fermi.imss.fi.it/rd/bdv?/bdviewer/bid=000000300228"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000000303-4"
+        },
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18361"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "BVEE005091"
+        }
+      ]
+    },
+    "828478": {
+      "ustc_id": "828478",
+      "url": "https://www.ustc.ac.uk/editions/828478",
+      "title": "Elementorum libri XV. Una cum scholiis antiquis. A Federico Commandino Urbinate nuper in Latinum conversi, commentariisque quibusdam illustrati",
+      "imprint": "Pesaro, apud Camillo Franceschini, 1572",
+      "year": "1572",
+      "place": "Pesaro",
+      "format": "2°",
+      "pagination": "ff. [12] 255 [1]",
+      "authors": [
+        "Euclides",
+        "Commandino, Federico"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "828478",
+          "provider": "HathiTrust Digital Library",
+          "url": "http://hdl.handle.net/2027/ucm.531653091x"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000009294-0"
+        },
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18358"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "VBAE000180"
+        },
+        {
+          "catalogue": "Verdun",
+          "reference": "no. 3114"
+        }
+      ]
+    },
+    "4024834": {
+      "ustc_id": "4024834",
+      "url": "https://www.ustc.ac.uk/editions/4024834",
+      "title": "De gli elementi d'Euclide libri quindici. Con gli scholii antichi",
+      "imprint": "Pesaro, appresso Flaminio Concordia, ad instanza di Giovanni Antonio Ingegnieri, 1619",
+      "year": "1619",
+      "place": "Pesaro",
+      "format": null,
+      "pagination": "ff. [8] 278",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "SBN",
+          "reference": "UMCE 008440"
+        }
+      ]
+    },
+    "4026539": {
+      "ustc_id": "4026539",
+      "url": "https://www.ustc.ac.uk/editions/4026539",
+      "title": "Elementorum libri 15. una cum scholiis antiquis a Federico Commandino Vrbinate in latinum conversi. Ac nuper a multis mendis quibus antea scatebat vendicati ..",
+      "imprint": "Pesaro, apud Flaminio Concordia, expensis Guglielmo Ingegneri, 1619",
+      "year": "1619",
+      "place": "Pesaro",
+      "format": null,
+      "pagination": "ff. [10] 255 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000165837-9 "
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "RMSE 006557"
+        }
+      ]
+    },
+    "654850": {
+      "ustc_id": "654850",
+      "url": "https://www.ustc.ac.uk/editions/654850",
+      "title": "Evclidis megarensis, philosophi & mathematici excellentissimi, sex libri priores, de geometricis principiis, Graeci & Latini, unà cum demonstrationibus propositionum, algebrae porro regulae, propter numerorum exempla, his libris praemissae sunt, eaedemque demonstratae.",
+      "imprint": "Basel, per Johannes Herwagen (I), [1550]",
+      "year": "1550",
+      "place": "Basel",
+      "format": "2°",
+      "pagination": "pp. [8] 315 [2]",
+      "authors": [
+        "Euclides",
+        "Scheubel, Johann",
+        "Sambucus, Johannes",
+        "Garbitius, Matthias"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "654850",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10139470-9"
+        },
+        {
+          "ustc_edition_sn": "654850",
+          "provider": "e-rara",
+          "url": "https://doi.org/10.3931/e-rara-5513"
+        },
+        {
+          "ustc_edition_sn": "654850",
+          "provider": "SLUB Saxon State and University Library Dresden",
+          "url": "http://digital.slub-dresden.de/ppn274049147"
+        },
+        {
+          "ustc_edition_sn": "654850",
+          "provider": "Austrian National Library",
+          "url": "http://data.onb.ac.at/ABO/+Z184169503"
+        },
+        {
+          "ustc_edition_sn": "654850",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10140010-9"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "Swedish BBBM",
+          "reference": "DK 980"
+        },
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4145"
+        }
+      ]
+    },
+    "628009": {
+      "ustc_id": "628009",
+      "url": "https://www.ustc.ac.uk/editions/628009",
+      "title": "Das sibend, acht und neünt buch in welchen der operationen unnd regulen aller gemainer rechnung, ursach, grund und fundament angezaigt wirt",
+      "imprint": "[Augsburg, durch Valentin Otmar], 1555",
+      "year": "1555",
+      "place": "Augsburg",
+      "format": "4°",
+      "pagination": "pp. [12] CCXXXIIII [6] ",
+      "authors": [
+        "Euclides",
+        "Scheubel, Johann"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "628009",
+          "provider": "Austrian National Library",
+          "url": "http://data.onb.ac.at/ABO/+Z18440100X"
+        },
+        {
+          "ustc_edition_sn": "628009",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00078871-2"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4168"
+        }
+      ]
+    },
+    "30234": {
+      "ustc_id": "30234",
+      "url": "https://www.ustc.ac.uk/editions/30234",
+      "title": "Les septieme, huictieme et neufieme livres des elemens ",
+      "imprint": "Paris, chez Charles Périer, 1565",
+      "year": "1565",
+      "place": "Paris",
+      "format": "4°",
+      "pagination": "pp. 122 [2]",
+      "authors": [
+        "Euclides",
+        "Forcadel, Pierre"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "Du Verdier",
+          "reference": "pp. QQ1v, p. 1010"
+        },
+        {
+          "catalogue": "FB",
+          "reference": "19076"
+        }
+      ]
+    },
+    "59412": {
+      "ustc_id": "59412",
+      "url": "https://www.ustc.ac.uk/editions/59412",
+      "title": "Les six premiers livres des elements ",
+      "imprint": "Paris, chez Charles Périer, 1566",
+      "year": "1566",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "ff. 30 [2]",
+      "authors": [
+        "Euclides",
+        "Forcadel, Pierre"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "59412",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090304422"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00001673-001"
+        },
+        {
+          "catalogue": "FB",
+          "reference": "19081"
+        }
+      ]
+    },
+    "654433": {
+      "ustc_id": "654433",
+      "url": "https://www.ustc.ac.uk/editions/654433",
+      "title": "Eukleidu ton pente kai deka stoicheion ek ton tu theonos synusion to deuteron. Kai barlaam monachu arithmetike apodeixis ton grammikos en to deutero ton stoicheion apodeichthenton. Id est, evclidis quindecim elementorum geometriae secundu: ex theonis commentariis Graecè, et Latinè. Item, barlaam monachi arithmetica demonstratio eorum, quae in secundo libro elementorum sunt in lineis et figuris planis demonstrata. Item, octo propositiones stereometricae per cunradum dasypodium scholae Argentinensis professorem.",
+      "imprint": "[Strasbourg, apud Christian Müller (I), 1564]",
+      "year": "1564",
+      "place": "Strasbourg",
+      "format": "8°",
+      "pagination": "pp. [16] 126",
+      "authors": [
+        "Euclides",
+        "Barlaam (de Seminaria)",
+        "Dasypodius, Konrad",
+        "Theon (Alexandrinus)"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "654433",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10170119-2"
+        },
+        {
+          "ustc_edition_sn": "654433",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00035061-1"
+        },
+        {
+          "ustc_edition_sn": "654433",
+          "provider": "Pomeranian Digital Library",
+          "url": "http://pbc.gda.pl/dlibra/docmetadata?id=42024&from=&dirids=1&ver_id=&lp=1&QI="
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4148"
+        }
+      ]
+    },
+    "687748": {
+      "ustc_id": "687748",
+      "url": "https://www.ustc.ac.uk/editions/687748",
+      "title": "Propositiones reliquorum librorum geometriae euclidis, Graecè, et Latinè, in usum eorum, qui volumine euclidis carent. Per cunradum dasypodium, scholae Argentinensis professorem.",
+      "imprint": "Strasbourg, apud Christian Müller (I), 1564",
+      "year": "1564",
+      "place": "Strasbourg",
+      "format": "8°",
+      "pagination": "pp. [16] 205 [3] ",
+      "authors": [
+        "Euclides",
+        "Dasypodius, Konrad"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "687748",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00035062-7"
+        },
+        {
+          "ustc_edition_sn": "687748",
+          "provider": "e-rara",
+          "url": "https://doi.org/10.3931/e-rara-21477"
+        },
+        {
+          "ustc_edition_sn": "687748",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10170121-9"
+        },
+        {
+          "ustc_edition_sn": "687748",
+          "provider": "Pomeranian Digital Library",
+          "url": "http://pbc.gda.pl/dlibra/docmetadata?id=41995&from=&dirids=1&ver_id=&lp=1&QI="
+        },
+        {
+          "ustc_edition_sn": "687748",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090298913"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00001667-003"
+        },
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4149"
+        }
+      ]
+    },
+    "2093245": {
+      "ustc_id": "2093245",
+      "url": "https://www.ustc.ac.uk/editions/2093245",
+      "title": "Euclidis Elementorum Libri XIII. , Succinctis [et] perspicuis demonstrationibus comprehensi a M. Ambrosio Rhodio Kembergense, Mathematum Professore extraordinario in Academia Leucorea",
+      "imprint": "[Wittenberg], typis Johann Gormann, impensis Paul Helwig, 1609",
+      "year": "1609",
+      "place": "Wittenberg",
+      "format": "8°",
+      "pagination": "pp. [16], 593 [=583]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2093245",
+          "provider": "SLUB Saxon State and University Library Dresden",
+          "url": "http://digital.slub-dresden.de/id336063776"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "14:696725Q"
+        }
+      ]
+    },
+    "2119139": {
+      "ustc_id": "2119139",
+      "url": "https://www.ustc.ac.uk/editions/2119139",
+      "title": "Euclidis Elementorum Libri XIII. , Succinctis [et] perspicuis demonstrationibus comprehensi a M. Ambrosio Rhodio Kembergense, Mathematum Professore extraordinario in Academia Leucorea",
+      "imprint": "[Wittenberg], typis Johann Gormann, impensis Paul Helwig, 1609",
+      "year": "1609",
+      "place": "Wittenberg",
+      "format": "8°",
+      "pagination": "pp. [16], 593 [=583]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2119139",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10235952-8"
+        },
+        {
+          "ustc_edition_sn": "2119139",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090361738"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "hin-wel-all-00000540-001"
+        },
+        {
+          "catalogue": "VD 17",
+          "reference": "3:012747M"
+        }
+      ]
+    },
+    "2022190": {
+      "ustc_id": "2022190",
+      "url": "https://www.ustc.ac.uk/editions/2022190",
+      "title": "Euclidis Elementorum Libri XIII , Succinctis [et] perspicuis demonstrationibus comprehensi a Ambrosio Rhodio Kembergensi, Mathematum Super: Professore ...",
+      "imprint": "Wittenberg, Paul Helwig (heirs of) [et] Ambrosius Rothe, 1634",
+      "year": "1634",
+      "place": "Wittenberg",
+      "format": "8°",
+      "pagination": "pp. [8], 594 [=584], 594 [=584]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "39:114971G"
+        }
+      ]
+    },
+    "2589624": {
+      "ustc_id": "2589624",
+      "url": "https://www.ustc.ac.uk/editions/2589624",
+      "title": "Euclidis Elementorum Libri XIII., Succinctis & perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum Super: Professore publico in Academia Leucorea: Editio novissima, priore Correctior & Emendatior",
+      "imprint": "Wittebergae, Fincelius, 1661",
+      "year": "1661",
+      "place": "Wittenberg",
+      "format": "8°",
+      "pagination": "pp. [16] 594",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2589624",
+          "provider": "Staatsbibliothek Berlin",
+          "url": "http://resolver.staatsbibliothek-berlin.de/SBB00001EEC00000000"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "23:639839A"
+        }
+      ]
+    },
+    "1028043": {
+      "ustc_id": "1028043",
+      "url": "https://www.ustc.ac.uk/editions/1028043",
+      "title": "De propositien vande XV. boucken der elementen",
+      "imprint": "Leiden, Govert Basson, 1617",
+      "year": "1617",
+      "place": "Leiden",
+      "format": "12°",
+      "pagination": "",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1028043",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090351524"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "ned-kbn-all-00007340-001"
+        },
+        {
+          "catalogue": "STCN",
+          "reference": "83286143X"
+        }
+      ]
+    },
+    "3067707": {
+      "ustc_id": "3067707",
+      "url": "https://www.ustc.ac.uk/editions/3067707",
+      "title": "Euclidis Elementorum libri XV. breviter demonstrati, operâ Is. Barrow, Cantabrigiensis Coll. Trin. Soc.",
+      "imprint": "Cambridge, impensis William Nealand, 1655",
+      "year": "1655",
+      "place": "Cambridge",
+      "format": "12°",
+      "pagination": "pp. [16] 342 [2]",
+      "authors": [
+        "Euclides",
+        "Barrow, Isaac"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3067707",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240901245"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000695214-3"
+        },
+        {
+          "catalogue": "ESTC",
+          "reference": "R213651"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "CFIE003660"
+        },
+        {
+          "catalogue": "Wing-2",
+          "reference": "E3392A"
+        }
+      ]
+    },
+    "3073895": {
+      "ustc_id": "3073895",
+      "url": "https://www.ustc.ac.uk/editions/3073895",
+      "title": "Euclidis Elementorum libri xv. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc.",
+      "imprint": "London, excudebat R. Daniel, impensis William Nealand, 1659",
+      "year": "1659",
+      "place": "London",
+      "format": "8°",
+      "pagination": "pp. [16] 399 [1]",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3073895",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240961482"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R3093"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3393"
+        }
+      ]
+    },
+    "3078383": {
+      "ustc_id": "3078383",
+      "url": "https://www.ustc.ac.uk/editions/3078383",
+      "title": "Euclide's elements; the whole fifteen books compendiously demonstrated by Mr. Isaac Barrow Fellow of Trinity Colledge in Cambridge. And translated out of the Latin.",
+      "imprint": "London, printed by R. Daniel, for William Nealand, 1660",
+      "year": "1660",
+      "place": "London",
+      "format": "8°",
+      "pagination": "pp. [8] 349 [1]",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3078383",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2248494297"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R27968"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3397"
+        }
+      ]
+    },
+    "2614425": {
+      "ustc_id": "2614425",
+      "url": "https://www.ustc.ac.uk/editions/2614425",
+      "title": "Elementorum Euclidis Libri XV., Breviter ac succincte demonstrati Opera & Studio Mri Js. Barrow, Cantabrigiensis, Coll. Trin. Soc. Nunc vicissim revisi, & a cunctis erroribus expurgati",
+      "imprint": "Osnabrugi, Schwänderus, 1676",
+      "year": "1676",
+      "place": "Osnabrück",
+      "format": "8°",
+      "pagination": "pp. [8] 424",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2614425",
+          "provider": "Münchener DigitalisierungsZentrum",
+          "url": "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10235964-5"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "23:242751M"
+        }
+      ]
+    },
+    "3096677": {
+      "ustc_id": "3096677",
+      "url": "https://www.ustc.ac.uk/editions/3096677",
+      "title": "Euclidis Elementorum libri XV. breviter demonstrati, operâ Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.",
+      "imprint": "London, typis John Redmayne, prostant autem apud J. Williams & John Dunmore, 1678",
+      "year": "1678",
+      "place": "London",
+      "format": "8°",
+      "pagination": "pp. [16] 352, 363-401 [1]",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3096677",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240972711"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000787352-2"
+        },
+        {
+          "catalogue": "ESTC",
+          "reference": "R3052"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "VIAE021442"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "UFIE002971"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "RLZE024078"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3394"
+        }
+      ]
+    },
+    "3110616": {
+      "ustc_id": "3110616",
+      "url": "https://www.ustc.ac.uk/editions/3110616",
+      "title": "Euclidis Elementorum libri XV. breviter demonstrati, operâ Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.",
+      "imprint": "London, apud Charles Mearne, 1685",
+      "year": "1685",
+      "place": "London",
+      "format": "8°",
+      "pagination": "pp. [16] 352, 363-401 [1]",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3110616",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240861283"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R218297"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "RMSE096601"
+        },
+        {
+          "catalogue": "Wing-2",
+          "reference": "E3395"
+        }
+      ]
+    },
+    "3107650": {
+      "ustc_id": "3107650",
+      "url": "https://www.ustc.ac.uk/editions/3107650",
+      "title": "Euclid's Elements. The whole fifteen books compendiously demonstrated by Mr. Isaac Barrow, Fellow of Trinity Colledge in Cambridge. And translated out of the Latin.",
+      "imprint": "London, printed for Christopher Hussey and E. P., 1686",
+      "year": "1686",
+      "place": "London",
+      "format": "12°",
+      "pagination": "pp. [12] 347 [1] plates",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3107650",
+          "provider": "EEBO - ProQuest",
+          "url": "https://www.proquest.com/docview/2240913069"
+        },
+        {
+          "ustc_edition_sn": "3107650",
+          "provider": "EEBO - ProQuest",
+          "url": "https://www.proquest.com/docview/2240881086"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R216198"
+        },
+        {
+          "catalogue": "Wing-2",
+          "reference": "E3398B"
+        }
+      ]
+    },
+    "3113673": {
+      "ustc_id": "3113673",
+      "url": "https://www.ustc.ac.uk/editions/3113673",
+      "title": "Euclidis Elementorum libri XV. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.",
+      "imprint": "London, apud Abel Swall, 1687",
+      "year": "1687",
+      "place": "London",
+      "format": "8°",
+      "pagination": "pp. [16] 401 [1]",
+      "authors": [],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3113673",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240899751"
+        },
+        {
+          "ustc_edition_sn": "3113673",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2264193182"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R232660"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3395A"
+        }
+      ]
+    },
+    "1536597": {
+      "ustc_id": "1536597",
+      "url": "https://www.ustc.ac.uk/editions/1536597",
+      "title": "Los seis primeros libros, onze, y doze de los Elementos",
+      "imprint": "Brusselas, Lamberto Marchant, 1688",
+      "year": "1688",
+      "place": "Bruxelles",
+      "format": "8°",
+      "pagination": "pp. [12] 340",
+      "authors": [
+        "Euclides Megarensis",
+        "Medrano, Sebastian Fernand de"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1536597",
+          "provider": "Salamanca, Universidad de Salamanca",
+          "url": "http://brumario.usal.es/record=b1689138"
+        },
+        {
+          "ustc_edition_sn": "1536597",
+          "provider": "München, Bayerische Staatsbibliothek",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb10235938-0"
+        },
+        {
+          "ustc_edition_sn": "1536597",
+          "provider": "Bavarian State Library",
+          "url": "https://books.google.co.uk/books?id"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "Catalogo obras impressas no seculo XVII… 1994",
+          "reference": "198"
+        },
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000049707-X"
+        },
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000903898-1"
+        },
+        {
+          "catalogue": "IB",
+          "reference": "106063"
+        },
+        {
+          "catalogue": "IB",
+          "reference": "106061"
+        },
+        {
+          "catalogue": "Peeters-Fontainas, Pays-Bas Méridinoaux",
+          "reference": "403"
+        },
+        {
+          "catalogue": "Simón Díaz",
+          "reference": "984"
+        },
+        {
+          "catalogue": "STCV",
+          "reference": "12899835"
+        }
+      ]
+    },
+    "2133554": {
+      "ustc_id": "2133554",
+      "url": "https://www.ustc.ac.uk/editions/2133554",
+      "title": "Euclidis Elementorum Geometricorum Libri Sex Priores , Nova interpretatione in usum studiosae iuventutis in lucem dati. A Joanne Lanz Societatis Jesu",
+      "imprint": "Ingolstadt, typographeum Wilhelm Eder, apud Elisabeth Angermaier, 1617",
+      "year": "1617",
+      "place": "Ingolstadt",
+      "format": "8°",
+      "pagination": "pp. 306 [=296]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2133554",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00014792-9"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 17",
+          "reference": "12:632886E"
+        }
+      ]
+    },
+    "4000588": {
+      "ustc_id": "4000588",
+      "url": "https://www.ustc.ac.uk/editions/4000588",
+      "title": "Elementorum geometricorum, libri sex priores. Nova interpretatione in usum studiosae iuuentutis in lucem dati a Ioanne Lanz Societatis Iesu. Et nunc recens impressi. Nobilissimi Academiae a Portu Ardentibus dicati",
+      "imprint": "Bologna, apud haer. Giovanni Rossi & C., 1629",
+      "year": "1629",
+      "place": "Bologna",
+      "format": "8°",
+      "pagination": "pp. [8] 230 [2]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "Backer-Sommervogel",
+          "reference": "IV:1497"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "BVEE 031685"
+        }
+      ]
+    },
+    "1004036": {
+      "ustc_id": "1004036",
+      "url": "https://www.ustc.ac.uk/editions/1004036",
+      "title": "Euclidis elementorum geometricorum libros tredecim Isidorum et Hypsiclem & recentiores de corporibus regularibus, & Procli propositiones geometricas",
+      "imprint": "Antverpiae, ex officina Hieronymus II Verdussen, 1645",
+      "year": "1645",
+      "place": "Antwerpen",
+      "format": "2°",
+      "pagination": "pp. [24] 563 [1]",
+      "authors": [
+        "Richardus, Claudius"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1004036",
+          "provider": "University of Turin",
+          "url": "https://books.google.co.uk/books/about/Euclidis_Elementorum_geometricorum_libro.html?id=PZMIxcT2xW0C&redir_esc=y"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "Backer-Sommervogel",
+          "reference": "VI, 1808, 1"
+        },
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "STCV",
+          "reference": "6669054"
+        }
+      ]
+    },
+    "1117810": {
+      "ustc_id": "1117810",
+      "url": "https://www.ustc.ac.uk/editions/1117810",
+      "title": "Elementorum libri sex priores",
+      "imprint": "Duacii, typ. Balthazar I Bellère, 1620",
+      "year": "1620",
+      "place": "Douai",
+      "format": "8°",
+      "pagination": "pp. [4] 142 [=242] [1 + 1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "RB 17",
+          "reference": "4 (1004)"
+        }
+      ]
+    },
+    "1118280": {
+      "ustc_id": "1118280",
+      "url": "https://www.ustc.ac.uk/editions/1118280",
+      "title": "Elementorum libri sex priores",
+      "imprint": "Duacii, typ. Balthazar I Bellère, 1625",
+      "year": "1625",
+      "place": "Douai",
+      "format": "12°",
+      "pagination": "pp. 244",
+      "authors": [
+        "Euclides",
+        "Malapert, Charles"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1118280",
+          "provider": "Ghent University Library (Google Books)",
+          "url": "https://books.google.be/books?vid=GENT900000030989"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "RB 17",
+          "reference": "4 (1470)"
+        }
+      ]
+    },
+    "1118719": {
+      "ustc_id": "1118719",
+      "url": "https://www.ustc.ac.uk/editions/1118719",
+      "title": "Elementorum libri sex priores. Quorum demonstrationes",
+      "imprint": "Duacii, typ. Balthazar I Bellère, 1633",
+      "year": "1633",
+      "place": "Douai",
+      "format": "12°",
+      "pagination": "pp. 243 [1]",
+      "authors": [
+        "Euclides",
+        "Malapert, Charles"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1118719",
+          "provider": "Complutense University of Madrid",
+          "url": "https://books.google.co.uk/books?id=4NKW-vnIhssC"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "Oscott",
+          "reference": "A22765"
+        },
+        {
+          "catalogue": "RB 17",
+          "reference": "4 (1901)"
+        }
+      ]
+    },
+    "1534374": {
+      "ustc_id": "1534374",
+      "url": "https://www.ustc.ac.uk/editions/1534374",
+      "title": "Elementa geometriæ planæ ac solidæ",
+      "imprint": "Antverpiae, apud Jacobum Meursium, 1654",
+      "year": "1654",
+      "place": "Antwerpen",
+      "format": "8°",
+      "pagination": "pp. [24] 350 [10]",
+      "authors": [
+        "Tacquet, André"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "Backer-Sommervogel",
+          "reference": "VII, 1807, nr. 5"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "UBOE008826"
+        },
+        {
+          "catalogue": "STCV",
+          "reference": "12913883"
+        }
+      ]
+    },
+    "1534375": {
+      "ustc_id": "1534375",
+      "url": "https://www.ustc.ac.uk/editions/1534375",
+      "title": "Elementa geometriae planae ac solidae. Quibus accedunt selecta ex Archimede theoremata. Editio secunda correctior",
+      "imprint": "Antverpiae, apud Jacobum Meursium, 1665",
+      "year": "1665",
+      "place": "Antwerpen",
+      "format": "8°",
+      "pagination": "pp. [24] 350 [10]",
+      "authors": [
+        "Tacquet, André"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "Backer-Sommervogel",
+          "reference": "VII, 1807, nr. 5"
+        },
+        {
+          "catalogue": "CCPB",
+          "reference": "CCPB000774801-9"
+        },
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "CFIE004000"
+        },
+        {
+          "catalogue": "STCV",
+          "reference": "12912053"
+        }
+      ]
+    },
+    "1534376": {
+      "ustc_id": "1534376",
+      "url": "https://www.ustc.ac.uk/editions/1534376",
+      "title": "Elementa geometriæ planæ ac solidæ. quibus accedunt selecta ex Archimede theoremata",
+      "imprint": "Antverpiae, apud Jacobum Meursium, 1672",
+      "year": "1672",
+      "place": "Antwerpen",
+      "format": "8°",
+      "pagination": "pp. [2] [22] 350 [9] [1 blank]",
+      "authors": [
+        "Tacquet, André"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "STCV",
+          "reference": "6601157"
+        }
+      ]
+    },
+    "1818927": {
+      "ustc_id": "1818927",
+      "url": "https://www.ustc.ac.uk/editions/1818927",
+      "title": "Elementa geometriæ planæ ac solidæ",
+      "imprint": "Amstelædami, apud H. Wetstenium, 1683",
+      "year": "1683",
+      "place": "Amsterdam",
+      "format": "8°",
+      "pagination": null,
+      "authors": [
+        "Tacquet, André"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "STCN",
+          "reference": "10002128X"
+        }
+      ]
+    },
+    "6036795": {
+      "ustc_id": "6036795",
+      "url": "https://www.ustc.ac.uk/editions/6036795",
+      "title": "L'Introduction à la mathématique",
+      "imprint": "Paris, François Pellican, 1643",
+      "year": "1643",
+      "place": "Paris",
+      "format": "12°",
+      "pagination": "pp. [ ] 264; 59",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6057825": {
+      "ustc_id": "6057825",
+      "url": "https://www.ustc.ac.uk/editions/6057825",
+      "title": "Les Éléments d'Euclide",
+      "imprint": "Paris, J. Henault, 1654",
+      "year": "1654",
+      "place": "Paris",
+      "format": "12°",
+      "pagination": "pp. 312",
+      "authors": [
+        "Euclid"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6154776": {
+      "ustc_id": "6154776",
+      "url": "https://www.ustc.ac.uk/editions/6154776",
+      "title": "Euclides Elementorum libri octo. Ad faciliorem captum accomodati",
+      "imprint": "Lugduni, apud Benedictum Coral, 1660",
+      "year": "1660",
+      "place": "Lyon",
+      "format": "12°",
+      "pagination": "pp. 372",
+      "authors": [
+        "Chales, Claude-François Milliet de"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "RB 17",
+          "reference": "vol. 22, no. 14, p. 195"
+        },
+        {
+          "catalogue": "Sommervogel",
+          "reference": "vol. II, 1O40,1"
+        }
+      ]
+    },
+    "6154713": {
+      "ustc_id": "6154713",
+      "url": "https://www.ustc.ac.uk/editions/6154713",
+      "title": "Huict livres des Eléments d'Euclide rendus plus faciles",
+      "imprint": "A Lyon, chez Benoist Coral, 1672",
+      "year": "1672",
+      "place": "Lyon",
+      "format": "12°",
+      "pagination": null,
+      "authors": [
+        "Chales, Claude-François Milliet de"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "RB 17",
+          "reference": "vol. 22, no. 47, p. 200"
+        },
+        {
+          "catalogue": "Sommervogel",
+          "reference": "vol. II, 1041,2"
+        }
+      ]
+    },
+    "6157801": {
+      "ustc_id": "6157801",
+      "url": "https://www.ustc.ac.uk/editions/6157801",
+      "title": "Cursus seu Mundus mathematicus, Tractatus I",
+      "imprint": "Lugduni, ex officina Anissoniana, 1674 ",
+      "year": "1674",
+      "place": "Lyon",
+      "format": "2°",
+      "pagination": null,
+      "authors": [
+        "Milliet de Chales, Claude François"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "RB 17",
+          "reference": "vol. 16, no. 6, p. 95"
+        }
+      ]
+    },
+    "6078994": {
+      "ustc_id": "6078994",
+      "url": "https://www.ustc.ac.uk/editions/6078994",
+      "title": "Elementorum Euclidis libri octo, ad faciliorem captum accommodati",
+      "imprint": "Lugduni, sumptibus Vae B. Coral, 1675",
+      "year": "1675",
+      "place": "Lyon",
+      "format": "8°",
+      "pagination": "pp. 380",
+      "authors": [
+        "Euclid",
+        "Chales, Claude-François Milliet de"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6078994",
+          "provider": "Lyon Public Library",
+          "url": "https://books.google.co.uk/books/about/Elementorum_Euclidis_libri_octo_ad_facil.html?id=27HPVTgqiewC&redir_esc=y"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "RB 17",
+          "reference": "vol. 22, no. 7, p. 202"
+        },
+        {
+          "catalogue": "Sommervogel",
+          "reference": "vol. II, 1040,1"
+        }
+      ]
+    },
+    "6134758": {
+      "ustc_id": "6134758",
+      "url": "https://www.ustc.ac.uk/editions/6134758",
+      "title": "Les Élémens d'Euclide, expliquez d'une manière nouvelle",
+      "imprint": "Paris, E. Michallet, 1677",
+      "year": "1677",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "pp. II, 422",
+      "authors": [
+        "Euclid"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6088268": {
+      "ustc_id": "6088268",
+      "url": "https://www.ustc.ac.uk/editions/6088268",
+      "title": "Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles",
+      "imprint": "Paris, s.n., 1682",
+      "year": "1682",
+      "place": "Paris",
+      "format": "12°",
+      "pagination": null,
+      "authors": [],
+      "digitisations": [],
+      "references": []
+    },
+    "6124211": {
+      "ustc_id": "6124211",
+      "url": "https://www.ustc.ac.uk/editions/6124211",
+      "title": "Les Élémens d'Euclide, expliquez d'une manière nouvelle …  par le P. Claude-François Milliet-Dechales",
+      "imprint": "Paris, E. Michallet, 1683",
+      "year": "1683",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "pp. II, 390",
+      "authors": [
+        "Euclid"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6153070": {
+      "ustc_id": "6153070",
+      "url": "https://www.ustc.ac.uk/editions/6153070",
+      "title": "Cursus seu Mundus mathematicus. Tome I. Complectens tract. de progressu matheseos et de illustribus mathematicis, Euclidis libros XIV, Theodosii Sphaerica, sectiones conicas, arithmeticam, trigonometriam, algebram et refutationem hypotheseon cartesianarum",
+      "imprint": "Lugduni, apud Anissonios, loan. Posuel & Claud. Rigaud, 1690 ",
+      "year": "1690",
+      "place": "Lyon",
+      "format": "2°",
+      "pagination": null,
+      "authors": [
+        "Dechales, Claude-François Milliet",
+        "Varcin, Aimé"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6153070",
+          "provider": "EEB - ProQuest",
+          "url": "https://search.proquest.com/docview/2090354017"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "hin-wel-all-00005955-001"
+        },
+        {
+          "catalogue": "RB 17",
+          "reference": "vol. 16, no. 125, p. 111"
+        },
+        {
+          "catalogue": "Sommervogel",
+          "reference": "vol. II,  1043"
+        }
+      ]
+    },
+    "6130081": {
+      "ustc_id": "6130081",
+      "url": "https://www.ustc.ac.uk/editions/6130081",
+      "title": "Les Élémens d'Euclide, expliquez d'une manière nouvelle …  par le P. Claude-François Milliet-Dechales",
+      "imprint": "Paris, E. Michallet, 1690",
+      "year": "1690",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "pp. II, 393",
+      "authors": [
+        "Euclid"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "3130905": {
+      "ustc_id": "3130905",
+      "url": "https://www.ustc.ac.uk/editions/3130905",
+      "title": "The elements of Euclid explain'd, in a new, but most easie method: together with the use of every proposition through all parts of the mathematicks. Written in French, by that excellent mathematician, F. Claud. Francis Milliet de Chales, of the Society of Jesus. Now made English, and a multitude of errors corrected, which had escap'd in the original.",
+      "imprint": "London, printed for Mathew Gilliflower, 1696",
+      "year": "1696",
+      "place": "London",
+      "format": "8°",
+      "pagination": "pp. [46] 380 [2]",
+      "authors": [
+        "Dechales, Claude-François Milliet"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "3130905",
+          "provider": "Early English Books Online",
+          "url": "https://www.proquest.com/docview/2240953783"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "ESTC",
+          "reference": "R22532"
+        },
+        {
+          "catalogue": "Wing-CD",
+          "reference": "E3401"
+        }
+      ]
+    },
+    "828471": {
+      "ustc_id": "828471",
+      "url": "https://www.ustc.ac.uk/editions/828471",
+      "title": "habent in hoc volumine quicumque ad mathematicam substantiam aspirant, elementorum libros XIII cum expositioneTheonis insignis mathematici, quibus multa quae deerant exlectione Graeca sumpta addita sub nec non plurima subversa & prepostere, voluta in Campani interpretatione, ordinata digesta & castigata sunt. Quibus etiam nonnulla ab illo venerando. Socratico philosopho mirando iudicio structa habentur adiuncta. Deputatum scilicet Euclidivolumen [!] XIIII cum expositione Hypsi. Alex. Itidemque & Phaeno. Specu. & Perspe. cum expositione Theonis liber datorum cum expositione Pappi Mechanici una cum Marini dialectici protheoria Bart. Zaber. Vene. interprete",
+      "imprint": "Venezia, in aedibus Giovanni Tacuino, 1505",
+      "year": "1505",
+      "place": "Venezia",
+      "format": "2°",
+      "pagination": "ff. [240]",
+      "authors": [
+        "Euclides",
+        "Campano da Novara",
+        "Hypsicles",
+        "Marinus Neapolitanus",
+        "Pappus Alexandrinus",
+        "Theon Alexandrinus",
+        "Zamberti, Bartolomeo"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18349"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "VEAE127548"
+        }
+      ]
+    },
+    "158119": {
+      "ustc_id": "158119",
+      "url": "https://www.ustc.ac.uk/editions/158119",
+      "title": "Elementa geometrica, libris XV ad germanam geometriae intelligentiam e diversis lapsibus temporis iniuria contractis restituta, adimpletis proeter majorum spem, quae hactenus deerant, solidorum regularium conferentiis ac inscriptionibus",
+      "imprint": "Paris, apud Jean Le Royer, 1566",
+      "year": "1566",
+      "place": "Paris",
+      "format": "2°",
+      "pagination": "ff. [10] 204",
+      "authors": [
+        "Euclides",
+        "Candale, François",
+        "Candale, François de Foix de"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "FB",
+          "reference": "70025"
+        },
+        {
+          "catalogue": "Swedish BBBM",
+          "reference": "SJ 23"
+        }
+      ]
+    },
+    "141560": {
+      "ustc_id": "141560",
+      "url": "https://www.ustc.ac.uk/editions/141560",
+      "title": "Elementa, libris XV. Ad germanam geometriae intelligentiam ae diversis lapsibus temporis iniuria contractis restituta, adimpletis praeter majorum spem, quae hactenus deerant, solidorum regularium conferentiis ac inscriptionibus",
+      "imprint": "Lyon, ex officina Jean II de Tournes apud Jacques du Puys (Paris), 1578",
+      "year": "1578",
+      "place": "Paris",
+      "format": "2°",
+      "pagination": "pp. [24] 575 [1]",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "141560",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb10169727-1"
+        },
+        {
+          "ustc_edition_sn": "141560",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090306507"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00010589-001"
+        },
+        {
+          "catalogue": "FB",
+          "reference": "70028"
+        },
+        {
+          "catalogue": "Gültlingen",
+          "reference": "IX p. 239: 618"
+        },
+        {
+          "catalogue": "Renouard",
+          "reference": "1577 2:2:1"
+        }
+      ]
+    },
+    "2000272": {
+      "ustc_id": "2000272",
+      "url": "https://www.ustc.ac.uk/editions/2000272",
+      "title": "Euclidis Megarensis Mathematici Clarissimi Elementa: Libris XV ; Ad Germanam Geometriae Intelligentiam, E Diversis Lapsibus Temporis Iniuria Contractis Restituta, Ad Impletis Praeter Maiorum Spem, Quae Hactenus deerant, solidorum regularium conferentiis",
+      "imprint": "Köln, s.n., 1602",
+      "year": "1602",
+      "place": "Köln",
+      "format": "2°",
+      "pagination": "pp. [4], 575",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "2000272",
+          "provider": "Herzog August Bibliothek",
+          "url": "http://diglib.hab.de/drucke/30-1-geom-2f/start.htm"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "VD 17",
+          "reference": "23:297632P"
+        }
+      ]
+    },
+    "6000135": {
+      "ustc_id": "6000135",
+      "url": "https://www.ustc.ac.uk/editions/6000135",
+      "title": "Elementa, libris XV. ad germanam geometriae intelligentiam, e diversis lapsibus temporis injuria contractis restituta, ad impletis praeter majorum spem, quae hactenus deerant, folidorum regularium conferentiis ac infcriptionibus",
+      "imprint": "Lyon, ex officina Jean de Tournes, 1602",
+      "year": "1602",
+      "place": "Lyon",
+      "format": "2°",
+      "pagination": null,
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "828470": {
+      "ustc_id": "828470",
+      "url": "https://www.ustc.ac.uk/editions/828470",
+      "title": "Habent in hoc volumine quicumque ad mathematicam substantia aspirant: elementorum libros XIII cum expositione Theonis insignis mathematici quibus multa quae deerant exlectione Graeca sumpta addita sub nec non plurima subversa & prepostere: uoluta in Campani interpretatione: ordinata digesta e castigata sunt cum expositione Hypsi. Alex. Itidemque & Phaeno. Specu. & Perspe. cum expositione Theonis. ac mirandus ille liber Datorum cum expositione Pappi Mechaniciuna cum Marini dialectici protheoria. Bar. Zamber. Vene. interprete",
+      "imprint": "Venezia, in aedibus Giovanni Tacuino, 1510",
+      "year": "1510",
+      "place": "Venezia",
+      "format": "2°",
+      "pagination": "ff. [240]",
+      "authors": [
+        "Euclides",
+        "Campano da Novara",
+        "Hypsicles",
+        "Marinus Neapolitanus",
+        "Pappus Alexandrinus",
+        "Theon Alexandrinus",
+        "Zamberti, Bartolomeo"
+      ],
+      "digitisations": [],
+      "references": [
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18351"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "RMLE008684"
+        }
+      ]
+    },
+    "828472": {
+      "ustc_id": "828472",
+      "url": "https://www.ustc.ac.uk/editions/828472",
+      "title": "Opera a Campano interprete fidissimo tralata Lucas Paciolus theologus insignis, altissima mathematicarum disciplinarum scientia rarissimus iudicio castigatissimo detersit, emendauit. Figuras centum & undetriginta que in aliis codicibus inverse & deformate erant, ad rectam symmetriam concinnavit, & multas necessarias addidit. Eundem quoque plurimis locis intellectu difficilem commentariolis sane luculentis &eruditiss. aperuit, enarrauit, illustravit. Adhec ut elimatior exiret Scipio Vegius Mediol. vir utraque lingua, arte medica, sublimioribusque studiis clarissimus diligentiam & censuram suam prestitit",
+      "imprint": "Venezia, Alessandro Paganini & Paganino I Paganini imprimebat, 1509",
+      "year": "1509",
+      "place": "Venezia",
+      "format": "2°",
+      "pagination": "ff. 144 (=145) [1]",
+      "authors": [
+        "Euclides",
+        "Campano da Novara",
+        "Pacioli, Luca",
+        "Vegio, Scipione"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "828472",
+          "provider": "e-rara",
+          "url": "http://dx.doi.org/10.3931/e-rara-9419"
+        },
+        {
+          "ustc_edition_sn": "828472",
+          "provider": "HathiTrust Digital Library",
+          "url": "http://hdl.handle.net/2027/ucm.5320270938"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EDIT 16",
+          "reference": "18350"
+        },
+        {
+          "catalogue": "SBN",
+          "reference": "LIAE001107"
+        }
+      ]
+    },
+    "6029224": {
+      "ustc_id": "6029224",
+      "url": "https://www.ustc.ac.uk/editions/6029224",
+      "title": "Les Six premiers livres des Eléments d'Euclide, démonstrez par notes d'une méthode très briève et intelligible, par Pierre Hérigone,",
+      "imprint": "Paris, Henri Le Gras, 1639",
+      "year": "1639",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": "pp. 464",
+      "authors": [
+        "Euclides"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "654434": {
+      "ustc_id": "654434",
+      "url": "https://www.ustc.ac.uk/editions/654434",
+      "title": "Quindecim elementorum geometriae primum: ex theonis commentariis Graecè, et Latinè. Cui accesserunt scholia",
+      "imprint": "Strasbourg, excudebat Christian Müller (I), 1564",
+      "year": "1564",
+      "place": "Strasbourg",
+      "format": "8°",
+      "pagination": "pp. [8] 189 (=199)",
+      "authors": [
+        "Euclides",
+        "Dasypodius, Konrad",
+        "Theon (Alexandrinus)"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "654434",
+          "provider": "e-rara",
+          "url": "https://doi.org/10.3931/e-rara-21470"
+        },
+        {
+          "ustc_edition_sn": "654434",
+          "provider": "Bavarian State Library",
+          "url": "http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10170118-1"
+        },
+        {
+          "ustc_edition_sn": "654434",
+          "provider": "University and State Library of Saxony-Anhalt",
+          "url": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00035129-3"
+        },
+        {
+          "ustc_edition_sn": "654434",
+          "provider": "Pomeranian Digital Library",
+          "url": "http://pbc.gda.pl/dlibra/docmetadata?id=42022&from=&dirids=1&ver_id=&lp=2&QI="
+        },
+        {
+          "ustc_edition_sn": "654434",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090298342"
+        },
+        {
+          "ustc_edition_sn": "654434",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090311007"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00001667-001"
+        },
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-rlr-00001667-002"
+        },
+        {
+          "catalogue": "NUKAT",
+          "reference": null
+        },
+        {
+          "catalogue": "VD 16",
+          "reference": "E 4147"
+        }
+      ]
+    },
+    "6102823": {
+      "ustc_id": "6102823",
+      "url": "https://www.ustc.ac.uk/editions/6102823",
+      "title": "Cours de mathématique, qui comprend toutes les parties de cette science les plus utiles et les plus nécessaires à un homme de guerre",
+      "imprint": "Paris, J. Jombert, 1693",
+      "year": "1693",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6116559": {
+      "ustc_id": "6116559",
+      "url": "https://www.ustc.ac.uk/editions/6116559",
+      "title": "Cours de mathématique",
+      "imprint": "Paris, J. Jombert, 1693",
+      "year": "1693",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [],
+      "references": []
+    },
+    "6124381": {
+      "ustc_id": "6124381",
+      "url": "https://www.ustc.ac.uk/editions/6124381",
+      "title": "Cours de mathématique, qui comprend toutes les parties de cette science les plus utiles et les plus nécessaires à un homme de guerre (t. 1)",
+      "imprint": "Paris, J. Jombert, 1697",
+      "year": "1697",
+      "place": "Paris",
+      "format": "8°",
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6124381",
+          "provider": "EEB - ProQuest",
+          "url": "https://search.proquest.com/docview/2136858542"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-sct-00000068-001"
+        }
+      ]
+    },
+    "6165625": {
+      "ustc_id": "6165625",
+      "url": "https://www.ustc.ac.uk/editions/6165625",
+      "title": "Cours de mathematique, qui comprend toutes les parties de cette science les plus utiles & les plus necessaires à un homme de guerre, & à tous ceux qui se veulent perfectionner dans les mathematiques",
+      "imprint": "A Paris, Chez Jean Jombert, prés des Augustins, 1697",
+      "year": "1697",
+      "place": "Paris",
+      "format": null,
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6165625",
+          "provider": "EEB - ProQuest",
+          "url": "https://search.proquest.com/docview/2136861160"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-sct-00000090-001"
+        }
+      ]
+    },
+    "6165626": {
+      "ustc_id": "6165626",
+      "url": "https://www.ustc.ac.uk/editions/6165626",
+      "title": "Cours de mathematique, qui comprend toutes les parties de cette science les plus utiles et les plus necessaires à un homme de guerre, & à tous ceux qui se veulent perfectionner dans cette science",
+      "imprint": "A Paris, Chez Jean Jombert, prés des Augustins, 1697",
+      "year": "1697",
+      "place": "Paris",
+      "format": null,
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6165626",
+          "provider": "EEB - ProQuest",
+          "url": "https://search.proquest.com/docview/2136861681"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-sct-00000093-001"
+        }
+      ]
+    },
+    "6165627": {
+      "ustc_id": "6165627",
+      "url": "https://www.ustc.ac.uk/editions/6165627",
+      "title": "Cours de mathematique, qui comprend toutes les parties de cette science les plus utiles et les plus necessaires à un homme de guerre, & à tous ceux qui se veulent perfectionner dans les mathematiques",
+      "imprint": "A Paris, Chez Jean Jombert, prés des Augustins, 1697",
+      "year": "1697",
+      "place": "Paris",
+      "format": null,
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6165627",
+          "provider": "EEB - ProQuest",
+          "url": "https://search.proquest.com/docview/2136861123"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-sct-00000096-001"
+        }
+      ]
+    },
+    "6165628": {
+      "ustc_id": "6165628",
+      "url": "https://www.ustc.ac.uk/editions/6165628",
+      "title": "Cours de mathematique, qui comprend toutes les parties de cette science les plus utiles et les plus necessaires à un homme de guerre, & à tous ceux qui se veulent perfectionner dans les mathematiques",
+      "imprint": "A Paris, Chez Jean Jombert, prés des Augustins, 1697",
+      "year": "1697",
+      "place": "Paris",
+      "format": null,
+      "pagination": null,
+      "authors": [
+        "Ozanam, Jacques"
+      ],
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6165628",
+          "provider": "EEB - ProQuest",
+          "url": "https://search.proquest.com/docview/2136857975"
+        }
+      ],
+      "references": [
+        {
+          "catalogue": "EEB",
+          "reference": "fra-bnf-sct-00000099-001"
+        }
+      ]
+    }
+  },
+  "searches": {
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1509&fqyt=1509": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828472"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1639&fqyt=1639": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6029224"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1591&fqyt=1591": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "828485",
+        "654843"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechales&fqyf=1683&fqyt=1683": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6124211",
+        "1787594"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1690&fqyt=1690": {
+      "result_count": 9,
+      "returned_ustc_ids": [
+        "6130081",
+        "2646087",
+        "6153070",
+        "2593740",
+        "5085293",
+        "1720908",
+        "1720543",
+        "2807873",
+        "2807874"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1619&fqyt=1619": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "4026539",
+        "4024834"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1632&fqyt=1632": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "6003420",
+        "6032167",
+        "1011152",
+        "6032546"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Barrow&fqyf=1687&fqyt=1687": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "3111366",
+        "3113673",
+        "3112894",
+        "3114200",
+        "3114411",
+        "3113565"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1661&fqyt=1661": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "2589624",
+        "3080063",
+        "3080064",
+        "1843059",
+        "1845678"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1603&fqyt=1603": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "4029203",
+        "1010221",
+        "1016168",
+        "4030115",
+        "4036646",
+        "1011401"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1578&fqyt=1578": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "141560"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Barrow&fqyf=1685&fqyt=1685": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "3107550",
+        "3110616",
+        "3110693",
+        "3110694"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Tacquet&fqyf=1654&fqyt=1654": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "1534374"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Leeke&fqyf=1661&fqyt=1661": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1699&fqyt=1699": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "2682607",
+        "2712552",
+        "2683395",
+        "1772333"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1679&fqyt=1679": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1741730",
+        "1732723",
+        "1704068"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1683&fqyt=1683": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1787594",
+        "1558505"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1652&fqyt=1652": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "1550191"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1678&fqyt=1678": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1589&fqyt=1589": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "828484",
+        "812418"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1643&fqyt=1643": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6040197",
+        "6036795"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1672&fqyt=1672": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "5077426",
+        "1808921",
+        "1561195"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1610&fqyt=1610": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2080687",
+        "6017315"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1659&fqyt=1659": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1688&fqyt=1688": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "1536597"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1686&fqyt=1686": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Mardele&fqyf=1646&fqyt=1646": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1696&fqyt=1696": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "2640864",
+        "2644893",
+        "3130905",
+        "2807954",
+        "1925356"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1625&fqyt=1625": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2098048",
+        "6018927",
+        "1118280"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1676&fqyt=1676": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2614425",
+        "3142318"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Cursus&fqyf=1674&fqyt=1674": {
+      "result_count": 10,
+      "returned_ustc_ids": [
+        "2603067",
+        "2604949",
+        "6126150",
+        "6157801",
+        "6152209",
+        "2691609",
+        "1701841",
+        "1702503",
+        "1924892",
+        "1965953"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1566&fqyt=1566": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "30241",
+        "158119",
+        "828476",
+        "611271",
+        "94607",
+        "59412"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechales&fqyf=1674&fqyt=1674": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1687&fqyt=1687": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1634&fqyt=1634": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1013333",
+        "2022190"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1564&fqyt=1564": {
+      "result_count": 9,
+      "returned_ustc_ids": [
+        "51646",
+        "687748",
+        "654847",
+        "654434",
+        "613108",
+        "654433",
+        "654848",
+        "47204",
+        "23241"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1654&fqyt=1654": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2576766",
+        "2658335"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclide&fqyf=1646&fqyt=1646": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1636&fqyt=1636": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "2113792"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1685&fqyt=1685": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "3142241"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1607&fqyt=1607": {
+      "result_count": 9,
+      "returned_ustc_ids": [
+        "2510244",
+        "2027482",
+        "2066579",
+        "1011370",
+        "4034005",
+        "4037144",
+        "2014403",
+        "2027435",
+        "2133553"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Tacquet&fqyf=1683&fqyt=1683": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1554558",
+        "1555667",
+        "1818927"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1665&fqyt=1665": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "5058008",
+        "3083853",
+        "3083953"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1555&fqyt=1555": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "628009"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1674&fqyt=1674": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1742428",
+        "1558223"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1575&fqyt=1575": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "110035",
+        "828481"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Barrow&fqyf=1659&fqyt=1659": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "3073895"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1645&fqyt=1645": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "6905250",
+        "1004036",
+        "2050518"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Tacquet&fqyf=1672&fqyt=1672": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1534376",
+        "3088184"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1627&fqyt=1627": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2020353",
+        "2046300"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1694&fqyt=1694": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2672940",
+        "3126880"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1662&fqyt=1662": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "1844002"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1678&fqyt=1678": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "5056363",
+        "2705115",
+        "3096676",
+        "3096677"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1682&fqyt=1682": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "5070298"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dasypodius&fqyf=1599&fqyt=1599": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "636168",
+        "708890",
+        "689145"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1599&fqyt=1599": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "813591",
+        "424559"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1572&fqyt=1572": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "94315",
+        "694359",
+        "828478"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1510&fqyt=1510": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828470"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1693&fqyt=1693": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2652215",
+        "1704100",
+        "1716216"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1620&fqyt=1620": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1117810",
+        "4006529"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=geometricorum&fqyf=1629&fqyt=1629": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "4000588",
+        "4002025"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1613&fqyt=1613": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6010567"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechalles&fqyf=1677&fqyt=1677": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1661&fqyt=1661": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1570&fqyt=1570": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "654429",
+        "654431"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1609&fqyt=1609": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "2093245",
+        "6025628",
+        "4033584",
+        "2119139",
+        "6026094"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1640&fqyt=1640": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1622&fqyt=1622": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6002412"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1691&fqyt=1691": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1701936",
+        "1822344"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1651&fqyt=1651": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1720816",
+        "1752204",
+        "3067003"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1633&fqyt=1633": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1118719",
+        "1018902"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1602&fqyt=1602": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6000135",
+        "2000272"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1660&fqyt=1660": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6154776",
+        "1844788"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1674&fqyt=1674": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "6126150",
+        "6157801",
+        "6152209"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1629&fqyt=1629": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "4000588",
+        "6022912"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Herigone&fqyf=1639&fqyt=1639": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6029224"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1550&fqyt=1550": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "150536",
+        "654850",
+        "154083"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1565&fqyt=1565": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "29458",
+        "30234",
+        "94949",
+        "60460",
+        "51572",
+        "1700367"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechalles&fqyf=1682&fqyt=1682": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6088268"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1655&fqyt=1655": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "1732352",
+        "1713123",
+        "1716296",
+        "3067707",
+        "1915663"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1536&fqyt=1536": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "182158",
+        "649617"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1675&fqyt=1675": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "5102552",
+        "6078994",
+        "2647985",
+        "2657923",
+        "1558243",
+        "1561496"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1617&fqyt=1617": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2133554",
+        "1028043"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1574&fqyt=1574": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828480"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1697&fqyt=1697": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2646026",
+        "2812806"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1624&fqyt=1624": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1683&fqyt=1683": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1646&fqyt=1646": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1677&fqyt=1677": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "6110024",
+        "6134758",
+        "3096467",
+        "3089512"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1672&fqyt=1672": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6154713"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclide&fqyf=1674&fqyt=1674": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1505&fqyt=1505": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828471"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1696&fqyt=1696": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "3130905",
+        "2807954"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Tenneur&fqyf=1640&fqyt=1640": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6034194"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Barrow&fqyf=1660&fqyt=1660": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "3078382",
+        "3078383",
+        "3078384"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1686&fqyt=1686": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1715659",
+        "1709301",
+        "3107650"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=El%C3%A9mens&fqyf=1677&fqyt=1677": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6134758",
+        "6129610"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1639&fqyt=1639": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6029224"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1591&fqyt=1591": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "828485",
+        "654843"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1660&fqyt=1660": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Elements&fqyf=1654&fqyt=1654": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6057825"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1509&fqyt=1509": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828472"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1603&fqyt=1603": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "4029203",
+        "4036646"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dasypodius&fqyf=&fqyt=": {
+      "result_count": 156,
+      "returned_ustc_ids": [
+        "612907",
+        "751639",
+        "636353",
+        "2514349",
+        "2072585",
+        "636373",
+        "2036991",
+        "654429",
+        "672468",
+        "636168",
+        "2050201",
+        "680648",
+        "672465",
+        "2211437",
+        "401333",
+        "1508185",
+        "636349",
+        "657055",
+        "625794",
+        "697165"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1675&fqyt=1675": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6078994"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1661&fqyt=1661": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2589624",
+        "1845678"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1632&fqyt=1632": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "6003420",
+        "6032167",
+        "1011152",
+        "6032546"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1619&fqyt=1619": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "4026539",
+        "4024834"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Tacquet&fqyf=1665&fqyt=1665": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1534375",
+        "1555301",
+        "1533159"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1652&fqyt=1652": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2683529",
+        "1550191",
+        "1527898"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1683&fqyt=1683": {
+      "result_count": 7,
+      "returned_ustc_ids": [
+        "6104014",
+        "6124211",
+        "6152106",
+        "1818698",
+        "1818699",
+        "1787594",
+        "1558505"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1679&fqyt=1679": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1741730",
+        "1732723",
+        "1704068"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1620&fqyt=1620": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "3009476"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=elementum&fqyf=1599&fqyt=1599": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1699&fqyt=1699": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2682607",
+        "2712552",
+        "2683395"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechales&fqyf=1690&fqyt=1690": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "6130081",
+        "6153070",
+        "6152330",
+        "6152331",
+        "1558787"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1578&fqyt=1578": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "141560"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1677&fqyt=1677": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "6128762",
+        "6134398",
+        "6123147"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1688&fqyt=1688": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2595394",
+        "3115218",
+        "1536597"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1659&fqyt=1659": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "3073895"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Mardel%C3%A9&fqyf=1646&fqyt=1646": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1610&fqyt=1610": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "6703016",
+        "2080687",
+        "6017315",
+        "1540378"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Ozanam&fqyf=1697&fqyt=1697": {
+      "result_count": 10,
+      "returned_ustc_ids": [
+        "6061247",
+        "6124381",
+        "6165625",
+        "6165626",
+        "6165627",
+        "6165628",
+        "6101267",
+        "6109720",
+        "1829199",
+        "1829208"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1672&fqyt=1672": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "5056366",
+        "2550279",
+        "5077426",
+        "1808921",
+        "1561195"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1643&fqyt=1643": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6040197",
+        "6036795"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1589&fqyt=1589": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828484"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclidis&fqyf=1599&fqyt=1599": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "813591"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1676&fqyt=1676": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2614425",
+        "1561609",
+        "3142318"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Ozanam&fqyf=1693&fqyt=1693": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "6102823",
+        "6116559",
+        "6110441",
+        "1560081",
+        "1560080"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1682&fqyt=1682": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6104427"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1625&fqyt=1625": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2098048",
+        "6018927",
+        "1118280"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1696&fqyt=1696": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2640864",
+        "2644893",
+        "1925356"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1634&fqyt=1634": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "2035231",
+        "2022211",
+        "1013333",
+        "2022190"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1687&fqyt=1687": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "3113673"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1566&fqyt=1566": {
+      "result_count": 8,
+      "returned_ustc_ids": [
+        "341718",
+        "30241",
+        "158119",
+        "828476",
+        "708854",
+        "611271",
+        "94607",
+        "59412"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Elemens&fqyf=1654&fqyt=1654": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1555&fqyt=1555": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "628009"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Grienberger&fqyf=1629&fqyt=1629": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "4002025"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1665&fqyt=1665": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "5058008"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclide&fqyf=1677&fqyt=1677": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1607&fqyt=1607": {
+      "result_count": 7,
+      "returned_ustc_ids": [
+        "2510244",
+        "2027482",
+        "2066579",
+        "1011370",
+        "2014403",
+        "2027435",
+        "2133553"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Meynier&fqyf=1624&fqyt=1624": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "6026955",
+        "6002545",
+        "6020260"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1685&fqyt=1685": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "2684292",
+        "2679610",
+        "3109932",
+        "3110616",
+        "3111755",
+        "3142241"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1636&fqyt=1636": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "2113792"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Fournier&fqyf=&fqyt=": {
+      "result_count": 152,
+      "returned_ustc_ids": [
+        "6040197",
+        "110825",
+        "198227",
+        "6007354",
+        "11124",
+        "146337",
+        "110838",
+        "6019242",
+        "110823",
+        "184528",
+        "37987",
+        "110847",
+        "170509",
+        "1117539",
+        "146355",
+        "11075",
+        "6006136",
+        "142611",
+        "170465",
+        "8416"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1654&fqyt=1654": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "6057825",
+        "2576766",
+        "2658335",
+        "3069474"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1564&fqyt=1564": {
+      "result_count": 11,
+      "returned_ustc_ids": [
+        "708852",
+        "51646",
+        "687748",
+        "654847",
+        "654434",
+        "681127",
+        "613108",
+        "654433",
+        "654848",
+        "47204",
+        "23241"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1694&fqyt=1694": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "2672940"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1627&fqyt=1627": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "2020353"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1645&fqyt=1645": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6905250"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1575&fqyt=1575": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "110035",
+        "828481"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1674&fqyt=1674": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1742428",
+        "1558223"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1599&fqyt=1599": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "424559"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1682&fqyt=1682": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "5070298"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclide&fqyf=1690&fqyt=1690": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "2593740"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1678&fqyt=1678": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "5056363"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1662&fqyt=1662": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2661993",
+        "1844002",
+        "3141577"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1659&fqyt=1659": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1620&fqyt=1620": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1117810",
+        "4006529",
+        "3009476"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1693&fqyt=1693": {
+      "result_count": 7,
+      "returned_ustc_ids": [
+        "2606751",
+        "2652215",
+        "2676130",
+        "1704100",
+        "1716216",
+        "1739141",
+        "1740342"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1510&fqyt=1510": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828470"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1572&fqyt=1572": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "94315",
+        "694359",
+        "828478"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1691&fqyt=1691": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1701936",
+        "1717712",
+        "1822344"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1622&fqyt=1622": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6033024",
+        "6002412"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Meynier&fqyf=1652&fqyt=1652": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6090759",
+        "6124895"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1640&fqyt=1640": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1609&fqyt=1609": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "2093245",
+        "6025628",
+        "4033584",
+        "2119139",
+        "6026094"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1570&fqyt=1570": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "654429",
+        "507133",
+        "654431"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechales&fqyf=1682&fqyt=1682": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Clavius&fqyf=1629&fqyt=1629": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1613&fqyt=1613": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6010567"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1550&fqyt=1550": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "150536",
+        "654850",
+        "154083"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1629&fqyt=1629": {
+      "result_count": 4,
+      "returned_ustc_ids": [
+        "4000588",
+        "4002025",
+        "4008056",
+        "6022912"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1660&fqyt=1660": {
+      "result_count": 7,
+      "returned_ustc_ids": [
+        "6154776",
+        "2677128",
+        "3078382",
+        "3078383",
+        "3078384",
+        "1844788",
+        "1538136"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Barrow&fqyf=1686&fqyt=1686": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "3107650",
+        "3112274",
+        "3112483"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1602&fqyt=1602": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "6000135",
+        "2000272"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Fournier&fqyf=1654&fqyt=1654": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "6115914",
+        "6062276",
+        "3069474"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1633&fqyt=1633": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1118719",
+        "1018902"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1651&fqyt=1651": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "1720816",
+        "1752204",
+        "3067003"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Barrow&fqyf=1678&fqyt=1678": {
+      "result_count": 6,
+      "returned_ustc_ids": [
+        "2698669",
+        "3096677",
+        "3098038",
+        "3098176",
+        "3098181",
+        "3098185"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1536&fqyt=1536": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "182158",
+        "649617"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1655&fqyt=1655": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "1716296",
+        "3067707"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Chales&fqyf=1690&fqyt=1690": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "6131055"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1565&fqyt=1565": {
+      "result_count": 5,
+      "returned_ustc_ids": [
+        "29458",
+        "30234",
+        "94949",
+        "60460",
+        "1700367"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Dechales&fqyf=1677&fqyt=1677": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2659376",
+        "2697778"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=sex&fqyf=1654&fqyt=1654": {
+      "result_count": 15,
+      "returned_ustc_ids": [
+        "2559649",
+        "2560363",
+        "2594789",
+        "1525844",
+        "6108616",
+        "6079157",
+        "1738425",
+        "1737412",
+        "1718867",
+        "3069474",
+        "1732707",
+        "1723221",
+        "1744456",
+        "1735425",
+        "2816856"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1685&fqyt=1685": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "3109932",
+        "3111755"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1574&fqyt=1574": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828480"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1617&fqyt=1617": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2133554",
+        "1028043"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1675&fqyt=1675": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "5102552",
+        "1558243",
+        "1561496"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1677&fqyt=1677": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1646&fqyt=1646": {
+      "result_count": 2,
+      "returned_ustc_ids": [
+        "2134680",
+        "2102714"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1624&fqyt=1624": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid%2A&fqyf=1697&fqyt=1697": {
+      "result_count": 3,
+      "returned_ustc_ids": [
+        "2646026",
+        "2812806",
+        "1969293"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclid&fqyf=1687&fqyt=1687": {
+      "result_count": 0,
+      "returned_ustc_ids": []
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1686&fqyt=1686": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "1709301"
+      ]
+    },
+    "https://www.ustc.ac.uk/explore?q=Euclides&fqyf=1505&fqyt=1505": {
+      "result_count": 1,
+      "returned_ustc_ids": [
+        "828471"
+      ]
+    }
+  },
+  "duplicate_inquiry": {
+    "status": "manuscript_todo_only",
+    "note": "Author requested a todo to write to USTC. No email sent. These are potential duplicates or related records; catalogue differences are retained, not adjudicated as proven duplication.",
+    "groups": [
+      {
+        "citation_keys": [
+          "de-meynier1652"
+        ],
+        "ustc_ids": [
+          "6090759",
+          "6124895"
+        ]
+      },
+      {
+        "citation_keys": [
+          "forcadel1564"
+        ],
+        "ustc_ids": [
+          "23241",
+          "47204"
+        ]
+      },
+      {
+        "citation_keys": [
+          "clavius1607"
+        ],
+        "ustc_ids": [
+          "2027482",
+          "2027435"
+        ]
+      },
+      {
+        "citation_keys": [
+          "rhode1609"
+        ],
+        "ustc_ids": [
+          "2093245",
+          "2119139"
+        ]
+      },
+      {
+        "citation_keys": [
+          "ozanam1693"
+        ],
+        "ustc_ids": [
+          "6102823",
+          "6116559"
+        ]
+      },
+      {
+        "citation_keys": [
+          "ozanam1697"
+        ],
+        "ustc_ids": [
+          "6124381",
+          "6165625",
+          "6165626",
+          "6165627",
+          "6165628"
+        ]
+      },
+      {
+        "citation_keys": [
+          "dasypodius1566",
+          "dasypodius-and-herlin1566"
+        ],
+        "ustc_ids": [
+          "611271",
+          "708854"
+        ],
+        "note": "Same work/year/imprint, differently attributed/described; stored digitisation matches 611271."
+      },
+      {
+        "citation_keys": [
+          "barrow1660"
+        ],
+        "ustc_ids": [
+          "3078383",
+          "3078384"
+        ],
+        "note": "Different pagination and ESTC numbers; ask whether separate settings/issues, rather than assuming duplicate records. Stored copy link matches 3078383."
+      }
+    ]
+  }
+}

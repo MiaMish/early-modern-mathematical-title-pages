@@ -1,0 +1,40 @@
+{
+  "version": "elements-book-coverage-1",
+  "date": "2026-11-24",
+  "unit": "Each item’s own author-selected title leaf; volume 1 where previously selected.",
+  "categories": [
+    {
+      "category_id": "tp_book_coverage_explicit",
+      "label": "Explicit Elements book coverage",
+      "definition": "The selected title leaf explicitly specifies a count, numbered individual book, or identified range/set of the Euclidean Elements books presented, translated, demonstrated, commented on, or extracted. Includes full received fifteen-book counts, appended numbered Elements books and explicit counts of an advertised Euclidean adaptation. This measures advertised coverage, not bibliographic completeness. Author clarification, 24 November 2026: six-book demonstration titles in Lyon_1557, Geneva_1610 and Uppsala_1642 qualify; Rome_1695’s added arithmetic book does not.",
+      "exclusions": "Generic Elements/geometry wording; unnumbered all or remaining books without an identifiable set; volume/edition numbers; proposition counts; books of unrelated works; and book counts only in catalogue metadata. A book cited solely as an external aid or reference is not presented coverage. A count of the commentator’s own books without a secure connection to numbered Elements coverage may be uncertain.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "scope": "278 active Elements items only, including retained reprints separately; fixed temporary holds and all other mathematical items excluded."
+    }
+  ],
+  "rules": [
+    "Read each complete available own-item title transcription with existing source/witness records; never inherit decisions from another publication.",
+    "Positive/uncertain readings preserve exact wording and Unicode code-point offsets. No fresh images, transcriptions or source witnesses are added.",
+    "Missing/absent/excluded title evidence is unassessed, never negative. No assessment is exported outside active Elements.",
+    "No is a negative finding in the available complete selected title text, not in the entire book. Uncertain is an interpretive ambiguity, distinct from missing evidence.",
+    "Yes/no rates exclude uncertain and unassessed; also report the full active denominator explicitly."
+  ],
+  "author_clarifications": [
+    {
+      "date": "2026-11-24",
+      "instruction": "let's consider the first 3 as yes and the last as no",
+      "decisions": {
+        "Lyon_1557": "yes",
+        "Geneva_1610": "yes",
+        "Uppsala_1642": "yes",
+        "Rome_1695": "no"
+      },
+      "interpretation": "For this feature the author accepts the six demonstration-book wording of Peletier (1557, 1610) and Gestrinius (1642), and excludes Borelli’s added arithmetic book (1695). These item-specific decisions do not change other categories."
+    }
+  ]
+}

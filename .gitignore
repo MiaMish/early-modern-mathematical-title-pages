@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+node_modules/

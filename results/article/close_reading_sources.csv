@@ -1,0 +1,33 @@
+item_id,corpus,year,language,cities,transcription_path,source_url,facsimile_url,transcription
+Lausanne_1683,Elements,1683,French,Lausanne,sources/transcriptions/Lausanne_1683.txt,,,"LES ELEMENS D’EUCLIDE EXPLIQVEZ D’UNE MANIERE nouvelle & tres facile. AVEC L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques. PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES.
+
+A LAUSANNE, Chez DAVID GENTIL. M. DC. LXXXIII.
+"
+Amsterdam_1700,Elements,1700,French,Amsterdam,sources/transcriptions/Amsterdam_1700.txt,https://www.google.nl/books/edition/Les_Elemens_d_Euclide/gOfhtmePAx4C,https://www.google.nl/books/edition/Les_Elemens_d_Euclide/gOfhtmePAx4C,"LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION, Reveuë & corrigée.
+
+A AMSTERDAM. Aux dépens D’ESTIENNE ROGER, Marchand Libraire chez qui l’on trouve toute sorte de Musique. M. DCC.
+"
+Venice_1509,Elements,1509,Latin,Venice,sources/transcriptions/Venice_1509.txt,https://www.google.com/books/edition/Euclidis_Megarensis_Opera/9mdY8sZcUa4C,https://www.google.com/books/edition/Euclidis_Megarensis_Opera/9mdY8sZcUa4C,"Euclidis megarensis philosophi acutissimi mathematicorumque omnium sine controuersia principis opera a Campano interprete fidissimo tralata Que cum antea librariorum detestanda culpa mendis fedissimis adeo deformia essent: vt vix Euclidem ipsum agnoscere-mus. Lucas paciolus theologus insignis: altissima Mathematicarum disciplinarum scientia rarissimus iudicio castigatissimo detersit: emen-dauit. Figuras centum et vndetriginta que in alijs codicibus inuerse et deformate erant: ad rectam symmetriam concinnauit: et multas necessarias addidit. Eundem quoque plurimis locis intellectu diicilem commentariolis sane luculentis et eruditiss. aperuit: enarrauit: illustrauit Adhec vt elimatior exiret Scipio vegius mediol. vir vtraque lingua: arte medica: sublimioribusque studijs clarissimus diligentiam: et censuram
+suam prestitit.
+
+A. Paganius Paganinus Characteribus elegantissimis accu-ratissime imprimebat.
+"
+Paris_1640,Elements,1640,French,Paris,sources/transcriptions/Paris_1640.txt,https://www.google.com/books/edition/Trait%C3%A9_des_quantitez_incomensurables_ou/PcRlAAAAcAAJ,https://www.google.com/books/edition/Trait%C3%A9_des_quantitez_incomensurables_ou/PcRlAAAAcAAJ,"TRAITE' DES QVANTITEZ
+INCOMENSVRABLES:
+OV SONT DECIDEES PLVSIEVRS
+belles Questions des Nombres
+Rationaus & Irrationaus.
+LES ERREVRS DE STEVIN
+refutées.
+ET LE DIZIEME LIVRE D’EVCLIDE
+illustré de nouueles demonstrations plus
+faciles & plus succinctes que les
+ordinaires, & reduit à
+62. Propositions.
+AVEC VN DISCOURS DE LA MANIERE
+d’expliquer les sciences en François, dedié à Meßieurs de
+L’ACADEMIE FRANCOISE.
+I. N. T. Q. L.
+
+A PARIS De l’Imprimerie de I. DEDIN, ruë des Noyers au petit Escu. Et se vend Chez LOVYS BOULANGER, ruë S. Iaques à l’Image Saint Louys deuant Saint Yues. Et chez AVGVSTIN COVRBE, Libraire & Imprimeur de Monseigneur frère unique du Roy, dans la petite Salle du Palais, à la Palme. M. DC. XL. AVEC PRIVILEGE DU ROY.
+"

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-22",
+  "source": "Author answers in current research chat.",
+  "decisions": {
+    "Dee_prefaces": "Use narrower observation: three London title pages name Dee in connection with a preface;1661 is a different advertised work.",
+    "Strasbourg_1599": {
+      "institutional_use": "Author instructs treating1599 institutional-use example as verified; refine examples to1566,1570,1599.",
+      "provenance_type": "Author-verified EiP complete text; now independently classified from that exact text, no local image inspection.",
+      "wording_under_discussion": "PRO ACADEMIA ARGENTINENSI"
+    },
+    "bib-158": "Symbolic language=yes; calendrical-notation subtype.",
+    "named_reference_sets": "Use selected cited sets and explicitly verified roles; remove latest1679 and every-case Clavius Jesuit-identity claim.",
+    "translation_ballpark": "Retain dozens of times as intentionally vague ballpark; do not equate adaptation/version with a newly defined translation event.",
+    "individual_placeholder": "Earlier author decision favors literal metadata profiles; do not infer fully disambiguated persons.",
+    "Spanish_credentials": "Calculate broader institutional-credential rate by bibliographic language; no subtype audit.",
+    "EiP_text_verification": "Author confirms all EiP corpus title texts verified even without local image; applied to24 retained texts and independently classified from each own complete selected text.",
+    "Lausanne_1683": "Author verifies imported title text; retain Jesuit-omission example as text-based observation, without claiming a religious/political motive is established.",
+    "Lyon_1646": "Author verifies text; retain1646 endpoint and added figures/demonstrations wording."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": "clavius-following-1",
+  "date": "2026-11-25",
+  "unit": "Own selected title leaf of each active Elements item",
+  "categories": [
+    {
+      "category_id": "has_clavius_reference",
+      "label": "Explicit Clavius reference on an Elements title page",
+      "definition": "The selected title page explicitly names Christopher Clavius, including authorship of his own editions/collected works and source dependence through collation, abridgment, translation or incorporation of his work. This is the broad named-reference category requested by the author, distinct from tp_clavius_source_following.",
+      "exclusions": "Clavis as a generic title word; Claudius/Claude referring to another person; inferred influence or attribution only in catalogue metadata; title evidence unavailable.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "scope": "278 active Elements items only; retained reprints counted separately and temporary holds excluded. No assessment of other mathematical works in this pass."
+    },
+    {
+      "category_id": "tp_clavius_source_following",
+      "label": "Explicit dependence on Clavius’s Elements treatment",
+      "definition": "The title page explicitly names Clavius as a source used for the advertised Elements adaptation: collation/correction against his exemplars, abridgment from his commentaries, translation or incorporation of his Elements-related work, including his appended sixteenth book. This records an advertised relationship, not a verified textual genealogy or proof of using his translation specifically.",
+      "exclusions": "Bare authorship of Clavius’s own editions; bare name or institutional association; inferred influence without a named title-page dependence claim; unrelated accompanying material alone.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "scope": "278 active Elements items only; retained reprints count separately; temporary holds excluded."
+    }
+  ],
+  "rules": [
+    "Screen every available accepted own-item title transcription with case-insensitive Clavi/Claui/Klavi/Klaui stems after removing spacing, punctuation and line breaks; inspect each candidate in full context. Check existing own-item semantic review records for additional name evidence. Search is candidate retrieval, not automatic positive classification.",
+    "Six candidate dependence claims are semantically coded with exact evidence, offsets, hashes and prior witness references. Negative decisions mean no explicit named qualifying claim in the available selected text; they do not deny historical influence.",
+    "Six absent/unusable title witnesses remain unassessed. No new image inspection, transcription, source witness, person identity disambiguation or corpus membership change.",
+    "Positive source_author person links identify Clavius as a source used by the adaptation; they do not replace the imported adapter relationships.",
+    "Author explicitly requested this scoped category and traceable answer in the current chat. Individual agent interpretations and manuscript use remain subject to author review.",
+    "Author clarification in the current chat requests the broad named reference, explicitly including Clavius’s own editions. Populate the previously unpopulated has_clavius_reference category separately from source following. The author confirms clavius1629 and clavius-and-grienberger1629 are duplicate citation keys for the single Rome_1629 item."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "adapter-explanatory-role-1",
+  "category_id": "tp_adapter_explanatory_role",
+  "label": "Advertised explanatory role of the adapter",
+  "definition": "The full selected title-page transcription explicitly presents an early modern adapter or contributor as explaining, expounding, elucidating or commenting on the material offered in the book, or expressly associates explanatory commentary, scholia, notes, examples, a targeted explanatory aid or dialogic exposition with that contributor’s adaptation. Nouns and descriptive constructions qualify as well as verbs. A named early modern source adapter whose commentary or explanation is expressly re-presented also qualifies, with that source role recorded separately from the newer translator/abridger. Collective contemporary attribution can qualify. This records the advertised explanatory relationship, not verified originality or actual pedagogical effectiveness.",
+  "exclusions": "Translation/interpres alone; bare authorship, editing, correction, restoration, additions or reordering; demonstrations/proofs alone even if new, clear or brief; generic ease or reader benefit without a specified explanatory intervention; explanatory subject matter of an ancient text; ancient or medieval commentary alone; a discourse about how to explain without an advertised enacted explanatory contribution. Mere visual illustration does not qualify. Anonymous commentary or interpretatio with unresolved attribution/translation-versus-exposition receives uncertain, not an inferred positive. Do not infer roles from biography, metadata, existing feature decisions or another edition.",
+  "scope": "278 active metadata-defined Elements items only; retained reprints count separately; fixed temporary holds excluded. Assess only accepted available own-item full transcriptions. Six missing/absent witnesses remain unassessed. No assignments to the 497 other mathematical items or held records. Retain the population even where its selected leaf concerns other works; record the explanation target instead of silently reclassifying it.",
+  "allowed_values": [
+    "yes",
+    "no",
+    "uncertain",
+    "unassessed"
+  ],
+  "date": "2026-11-29",
+  "author_request": "can u please create a new category, add to the schema and all, for the explanatory role of the adapter. don't only use the verbs, but the full transcription. run the analysis only on the transcriptions of the elements TPs",
+  "explanation_targets": [
+    "Elements",
+    "other_Euclidean_work",
+    "accompanying_mathematical_material",
+    "other_selected_material"
+  ],
+  "expression_types": [
+    "explanation_wording",
+    "exposition_noun",
+    "commentary_or_notes",
+    "explanatory_examples",
+    "explanatory_aid",
+    "dialogic_exposition",
+    "ambiguous_attribution_or_interpretation"
+  ],
+  "limits": "Agent semantic coding; individual interpretations and manuscript use await author review. No new images, sources, transcription or bibliographic correction. Full transcription includes retained imprint and any labelled multi-volume text; decisions use the selected first-volume wording where applicable and never count volumes separately. Counts measure title-page items, not verb tokens or unique adapters."
+}

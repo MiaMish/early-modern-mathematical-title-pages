@@ -1,0 +1,60 @@
+{
+  "review_date": "2026-11-22",
+  "decision_source": "Author explicitly confirms ustc-15/ustc-34 duplicates and instructs merge in research chat.",
+  "canonical_item": "ustc-15",
+  "retired_alias": "ustc-34",
+  "reason": "Same Boulenger 1634 publication, USTC 6035078, and same physical title leaf (matching diagram, manuscript inscriptions and stamps), as established in the assistant completion intake.",
+  "previous_populations": {
+    "items": 841,
+    "in_comparison_1482_1705": 809,
+    "in_geography_1482_1705": 288,
+    "in_elements_representatives_1482_1705": 259
+  },
+  "previous_alias_metadata": {
+    "author_or_editor": "Jean Boulenger",
+    "city": "Paris",
+    "format": "",
+    "key": "ustc-34",
+    "language": "FRENCH",
+    "notes": "",
+    "short_title": "La Géométrie pratique, ou Nouvelle méthode de toiser et arpenter toutes sortes de grandeurs",
+    "ustc_id": "6035078",
+    "year": "1634"
+  },
+  "previous_alias_comparison": {
+    "status": "matched",
+    "image_filename": "ustc-34_tp.jpeg",
+    "image_sha256": "4c8280981f4b202ef96a4abb90aaa63c8b977f67409c09358bf35db9443e3367",
+    "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+  },
+  "previous_alias_metadata_correction": {
+    "format": "Quarto",
+    "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6035078",
+    "note": " Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Applied to canonical ustc-15 after the author-confirmed duplicate merge; former key ustc-34 remains an alias."
+  },
+  "previous_canonical_curation": {
+    "ustc_id": "6035078",
+    "metadata": {
+      "short_title": "La Géométrie pratique, ou Nouvelle méthode de toiser et arpenter toutes sortes de grandeurs",
+      "city": "Paris",
+      "format": "4"
+    },
+    "languages": [
+      "French"
+    ],
+    "note": "Author-selected USTC 6035078; live record retrieved 22 November 2026. Catalogue imprint: Paris, Pierre Charpentier, 1634; format 4°; pagination pp. XII, 214. Same catalogue identity and same physical title leaf as ustc-34 (matching manuscript marks and diagram); duplicate candidate explicitly flagged pending corpus consolidation. Catalogue names Pierre Charpentier, selected leaf reads Philibert Charpentier; discrepancy preserved."
+  },
+  "evidence_reference": "scripts/inputs/research_assistant_completion_2026-11-22.json#/duplicate_candidate",
+  "populations": {
+    "items": 840,
+    "in_comparison_1482_1705": 808,
+    "in_geography_1482_1705": 288,
+    "in_elements_representatives_1482_1705": 259
+  },
+  "previous_alias_catalogue_inclusion_review": {
+    "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+    "ustc_id": "6035078",
+    "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6035078",
+    "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit. Former ustc-34 rationale retained on canonical ustc-15 after the author-confirmed duplicate merge."
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-22",
+  "source": "Author replies in current research chat",
+  "decisions": {
+    "JTRIRS": {
+      "canonical_item": "JXC181",
+      "reason": "Author confirms duplicate Barbaro records and requests adding the two USTC IDs to the unsent catalogue follow-up list. Printed title witness selected; imprint explicitly 1568.",
+      "prior_curation": null,
+      "archived_semantic_review": {
+        "item_id": "JTRIRS",
+        "reviewer": "dataset agent; direct visual and textual reading under author-approved scheme",
+        "witness": {
+          "source_url": "https://www.google.com/books/edition/La_Pratica_Della_Perspettiva_Opera_molto/sQZfAAAAcAAJ",
+          "facsimile_url": "https://www.google.com/books/edition/La_Pratica_Della_Perspettiva_Opera_molto/sQZfAAAAcAAJ",
+          "image_filename": "jtrirs_tp_yswsmj.png",
+          "image_sha256": "267cb0b5b28e9664c899a39dd7cd712f621cbe4911bd64051012b4816c4fc580",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/JTRIRS",
+          "visual_method": "Whole identified title leaf read using contact display and individual images as needed; no representative inheritance.",
+          "image_redistributed": false
+        },
+        "transcription_sha256": "2bb0410d2b2db4b56688cb66f6cfd5e8de65e55726af1c21654ae13a226322a8",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole selected title/imprint and visible frame inspected. No textual collation, variant handling or manuscript-aided emendation is specified.",
+            "evidence": {
+              "locator": "Entire own identified title leaf and imprint, including legible engraved title wording; exclude manuscript additions, ownership, separate leaves and printer-device slogans."
+            }
+          },
+          "addition": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "yes",
+            "rationale": "High utility claimed.",
+            "evidence": {
+              "wording": "MOLTO PROFITTE-\nVOLE",
+              "start_offset": 93,
+              "end_offset": 113,
+              "locator": "Exact item transcription span checked against the identified title leaf."
+            }
+          },
+          "practical_application": {
+            "value": "yes",
+            "rationale": "Expressly practical perspective.",
+            "evidence": {
+              "wording": "LA\nPRATICA DELLA\nPERSPETTIVA",
+              "start_offset": 1,
+              "end_offset": 29,
+              "locator": "Exact item transcription span checked against the identified title leaf."
+            }
+          },
+          "audience": {
+            "value": "yes",
+            "rationale": "Painters, sculptors and architects expressly addressed.",
+            "evidence": {
+              "wording": "A PITTORI,\nSCVLTORI, ET\nARCHITETTI",
+              "start_offset": 114,
+              "end_offset": 148,
+              "locator": "Exact item transcription span checked against the identified title leaf."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "yes",
+            "rationale": "Named Aquileia patriarchal credential.",
+            "evidence": {
+              "wording": "ELETTO PATRIARCA D’AQVILEIA",
+              "locator": "Direct visual reading of identified title leaf; not a uniquely aligned substring of imported wording.",
+              "alignment_status": "unmatched"
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "yes",
+            "rationale": "Explicit ecclesiastical office/election.",
+            "evidence": {
+              "wording": "ELETTO PATRIARCA D’AQVILEIA",
+              "locator": "Direct visual reading of identified title leaf; not a uniquely aligned substring of imported wording.",
+              "alignment_status": "unmatched"
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Whole selected title/imprint and visible frame inspected. No explicit symbolic/sign-based or algebraic treatment of exposition/solutions/proofs is specified.",
+            "evidence": {
+              "locator": "Entire own identified title leaf and imprint, including legible engraved title wording; exclude manuscript additions, ownership, separate leaves and printer-device slogans."
+            }
+          }
+        },
+        "named_references": [],
+        "qualification": "Engraved title has no printed imprint/year; no date inferred from matching generic title. No claim of same physical copy as other Barbaro titles.",
+        "method_review": {
+          "scheme_version": "approved-2",
+          "review_date": "2026-11-21",
+          "image_sha256": "267cb0b5b28e9664c899a39dd7cd712f621cbe4911bd64051012b4816c4fc580",
+          "reviewer": "dataset agent; fresh own-image method reading",
+          "scope": "Both active methods assessed from this item’s own selected title leaf, independently of its prior broad lexical markers.",
+          "source_reference": "scripts/inputs/method_completion_2026-11-21.json#/items/JTRIRS"
+        }
+      }
+    },
+    "Venice_1498": {
+      "canonical_item": "Venice_1498a",
+      "reason": "Author confirms the unavailable-image record duplicates the retained Valla anthology witness; no repeat facsimile search.",
+      "prior_curation": null
+    },
+    "MorisS-21-10": {
+      "canonical_item": "Paris_1644c",
+      "reason": "Author confirms merged Mersenne Synopsis remains an Elements adaptation, preserving Elements memberships.",
+      "prior_curation": null
+    }
+  },
+  "previous_populations": {
+    "items": 827,
+    "in_comparison_1482_1705": 794,
+    "in_geography_1482_1705": 286,
+    "in_elements_representatives_1482_1705": 257
+  },
+  "Forestani": {
+    "decision": "Retain distinct; 9D1KT8 is a reprint of bib-94 by author instruction.",
+    "previous_related_item": "bib-93",
+    "current_related_item": "bib-94"
+  },
+  "current_populations": {
+    "items": 824,
+    "in_comparison_1482_1705": 791,
+    "in_geography_1482_1705": 285,
+    "in_elements_representatives_1482_1705": 256
+  }
+}

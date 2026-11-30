@@ -1,0 +1,23 @@
+item_id,corpus,year,language,cities,category_id,source_reference
+Amsterdam_1662,Elements,1662,Dutch,Amsterdam,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Amsterdam_1662/reference
+Cologne_1591,Elements,1591,Latin,Cologne,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Cologne_1591/reference
+Cologne_1607,Elements,1607,Latin,Cologne,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Cologne_1607/reference
+Cologne_1627,Elements,1627,Latin,Cologne,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Cologne_1627/reference
+Frankfurt_1607,Elements,1607,Latin,Frankfurt,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Frankfurt_1607/reference
+Frankfurt_1654,Elements,1654,Latin,Frankfurt,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Frankfurt_1654/reference
+Graz_1636,Elements,1636,Latin,Graz,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Graz_1636/reference
+Mainz_1611_1612,Elements,1611,Latin,Mainz,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Mainz_1611_1612/reference
+Rome_1574,Elements,1574,Latin,Rome,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Rome_1574/reference
+Rome_1589,Elements,1589,Latin,Rome,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Rome_1589/reference
+Rome_1603,Elements,1603,Latin,Rome,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Rome_1603/reference
+Rome_1629,Elements,1629,Latin,Rome,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Rome_1629/reference
+Rome_1655,Elements,1655,Latin,Rome,has_clavius_reference,scripts/inputs/clavius_following_review_2026-11-25.json#/items/Rome_1655/reference
+London_1620,Elements,1620,"Greek, Latin",London,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/London_1620
+London_1661,Elements,1661,English,London,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/London_1661
+Naples_1679,Elements,1679,Latin,Naples,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Naples_1679
+Naples_1702,Elements,1702,Latin,Naples,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Naples_1702
+Oxford_1701,Elements,1701,Latin,Oxford,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Oxford_1701
+Pesaro_1572,Elements,1572,Latin,Pesaro,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Pesaro_1572
+Pesaro_1619,Elements,1619,Latin,Pesaro,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Pesaro_1619
+Pesaro_1619a,Elements,1619,Italian,Pesaro,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Pesaro_1619a
+Urbino_1575,Elements,1575,Italian,Urbino,has_commandino_reference,scripts/inputs/commandino_reference_review_2026-11-25.json#/items/Urbino_1575

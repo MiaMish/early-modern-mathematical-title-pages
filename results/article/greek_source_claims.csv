@@ -1,0 +1,14 @@
+item_id,year,languages,metadata_category,advertised_translation_target,tp_translation,exact_wording,source_reference,transcription_path
+Ansbach_1610,1610,"German, Latin",Elements,Elements,yes,auss Griechischer in vnsere Hohe deutsche Sprach übergesetzet,scripts/inputs/semantic_review.json#/items/Ansbach_1610/decisions/translation,sources/transcriptions/Ansbach_1610.txt
+Basel_1562,1562,German,Elements,Elements,yes,Auß Griechischer sprach in die Teütsch gebracht,scripts/inputs/semantic_review.json#/items/Basel_1562/decisions/translation,sources/transcriptions/Basel_1562.txt
+Le_Mans_1663,1663,French,Elements,Optics,yes,TRADVITE EN FRANÇOIS SVR LE TEXTE GREC,scripts/inputs/semantic_review.json#/items/Le_Mans_1663/decisions/translation,sources/transcriptions/Le_Mans_1663.txt
+Leiden_1599,1599,Latin,Elements,Optics/Catoptrics,yes,è Græco versa,scripts/inputs/semantic_review.json#/items/Leiden_1599/decisions/translation,sources/transcriptions/Leiden_1599.txt
+Lyon_1645,1645,French,Elements,Elements,yes,Traduits de Grec en François,scripts/inputs/semantic_review.json#/items/Lyon_1645/decisions/translation,sources/transcriptions/Lyon_1645.txt
+Lyon_1646,1646,French,Elements,Elements,yes,Traduits de Grec en François,scripts/inputs/semantic_review.json#/items/Lyon_1646/decisions/translation,sources/transcriptions/Lyon_1646.txt
+Oxford_1705,1705,English,Elements,Elements,yes,Translated out of the GREEK,scripts/inputs/semantic_review.json#/items/Oxford_1705/decisions/translation,sources/transcriptions/Oxford_1705.txt
+Paris_1604,1604,Latin,Elements,Optics/Catoptrics,yes,E GRÆCO VERSA,scripts/inputs/semantic_review.json#/items/Paris_1604/decisions/translation,sources/transcriptions/Paris_1604.txt
+Paris_1622,1622,"French, Latin",Elements,Elements,yes,Traduicts de Grec en François,scripts/inputs/semantic_review.json#/items/Paris_1622/decisions/translation,sources/transcriptions/Paris_1622.txt
+Paris_1632a,1632,French,Elements,Elements,yes,Traduicts de Grec en François,scripts/inputs/semantic_review.json#/items/Paris_1632a/decisions/translation,sources/transcriptions/Paris_1632a.txt
+Rome_1545a,1545,Latin,Elements,Elements,yes,DI GRECO TRADOTTI IN LINGVA THOSCANA,scripts/inputs/semantic_review.json#/items/Rome_1545a/decisions/translation,sources/transcriptions/Rome_1545a.txt
+Rome_1591,1591,Latin,Elements,Phaenomena,yes,de Græca lingua in Latinam conuersa,scripts/inputs/semantic_review.json#/items/Rome_1591/decisions/translation,sources/transcriptions/Rome_1591.txt
+Rome_1609,1609,Latin,Elements,Phaenomena,yes,de Græca lingua in Latinam conuersa,scripts/inputs/semantic_review.json#/items/Rome_1609/decisions/translation,sources/transcriptions/Rome_1609.txt

@@ -1,0 +1,3836 @@
+{
+  "scheme_version": "adapter-person-geography-1",
+  "date": "2026-11-26",
+  "regional_scheme_sha256": "dc4727973506579ffd31d930d5c9110dbeda8cc6e522afbe3a31a961949c701c",
+  "scope_item_ids": [
+    "70Q8M8",
+    "8DP4C1",
+    "Alcala_1637",
+    "Amsterdam_1616",
+    "Amsterdam_1618",
+    "Amsterdam_1626",
+    "Amsterdam_1634",
+    "Amsterdam_1652",
+    "Amsterdam_1660",
+    "Amsterdam_1662",
+    "Amsterdam_1683",
+    "Amsterdam_1695",
+    "Amsterdam_1697",
+    "Amsterdam_1700",
+    "Amsterdam_1700b",
+    "Amsterdam_1701",
+    "Amsterdam_1701b",
+    "Amsterdam_1702",
+    "Ansbach_1610",
+    "Antwerp_1645",
+    "Antwerp_1654",
+    "Antwerp_1665",
+    "Antwerp_1672",
+    "Arnhem_1603",
+    "Arnhem_1605",
+    "Arnhem_1605a",
+    "Augsburg_1555",
+    "Bamberg_1677",
+    "Basel_1533",
+    "Basel_1537",
+    "Basel_1546",
+    "Basel_1546a",
+    "Basel_1550",
+    "Basel_1558",
+    "Basel_1562",
+    "Basel_1570",
+    "Bologna_1629",
+    "Bologna_1651",
+    "Bologna_1651a",
+    "Bologna_1684",
+    "Bologna_1686",
+    "Brussels_1688",
+    "Brussels_1689",
+    "Brussels_1701",
+    "Cambridge_1655",
+    "Cambridge_1657",
+    "Cambridge_1665",
+    "Cambridge_1703",
+    "Cologne_1556",
+    "Cologne_1564",
+    "Cologne_1580",
+    "Cologne_1587",
+    "Cologne_1591",
+    "Cologne_1600",
+    "Cologne_1602",
+    "Cologne_1607",
+    "Cologne_1607a",
+    "Cologne_1612",
+    "Cologne_1627",
+    "Douai_1620",
+    "Douai_1625",
+    "Douai_1633",
+    "Ferrara_1628",
+    "Florence_1573",
+    "Florence_1690",
+    "Frankfurt_1506",
+    "Frankfurt_1607",
+    "Frankfurt_1654",
+    "Frankfurt_1674",
+    "GY5QLD",
+    "Geneva_1610",
+    "Geneva_1611",
+    "Geneva_1628",
+    "Graz_1636",
+    "Hamburg_1633",
+    "Hamburg_1638",
+    "IC4Y79",
+    "Ingolstadt_1617",
+    "JTZKPV",
+    "Kiel_Hamburg_and_Leipzig_1697",
+    "Kiel_and_Leipzig_1699",
+    "Lausanne_1683",
+    "Le_Mans_1663",
+    "Leiden_1599",
+    "Leiden_1606",
+    "Leiden_1607",
+    "Leiden_1617",
+    "Leiden_1691",
+    "Leiden_1692",
+    "Leiden_and_Amsterdam_1673",
+    "Leipzig_1549",
+    "Leipzig_1577",
+    "London_1570",
+    "London_1620",
+    "London_1651",
+    "London_1654",
+    "London_1659",
+    "London_1660",
+    "London_1661",
+    "London_1678",
+    "London_1680–81",
+    "London_1685",
+    "London_1685a",
+    "London_1686",
+    "London_1687",
+    "London_1696",
+    "London_1703",
+    "London_1705",
+    "Lyon_1557",
+    "Lyon_1603",
+    "Lyon_1645",
+    "Lyon_1646",
+    "Lyon_1660",
+    "Lyon_1669",
+    "Lyon_1672",
+    "Lyon_1674",
+    "Lyon_1675",
+    "Lyon_1690",
+    "Lübeck_and_Frankfurt_1699",
+    "Madrid_1585",
+    "Madrid_1665",
+    "Mainz_1611_1612",
+    "Messina_1558",
+    "Milan_1671",
+    "Milan_1702",
+    "Naples_1679",
+    "Naples_1701",
+    "Naples_1702",
+    "Nuremberg_1625",
+    "Osnabrück_1676",
+    "Oxford_1685",
+    "Oxford_1701",
+    "Oxford_1703",
+    "Oxford_1705",
+    "Oxford_London_1700",
+    "Padua_1694",
+    "Paris_1500",
+    "Paris_1507",
+    "Paris_1511",
+    "Paris_1516",
+    "Paris_1516a",
+    "Paris_1527",
+    "Paris_1531",
+    "Paris_1536",
+    "Paris_1538",
+    "Paris_1544",
+    "Paris_1545",
+    "Paris_1549",
+    "Paris_1551",
+    "Paris_1551a",
+    "Paris_1552",
+    "Paris_1557",
+    "Paris_1557a",
+    "Paris_1557b",
+    "Paris_1558",
+    "Paris_1558a",
+    "Paris_1564",
+    "Paris_1565",
+    "Paris_1566",
+    "Paris_1566a",
+    "Paris_1566b",
+    "Paris_1573",
+    "Paris_1578",
+    "Paris_1598",
+    "Paris_1598a",
+    "Paris_1602",
+    "Paris_1604",
+    "Paris_1605",
+    "Paris_1609",
+    "Paris_1610",
+    "Paris_1612",
+    "Paris_1613",
+    "Paris_1615",
+    "Paris_1621",
+    "Paris_1622",
+    "Paris_1623",
+    "Paris_1624",
+    "Paris_1625",
+    "Paris_1626a",
+    "Paris_1629",
+    "Paris_1630",
+    "Paris_1631",
+    "Paris_1632",
+    "Paris_1632a",
+    "Paris_1634",
+    "Paris_1639",
+    "Paris_1640",
+    "Paris_1643",
+    "Paris_1643b",
+    "Paris_1644",
+    "Paris_1644a",
+    "Paris_1644b",
+    "Paris_1644c",
+    "Paris_1652",
+    "Paris_1654",
+    "Paris_1654a",
+    "Paris_1667",
+    "Paris_1675",
+    "Paris_1677a",
+    "Paris_1682",
+    "Paris_1682a",
+    "Paris_1683",
+    "Paris_1685",
+    "Paris_1690",
+    "Paris_1693",
+    "Paris_1697",
+    "Pesaro_1572",
+    "Pesaro_1619",
+    "Pesaro_1619a",
+    "Pisa_1658",
+    "Rome_1545",
+    "Rome_1545a",
+    "Rome_1574",
+    "Rome_1589",
+    "Rome_1591",
+    "Rome_1594",
+    "Rome_1603",
+    "Rome_1609",
+    "Rome_1629",
+    "Rome_1655",
+    "Rome_1679",
+    "Rome_1680",
+    "Rome_1695",
+    "Rotterdam_1632",
+    "Rotterdam_1647",
+    "Rotterdam_1661",
+    "Rotterdam_1681",
+    "Rouen_1649",
+    "Rouen_1676",
+    "Rouen_and_Paris_1677",
+    "Rouen_and_Paris_1683",
+    "Rouen_and_Paris_1685",
+    "Seville_1576",
+    "Siena_1691",
+    "Strasbourg_1538",
+    "Strasbourg_1557",
+    "Strasbourg_1559",
+    "Strasbourg_1564",
+    "Strasbourg_1564a",
+    "Strasbourg_1564b",
+    "Strasbourg_1566",
+    "Strasbourg_1570",
+    "Strasbourg_1570a",
+    "Strasbourg_1571",
+    "Strasbourg_1571a",
+    "Strasbourg_1572",
+    "Strasbourg_1599",
+    "T4DFPF",
+    "TTORPR",
+    "The_Hague_1690",
+    "Uppsala_1642",
+    "Urbino_1575",
+    "Utrecht_1647",
+    "Venice_1482",
+    "Venice_1498a",
+    "Venice_1505",
+    "Venice_1509",
+    "Venice_1510",
+    "Venice_1543",
+    "Venice_1565",
+    "Venice_1569",
+    "Venice_1575",
+    "Venice_1585",
+    "Venice_1586",
+    "Venice_1603",
+    "Venice_1641",
+    "Venice_1647",
+    "Vicenza_1491",
+    "Vienna_1694",
+    "WWE4ON",
+    "Wittenberg_1564",
+    "Wittenberg_1609",
+    "Wittenberg_1634",
+    "Wittenberg_1661",
+    "Würzburg_1661",
+    "ZNLALU",
+    "ZQA6JR",
+    "s.l_1650"
+  ],
+  "adapters": {
+    "person_0025e77e83e2428b": {
+      "person_id": "person_0025e77e83e2428b",
+      "name": "Marinus Neapolitanus",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "T4DFPF"
+      ],
+      "joint_profile_ids": [
+        "profile_0025e77e83e2428b"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_006f509ccb86c2c6": {
+      "person_id": "person_006f509ccb86c2c6",
+      "name": "Georges Fournier",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cambridge_1665",
+        "London_1654",
+        "Paris_1643b",
+        "Paris_1644a",
+        "Paris_1654",
+        "Paris_1654a"
+      ],
+      "joint_profile_ids": [
+        "profile_006f509ccb86c2c6"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2fd95429758cb7f6",
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england",
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_023f7b967d4d8a6f": {
+      "person_id": "person_023f7b967d4d8a6f",
+      "name": "John Dee",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1570"
+      ],
+      "joint_profile_ids": [
+        "profile_c38e0cd539d7fde3"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_02ca05911f284d3e": {
+      "person_id": "person_02ca05911f284d3e",
+      "name": "Giovanni Alfonso Borelli",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Pisa_1658",
+        "Rome_1679",
+        "Rome_1695"
+      ],
+      "joint_profile_ids": [
+        "profile_02ca05911f284d3e"
+      ],
+      "place_ids": [
+        "place_3a5487d85516b7c1",
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_03452bcec3878656": {
+      "person_id": "person_03452bcec3878656",
+      "name": "Jonas Moore",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1680–81"
+      ],
+      "joint_profile_ids": [
+        "profile_03452bcec3878656"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_043f8936afcf60a1": {
+      "person_id": "person_043f8936afcf60a1",
+      "name": "Claude Richard",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Antwerp_1645"
+      ],
+      "joint_profile_ids": [
+        "profile_043f8936afcf60a1"
+      ],
+      "place_ids": [
+        "place_d868fedaeb7e1799"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_0474618bde4a90f9": {
+      "person_id": "person_0474618bde4a90f9",
+      "name": "Pietro Antonio Cataldi",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "8DP4C1"
+      ],
+      "joint_profile_ids": [
+        "profile_0474618bde4a90f9"
+      ],
+      "place_ids": [
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_05916625ad89aca6": {
+      "person_id": "person_05916625ad89aca6",
+      "name": "Johannes Scheubel",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Augsburg_1555",
+        "Basel_1550"
+      ],
+      "joint_profile_ids": [
+        "profile_05916625ad89aca6"
+      ],
+      "place_ids": [
+        "place_821aea3f9607c908",
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "german_lands",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_080ec56cc52e0940": {
+      "person_id": "person_080ec56cc52e0940",
+      "name": "Simon Marius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Ansbach_1610"
+      ],
+      "joint_profile_ids": [
+        "profile_080ec56cc52e0940"
+      ],
+      "place_ids": [
+        "place_081812eaf9a38dc5"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_0a88876712cb1bac": {
+      "person_id": "person_0a88876712cb1bac",
+      "name": "Pedro Ambrosio Ondériz",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Madrid_1585"
+      ],
+      "joint_profile_ids": [
+        "profile_0a88876712cb1bac"
+      ],
+      "place_ids": [
+        "place_a155812d6814063c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_0a92b0c321d9b269": {
+      "person_id": "person_0a92b0c321d9b269",
+      "name": "Valentin Naboth",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cologne_1556"
+      ],
+      "joint_profile_ids": [
+        "profile_0a92b0c321d9b269"
+      ],
+      "place_ids": [
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_1038704807ac0242": {
+      "person_id": "person_1038704807ac0242",
+      "name": "Frans van Schooten",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1662",
+        "Leiden_1617"
+      ],
+      "joint_profile_ids": [
+        "profile_1038704807ac0242"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_1211fc058c933fcc": {
+      "person_id": "person_1211fc058c933fcc",
+      "name": "Isaac Barrow",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cambridge_1655",
+        "Cambridge_1657",
+        "London_1659",
+        "London_1660",
+        "London_1678",
+        "London_1685",
+        "London_1686",
+        "London_1687",
+        "London_1705",
+        "Osnabrück_1676"
+      ],
+      "joint_profile_ids": [
+        "profile_1211fc058c933fcc"
+      ],
+      "place_ids": [
+        "place_03bfe07684b6406a",
+        "place_2fd95429758cb7f6",
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_1331c45456c9289f": {
+      "person_id": "person_1331c45456c9289f",
+      "name": "Giovanni Ricci",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Bologna_1651",
+        "Bologna_1651a",
+        "Bologna_1686"
+      ],
+      "joint_profile_ids": [
+        "profile_1331c45456c9289f"
+      ],
+      "place_ids": [
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_161ddc73b2d2826e": {
+      "person_id": "person_161ddc73b2d2826e",
+      "name": "John Leeke",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1661"
+      ],
+      "joint_profile_ids": [
+        "profile_4b850f677b6a41ed"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_175dc400d01612fc": {
+      "person_id": "person_175dc400d01612fc",
+      "name": "Florimond du Puy",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1612"
+      ],
+      "joint_profile_ids": [
+        "profile_175dc400d01612fc"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_17cb8bed2779eb92": {
+      "person_id": "person_17cb8bed2779eb92",
+      "name": "Luca Pacioli",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Venice_1509"
+      ],
+      "joint_profile_ids": [
+        "profile_17cb8bed2779eb92"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_183f302ebb28fb04": {
+      "person_id": "person_183f302ebb28fb04",
+      "name": "Anton Ernst Burckhard von Pirckenstein",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Lübeck_and_Frankfurt_1699",
+        "Vienna_1694"
+      ],
+      "joint_profile_ids": [
+        "profile_183f302ebb28fb04"
+      ],
+      "place_ids": [
+        "place_09309c7f804d4a4d",
+        "place_b66f033c7a4bfb35",
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_1b7bca992ac9e7c1": {
+      "person_id": "person_1b7bca992ac9e7c1",
+      "name": "Joannes Sthen",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Wittenberg_1564"
+      ],
+      "joint_profile_ids": [
+        "profile_1b7bca992ac9e7c1"
+      ],
+      "place_ids": [
+        "place_76fab3abc2227ee8"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_1ba8fb6fc81cc791": {
+      "person_id": "person_1ba8fb6fc81cc791",
+      "name": "D. Joanni Franciso Polo",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Bologna_1684"
+      ],
+      "joint_profile_ids": [
+        "profile_1ba8fb6fc81cc791"
+      ],
+      "place_ids": [
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_1ec4284c6cd074e9": {
+      "person_id": "person_1ec4284c6cd074e9",
+      "name": "Albrecht Dürer",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "JTZKPV"
+      ],
+      "joint_profile_ids": [
+        "profile_9eaf51fc056c99ff"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_1ff63b1e9927602a": {
+      "person_id": "person_1ff63b1e9927602a",
+      "name": "Guiseppe Auria",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Rome_1591",
+        "Rome_1609"
+      ],
+      "joint_profile_ids": [
+        "profile_1ff63b1e9927602a"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_209c19fc1ede4a4b": {
+      "person_id": "person_209c19fc1ede4a4b",
+      "name": "Johannes Vögelin",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "TTORPR"
+      ],
+      "joint_profile_ids": [
+        "profile_a9114e7779528e4f"
+      ],
+      "place_ids": [
+        "place_b66f033c7a4bfb35"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_2170937744cb15cd": {
+      "person_id": "person_2170937744cb15cd",
+      "name": "Pedro Ciruelo",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "70Q8M8"
+      ],
+      "joint_profile_ids": [
+        "profile_f9c7f699d313aa9a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_22c4c56f2728b195": {
+      "person_id": "person_22c4c56f2728b195",
+      "name": "Claas Janszen Vooght",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1695"
+      ],
+      "joint_profile_ids": [
+        "profile_22c4c56f2728b195"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_2642ad4a63559af4": {
+      "person_id": "person_2642ad4a63559af4",
+      "name": "Nasir al-Din al-Tusi",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Rome_1594"
+      ],
+      "joint_profile_ids": [
+        "profile_2642ad4a63559af4"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_2ba53ab1a42cb1c0": {
+      "person_id": "person_2ba53ab1a42cb1c0",
+      "name": "Christoph Grienberger",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Graz_1636",
+        "Rome_1629",
+        "Rome_1655",
+        "s.l_1650"
+      ],
+      "joint_profile_ids": [
+        "profile_2b55c20b49544634",
+        "profile_b01230b5c738fa58"
+      ],
+      "place_ids": [
+        "place_21c66f1c684fc2da",
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [
+        "s.l_1650"
+      ],
+      "value": "unassessed"
+    },
+    "person_2f9eb7c03ae61e61": {
+      "person_id": "person_2f9eb7c03ae61e61",
+      "name": "Gemma Frisius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "ZNLALU"
+      ],
+      "joint_profile_ids": [
+        "profile_6a6f8ce84db7d4f5"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_38a65e246e1e8824": {
+      "person_id": "person_38a65e246e1e8824",
+      "name": "Charles Malapert de Mons",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Douai_1620",
+        "Douai_1625",
+        "Douai_1633"
+      ],
+      "joint_profile_ids": [
+        "profile_38a65e246e1e8824"
+      ],
+      "place_ids": [
+        "place_081df5729dc041e1"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_3db93f24e8f469c6": {
+      "person_id": "person_3db93f24e8f469c6",
+      "name": "Leonardo Fioravanti",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Naples_1679"
+      ],
+      "joint_profile_ids": [
+        "profile_3db93f24e8f469c6"
+      ],
+      "place_ids": [
+        "place_f4caef00e98759b2"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_42a26b8a7912260c": {
+      "person_id": "person_42a26b8a7912260c",
+      "name": "Josias Rihel (?)",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Strasbourg_1538",
+        "Strasbourg_1559"
+      ],
+      "joint_profile_ids": [
+        "profile_42a26b8a7912260c"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_436a784545cc1976": {
+      "person_id": "person_436a784545cc1976",
+      "name": "Honorat de Meynier",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1624",
+        "Paris_1652"
+      ],
+      "joint_profile_ids": [
+        "profile_436a784545cc1976"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_44fec511128bbb7d": {
+      "person_id": "person_44fec511128bbb7d",
+      "name": "Ignazio Danti",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Florence_1573"
+      ],
+      "joint_profile_ids": [
+        "profile_44fec511128bbb7d"
+      ],
+      "place_ids": [
+        "place_0197a97f9d431f70"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_474b0945d65fe662": {
+      "person_id": "person_474b0945d65fe662",
+      "name": "Henry Briggs",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1620"
+      ],
+      "joint_profile_ids": [
+        "profile_474b0945d65fe662"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_486ae9061dfdb50d": {
+      "person_id": "person_486ae9061dfdb50d",
+      "name": "George Serle",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1661"
+      ],
+      "joint_profile_ids": [
+        "profile_4b850f677b6a41ed"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_49261ee23e6abba5": {
+      "person_id": "person_49261ee23e6abba5",
+      "name": "Claude Clerselier",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1682a"
+      ],
+      "joint_profile_ids": [
+        "profile_6365f5288429ae41"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_49f52ef2354a4787": {
+      "person_id": "person_49f52ef2354a4787",
+      "name": "André Tacquet",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1683",
+        "Amsterdam_1701b",
+        "Antwerp_1654",
+        "Antwerp_1665",
+        "Antwerp_1672",
+        "Cambridge_1703",
+        "Padua_1694",
+        "WWE4ON"
+      ],
+      "joint_profile_ids": [
+        "profile_49f52ef2354a4787",
+        "profile_a2f95d15c0080b12"
+      ],
+      "place_ids": [
+        "place_161311082323ac87",
+        "place_3205a9fac41f067f",
+        "place_a93158e39133612a",
+        "place_d868fedaeb7e1799",
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england",
+        "italy",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "three_plus_regions"
+    },
+    "person_4b69d8c4536d8c12": {
+      "person_id": "person_4b69d8c4536d8c12",
+      "name": "Pierre de Montdoré",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1551a",
+        "Paris_1552"
+      ],
+      "joint_profile_ids": [
+        "profile_4b69d8c4536d8c12"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_4ca23ad06fd2a65a": {
+      "person_id": "person_4ca23ad06fd2a65a",
+      "name": "Claude Hardy",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1625"
+      ],
+      "joint_profile_ids": [
+        "profile_4ca23ad06fd2a65a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_4e813f5e5c7b8dca": {
+      "person_id": "person_4e813f5e5c7b8dca",
+      "name": "Ambrosius Lacher",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Frankfurt_1506"
+      ],
+      "joint_profile_ids": [
+        "profile_4e813f5e5c7b8dca"
+      ],
+      "place_ids": [
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_50caecb58b49f900": {
+      "person_id": "person_50caecb58b49f900",
+      "name": "Martinus Erici Gestrinius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Uppsala_1642"
+      ],
+      "joint_profile_ids": [
+        "profile_50caecb58b49f900"
+      ],
+      "place_ids": [
+        "place_79b341254a4dd285"
+      ],
+      "region_ids": [
+        "scandinavia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_513581cda04bb8ad": {
+      "person_id": "person_513581cda04bb8ad",
+      "name": "Amatus Varcin",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Lyon_1690"
+      ],
+      "joint_profile_ids": [
+        "profile_6d1da31d49efbc79"
+      ],
+      "place_ids": [
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_52055edf9eaa09ed": {
+      "person_id": "person_52055edf9eaa09ed",
+      "name": "Sebastián Fernández de Medrano",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Brussels_1688",
+        "Brussels_1701"
+      ],
+      "joint_profile_ids": [
+        "profile_52055edf9eaa09ed"
+      ],
+      "place_ids": [
+        "place_251e36de143906c0"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_5277bab7369766d1": {
+      "person_id": "person_5277bab7369766d1",
+      "name": "Leonardo Achati",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Vicenza_1491"
+      ],
+      "joint_profile_ids": [
+        "profile_5277bab7369766d1"
+      ],
+      "place_ids": [
+        "place_29f3c927ed57ab61"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_536eecf07888b54f": {
+      "person_id": "person_536eecf07888b54f",
+      "name": "Christian Herlin",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Basel_1537",
+        "Basel_1546",
+        "Basel_1558",
+        "Strasbourg_1566"
+      ],
+      "joint_profile_ids": [
+        "profile_536eecf07888b54f",
+        "profile_d8ee27ebb484174b"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a",
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "german_lands",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_53bf141259e75f2c": {
+      "person_id": "person_53bf141259e75f2c",
+      "name": "Niccolò Tartaglia",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Venice_1543",
+        "Venice_1565",
+        "Venice_1569",
+        "Venice_1585",
+        "Venice_1586"
+      ],
+      "joint_profile_ids": [
+        "profile_53bf141259e75f2c"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_5682224260ddec10": {
+      "person_id": "person_5682224260ddec10",
+      "name": "Pietro Paolo Caravaggi",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Milan_1671",
+        "Milan_1702"
+      ],
+      "joint_profile_ids": [
+        "profile_5682224260ddec10"
+      ],
+      "place_ids": [
+        "place_700d623a8572392b"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_578cb0634c7ac4e4": {
+      "person_id": "person_578cb0634c7ac4e4",
+      "name": "Antonio Possevino",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cologne_1607a",
+        "Venice_1603"
+      ],
+      "joint_profile_ids": [
+        "profile_578cb0634c7ac4e4"
+      ],
+      "place_ids": [
+        "place_2c8d33366efcc63c",
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_593b8eca1c0730e5": {
+      "person_id": "person_593b8eca1c0730e5",
+      "name": "Christoffer Dybvad",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Arnhem_1603",
+        "Arnhem_1605",
+        "Arnhem_1605a",
+        "Lyon_1603"
+      ],
+      "joint_profile_ids": [
+        "profile_593b8eca1c0730e5"
+      ],
+      "place_ids": [
+        "place_7ef484480d540b97",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_5949e6bad6d0be99": {
+      "person_id": "person_5949e6bad6d0be99",
+      "name": "Gilles François Gottignies",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "ZQA6JR"
+      ],
+      "joint_profile_ids": [
+        "profile_5949e6bad6d0be99"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_5b47b806c7823b0c": {
+      "person_id": "person_5b47b806c7823b0c",
+      "name": "Antonio de Nájera",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Madrid_1665"
+      ],
+      "joint_profile_ids": [
+        "profile_53036088f0e763d8"
+      ],
+      "place_ids": [
+        "place_a155812d6814063c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_5e072252dd7c4b35": {
+      "person_id": "person_5e072252dd7c4b35",
+      "name": "Pierre Le Mardelé",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Lyon_1645",
+        "Lyon_1646",
+        "Paris_1622",
+        "Paris_1632a"
+      ],
+      "joint_profile_ids": [
+        "profile_5e072252dd7c4b35"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_5e6924890af4bc1f": {
+      "person_id": "person_5e6924890af4bc1f",
+      "name": "Johann Alexander Brassicanus",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "TTORPR"
+      ],
+      "joint_profile_ids": [
+        "profile_a9114e7779528e4f"
+      ],
+      "place_ids": [
+        "place_b66f033c7a4bfb35"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_5ea16f1dd2b7cd0c": {
+      "person_id": "person_5ea16f1dd2b7cd0c",
+      "name": "Vitale Giordano da Bitonto",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Rome_1680"
+      ],
+      "joint_profile_ids": [
+        "profile_5ea16f1dd2b7cd0c"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_5ebe3c489afea10b": {
+      "person_id": "person_5ebe3c489afea10b",
+      "name": "John Keill",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Oxford_1701"
+      ],
+      "joint_profile_ids": [
+        "profile_5ebe3c489afea10b"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_6212974ae0d32afc": {
+      "person_id": "person_6212974ae0d32afc",
+      "name": "Jean Prestet",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1675"
+      ],
+      "joint_profile_ids": [
+        "profile_6212974ae0d32afc"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_647e29c1531b9ffd": {
+      "person_id": "person_647e29c1531b9ffd",
+      "name": "Thomas Rudd",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1651"
+      ],
+      "joint_profile_ids": [
+        "profile_647e29c1531b9ffd"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_6781c40d25940b6a": {
+      "person_id": "person_6781c40d25940b6a",
+      "name": "Marin Mersenne (?)",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1626a"
+      ],
+      "joint_profile_ids": [
+        "profile_6781c40d25940b6a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_6b4034040d02b135": {
+      "person_id": "person_6b4034040d02b135",
+      "name": "Simon Grynaeus",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Basel_1533"
+      ],
+      "joint_profile_ids": [
+        "profile_6b4034040d02b135"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_6d8e08c37218e10c": {
+      "person_id": "person_6d8e08c37218e10c",
+      "name": "Jacobo Kresa",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Brussels_1689"
+      ],
+      "joint_profile_ids": [
+        "profile_6d8e08c37218e10c"
+      ],
+      "place_ids": [
+        "place_251e36de143906c0"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_6ea7af957667ac19": {
+      "person_id": "person_6ea7af957667ac19",
+      "name": "Johann Lanz",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Bologna_1629",
+        "Ingolstadt_1617"
+      ],
+      "joint_profile_ids": [
+        "profile_6ea7af957667ac19"
+      ],
+      "place_ids": [
+        "place_37df49a3fde81854",
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_7220a77cfbe73289": {
+      "person_id": "person_7220a77cfbe73289",
+      "name": "Unidentified adapter (Basel Boethius 1546/1570)",
+      "identity_kind": "unidentified_group",
+      "item_ids": [
+        "Basel_1546a",
+        "Basel_1570"
+      ],
+      "joint_profile_ids": [
+        "profile_7220a77cfbe73289"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_726127e14d410495": {
+      "person_id": "person_726127e14d410495",
+      "name": "Johannes de Sacrobosco",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1500",
+        "Paris_1507",
+        "Paris_1511",
+        "Paris_1516a",
+        "Paris_1527",
+        "Paris_1531",
+        "Paris_1538"
+      ],
+      "joint_profile_ids": [
+        "profile_726127e14d410495"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_7c71e75c1623e705": {
+      "person_id": "person_7c71e75c1623e705",
+      "name": "Jean Magnien",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cologne_1564",
+        "Cologne_1580",
+        "Cologne_1587",
+        "Cologne_1600",
+        "Cologne_1607",
+        "Cologne_1627",
+        "Paris_1557",
+        "Paris_1558",
+        "Paris_1573",
+        "Paris_1598"
+      ],
+      "joint_profile_ids": [
+        "profile_fec31d755eb5bdf5"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "france",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_7f20f749ab83db30": {
+      "person_id": "person_7f20f749ab83db30",
+      "name": "Caterino Doino",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Ferrara_1628",
+        "Venice_1641",
+        "Venice_1647"
+      ],
+      "joint_profile_ids": [
+        "profile_7f20f749ab83db30"
+      ],
+      "place_ids": [
+        "place_e43f23901930a2d2",
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_8119adeac4a42b9e": {
+      "person_id": "person_8119adeac4a42b9e",
+      "name": "Georg Joachim Rhäticus",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Leipzig_1549"
+      ],
+      "joint_profile_ids": [
+        "profile_16bf8f77319d80d7"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_81d07a9e7243110a": {
+      "person_id": "person_81d07a9e7243110a",
+      "name": "Jacobus Honoratus Durandus",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Graz_1636"
+      ],
+      "joint_profile_ids": [
+        "profile_b01230b5c738fa58"
+      ],
+      "place_ids": [
+        "place_21c66f1c684fc2da"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_85adbc27b58fc073": {
+      "person_id": "person_85adbc27b58fc073",
+      "name": "William Whiston",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cambridge_1703"
+      ],
+      "joint_profile_ids": [
+        "profile_a2f95d15c0080b12"
+      ],
+      "place_ids": [
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_881cd45e9a5c0b39": {
+      "person_id": "person_881cd45e9a5c0b39",
+      "name": "Gaspar Schott",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Bamberg_1677",
+        "Frankfurt_1674",
+        "Würzburg_1661"
+      ],
+      "joint_profile_ids": [
+        "profile_881cd45e9a5c0b39"
+      ],
+      "place_ids": [
+        "place_4608f473a0459978",
+        "place_d87bbba40456f5a5",
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_8897745856e39b92": {
+      "person_id": "person_8897745856e39b92",
+      "name": "Denis Henrion",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1615",
+        "Paris_1621",
+        "Paris_1623",
+        "Paris_1630",
+        "Paris_1631",
+        "Paris_1632",
+        "Rouen_1649",
+        "Rouen_1676",
+        "Rouen_and_Paris_1677",
+        "Rouen_and_Paris_1683",
+        "Rouen_and_Paris_1685"
+      ],
+      "joint_profile_ids": [
+        "profile_8897745856e39b92"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_faa311f00af54684"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_9879ca6fb6374cf6": {
+      "person_id": "person_9879ca6fb6374cf6",
+      "name": "Pierre de la Ramée",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1545",
+        "Paris_1549",
+        "Paris_1558a"
+      ],
+      "joint_profile_ids": [
+        "profile_9879ca6fb6374cf6"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_9d90490071497eb5": {
+      "person_id": "person_9d90490071497eb5",
+      "name": "Jean de Tournes",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Geneva_1611",
+        "Geneva_1628"
+      ],
+      "joint_profile_ids": [
+        "profile_2da08f920a7d72fb"
+      ],
+      "place_ids": [
+        "place_4e671d402bbcff03"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_9dd939da86b42cfc": {
+      "person_id": "person_9dd939da86b42cfc",
+      "name": "Henry Billingsley",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1570"
+      ],
+      "joint_profile_ids": [
+        "profile_c38e0cd539d7fde3"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_9e5465f0ae46cd0f": {
+      "person_id": "person_9e5465f0ae46cd0f",
+      "name": "François de Foix-Candale",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cologne_1602",
+        "Paris_1566",
+        "Paris_1578",
+        "Paris_1602"
+      ],
+      "joint_profile_ids": [
+        "profile_9e5465f0ae46cd0f"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "france",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_9ed8ddfd364d5841": {
+      "person_id": "person_9ed8ddfd364d5841",
+      "name": "Juan de la Rocha",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Madrid_1665"
+      ],
+      "joint_profile_ids": [
+        "profile_53036088f0e763d8"
+      ],
+      "place_ids": [
+        "place_a155812d6814063c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_a0ae96b3d0fb211c": {
+      "person_id": "person_a0ae96b3d0fb211c",
+      "name": "Joachim Kammermeister",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Leipzig_1549",
+        "Leipzig_1577"
+      ],
+      "joint_profile_ids": [
+        "profile_16bf8f77319d80d7",
+        "profile_f8e4678bab563bbc"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_a6e287294b913e0d": {
+      "person_id": "person_a6e287294b913e0d",
+      "name": "Conrad Dasypodius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Strasbourg_1557",
+        "Strasbourg_1564",
+        "Strasbourg_1564a",
+        "Strasbourg_1564b",
+        "Strasbourg_1566",
+        "Strasbourg_1570",
+        "Strasbourg_1570a",
+        "Strasbourg_1571",
+        "Strasbourg_1571a",
+        "Strasbourg_1572"
+      ],
+      "joint_profile_ids": [
+        "profile_a6e287294b913e0d",
+        "profile_d8ee27ebb484174b"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_a715b60e20a361ad": {
+      "person_id": "person_a715b60e20a361ad",
+      "name": "Porpora",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Naples_1702"
+      ],
+      "joint_profile_ids": [
+        "profile_a715b60e20a361ad"
+      ],
+      "place_ids": [
+        "place_f4caef00e98759b2"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_a887d94f17ff3231": {
+      "person_id": "person_a887d94f17ff3231",
+      "name": "Jacob Willemsz",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1660",
+        "Hamburg_1633",
+        "Hamburg_1638"
+      ],
+      "joint_profile_ids": [
+        "profile_a887d94f17ff3231"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_f7b86edd31804c39"
+      ],
+      "region_ids": [
+        "german_lands",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_a891a8331a828131": {
+      "person_id": "person_a891a8331a828131",
+      "name": "Samuel Reyher",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Kiel_Hamburg_and_Leipzig_1697",
+        "Kiel_and_Leipzig_1699"
+      ],
+      "joint_profile_ids": [
+        "profile_a891a8331a828131"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541",
+        "place_d5b4a27282994fef",
+        "place_f7b86edd31804c39"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_ab48841d020c7e80": {
+      "person_id": "person_ab48841d020c7e80",
+      "name": "Pierre Bourdín",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1643"
+      ],
+      "joint_profile_ids": [
+        "profile_ab48841d020c7e80"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_ae1ad648cf5c694b": {
+      "person_id": "person_ae1ad648cf5c694b",
+      "name": "Jacques-Alexandre Le Tenneur",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1640"
+      ],
+      "joint_profile_ids": [
+        "profile_ae1ad648cf5c694b"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_aed756f3492c9333": {
+      "person_id": "person_aed756f3492c9333",
+      "name": "Pierre Hérigone",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1634",
+        "Paris_1639",
+        "Paris_1644",
+        "Paris_1644b"
+      ],
+      "joint_profile_ids": [
+        "profile_aed756f3492c9333"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_af851c38a8082422": {
+      "person_id": "person_af851c38a8082422",
+      "name": "Bartolomeo Zamberti",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "GY5QLD",
+        "Venice_1505",
+        "Venice_1510"
+      ],
+      "joint_profile_ids": [
+        "profile_af851c38a8082422"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d",
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "italy",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_b0b98a93400a30a0": {
+      "person_id": "person_b0b98a93400a30a0",
+      "name": "Jean de la Pène",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Leiden_1599",
+        "Paris_1557a",
+        "Paris_1557b",
+        "Paris_1604"
+      ],
+      "joint_profile_ids": [
+        "profile_b0b98a93400a30a0"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "france",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_b6c22f1b35c7716a": {
+      "person_id": "person_b6c22f1b35c7716a",
+      "name": "Jean Errard",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1598a",
+        "Paris_1605",
+        "Paris_1629"
+      ],
+      "joint_profile_ids": [
+        "profile_b6c22f1b35c7716a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_b6f77e32514423ea": {
+      "person_id": "person_b6f77e32514423ea",
+      "name": "Lucas Brunn",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Nuremberg_1625"
+      ],
+      "joint_profile_ids": [
+        "profile_b6f77e32514423ea"
+      ],
+      "place_ids": [
+        "place_acdf3ddcba1b64b2"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_bc09c2034b5274fc": {
+      "person_id": "person_bc09c2034b5274fc",
+      "name": "Rodorigo de Zamorano",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Seville_1576"
+      ],
+      "joint_profile_ids": [
+        "profile_bc09c2034b5274fc"
+      ],
+      "place_ids": [
+        "place_7e7af850ce55340f"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_bdb80c88e192e4d9": {
+      "person_id": "person_bdb80c88e192e4d9",
+      "name": "Jan Pietersz Dou",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1616",
+        "Amsterdam_1618",
+        "Amsterdam_1626",
+        "Amsterdam_1634",
+        "Amsterdam_1700b",
+        "Amsterdam_1701",
+        "Leiden_1606",
+        "Leiden_1607",
+        "Rotterdam_1632",
+        "Rotterdam_1647",
+        "Rotterdam_1661",
+        "Rotterdam_1681",
+        "Utrecht_1647"
+      ],
+      "joint_profile_ids": [
+        "profile_5509d3418f90dd0f",
+        "profile_bdb80c88e192e4d9"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_81810fa93421a129",
+        "place_825f96d5ecdb8021",
+        "place_c8b7d7846a861227"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_bdefa64e7e440dcb": {
+      "person_id": "person_bdefa64e7e440dcb",
+      "name": "Claude-François Milliet Dechales",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1700",
+        "Lausanne_1683",
+        "London_1685a",
+        "London_1696",
+        "London_1703",
+        "Lyon_1660",
+        "Lyon_1672",
+        "Lyon_1674",
+        "Lyon_1675",
+        "Lyon_1690",
+        "Oxford_1685",
+        "Oxford_London_1700",
+        "Paris_1677a",
+        "Paris_1682",
+        "Paris_1683",
+        "Paris_1690"
+      ],
+      "joint_profile_ids": [
+        "profile_6d1da31d49efbc79",
+        "profile_bdefa64e7e440dcb",
+        "profile_e2f7df80ee463abd"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842",
+        "place_2032f2f8767db8fe",
+        "place_2fd95429758cb7f6",
+        "place_3205a9fac41f067f",
+        "place_5ec75af2b4a32ba1",
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "england",
+        "france",
+        "low_countries",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "three_plus_regions"
+    },
+    "person_c07e8a6ba9d5c127": {
+      "person_id": "person_c07e8a6ba9d5c127",
+      "name": "David Gregory",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Oxford_1703"
+      ],
+      "joint_profile_ids": [
+        "profile_c07e8a6ba9d5c127"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_c3608b48b9b4eead": {
+      "person_id": "person_c3608b48b9b4eead",
+      "name": "Christian Melder",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Leiden_and_Amsterdam_1673"
+      ],
+      "joint_profile_ids": [
+        "profile_c3608b48b9b4eead"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_c4c4019e4cb20a6a": {
+      "person_id": "person_c4c4019e4cb20a6a",
+      "name": "Jacques Rohault",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1682a",
+        "The_Hague_1690"
+      ],
+      "joint_profile_ids": [
+        "profile_6365f5288429ae41",
+        "profile_c4c4019e4cb20a6a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_e7bd6fbd5ec64616"
+      ],
+      "region_ids": [
+        "france",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_c5a69d414cf43249": {
+      "person_id": "person_c5a69d414cf43249",
+      "name": "Angelo Caiani",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Rome_1545",
+        "Rome_1545a"
+      ],
+      "joint_profile_ids": [
+        "profile_c5a69d414cf43249"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_c83614db19de1b3b": {
+      "person_id": "person_c83614db19de1b3b",
+      "name": "Sebastian Curtius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1618",
+        "Amsterdam_1634"
+      ],
+      "joint_profile_ids": [
+        "profile_5509d3418f90dd0f"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_ca1ff0c9662dda94": {
+      "person_id": "person_ca1ff0c9662dda94",
+      "name": "Francesco Maurolico",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Messina_1558",
+        "Venice_1575"
+      ],
+      "joint_profile_ids": [
+        "profile_ca1ff0c9662dda94"
+      ],
+      "place_ids": [
+        "place_ecefe9ccdcebc6a0",
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_cbcd7c40c364a570": {
+      "person_id": "person_cbcd7c40c364a570",
+      "name": "Moritz Valentin Steinmetz",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Leipzig_1577"
+      ],
+      "joint_profile_ids": [
+        "profile_f8e4678bab563bbc"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_cc6338e1e6a499f5": {
+      "person_id": "person_cc6338e1e6a499f5",
+      "name": "Joachim Camerarius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "JTZKPV"
+      ],
+      "joint_profile_ids": [
+        "profile_9eaf51fc056c99ff"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_cfebdf2d3a122b76": {
+      "person_id": "person_cfebdf2d3a122b76",
+      "name": "Wilhelm Xylander",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Basel_1562"
+      ],
+      "joint_profile_ids": [
+        "profile_cfebdf2d3a122b76"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_d1fc6c755facb813": {
+      "person_id": "person_d1fc6c755facb813",
+      "name": "Giorgio Valla",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "IC4Y79",
+        "Venice_1498a"
+      ],
+      "joint_profile_ids": [
+        "profile_d1fc6c755facb813"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_d6e800899092f6d1": {
+      "person_id": "person_d6e800899092f6d1",
+      "name": "Thomas Bradwardine",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "70Q8M8"
+      ],
+      "joint_profile_ids": [
+        "profile_f9c7f699d313aa9a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_d8f27f832ac017a2": {
+      "person_id": "person_d8f27f832ac017a2",
+      "name": "Christopher Clavius",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cologne_1591",
+        "Frankfurt_1607",
+        "Frankfurt_1654",
+        "Graz_1636",
+        "Mainz_1611_1612",
+        "Rome_1574",
+        "Rome_1589",
+        "Rome_1603",
+        "Rome_1629",
+        "Rome_1655",
+        "s.l_1650"
+      ],
+      "joint_profile_ids": [
+        "profile_2b55c20b49544634",
+        "profile_b01230b5c738fa58",
+        "profile_d8f27f832ac017a2"
+      ],
+      "place_ids": [
+        "place_21c66f1c684fc2da",
+        "place_280264e0b0e25bce",
+        "place_2c8d33366efcc63c",
+        "place_cb44cf392744d165",
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [
+        "s.l_1650"
+      ],
+      "value": "unassessed"
+    },
+    "person_d909cd325ca4e1fe": {
+      "person_id": "person_d909cd325ca4e1fe",
+      "name": "Roland Fréart",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Le_Mans_1663"
+      ],
+      "joint_profile_ids": [
+        "profile_d909cd325ca4e1fe"
+      ],
+      "place_ids": [
+        "place_5616bd51e21a027c"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_daed339770d41d4d": {
+      "person_id": "person_daed339770d41d4d",
+      "name": "Conrad Dasypodius (?)",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Strasbourg_1599"
+      ],
+      "joint_profile_ids": [
+        "profile_daed339770d41d4d"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_dbd8fcd23368f033": {
+      "person_id": "person_dbd8fcd23368f033",
+      "name": "Marin Mersenne",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1644c"
+      ],
+      "joint_profile_ids": [
+        "profile_dbd8fcd23368f033"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_dbda45d5ecc59e24": {
+      "person_id": "person_dbda45d5ecc59e24",
+      "name": "Didier Dounot",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1609",
+        "Paris_1610",
+        "Paris_1613"
+      ],
+      "joint_profile_ids": [
+        "profile_dbda45d5ecc59e24"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_dc1c8b60cead8846": {
+      "person_id": "person_dc1c8b60cead8846",
+      "name": "Erhard Ratdolt",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Venice_1482"
+      ],
+      "joint_profile_ids": [
+        "profile_dc1c8b60cead8846"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_dcbb7896f61fc399": {
+      "person_id": "person_dcbb7896f61fc399",
+      "name": "Edmund Scarburgh",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Oxford_1705"
+      ],
+      "joint_profile_ids": [
+        "profile_dcbb7896f61fc399"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_df8c27694379d2fa": {
+      "person_id": "person_df8c27694379d2fa",
+      "name": "Jacques Lefèvre d'Étaples",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1516"
+      ],
+      "joint_profile_ids": [
+        "profile_df8c27694379d2fa"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_e0775d93cde364d4": {
+      "person_id": "person_e0775d93cde364d4",
+      "name": "Vincenzio Viviani",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Florence_1690"
+      ],
+      "joint_profile_ids": [
+        "profile_e0775d93cde364d4"
+      ],
+      "place_ids": [
+        "place_0197a97f9d431f70"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_e1263869f089f463": {
+      "person_id": "person_e1263869f089f463",
+      "name": "Elias Astorinus",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Naples_1701",
+        "Siena_1691"
+      ],
+      "joint_profile_ids": [
+        "profile_e1263869f089f463"
+      ],
+      "place_ids": [
+        "place_5832aef5a9f6a6d6",
+        "place_f4caef00e98759b2"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_e583790def9891f3": {
+      "person_id": "person_e583790def9891f3",
+      "name": "Marcus Meibom",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1652"
+      ],
+      "joint_profile_ids": [
+        "profile_e583790def9891f3"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_e752467248d660a4": {
+      "person_id": "person_e752467248d660a4",
+      "name": "Federico Commandino",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Pesaro_1572",
+        "Pesaro_1619",
+        "Pesaro_1619a",
+        "Urbino_1575"
+      ],
+      "joint_profile_ids": [
+        "profile_54cf98f6536c0ca0",
+        "profile_e752467248d660a4"
+      ],
+      "place_ids": [
+        "place_0bc21329679fa59d",
+        "place_c34fbc0dd3d6a57d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_eabc4dc564634a2f": {
+      "person_id": "person_eabc4dc564634a2f",
+      "name": "Ambrosius Rhode",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Wittenberg_1609",
+        "Wittenberg_1634",
+        "Wittenberg_1661"
+      ],
+      "joint_profile_ids": [
+        "profile_eabc4dc564634a2f"
+      ],
+      "place_ids": [
+        "place_76fab3abc2227ee8"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_ec0af3387e8536c2": {
+      "person_id": "person_ec0af3387e8536c2",
+      "name": "Bernard Lamy",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1685"
+      ],
+      "joint_profile_ids": [
+        "profile_ec0af3387e8536c2"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_edec710e3ffdc4cf": {
+      "person_id": "person_edec710e3ffdc4cf",
+      "name": "Valerio Spacciuoli",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Pesaro_1619",
+        "Pesaro_1619a",
+        "Urbino_1575"
+      ],
+      "joint_profile_ids": [
+        "profile_54cf98f6536c0ca0"
+      ],
+      "place_ids": [
+        "place_0bc21329679fa59d",
+        "place_c34fbc0dd3d6a57d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_f085e71de8772993": {
+      "person_id": "person_f085e71de8772993",
+      "name": "Luis Carducci",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Alcala_1637"
+      ],
+      "joint_profile_ids": [
+        "profile_f085e71de8772993"
+      ],
+      "place_ids": [
+        "place_85ce38bbf244f11c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_f1aadefc0d719f7d": {
+      "person_id": "person_f1aadefc0d719f7d",
+      "name": "Jacques Ozanam",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1697",
+        "Paris_1693",
+        "Paris_1697"
+      ],
+      "joint_profile_ids": [
+        "profile_f1aadefc0d719f7d"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "france",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_f2a7a6313328c944": {
+      "person_id": "person_f2a7a6313328c944",
+      "name": "Pierre Forcadel",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1564",
+        "Paris_1565",
+        "Paris_1566a",
+        "Paris_1566b",
+        "ZNLALU"
+      ],
+      "joint_profile_ids": [
+        "profile_6a6f8ce84db7d4f5",
+        "profile_f2a7a6313328c944"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_f2cb5f69ddcefed7": {
+      "person_id": "person_f2cb5f69ddcefed7",
+      "name": "Honoré Fabri",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Lyon_1669"
+      ],
+      "joint_profile_ids": [
+        "profile_f2cb5f69ddcefed7"
+      ],
+      "place_ids": [
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_f4cd89c52bf7b404": {
+      "person_id": "person_f4cd89c52bf7b404",
+      "name": "Henrick Coets",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Amsterdam_1702",
+        "Leiden_1691",
+        "Leiden_1692"
+      ],
+      "joint_profile_ids": [
+        "profile_f4cd89c52bf7b404"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "person_f4f1aacd9ac76df7": {
+      "person_id": "person_f4f1aacd9ac76df7",
+      "name": "Antoine Arnauld",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1667"
+      ],
+      "joint_profile_ids": [
+        "profile_f4f1aacd9ac76df7"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_f775c8cc959c94c9": {
+      "person_id": "person_f775c8cc959c94c9",
+      "name": "Reeve Williams",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "London_1685a",
+        "London_1703"
+      ],
+      "joint_profile_ids": [
+        "profile_e2f7df80ee463abd"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "person_f8f7c7f9bf892a02": {
+      "person_id": "person_f8f7c7f9bf892a02",
+      "name": "Jacques Peletier",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Geneva_1610",
+        "Geneva_1611",
+        "Geneva_1628",
+        "Lyon_1557"
+      ],
+      "joint_profile_ids": [
+        "profile_2da08f920a7d72fb",
+        "profile_f8f7c7f9bf892a02"
+      ],
+      "place_ids": [
+        "place_4e671d402bbcff03",
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_f95849e0d20d4f65": {
+      "person_id": "person_f95849e0d20d4f65",
+      "name": "Étienne Gracile",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Cologne_1564",
+        "Cologne_1580",
+        "Cologne_1587",
+        "Cologne_1600",
+        "Cologne_1607",
+        "Cologne_1612",
+        "Cologne_1627",
+        "Paris_1557",
+        "Paris_1558",
+        "Paris_1573",
+        "Paris_1598"
+      ],
+      "joint_profile_ids": [
+        "profile_f95849e0d20d4f65",
+        "profile_fec31d755eb5bdf5"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "france",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "person_fa30fa15f9eb7b3f": {
+      "person_id": "person_fa30fa15f9eb7b3f",
+      "name": "Oronce Finé",
+      "identity_kind": "recorded_name",
+      "item_ids": [
+        "Paris_1536",
+        "Paris_1544",
+        "Paris_1551"
+      ],
+      "joint_profile_ids": [
+        "profile_fa30fa15f9eb7b3f"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    }
+  },
+  "items": {
+    "70Q8M8": {
+      "person_2170937744cb15cd": "single_city",
+      "person_d6e800899092f6d1": "single_city"
+    },
+    "8DP4C1": {
+      "person_0474618bde4a90f9": "single_city"
+    },
+    "Alcala_1637": {
+      "person_f085e71de8772993": "single_city"
+    },
+    "Amsterdam_1616": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Amsterdam_1618": {
+      "person_bdb80c88e192e4d9": "single_region",
+      "person_c83614db19de1b3b": "single_city"
+    },
+    "Amsterdam_1626": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Amsterdam_1634": {
+      "person_bdb80c88e192e4d9": "single_region",
+      "person_c83614db19de1b3b": "single_city"
+    },
+    "Amsterdam_1652": {
+      "person_e583790def9891f3": "single_city"
+    },
+    "Amsterdam_1660": {
+      "person_a887d94f17ff3231": "two_regions"
+    },
+    "Amsterdam_1662": {
+      "person_1038704807ac0242": "single_region"
+    },
+    "Amsterdam_1683": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Amsterdam_1695": {
+      "person_22c4c56f2728b195": "single_city"
+    },
+    "Amsterdam_1697": {
+      "person_f1aadefc0d719f7d": "two_regions"
+    },
+    "Amsterdam_1700": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Amsterdam_1700b": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Amsterdam_1701": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Amsterdam_1701b": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Amsterdam_1702": {
+      "person_f4cd89c52bf7b404": "single_region"
+    },
+    "Ansbach_1610": {
+      "person_080ec56cc52e0940": "single_city"
+    },
+    "Antwerp_1645": {
+      "person_043f8936afcf60a1": "single_city"
+    },
+    "Antwerp_1654": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Antwerp_1665": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Antwerp_1672": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Arnhem_1603": {
+      "person_593b8eca1c0730e5": "single_region"
+    },
+    "Arnhem_1605": {
+      "person_593b8eca1c0730e5": "single_region"
+    },
+    "Arnhem_1605a": {
+      "person_593b8eca1c0730e5": "single_region"
+    },
+    "Augsburg_1555": {
+      "person_05916625ad89aca6": "two_regions"
+    },
+    "Bamberg_1677": {
+      "person_881cd45e9a5c0b39": "single_region"
+    },
+    "Basel_1533": {
+      "person_6b4034040d02b135": "single_city"
+    },
+    "Basel_1537": {
+      "person_536eecf07888b54f": "two_regions"
+    },
+    "Basel_1546": {
+      "person_536eecf07888b54f": "two_regions"
+    },
+    "Basel_1546a": {
+      "person_7220a77cfbe73289": "single_city"
+    },
+    "Basel_1550": {
+      "person_05916625ad89aca6": "two_regions"
+    },
+    "Basel_1558": {
+      "person_536eecf07888b54f": "two_regions"
+    },
+    "Basel_1562": {
+      "person_cfebdf2d3a122b76": "single_city"
+    },
+    "Basel_1570": {
+      "person_7220a77cfbe73289": "single_city"
+    },
+    "Bologna_1629": {
+      "person_6ea7af957667ac19": "two_regions"
+    },
+    "Bologna_1651": {
+      "person_1331c45456c9289f": "single_city"
+    },
+    "Bologna_1651a": {
+      "person_1331c45456c9289f": "single_city"
+    },
+    "Bologna_1684": {
+      "person_1ba8fb6fc81cc791": "single_city"
+    },
+    "Bologna_1686": {
+      "person_1331c45456c9289f": "single_city"
+    },
+    "Brussels_1688": {
+      "person_52055edf9eaa09ed": "single_city"
+    },
+    "Brussels_1689": {
+      "person_6d8e08c37218e10c": "single_city"
+    },
+    "Brussels_1701": {
+      "person_52055edf9eaa09ed": "single_city"
+    },
+    "Cambridge_1655": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "Cambridge_1657": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "Cambridge_1665": {
+      "person_006f509ccb86c2c6": "two_regions"
+    },
+    "Cambridge_1703": {
+      "person_49f52ef2354a4787": "three_plus_regions",
+      "person_85adbc27b58fc073": "single_city"
+    },
+    "Cologne_1556": {
+      "person_0a92b0c321d9b269": "single_city"
+    },
+    "Cologne_1564": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Cologne_1580": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Cologne_1587": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Cologne_1591": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Cologne_1600": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Cologne_1602": {
+      "person_9e5465f0ae46cd0f": "two_regions"
+    },
+    "Cologne_1607": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Cologne_1607a": {
+      "person_578cb0634c7ac4e4": "two_regions"
+    },
+    "Cologne_1612": {
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Cologne_1627": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Douai_1620": {
+      "person_38a65e246e1e8824": "single_city"
+    },
+    "Douai_1625": {
+      "person_38a65e246e1e8824": "single_city"
+    },
+    "Douai_1633": {
+      "person_38a65e246e1e8824": "single_city"
+    },
+    "Ferrara_1628": {
+      "person_7f20f749ab83db30": "single_region"
+    },
+    "Florence_1573": {
+      "person_44fec511128bbb7d": "single_city"
+    },
+    "Florence_1690": {
+      "person_e0775d93cde364d4": "single_city"
+    },
+    "Frankfurt_1506": {
+      "person_4e813f5e5c7b8dca": "single_city"
+    },
+    "Frankfurt_1607": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Frankfurt_1654": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Frankfurt_1674": {
+      "person_881cd45e9a5c0b39": "single_region"
+    },
+    "GY5QLD": {
+      "person_af851c38a8082422": "two_regions"
+    },
+    "Geneva_1610": {
+      "person_f8f7c7f9bf892a02": "two_regions"
+    },
+    "Geneva_1611": {
+      "person_9d90490071497eb5": "single_city",
+      "person_f8f7c7f9bf892a02": "two_regions"
+    },
+    "Geneva_1628": {
+      "person_9d90490071497eb5": "single_city",
+      "person_f8f7c7f9bf892a02": "two_regions"
+    },
+    "Graz_1636": {
+      "person_2ba53ab1a42cb1c0": "unassessed",
+      "person_81d07a9e7243110a": "single_city",
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Hamburg_1633": {
+      "person_a887d94f17ff3231": "two_regions"
+    },
+    "Hamburg_1638": {
+      "person_a887d94f17ff3231": "two_regions"
+    },
+    "IC4Y79": {
+      "person_d1fc6c755facb813": "single_city"
+    },
+    "Ingolstadt_1617": {
+      "person_6ea7af957667ac19": "two_regions"
+    },
+    "JTZKPV": {
+      "person_1ec4284c6cd074e9": "single_city",
+      "person_cc6338e1e6a499f5": "single_city"
+    },
+    "Kiel_Hamburg_and_Leipzig_1697": {
+      "person_a891a8331a828131": "single_region"
+    },
+    "Kiel_and_Leipzig_1699": {
+      "person_a891a8331a828131": "single_region"
+    },
+    "Lausanne_1683": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Le_Mans_1663": {
+      "person_d909cd325ca4e1fe": "single_city"
+    },
+    "Leiden_1599": {
+      "person_b0b98a93400a30a0": "two_regions"
+    },
+    "Leiden_1606": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Leiden_1607": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Leiden_1617": {
+      "person_1038704807ac0242": "single_region"
+    },
+    "Leiden_1691": {
+      "person_f4cd89c52bf7b404": "single_region"
+    },
+    "Leiden_1692": {
+      "person_f4cd89c52bf7b404": "single_region"
+    },
+    "Leiden_and_Amsterdam_1673": {
+      "person_c3608b48b9b4eead": "single_region"
+    },
+    "Leipzig_1549": {
+      "person_8119adeac4a42b9e": "single_city",
+      "person_a0ae96b3d0fb211c": "single_city"
+    },
+    "Leipzig_1577": {
+      "person_a0ae96b3d0fb211c": "single_city",
+      "person_cbcd7c40c364a570": "single_city"
+    },
+    "London_1570": {
+      "person_023f7b967d4d8a6f": "single_city",
+      "person_9dd939da86b42cfc": "single_city"
+    },
+    "London_1620": {
+      "person_474b0945d65fe662": "single_city"
+    },
+    "London_1651": {
+      "person_647e29c1531b9ffd": "single_city"
+    },
+    "London_1654": {
+      "person_006f509ccb86c2c6": "two_regions"
+    },
+    "London_1659": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "London_1660": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "London_1661": {
+      "person_161ddc73b2d2826e": "single_city",
+      "person_486ae9061dfdb50d": "single_city"
+    },
+    "London_1678": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "London_1680–81": {
+      "person_03452bcec3878656": "single_city"
+    },
+    "London_1685": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "London_1685a": {
+      "person_bdefa64e7e440dcb": "three_plus_regions",
+      "person_f775c8cc959c94c9": "single_city"
+    },
+    "London_1686": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "London_1687": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "London_1696": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "London_1703": {
+      "person_bdefa64e7e440dcb": "three_plus_regions",
+      "person_f775c8cc959c94c9": "single_city"
+    },
+    "London_1705": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "Lyon_1557": {
+      "person_f8f7c7f9bf892a02": "two_regions"
+    },
+    "Lyon_1603": {
+      "person_593b8eca1c0730e5": "single_region"
+    },
+    "Lyon_1645": {
+      "person_5e072252dd7c4b35": "single_region"
+    },
+    "Lyon_1646": {
+      "person_5e072252dd7c4b35": "single_region"
+    },
+    "Lyon_1660": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Lyon_1669": {
+      "person_f2cb5f69ddcefed7": "single_city"
+    },
+    "Lyon_1672": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Lyon_1674": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Lyon_1675": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Lyon_1690": {
+      "person_513581cda04bb8ad": "single_city",
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Lübeck_and_Frankfurt_1699": {
+      "person_183f302ebb28fb04": "single_region"
+    },
+    "Madrid_1585": {
+      "person_0a88876712cb1bac": "single_city"
+    },
+    "Madrid_1665": {
+      "person_5b47b806c7823b0c": "single_city",
+      "person_9ed8ddfd364d5841": "single_city"
+    },
+    "Mainz_1611_1612": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Messina_1558": {
+      "person_ca1ff0c9662dda94": "single_region"
+    },
+    "Milan_1671": {
+      "person_5682224260ddec10": "single_city"
+    },
+    "Milan_1702": {
+      "person_5682224260ddec10": "single_city"
+    },
+    "Naples_1679": {
+      "person_3db93f24e8f469c6": "single_city"
+    },
+    "Naples_1701": {
+      "person_e1263869f089f463": "single_region"
+    },
+    "Naples_1702": {
+      "person_a715b60e20a361ad": "single_city"
+    },
+    "Nuremberg_1625": {
+      "person_b6f77e32514423ea": "single_city"
+    },
+    "Osnabrück_1676": {
+      "person_1211fc058c933fcc": "two_regions"
+    },
+    "Oxford_1685": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Oxford_1701": {
+      "person_5ebe3c489afea10b": "single_city"
+    },
+    "Oxford_1703": {
+      "person_c07e8a6ba9d5c127": "single_city"
+    },
+    "Oxford_1705": {
+      "person_dcbb7896f61fc399": "single_city"
+    },
+    "Oxford_London_1700": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Padua_1694": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Paris_1500": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1507": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1511": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1516": {
+      "person_df8c27694379d2fa": "single_city"
+    },
+    "Paris_1516a": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1527": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1531": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1536": {
+      "person_fa30fa15f9eb7b3f": "single_city"
+    },
+    "Paris_1538": {
+      "person_726127e14d410495": "single_city"
+    },
+    "Paris_1544": {
+      "person_fa30fa15f9eb7b3f": "single_city"
+    },
+    "Paris_1545": {
+      "person_9879ca6fb6374cf6": "single_city"
+    },
+    "Paris_1549": {
+      "person_9879ca6fb6374cf6": "single_city"
+    },
+    "Paris_1551": {
+      "person_fa30fa15f9eb7b3f": "single_city"
+    },
+    "Paris_1551a": {
+      "person_4b69d8c4536d8c12": "single_city"
+    },
+    "Paris_1552": {
+      "person_4b69d8c4536d8c12": "single_city"
+    },
+    "Paris_1557": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Paris_1557a": {
+      "person_b0b98a93400a30a0": "two_regions"
+    },
+    "Paris_1557b": {
+      "person_b0b98a93400a30a0": "two_regions"
+    },
+    "Paris_1558": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Paris_1558a": {
+      "person_9879ca6fb6374cf6": "single_city"
+    },
+    "Paris_1564": {
+      "person_f2a7a6313328c944": "single_city"
+    },
+    "Paris_1565": {
+      "person_f2a7a6313328c944": "single_city"
+    },
+    "Paris_1566": {
+      "person_9e5465f0ae46cd0f": "two_regions"
+    },
+    "Paris_1566a": {
+      "person_f2a7a6313328c944": "single_city"
+    },
+    "Paris_1566b": {
+      "person_f2a7a6313328c944": "single_city"
+    },
+    "Paris_1573": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Paris_1578": {
+      "person_9e5465f0ae46cd0f": "two_regions"
+    },
+    "Paris_1598": {
+      "person_7c71e75c1623e705": "two_regions",
+      "person_f95849e0d20d4f65": "two_regions"
+    },
+    "Paris_1598a": {
+      "person_b6c22f1b35c7716a": "single_city"
+    },
+    "Paris_1602": {
+      "person_9e5465f0ae46cd0f": "two_regions"
+    },
+    "Paris_1604": {
+      "person_b0b98a93400a30a0": "two_regions"
+    },
+    "Paris_1605": {
+      "person_b6c22f1b35c7716a": "single_city"
+    },
+    "Paris_1609": {
+      "person_dbda45d5ecc59e24": "single_city"
+    },
+    "Paris_1610": {
+      "person_dbda45d5ecc59e24": "single_city"
+    },
+    "Paris_1612": {
+      "person_175dc400d01612fc": "single_city"
+    },
+    "Paris_1613": {
+      "person_dbda45d5ecc59e24": "single_city"
+    },
+    "Paris_1615": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Paris_1621": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Paris_1622": {
+      "person_5e072252dd7c4b35": "single_region"
+    },
+    "Paris_1623": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Paris_1624": {
+      "person_436a784545cc1976": "single_city"
+    },
+    "Paris_1625": {
+      "person_4ca23ad06fd2a65a": "single_city"
+    },
+    "Paris_1626a": {
+      "person_6781c40d25940b6a": "single_city"
+    },
+    "Paris_1629": {
+      "person_b6c22f1b35c7716a": "single_city"
+    },
+    "Paris_1630": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Paris_1631": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Paris_1632": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Paris_1632a": {
+      "person_5e072252dd7c4b35": "single_region"
+    },
+    "Paris_1634": {
+      "person_aed756f3492c9333": "single_city"
+    },
+    "Paris_1639": {
+      "person_aed756f3492c9333": "single_city"
+    },
+    "Paris_1640": {
+      "person_ae1ad648cf5c694b": "single_city"
+    },
+    "Paris_1643": {
+      "person_ab48841d020c7e80": "single_city"
+    },
+    "Paris_1643b": {
+      "person_006f509ccb86c2c6": "two_regions"
+    },
+    "Paris_1644": {
+      "person_aed756f3492c9333": "single_city"
+    },
+    "Paris_1644a": {
+      "person_006f509ccb86c2c6": "two_regions"
+    },
+    "Paris_1644b": {
+      "person_aed756f3492c9333": "single_city"
+    },
+    "Paris_1644c": {
+      "person_dbd8fcd23368f033": "single_city"
+    },
+    "Paris_1652": {
+      "person_436a784545cc1976": "single_city"
+    },
+    "Paris_1654": {
+      "person_006f509ccb86c2c6": "two_regions"
+    },
+    "Paris_1654a": {
+      "person_006f509ccb86c2c6": "two_regions"
+    },
+    "Paris_1667": {
+      "person_f4f1aacd9ac76df7": "single_city"
+    },
+    "Paris_1675": {
+      "person_6212974ae0d32afc": "single_city"
+    },
+    "Paris_1677a": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Paris_1682": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Paris_1682a": {
+      "person_49261ee23e6abba5": "single_city",
+      "person_c4c4019e4cb20a6a": "two_regions"
+    },
+    "Paris_1683": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Paris_1685": {
+      "person_ec0af3387e8536c2": "single_city"
+    },
+    "Paris_1690": {
+      "person_bdefa64e7e440dcb": "three_plus_regions"
+    },
+    "Paris_1693": {
+      "person_f1aadefc0d719f7d": "two_regions"
+    },
+    "Paris_1697": {
+      "person_f1aadefc0d719f7d": "two_regions"
+    },
+    "Pesaro_1572": {
+      "person_e752467248d660a4": "single_region"
+    },
+    "Pesaro_1619": {
+      "person_e752467248d660a4": "single_region",
+      "person_edec710e3ffdc4cf": "single_region"
+    },
+    "Pesaro_1619a": {
+      "person_e752467248d660a4": "single_region",
+      "person_edec710e3ffdc4cf": "single_region"
+    },
+    "Pisa_1658": {
+      "person_02ca05911f284d3e": "single_region"
+    },
+    "Rome_1545": {
+      "person_c5a69d414cf43249": "single_city"
+    },
+    "Rome_1545a": {
+      "person_c5a69d414cf43249": "single_city"
+    },
+    "Rome_1574": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Rome_1589": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Rome_1591": {
+      "person_1ff63b1e9927602a": "single_city"
+    },
+    "Rome_1594": {
+      "person_2642ad4a63559af4": "single_city"
+    },
+    "Rome_1603": {
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Rome_1609": {
+      "person_1ff63b1e9927602a": "single_city"
+    },
+    "Rome_1629": {
+      "person_2ba53ab1a42cb1c0": "unassessed",
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Rome_1655": {
+      "person_2ba53ab1a42cb1c0": "unassessed",
+      "person_d8f27f832ac017a2": "unassessed"
+    },
+    "Rome_1679": {
+      "person_02ca05911f284d3e": "single_region"
+    },
+    "Rome_1680": {
+      "person_5ea16f1dd2b7cd0c": "single_city"
+    },
+    "Rome_1695": {
+      "person_02ca05911f284d3e": "single_region"
+    },
+    "Rotterdam_1632": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Rotterdam_1647": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Rotterdam_1661": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Rotterdam_1681": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Rouen_1649": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Rouen_1676": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Rouen_and_Paris_1677": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Rouen_and_Paris_1683": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Rouen_and_Paris_1685": {
+      "person_8897745856e39b92": "single_region"
+    },
+    "Seville_1576": {
+      "person_bc09c2034b5274fc": "single_city"
+    },
+    "Siena_1691": {
+      "person_e1263869f089f463": "single_region"
+    },
+    "Strasbourg_1538": {
+      "person_42a26b8a7912260c": "single_city"
+    },
+    "Strasbourg_1557": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1559": {
+      "person_42a26b8a7912260c": "single_city"
+    },
+    "Strasbourg_1564": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1564a": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1564b": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1566": {
+      "person_536eecf07888b54f": "two_regions",
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1570": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1570a": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1571": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1571a": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1572": {
+      "person_a6e287294b913e0d": "single_city"
+    },
+    "Strasbourg_1599": {
+      "person_daed339770d41d4d": "single_city"
+    },
+    "T4DFPF": {
+      "person_0025e77e83e2428b": "single_city"
+    },
+    "TTORPR": {
+      "person_209c19fc1ede4a4b": "single_city",
+      "person_5e6924890af4bc1f": "single_city"
+    },
+    "The_Hague_1690": {
+      "person_c4c4019e4cb20a6a": "two_regions"
+    },
+    "Uppsala_1642": {
+      "person_50caecb58b49f900": "single_city"
+    },
+    "Urbino_1575": {
+      "person_e752467248d660a4": "single_region",
+      "person_edec710e3ffdc4cf": "single_region"
+    },
+    "Utrecht_1647": {
+      "person_bdb80c88e192e4d9": "single_region"
+    },
+    "Venice_1482": {
+      "person_dc1c8b60cead8846": "single_city"
+    },
+    "Venice_1498a": {
+      "person_d1fc6c755facb813": "single_city"
+    },
+    "Venice_1505": {
+      "person_af851c38a8082422": "two_regions"
+    },
+    "Venice_1509": {
+      "person_17cb8bed2779eb92": "single_city"
+    },
+    "Venice_1510": {
+      "person_af851c38a8082422": "two_regions"
+    },
+    "Venice_1543": {
+      "person_53bf141259e75f2c": "single_city"
+    },
+    "Venice_1565": {
+      "person_53bf141259e75f2c": "single_city"
+    },
+    "Venice_1569": {
+      "person_53bf141259e75f2c": "single_city"
+    },
+    "Venice_1575": {
+      "person_ca1ff0c9662dda94": "single_region"
+    },
+    "Venice_1585": {
+      "person_53bf141259e75f2c": "single_city"
+    },
+    "Venice_1586": {
+      "person_53bf141259e75f2c": "single_city"
+    },
+    "Venice_1603": {
+      "person_578cb0634c7ac4e4": "two_regions"
+    },
+    "Venice_1641": {
+      "person_7f20f749ab83db30": "single_region"
+    },
+    "Venice_1647": {
+      "person_7f20f749ab83db30": "single_region"
+    },
+    "Vicenza_1491": {
+      "person_5277bab7369766d1": "single_city"
+    },
+    "Vienna_1694": {
+      "person_183f302ebb28fb04": "single_region"
+    },
+    "WWE4ON": {
+      "person_49f52ef2354a4787": "three_plus_regions"
+    },
+    "Wittenberg_1564": {
+      "person_1b7bca992ac9e7c1": "single_city"
+    },
+    "Wittenberg_1609": {
+      "person_eabc4dc564634a2f": "single_city"
+    },
+    "Wittenberg_1634": {
+      "person_eabc4dc564634a2f": "single_city"
+    },
+    "Wittenberg_1661": {
+      "person_eabc4dc564634a2f": "single_city"
+    },
+    "Würzburg_1661": {
+      "person_881cd45e9a5c0b39": "single_region"
+    },
+    "ZNLALU": {
+      "person_2f9eb7c03ae61e61": "single_city",
+      "person_f2a7a6313328c944": "single_city"
+    },
+    "ZQA6JR": {
+      "person_5949e6bad6d0be99": "single_city"
+    },
+    "s.l_1650": {
+      "person_2ba53ab1a42cb1c0": "unassessed",
+      "person_d8f27f832ac017a2": "unassessed"
+    }
+  }
+}

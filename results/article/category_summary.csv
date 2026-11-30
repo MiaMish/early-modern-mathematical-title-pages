@@ -1,0 +1,43 @@
+corpus,category_id,total,yes,no,uncertain,unknown,unassessed,binary_n,percent_all,percent_binary
+Elements,tp_selection,272,124,146,2,0,0,270,45.6,45.9
+Elements,tp_addition,272,118,153,1,0,0,271,43.4,43.5
+Elements,tp_translation,272,106,162,4,0,0,268,39.0,39.6
+Elements,tp_commentary_explanation,272,97,173,2,0,0,270,35.7,35.9
+Elements,tp_demonstration,272,82,189,1,0,0,271,30.1,30.3
+Elements,tp_correction,272,81,190,1,0,0,271,29.8,29.9
+Elements,tp_brevity,272,55,217,0,0,0,272,20.2,20.2
+Elements,tp_restoration_claim,272,22,250,0,0,0,272,8.1,8.1
+Elements,tp_philological_method,272,12,258,2,0,0,270,4.4,4.4
+Elements,tp_symbolic_method,272,11,261,0,0,0,272,4.0,4.0
+Elements,tp_euclid_named,272,241,31,0,0,0,272,88.6,88.6
+Elements,tp_book_coverage_explicit,272,181,91,0,0,0,272,66.5,66.5
+Elements,tp_ease,272,82,190,0,0,0,272,30.1,30.1
+Elements,tp_general_benefit,272,75,197,0,0,0,272,27.6,27.6
+Elements,tp_practical_application,272,34,234,4,0,0,268,12.5,12.7
+Elements,tp_institutional_credential,272,137,135,0,0,0,272,50.4,50.4
+Elements,tp_jesuit_affiliation,272,56,216,0,0,0,272,20.6,20.6
+Elements,tp_ancient_scholar_authority,272,55,213,4,0,0,268,20.2,20.5
+Elements,tp_adapter_explanatory_role,272,78,184,10,0,0,262,28.7,29.8
+Elements,has_clavius_reference,272,13,259,0,0,0,272,4.8,4.8
+Elements,has_commandino_reference,272,9,263,0,0,0,272,3.3,3.3
+other mathematical book,tp_selection,490,48,440,2,0,0,488,9.8,9.8
+other mathematical book,tp_addition,490,162,326,2,0,0,488,33.1,33.2
+other mathematical book,tp_translation,490,45,445,0,0,0,490,9.2,9.2
+other mathematical book,tp_commentary_explanation,490,111,379,0,0,0,490,22.7,22.7
+other mathematical book,tp_demonstration,490,65,421,4,0,0,486,13.3,13.4
+other mathematical book,tp_correction,490,68,420,2,0,0,488,13.9,13.9
+other mathematical book,tp_brevity,490,80,410,0,0,0,490,16.3,16.3
+other mathematical book,tp_restoration_claim,490,3,486,1,0,0,489,0.6,0.6
+other mathematical book,tp_philological_method,490,0,489,1,0,0,489,0.0,0.0
+other mathematical book,tp_symbolic_method,490,18,469,3,0,0,487,3.7,3.7
+other mathematical book,tp_euclid_named,490,52,438,0,0,0,490,10.6,10.6
+other mathematical book,tp_book_coverage_explicit,490,0,0,0,0,490,0,0.0,
+other mathematical book,tp_ease,490,117,371,2,0,0,488,23.9,24.0
+other mathematical book,tp_general_benefit,490,146,344,0,0,0,490,29.8,29.8
+other mathematical book,tp_practical_application,490,275,203,12,0,0,478,56.1,57.5
+other mathematical book,tp_institutional_credential,490,175,315,0,0,0,490,35.7,35.7
+other mathematical book,tp_jesuit_affiliation,490,34,456,0,0,0,490,6.9,6.9
+other mathematical book,tp_ancient_scholar_authority,490,25,460,5,0,0,485,5.1,5.2
+other mathematical book,tp_adapter_explanatory_role,490,0,0,0,0,490,0,0.0,
+other mathematical book,has_clavius_reference,490,0,0,0,0,490,0,0.0,
+other mathematical book,has_commandino_reference,490,0,0,0,0,490,0,0.0,

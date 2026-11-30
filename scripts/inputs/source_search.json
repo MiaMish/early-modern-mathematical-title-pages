@@ -1,0 +1,3293 @@
+{
+  "review_date": "2026-11-21",
+  "scope": "Frozen list of 60 no_local_image records at start of this pass; excludes all 37 conflicts and 16 unavailable/placeholder texts.",
+  "budget": "At most two recorded access links (including links in item notes), followed by one Internet Archive exact-year/person query per item. Access failures and empty catalogue searches are not evidence of historical absence. Targeted follow-up witnesses recorded separately. One general web query per item in four-query batches; a small set of promising leads received exact-leaf follow-up. Five accepted witnesses; 55 remain unverified. No promise of exhaustive recovery.",
+  "items": {
+    "Barcelona_1698": {
+      "item_id": "Barcelona_1698",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Francisco Larrando de Mauleón",
+        "city": "Barcelona",
+        "format": "",
+        "key": "Barcelona_1698",
+        "language": "SPANISH",
+        "notes": "",
+        "short_title": "[Libro primero- sexto) de los elementos geometricos",
+        "ustc_id": "5056679",
+        "year": "1698"
+      },
+      "imported_title": "Libro primero (- sexto) de los Elementos Geometricos de Euclides ...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1698 AND (creator:\"Mauleón\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1698+AND+%28creator%3A%22Maule%C3%B3n%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "\"Euclides\" \"Mauleon\" \"1698\" digitized",
+          "batch": 0,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Beijing_1607": {
+      "item_id": "Beijing_1607",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Xu Guangqi, Matteo Ricci",
+        "city": "Beijing",
+        "format": "",
+        "key": "Beijing_1607",
+        "language": "CHINESE",
+        "notes": "https://www.google.com/books/edition/%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC/EtcM0QEACAAJ",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1607"
+      },
+      "imported_title": "幾何原本",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.google.com/books/edition/%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC/EtcM0QEACAAJ",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=EtcM0QEACAAJ&newbks=0&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 15522,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "85f43e5b1bc9bda3125a3e6845ac696b7d7dd12c1f2a5c4dd6a430e2c19e5d0e"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1607 AND (creator:\"Guangqi\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1607+AND+%28creator%3A%22Guangqi%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "\"幾何原本\" \"1607\" digital library",
+          "batch": 0,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999025241-85279_%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC_%E7%AC%AC1%E5%86%8A.pdf",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Beijing_1611": {
+      "item_id": "Beijing_1611",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Xu Guangqi, Matteo Ricci",
+        "city": "Beijing",
+        "format": "",
+        "key": "Beijing_1611",
+        "language": "CHINESE",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1611"
+      },
+      "imported_title": "幾何原本",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1611 AND (creator:\"Guangqi\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1611+AND+%28creator%3A%22Guangqi%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "\"幾何原本\" \"1611\" digitized",
+          "batch": 0,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://hub.hku.hk/handle/10722/141554",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://ci.nii.ac.jp/ncid/BB05592338",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Beijing_1629": {
+      "item_id": "Beijing_1629",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Xu Guangqi, Matteo Ricci, Li Zhizao",
+        "city": "Beijing",
+        "format": "",
+        "key": "Beijing_1629",
+        "language": "CHINESE",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1629"
+      },
+      "imported_title": "天學初函",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1629 AND (creator:\"Guangqi\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1629+AND+%28creator%3A%22Guangqi%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "\"天學初函\" \"1629\" digital",
+          "batch": 0,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Brussels_1701": {
+      "item_id": "Brussels_1701",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Sebastián Fernández de Medrano",
+        "city": "Brussels",
+        "format": "8",
+        "key": "Brussels_1701",
+        "language": "SPANISH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1701"
+      },
+      "imported_title": "LOS SEIS PRIMEROS LIBROS, ONZE, Y DOZE, DE LOS ELEMENTOS GEOMETRICOS DEL FAMOSO PHILOSOPHO\nEUCLIDES MEGARENSE, Amplificado de nuevas Demonstraciones, Por el Sargento General de Batalla Don SEBASTIAN FERNANDEZ DE MEDRANO, Director de la Academia Real y Militar de los Payses-Bajos. Y que Dirije Al Exmo. Señor Marques de BEDMAR, y de ASSENTAR, &c.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1701 AND (creator:\"Medrano\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1701+AND+%28creator%3A%22Medrano%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Sebastián Fernández de Medrano 1701 LOS SEIS PRIMEROS LIBROS, ONZE, Y DOZE, DE LOS ELEMENTOS GEOMETRICOS DEL FAMOSO PHILOSOPHO\nEUCLIDES  digitized",
+          "batch": 1,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/en/consulta/registro.do?id=32",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "FA6MQ0": {
+      "item_id": "FA6MQ0",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Robert Recorde",
+        "city": "London",
+        "format": "4",
+        "key": "FA6MQ0",
+        "language": "ENGLISH",
+        "notes": "",
+        "short_title": "The Pathway to Knowledg, containing the First Principles of Geometrie",
+        "ustc_id": "504669",
+        "year": "1551"
+      },
+      "imported_title": "The pathway to KNOWLEDG, CONTAINING THE FIRST PRINciples of Geometrie, as they may moste aptly be applied vnto practise, bothe for vse of instrumentes Geometricall, and astronomicall and also for proiection of plattes in euerye kinde, and therfore much necessary for all sortes of men.\n\nGeometries verdicte\nAll fresshe fine wittes by me are filed,\nAll grosse dull wittes wishe me exiled:\nThoughe no mannes witte reiect will I,\nYet as they be, I wyll them trye.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.proquest.com/docview/2240870412/99850882",
+          "result": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1551 AND (creator:\"Recorde\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1551+AND+%28creator%3A%22Recorde%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Robert Recorde 1551 The Pathway to Knowledg, containing the First Principles of Geometrie digitized",
+          "batch": 1,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/33093",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Modern transcription, not a historical title-leaf facsimile."
+        },
+        {
+          "url": "https://www.proquest.com/docview/2240870412/99850882",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Florence_1690": {
+      "item_id": "Florence_1690",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Vincenzio Viviani",
+        "city": "Florence",
+        "format": "12",
+        "key": "Florence_1690",
+        "language": "ITALIAN",
+        "notes": "",
+        "short_title": "Elementi piani, e solidi agl'illustrissimi sig. dell'Accademia de' nobili",
+        "ustc_id": "1720908",
+        "year": "1690"
+      },
+      "imported_title": "Vol. 1: ELEMENTI PIANI, E SOLIDI D’EVCLIDE AGL’-ILLVSTRISSIMI SIG. DELL’ACCADEMIA DE’ NOBILI.\nVol. 2: QVINTO LIBRO DEGLI ELEMENTI D’EVCLIDE, OVVERO SCIENZA VNIVERSALE DELLE PROPORZIONI SPIEGATA COLLA DOTTRINA DEL GALILEO, Con nuov’ordine\ndistesa, e pubblicata da Vincenzio Viviani ultimo suo Discepolo.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1690 AND (creator:\"Viviani\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1690+AND+%28creator%3A%22Viviani%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Vincenzio Viviani 1690 Elementi piani, e solidi agl'illustrissimi sig. dell'Accademia de' nobili digitized",
+          "batch": 1,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Hardy-4": {
+      "item_id": "Hardy-4",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude Hardy",
+        "city": "Paris",
+        "format": "",
+        "key": "Hardy-4",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacques Pujos en un libelle imprimé à Roüen en l'année 1642. chez Guillaume Loyselet, ruë Gantiere. Ou de plus il est monstré que cette quadratrice est une vieil",
+        "ustc_id": "6041292",
+        "year": "1643"
+      },
+      "imported_title": "La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacques Pujos en un libelle imprimé à Roüen en l'année 1642. chez Guillaume Loyselet, ruë Gantiere. Ou de plus il est monstré que cette quadratrice est une vieil...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1643 AND (creator:\"Hardy\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1643+AND+%28creator%3A%22Hardy%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude Hardy 1643 La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacque digitized",
+          "batch": 1,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Hardy-5": {
+      "item_id": "Hardy-5",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude Hardy",
+        "city": "Paris",
+        "format": "",
+        "key": "Hardy-5",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis vingt-quatre ans. Où il est monstré par une demonstration lineaire, & independante de la quarante-septiesme du premier livre d'Euclide, que le quarré des huict",
+        "ustc_id": "6028221",
+        "year": "1644"
+      },
+      "imported_title": "Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis vingt-quatre ans. Où il est monstré par une demonstration lineaire, & independante de la quarante-septiesme du premier livre d'Euclide, que le quarré des huict...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1644 AND (creator:\"Hardy\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1644+AND+%28creator%3A%22Hardy%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude Hardy 1644 Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis ving digitized",
+          "batch": 2,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Hardy-6": {
+      "item_id": "Hardy-6",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude Hardy",
+        "city": "Paris",
+        "format": "",
+        "key": "Hardy-6",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne",
+        "ustc_id": "6030807",
+        "year": "1641"
+      },
+      "imported_title": "Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1641 AND (creator:\"Hardy\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1641+AND+%28creator%3A%22Hardy%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude Hardy 1641 Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre digitized",
+          "batch": 2,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Kiel_Hamburg_and_Leipzig_1697": {
+      "item_id": "Kiel_Hamburg_and_Leipzig_1697",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Samuel Reyher",
+        "city": "Hamburg, Leipzig",
+        "format": "4",
+        "key": "Kiel_Hamburg_and_Leipzig_1697",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "Samuel Reyhers, Icti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutscher Sprache vorgestellter Euclides, Dessen VI. erste Bücher auf sonderbahre Art, Mit Algebraischen Zeichen, also eingerichtet sind, daß man derselben Beweise auch in andern Sprachen gebrauchen kan",
+        "ustc_id": "2646026",
+        "year": "1697"
+      },
+      "imported_title": "Samuel Reyhers, JCti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutscher Sprache vorgestellter EUCLIDES, Dessen VI. erste Bücher auf sonderbahre Art, Mit Algebraischen Zeichen, also eingerichtet sind, daß man derselben Beweise auch in andern Sprachen gebrauchen kan.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1697 AND (creator:\"Reyher\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1697+AND+%28creator%3A%22Reyher%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Samuel Reyher 1697 Samuel Reyhers, Icti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutsch digitized",
+          "batch": 2,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://images.p.sub.uni-goettingen.de/collection/vd17-nova?filter%5B0%5D%5Bfacet_creator_personal%5D=Reyher%2C+Samuel",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Lausanne_1683": {
+      "item_id": "Lausanne_1683",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude-François Milliet Dechales",
+        "city": "Lausanne",
+        "format": "12",
+        "key": "Lausanne_1683",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les Élémens d'Euclide, expliquez d'une manière nouvelle …  par le P. Claude-François Milliet-Dechales",
+        "ustc_id": "6124211",
+        "year": "1683"
+      },
+      "imported_title": "LES ELEMENS D’EUCLIDE EXPLIQVEZ D’UNE MANIERE nouvelle & tres facile. AVEC L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques. PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1683 AND (creator:\"Dechales\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1683+AND+%28creator%3A%22Dechales%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude-François Milliet Dechales 1683 Les Élémens d'Euclide, expliquez d'une manière nouvelle …  par le P. Claude-François Milliet-Dechale digitized",
+          "batch": 2,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://bjiasi.ro/carte-veche-si-rara/les-elements-deuclide-expliquez-dune-maniere-nouvelle-et-tres-facile-avec-lusage-de-chaque-proposition-pour-toutes-les-parties-des-mathematiques/",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Leiden_1607": {
+      "item_id": "Leiden_1607",
+      "initial_status": "no_local_image",
+      "final_status": "matched",
+      "bibliographic_target": {
+        "author_or_editor": "Jan Pietersz Dou",
+        "city": "Leiden",
+        "format": "4",
+        "key": "Leiden_1607",
+        "language": "DUTCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1607"
+      },
+      "imported_title": "De ses eerste Boucken EVCLIDIS, Van de beginselen ende fonda-menten der Geometri. VVaer by gevoecht sijn eenige nutticheden, uyt de selve Boecken ghetrocken; Mitsgaders de Specien in Geometrische figuren, als ’tmaecken, veranderen, ’t samenvougen, aftrecken, ver-menichvuldigen, ende deelen. Overgheset, verclaert, ende uytgheleyt, tot vorderinge, ende oeffeninge, van alle leergierige, liefhebbers der selver vryer Conste, DOOR IAN PIETERSZOON DOV, der stadt Leyden Lantmeter ende Wijnroeyer.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1607 AND (creator:\"Dou\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1607+AND+%28creator%3A%22Dou%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Jan Pietersz Dou 1607 De ses eerste Boucken EVCLIDIS, Van de beginselen ende fonda-menten der Geometri. VVaer by gevoecht  digitized",
+          "batch": 3,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://www.e-rara.ch/i3f/v20/3282384/manifest",
+          "identifier": "3282384",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": ""
+        }
+      ],
+      "witness": {
+        "source_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+        "facsimile_url": "https://www.e-rara.ch/zut/content/pageview/3282391",
+        "image_url": "https://www.e-rara.ch/i3f/v20/3282391/full/1000,/0/default.jpg",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391",
+        "image_sha256": "2942b450c1031e4636184275b428b45e89952b8f5f0a5333127566fab454bfd2",
+        "image_format": "JPEG",
+        "holding_institution": "ETH-Bibliothek Zürich",
+        "shelfmark": "Rar 5386: 1",
+        "edition_identity": "Dou, six books; title, advertised operations, translator/surveyor, Leiden, Orlers and 1607 all agree. Minor typography not exhaustively proofread.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "comparison_result": "Dou, six books; title, advertised operations, translator/surveyor, Leiden, Orlers and 1607 all agree. Minor typography not exhaustively proofread.",
+      "rights": "Public Domain Mark 1.0; no image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Leipzig_1607": {
+      "item_id": "Leipzig_1607",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Christoph Meurer",
+        "city": "Leipzig",
+        "format": "8",
+        "key": "Leipzig_1607",
+        "language": "LATIN",
+        "notes": "no copies according to EiP",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1607"
+      },
+      "imported_title": "EVCLIDIS OPTICA & CATOPTRICA, Cum Programmate CHRISTOPHORI MEURERI D. Mathematum Professoris.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1607 AND (creator:\"Meurer\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1607+AND+%28creator%3A%22Meurer%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 1,
+          "leads": [
+            {
+              "creator": "Meurer, Christoph",
+              "date": "1607-01-01T00:00:00Z",
+              "identifier": "00025862bsb",
+              "title": "Kurtz und nutzlich hauss-regiment darinnen grundlichen vermeldet und angezeiget wird wie ein hausvater sich und sein gesind vor der schrecklichen seuche der pestilentz huten sol"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Christoph Meurer 1607 EVCLIDIS OPTICA & CATOPTRICA, Cum Programmate CHRISTOPHORI MEURERI D. Mathematum Professoris. digitized",
+          "batch": 3,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "London_1703": {
+      "item_id": "London_1703",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude-François Milliet Dechales, Reeve Williams",
+        "city": "London",
+        "format": "12",
+        "key": "London_1703",
+        "language": "ENGLISH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1703"
+      },
+      "imported_title": "THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most Easy Method. With the Uses of each PROPOSI-TION In all the Parts of the MATHEMATICKS. By Claude Francois Milliet D’Chales, a Jesuite. Done out of FRENCH, Corrected and Augmented, and Illustrated with Nine Copper Plates, and the Effigies of EVCLID, By Reeve Williams, Philomath.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1703 AND (creator:\"Dechales\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1703+AND+%28creator%3A%22Dechales%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude-François Milliet Dechales, Reeve Williams 1703 THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most Easy Method. With the Uses of e digitized",
+          "batch": 3,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://catalog.folger.edu/record/747300",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Lyon_1646": {
+      "item_id": "Lyon_1646",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Pierre Le Mardelé",
+        "city": "Lyon",
+        "format": "8",
+        "key": "Lyon_1646",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1646"
+      },
+      "imported_title": "LES QVINZE LIVRES DES ELEMENTS GEOMETRIQVES D’EVCLIDE MEGARIEN. Traduits de Grec en François, & augmentez de plusieurs figures & demonstrations, auec la correction des erreurs commises és autres traductions. Dediez à MONSEIGNEVR l’Illustrissime & Reuerendissime CARDINAL de Lyon. Par PIERRE MARDELÉ Professeur és Mathematiques.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1646 AND (creator:\"Mardelé\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1646+AND+%28creator%3A%22Mardel%C3%A9%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Pierre Le Mardelé 1646 LES QVINZE LIVRES DES ELEMENTS GEOMETRIQVES D’EVCLIDE MEGARIEN. Traduits de Grec en François, & augm digitized",
+          "batch": 3,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://books.google.fr/books?id=DnG2u-0fb9kC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Lyon_1660": {
+      "item_id": "Lyon_1660",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude-François Milliet Dechales",
+        "city": "Lyon",
+        "format": "18",
+        "key": "Lyon_1660",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1660"
+      },
+      "imported_title": "EVCLIDIS ELEMENTORVM Libri octo. Ad faciliorem captum accommodati. AVCTORE P. CLAVDIO FRANCISCO MILLIET\nDECHALES, Camberiensi Societ. IESV.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1660 AND (creator:\"Dechales\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1660+AND+%28creator%3A%22Dechales%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude-François Milliet Dechales 1660 EVCLIDIS ELEMENTORVM Libri octo. Ad faciliorem captum accommodati. AVCTORE P. CLAVDIO FRANCISCO MILL digitized",
+          "batch": 4,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "MorisS-15-2": {
+      "item_id": "MorisS-15-2",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude Hardy",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-15-2",
+        "language": "FRENCH",
+        "notes": "https://catalogue.bnf.fr/ark:/12148/cb39315281x",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1638"
+      },
+      "imported_title": "Réfutation de la manière de trouver un quarré égal au cercle",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb39315281x",
+          "http_status": 200,
+          "resolved_url": "https://catalogue.bnf.fr/ark:/12148/cb39315281x",
+          "content_type": "text/html;charset=utf-8",
+          "bytes_read": 72053,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "72abe4ce89e81d207adbe9b8b6477f2584e520c2e9775483f9f6c1fa80bb3508"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1638 AND (creator:\"Hardy\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1638+AND+%28creator%3A%22Hardy%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude Hardy 1638 Réfutation de la manière de trouver un quarré égal au cercle digitized",
+          "batch": 4,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "MorisS-18-3": {
+      "item_id": "MorisS-18-3",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Antoine de Lalouvère",
+        "city": "",
+        "format": "",
+        "key": "MorisS-18-3",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1659"
+      },
+      "imported_title": "PROPOSITIO TRIGESIMA SEXTA.\n\nExcerpta ex quarto libro de Cycloide Antonii Laloveræ nondum\nquidem edito, viris tamen doctrina & fide insignibus ante\naliquot menses communicato.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626205q",
+          "result": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1659 AND (creator:\"Lalouvère\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1659+AND+%28creator%3A%22Lalouv%C3%A8re%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Antoine de Lalouvère 1659 PROPOSITIO TRIGESIMA SEXTA.\n\nExcerpta ex quarto libro de Cycloide Antonii Laloveræ nondum\nquidem edi digitized",
+          "batch": 4,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "recorded digitization title-leaf request",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626205q/f1.highres",
+          "result": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626205q",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "MorisS-21-4": {
+      "item_id": "MorisS-21-4",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Marin Mersenne",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-21-4",
+        "language": "FRENCH",
+        "notes": "https://catalogue.bnf.fr/ark:/12148/cb33629088n",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1634"
+      },
+      "imported_title": "Traité des mouvemens, et de la cheute des corps pesans, & et de la proportion de leurs differentes vitesses. Dans lequel l'on verra plusieurs experiences tres-exactes.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb33629088n",
+          "http_status": 200,
+          "resolved_url": "https://catalogue.bnf.fr/ark:/12148/cb33629088n",
+          "content_type": "text/html;charset=utf-8",
+          "bytes_read": 75345,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "56664774523dc6c5d13461f9578d0d1e720494e1455c9b53f3c6e1c8851e0b4b"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1634 AND (creator:\"Mersenne\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1634+AND+%28creator%3A%22Mersenne%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 2,
+          "leads": [
+            {
+              "creator": "Mersenne, Marin, 1588-1648",
+              "date": "1634-01-01T00:00:00Z",
+              "identifier": "questionsharmoni0000mers",
+              "title": "Questions harmoniques : dans lesquelles sont contenues plusieurs choses pour la physique, la morale & pour les autres sciences"
+            },
+            {
+              "creator": "Marin Mersenne",
+              "date": "1634-01-01T00:00:00Z",
+              "identifier": "bub_gb_yKNvuZphg-8C",
+              "title": "Questions inouyes. Ou recreation des scauans. Qui contiennent beaucoup de choses concernantes la theologie, la philosophie, & les mathematiques"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Marin Mersenne 1634 Traité des mouvemens, et de la cheute des corps pesans, & et de la proportion de leurs differentes v digitized",
+          "batch": 4,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://books.google.com/books/about/Traite_des_mouvemens_et_de_la_cheute_des.html?id=ichZAAAAcAAJ",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "MorisS-25-4": {
+      "item_id": "MorisS-25-4",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Blaise Pascal",
+        "city": "",
+        "format": "",
+        "key": "MorisS-25-4",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1658"
+      },
+      "imported_title": "HISTORIA TROCHOIDIS\nsiue Cycloidis, Gallicè, la Roulette.\n\nIn qua narratur quibus gradibus ad intimam illius lineae\nnaturam cognoscendam peruentum sit.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626199f",
+          "result": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1658 AND (creator:\"Pascal\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1658+AND+%28creator%3A%22Pascal%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 5,
+          "leads": [
+            {
+              "creator": [
+                "Catholic Church.Diocese of Nevers (France).Curés",
+                "Catholic Church. Diocese of Nevers (France). Curés",
+                "Pascal, Blaise, 1623-1662, supposed author",
+                "Chéry, Eustache de, bp. of Nevers"
+              ],
+              "date": "1658-01-01T00:00:00Z",
+              "identifier": "reqvestedescvrez00cath",
+              "title": "Reqveste des cvrez de Nevers"
+            },
+            {
+              "creator": "Pascal, Blaise",
+              "date": "1658-01-01T00:00:00Z",
+              "identifier": "bim_early-english-books-1641-1700_additionals-to-the-myste_pascal-blaise_1658",
+              "title": "Additionals to the mystery of Iesvitisme. 1658"
+            },
+            {
+              "creator": "Blaise Pascal",
+              "date": "1658-01-01T00:00:00Z",
+              "identifier": "bub_gb_zdXXY8_9qXcC",
+              "title": "Ludovici Montaltii Litterae provinciales, de morali & politica Jesuitarum disciplina. A Willelmo Wendrockio Salisburgensi theologo, e Gallicâ in Latinam linguama translatae; et theologicis notis illustratae, .."
+            },
+            {
+              "creator": "Pascal, Blaise",
+              "date": "1658-01-01T00:00:00Z",
+              "identifier": "bim_early-english-books-1641-1700_les-provinciales-_pascal-blaise_1658",
+              "title": "Les provinciales,... 1658"
+            },
+            {
+              "creator": "Pascal, Blaise.",
+              "date": "1658-01-01T00:00:00Z",
+              "identifier": "bim_early-english-books-1641-1700_les-provinciales-_pascal-blaise_1658_0",
+              "title": "Les provinciales, ... 1658"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Blaise Pascal 1658 HISTORIA TROCHOIDIS\nsiue Cycloidis, Gallicè, la Roulette.\n\nIn qua narratur quibus gradibus ad intima digitized",
+          "batch": 5,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "recorded digitization title-leaf request",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626199f/f1.highres",
+          "result": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626199f",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "MorisS-3-1": {
+      "item_id": "MorisS-3-1",
+      "initial_status": "no_local_image",
+      "final_status": "corrected",
+      "bibliographic_target": {
+        "author_or_editor": "Jacques de Billy",
+        "city": "Reims",
+        "format": "",
+        "key": "MorisS-3-1",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Abrégé des préceptes d'algèbre, par le P. Jacques de Billy",
+        "ustc_id": "6809728",
+        "year": "1637"
+      },
+      "imported_title": "Abrégé des préceptes d'algèbre, par le P. Jacques de Billy",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1637 AND (creator:\"Billy\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1637+AND+%28creator%3A%22Billy%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 1,
+          "leads": [
+            {
+              "creator": [
+                "Billy, Jacques de, 1602-1679",
+                "Chasles, M. (Michel), 1793-1880 (bookplate)"
+              ],
+              "date": "1637-01-01T00:00:00Z",
+              "identifier": "abregdesprecep00bill",
+              "title": "Abregé des preceptes d'algebre"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Jacques de Billy 1637 Abrégé des préceptes d'algèbre, par le P. Jacques de Billy digitized",
+          "batch": 5,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://archive.org/metadata/abregdesprecep00bill",
+          "identifier": "abregdesprecep00bill",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": "Internet Archive /download/.../page/nX.jpg responses were not assumed to be scan leaf X; exact JP2 indices checked separately."
+        }
+      ],
+      "witness": {
+        "source_url": "https://archive.org/details/abregdesprecep00bill",
+        "facsimile_url": "https://archive.org/details/abregdesprecep00bill/page/n3/mode/1up",
+        "image_url": "https://archive.org/download/abregdesprecep00bill/abregdesprecep00bill_jp2.zip/abregdesprecep00bill_jp2/abregdesprecep00bill_0003.jp2",
+        "leaf_reference": "JP2 scan leaf 3",
+        "image_sha256": "f8eb56ea2ee56468afc0c18d2970e0696f28f3ec774210c29e2dc02493f61bba",
+        "image_format": "JPEG2000",
+        "holding_institution": "Thomas Fisher Rare Book Library, University of Toronto",
+        "shelfmark": "",
+        "edition_identity": "Billy, Abrégé des préceptes d’algèbre; Reims, François Bernard, 1637 agree. Imported catalogue-style abbreviation expanded from title leaf, including explicit Jesuit affiliation. Long s and line breaks normalized; handwriting/device lettering excluded.",
+        "rights_statement": "unknown",
+        "rights_url": "",
+        "rights_metadata_url": "https://archive.org/metadata/abregdesprecep00bill",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "comparison_result": "Billy, Abrégé des préceptes d’algèbre; Reims, François Bernard, 1637 agree. Imported catalogue-style abbreviation expanded from title leaf, including explicit Jesuit affiliation. Long s and line breaks normalized; handwriting/device lettering excluded.",
+      "rights": "unknown; no image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://archive.org/details/abregdesprecep00bill",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "MorisS-7-1": {
+      "item_id": "MorisS-7-1",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Jacques Buot",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-7-1",
+        "language": "FRENCH",
+        "notes": "https://catalogue.bnf.fr/ark:/12148/cb301766003",
+        "short_title": "Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigles de l'arithmétique",
+        "ustc_id": "6040983",
+        "year": "1647"
+      },
+      "imported_title": "Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigles de l'arithmétique... par J. Buot, de Laigle",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb301766003",
+          "http_status": 200,
+          "resolved_url": "https://catalogue.bnf.fr/ark:/12148/cb301766003",
+          "content_type": "text/html;charset=utf-8",
+          "bytes_read": 75287,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "f0eee6fd74f6eacd69426257ec17e02e7a8b18a810c3c42ee0ef379c04919dcc"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1647 AND (creator:\"Buot\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1647+AND+%28creator%3A%22Buot%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Jacques Buot 1647 Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigle digitized",
+          "batch": 5,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "MorisS-8-2": {
+      "item_id": "MorisS-8-2",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Gérard Desargues",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-8-2",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage",
+        "ustc_id": "6033482",
+        "year": "1636"
+      },
+      "imported_title": "Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k681999",
+          "result": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1636 AND (creator:\"Desargues\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1636+AND+%28creator%3A%22Desargues%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Gérard Desargues 1636 Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans e digitized",
+          "batch": 5,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "recorded digitization title-leaf request",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k681999/f1.highres",
+          "result": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://cnum.cnam.fr/pgi/redir.php?ident=PTFOLN3.2RES",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://architectura.univ-tours.fr/livres-notice/desargues1636/",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k681999",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "MorisS-8-3": {
+      "item_id": "MorisS-8-3",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Gérard Desargues",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-8-3",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Avec privilege. Brouillon project d'une Atteinte aux evenemens des rencontres du cone avec un plan",
+        "ustc_id": "6040449",
+        "year": "1639"
+      },
+      "imported_title": "1639. AVEC PRIVILEGE.\nBROVILLON PROIECT D’VNE ATTEINTE AVX\neuénemens des rencontres du Cone auec vn Plan, Par L, S, G, D, L.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626269n",
+          "result": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1639 AND (creator:\"Desargues\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1639+AND+%28creator%3A%22Desargues%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Gérard Desargues 1639 Avec privilege. Brouillon project d'une Atteinte aux evenemens des rencontres du cone avec un plan digitized",
+          "batch": 6,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "recorded digitization title-leaf request",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626269n/f1.highres",
+          "result": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb35944713p.public",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8626269n",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "N000JX": {
+      "item_id": "N000JX",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Pedro Ciruelo",
+        "city": "Alcala",
+        "format": "2",
+        "key": "N000JX",
+        "language": "LATIN",
+        "notes": "Listed as part of the library of Elie Vinet (Desgraves, Louis. Élie Vinet humaniste de Bordeaux :  1509-1587, vie, bibliographie, correspondance, bibliothèque. Travaux d’Humanisme et Renaissance 156. Droz [diffusion Minard] [diffusion Champion], 1977. http://gallica.bnf.fr/ark:/12148/bpt6k5620, p. 157)",
+        "short_title": "Cursus quattuor mathematicarum artium liberalium",
+        "ustc_id": "335713",
+        "year": "1516"
+      },
+      "imported_title": "Cursus quattuor mathematica-\nrum artium liberalium quas recollegit atque correxit\nmagister Petrus Ciruelus Darocensis theologus\nsimul & philosophus.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "http://hdl.handle.net/2027/ucm.5316862961",
+          "result": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "method": "recorded_source_link",
+          "url": "http://bib.cervantesvirtual.com/FichaObra.html?Ref=http%3A%2F%2Ffondosdigitales.us.es%2Ffondos%2Flibros%2F715%2F&portal=303",
+          "result": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1516 AND (creator:\"Ciruelo\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1516+AND+%28creator%3A%22Ciruelo%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 2,
+          "leads": [
+            {
+              "creator": "Pedro Ciruelo",
+              "date": "1516-01-01T00:00:00Z",
+              "identifier": "bub_gb_7FrFC_vNDf8C",
+              "title": "Cursus quattuor mathematicarum artium liberalium quas recollegit atque correxit magister Petrus Ciruelus Darocensis ..."
+            },
+            {
+              "creator": [
+                "Ciruelo, Pedro, ca. 1470-ca. 1550",
+                "Brocar, Arnao Guillen de, -1523"
+              ],
+              "date": "1516-01-01T00:00:00Z",
+              "identifier": "ARes14408",
+              "title": "Cursus quattuor mathematicarum artium liberalium"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Pedro Ciruelo 1516 Cursus quattuor mathematicarum artium liberalium digitized",
+          "batch": 6,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://archive.org/metadata/ARes14408",
+          "identifier": "ARes14408",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": "Internet Archive /download/.../page/nX.jpg responses were not assumed to be scan leaf X; exact JP2 indices checked separately."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No matching title leaf verified. IA ARes14408 scannedata labels leaf 21 as Title, but exact JP2 leaf 21 is arithmetic body text; reject as title evidence. Other recorded copies remain leads.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://books.google.com/books?id=mHuuR9GTpVoC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://bdh-rd.bne.es/viewer.vm?id=0000079001&page=1",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://books.google.com/books?id=Vw7LmBrKluIC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://hdl.handle.net/2027/ucm.5316862961",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://fondosdigitales.us.es/fondos/libros/715",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://bib.cervantesvirtual.com/FichaObra.html?Ref=http%3A%2F%2Ffondosdigitales.us.es%2Ffondos%2Flibros%2F715%2F&portal=303",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Naples_1702": {
+      "item_id": "Naples_1702",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Porpora",
+        "city": "Naples",
+        "format": "8",
+        "key": "Naples_1702",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1702"
+      },
+      "imported_title": "EVCLIDIS ELEMENTA ex Traditione Federici Commandini",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1702 AND (creator:\"Porpora\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1702+AND+%28creator%3A%22Porpora%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Porpora 1702 EVCLIDIS ELEMENTA ex Traditione Federici Commandini digitized",
+          "batch": 6,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Oxford_1705": {
+      "item_id": "Oxford_1705",
+      "initial_status": "no_local_image",
+      "final_status": "corrected",
+      "bibliographic_target": {
+        "author_or_editor": "Edmund Scarburgh",
+        "city": "Oxford",
+        "format": "2",
+        "key": "Oxford_1705",
+        "language": "ENGLISH",
+        "notes": "https://catalogue.bnf.fr/ark:/12148/cb30409508c",
+        "short_title": "The English Euclide, being The First Six Elements of Geometry, translated out of the Greek",
+        "ustc_id": "-",
+        "year": "1705"
+      },
+      "imported_title": "The English Euclide, being the first six Elements of geometry, translated out of the Greek, with annotations and useful supplements, by Edmund Scarburgh,...",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://archive.org/details/b30452806/page/n4/mode/1up",
+          "http_status": 200,
+          "resolved_url": "https://archive.org/details/b30452806/page/n4/mode/1up",
+          "content_type": "text/html; charset=UTF-8",
+          "bytes_read": 249452,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "eff2d17c495e84f6909eb869bc232c91cbe5030e646df03c9ac77122e022206a"
+        },
+        {
+          "method": "recorded_source_link",
+          "url": "https://ucl.primo.exlibrisgroup.com/discovery/delivery/44UCL_INST:UCL_VU2/12403282330004761",
+          "http_status": 200,
+          "resolved_url": "https://ucl.primo.exlibrisgroup.com/discovery/delivery/44UCL_INST:UCL_VU2/12403282330004761",
+          "content_type": "text/html",
+          "bytes_read": 4811,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "15909034e9f279c977de3dea5e18894d9b0d1f186296704d46cd0e18bd4e0947"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1705 AND (creator:\"Scarburgh\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1705+AND+%28creator%3A%22Scarburgh%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Edmund Scarburgh 1705 The English Euclide, being The First Six Elements of Geometry, translated out of the Greek digitized",
+          "batch": 6,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "recorded digitization title-leaf request",
+          "url": "https://iiif.archive.org/iiif/b30452806$5/full/1200,/0/default.jpg",
+          "result": "The read operation timed out"
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://archive.org/metadata/b30452806",
+          "identifier": "b30452806",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": "Internet Archive /download/.../page/nX.jpg responses were not assumed to be scan leaf X; exact JP2 indices checked separately."
+        }
+      ],
+      "witness": {
+        "source_url": "https://archive.org/details/b30452806",
+        "facsimile_url": "https://archive.org/details/b30452806/page/n7/mode/1up",
+        "image_url": "https://archive.org/download/b30452806/b30452806_jp2.zip/b30452806_jp2/b30452806_0007.jp2",
+        "leaf_reference": "JP2 scan leaf 7",
+        "image_sha256": "eae1a86715746a1fe2072e33ed014e4b7c5ba8fa0124e6558dae8254f0bddaab",
+        "image_format": "JPEG2000",
+        "holding_institution": "Wellcome Library",
+        "shelfmark": "",
+        "edition_identity": "Scarburgh, full primary title after the half-title: Oxford, Theater, 1705 agree. Catalogue-style ellipsis expanded from inspected leaf; reading also agrees with already inspected F2WVY3. Candidate duplicate documented without changing membership. Leaf 5 is only the half-title; leaf 7 establishes the full title/imprint.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://archive.org/metadata/b30452806",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "comparison_result": "Scarburgh, full primary title after the half-title: Oxford, Theater, 1705 agree. Catalogue-style ellipsis expanded from inspected leaf; reading also agrees with already inspected F2WVY3. Candidate duplicate documented without changing membership. Leaf 5 is only the half-title; leaf 7 establishes the full title/imprint.",
+      "rights": "Public Domain Mark 1.0; no image redistributed.",
+      "recorded_source_rights": [
+        {
+          "source_url": "https://archive.org/details/b30452806/page/n4/mode/1up",
+          "statement": "http://creativecommons.org/publicdomain/mark/1.0/",
+          "meaning": "Historical imported statement for this linked copy; not a new rights check or permission for a different witness."
+        }
+      ],
+      "useful_leads": [
+        {
+          "url": "https://archive.org/details/b30452806/page/n4/mode/1up",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://ucl.primo.exlibrisgroup.com/discovery/delivery/44UCL_INST:UCL_VU2/12403282330004761",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1521": {
+      "item_id": "Paris_1521",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Johannes de Sacrobosco",
+        "city": "Paris",
+        "format": "2",
+        "key": "Paris_1521",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Parisiensis Academiae illustratus, cum compositione annuli astronomici et geometria",
+        "ustc_id": "145470",
+        "year": "1521"
+      },
+      "imported_title": "TEXTVS  DE  SPHÆRA  IOANNIS  DE  SACROBOSCO:\nINTRODVCTORIA ADditione (quantum necessarium est) commentarioque, ad vtilitatem studentium philosophiæ Parisiensis Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1521 AND (creator:\"Sacrobosco\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1521+AND+%28creator%3A%22Sacrobosco%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Johannes de Sacrobosco 1521 Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Pari digitized",
+          "batch": 7,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.e-rara.ch/bau_1/content/titleinfo/13525928",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1534": {
+      "item_id": "Paris_1534",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Johannes de Sacrobosco",
+        "city": "Paris",
+        "format": "2",
+        "key": "Paris_1534",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1534"
+      },
+      "imported_title": "TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:\nINTRODVCTORIA ADDITIONE (QVANtum necessarium est) commentarióque, ad vtilitatem studentium Philosophiæ Parisiensis Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.google.com/books/edition/Elementale_geometricum_ex_Euclidis_geome/175Y7ym3ricC",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=175Y7ym3ricC&newbks=0&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 41613,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "3e959fcc5bc935c45f7842b413f392264e8a5f1f71196a437324aab208fbbb85"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1534 AND (creator:\"Sacrobosco\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1534+AND+%28creator%3A%22Sacrobosco%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Johannes de Sacrobosco 1534 TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:\nINTRODVCTORIA ADDITIONE (QVANtum necessarium est) comm digitized",
+          "batch": 7,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.google.com/books/edition/Elementale_geometricum_ex_Euclidis_geome/175Y7ym3ricC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1534a": {
+      "item_id": "Paris_1534a",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Johann Vögelin",
+        "city": "Paris",
+        "format": "",
+        "key": "Paris_1534a",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1534"
+      },
+      "imported_title": "ELEMENTALE GEOMETRI\nCVM, EX EUCLIDIS GEOMETRIA, á IONNE Vægelin, Hayl-\npronensi, ad omnium Mathematices studiosorum utilitatem\ndecerptum . : .",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.google.com/books/edition/Elementale_geometricum_ex_Euclidis_geome/175Y7ym3ricC",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=175Y7ym3ricC&newbks=0&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 41613,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "3e959fcc5bc935c45f7842b413f392264e8a5f1f71196a437324aab208fbbb85"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1534 AND (creator:\"Vögelin\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1534+AND+%28creator%3A%22V%C3%B6gelin%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Johann Vögelin 1534 ELEMENTALE GEOMETRI\nCVM, EX EUCLIDIS GEOMETRIA, á IONNE Vægelin, Hayl-\npronensi, ad omnium Mathemati digitized",
+          "batch": 7,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://wellcomecollection.org/works/b3by3c7c",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://www.google.com/books/edition/Elementale_geometricum_ex_Euclidis_geome/175Y7ym3ricC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1545": {
+      "item_id": "Paris_1545",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Pierre de la Ramée",
+        "city": "Paris",
+        "format": "8",
+        "key": "Paris_1545",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Elementa mathematica",
+        "ustc_id": "200620",
+        "year": "1545"
+      },
+      "imported_title": "Euclides.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1545 AND (creator:\"Pierre de la Ramée\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1545+AND+%28creator%3A%22Pierre+de+la+Ram%C3%A9e%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Pierre de la Ramée 1545 Elementa mathematica digitized",
+          "batch": 7,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Paris_1552": {
+      "item_id": "Paris_1552",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Pierre de Montdoré",
+        "city": "Paris",
+        "format": "4",
+        "key": "Paris_1552",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1552"
+      },
+      "imported_title": "Euclidis elementorum LIBER DECIMVS, PETRO Montaureo interprete. Ad Ioannem Bellaïum Cardinalem.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1552 AND (creator:\"Montdoré\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1552+AND+%28creator%3A%22Montdor%C3%A9%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Pierre de Montdoré 1552 Euclidis elementorum LIBER DECIMVS, PETRO Montaureo interprete. Ad Ioannem Bellaïum Cardinalem. digitized",
+          "batch": 8,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://www.e-rara.ch/i3f/v20/9843466/manifest",
+          "identifier": "9843466",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": ""
+        }
+      ],
+      "witness": null,
+      "comparison_result": "REJECTED: inspected Montdoré title, ETH Rar 2783, canvas 9843472, visibly prints M.D.LI (1551), not target 1552. No matching 1552 title leaf verified.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "rejected_witness": {
+        "source_url": "https://www.e-rara.ch/zut/content/titleinfo/9843466",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843472",
+        "image_url": "https://www.e-rara.ch/i3f/v20/9843472/full/1000,/0/default.jpg",
+        "image_sha256": "527d04dbce189105aa34ab8b6223d61fee2d1982ee83b5608a7b7f0f48133c05",
+        "rights": "Public Domain Mark on library record; no image redistributed."
+      },
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.e-rara.ch/zut/content/titleinfo/9843466",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Known rejected 1551 printing; useful for comparing the 1552 catalogue claim, not a replacement."
+        }
+      ]
+    },
+    "Paris_1602": {
+      "item_id": "Paris_1602",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "François de Foix-Candale",
+        "city": "Paris",
+        "format": "2",
+        "key": "Paris_1602",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1602"
+      },
+      "imported_title": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIAM, E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA, ADIMPLETIS PRAETER\nMAIORVM SPEM, QVAE HACTEnus deerant, solidorum regu-larium conferentijs ac inscriptionibus. Accessit decimussextus liber, ac solidorum regularium sibi inuicem inscriptorum collationibus. Nouissimè collati sunt decimusseptimus & decimusoctauus, priori editioni quodammodo polliciti, de componendorum, inscribendo-rum, & conferendorum compositorum solidorum inuentis, ordine & numero absoluti. AVTHORE D. FRANCISCO FLVSSATE CAN-DALLA. AD CAROLVM IX. CHRISTIANISSIMVM GALLIARVM REGEM.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1602 AND (creator:\"Foix-Candale\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1602+AND+%28creator%3A%22Foix-Candale%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "François de Foix-Candale 1602 EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIA digitized",
+          "batch": 8,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.digitale-sammlungen.de/en/details/bsb11724616",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1626a": {
+      "item_id": "Paris_1626a",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Marin Mersenne (?)",
+        "city": "Paris",
+        "format": "8",
+        "key": "Paris_1626a",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1626"
+      },
+      "imported_title": "ELEMENTORVM EVCLIDIS LIBRI XVI. CVM ADDITION-IBVS MAVROLYCI ET CANDALLÆ. ET OPTICORVM LIBRI V.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1626 AND (creator:\"Mersenne\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1626+AND+%28creator%3A%22Mersenne%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Marin Mersenne (?) 1626 ELEMENTORVM EVCLIDIS LIBRI XVI. CVM ADDITION-IBVS MAVROLYCI ET CANDALLÆ. ET OPTICORVM LIBRI V. digitized",
+          "batch": 8,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.wbc.poznan.pl/publication/561578/edition/489509/elementorum-euclidis-libri-xvi-cum-additionibus-maurolyci-et-candallae-et-opticorum-libri-v-euclides?language=en",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1626b": {
+      "item_id": "Paris_1626b",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "",
+        "city": "Paris",
+        "format": "6",
+        "key": "Paris_1626b",
+        "language": "LATIN",
+        "notes": "Paris 1626a in EiP; no copies according to EiP",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1626"
+      },
+      "imported_title": "Theodosii, Menelai et Mavrolyci sphærica. Ad D. D. De Frenicle, in omni genere litteraturæ versatißimum",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1626 AND (title:\"Theodosii, Menelai et Mavrolyci\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1626+AND+%28title%3A%22Theodosii%2C+Menelai+et+Mavrolyci%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": " 1626 Theodosii, Menelai et Mavrolyci sphærica. Ad D. D. De Frenicle, in omni genere litteraturæ versatißi digitized",
+          "batch": 8,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Paris_1630": {
+      "item_id": "Paris_1630",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Paris",
+        "format": "8",
+        "key": "Paris_1630",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les six premiers livres des Elemens d'Euclide, traduits de latin en françois, par D. Henrion",
+        "ustc_id": "6003127",
+        "year": "1630"
+      },
+      "imported_title": "LES SIX PREMIERS LIVRES DES ELEMENS D’EVCLIDE, Extraicts & tirez de ses Oeuures Mathematiques, Traduits de Latin en François, Par D. HENRION Mathematicien.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1630 AND (creator:\"Henrion\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1630+AND+%28creator%3A%22Henrion%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 3,
+          "leads": [
+            {
+              "creator": "Henrion, Denis",
+              "date": "1630-01-01T00:00:00Z",
+              "identifier": "hin-wel-all-00001118-001",
+              "title": "L'usage du mecometre, qui est un instrument geometrique, avec lequel on peut ... mesurer toutes sortes de longueurs et distances visibles / [Denis Henrion]"
+            },
+            {
+              "creator": "Henrion, D. (Denis), ca. 1580-ca. 1632",
+              "date": "1630-01-01T00:00:00Z",
+              "identifier": "lvsagedvmecometr00henr",
+              "title": "L'vsage dv mecometre : qvi est vn instrvment geometrique, auec lequel on peut tres-facilement mesurer toutes sortes de longueurs & distances visibles : prendre & rapporter au petit pied le plan des villes, chasteaux & autres places : trasser tant sur le papier que sur la terre telles figures & fortifications qu'on voudra : faire toutes sortes de cartes tant geographiques que chorographiques : & pratiques toutes les autres operations d'arithmetique & de geometrie, qui se pratiquent auec le compas de proportion, la regle proportionelle, le graphometre & la boussole"
+            },
+            {
+              "creator": "Denis Henrion",
+              "date": "1630-01-01T00:00:00Z",
+              "identifier": "bub_gb_FgMOAAAAQAAJ",
+              "title": "L'usage du méiomère"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Denis Henrion 1630 Les six premiers livres des Elemens d'Euclide, traduits de latin en françois, par D. Henrion digitized",
+          "batch": 9,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Paris_1682": {
+      "item_id": "Paris_1682",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Claude-François Milliet Dechales",
+        "city": "Paris",
+        "format": "12",
+        "key": "Paris_1682",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles",
+        "ustc_id": "6088268",
+        "year": "1682"
+      },
+      "imported_title": "LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.google.co.il/books/edition/LES_ELEMENS_D_EUCLIDE/N_93zzmDiRYC",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=N_93zzmDiRYC&newbks=0&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 45623,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "83e6403122eb5fc26ee38fb98fbc789d9f348506cb8fbba5282ea8a2af33ce6b"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1682 AND (creator:\"Dechales\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1682+AND+%28creator%3A%22Dechales%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Claude-François Milliet Dechales 1682 Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles digitized",
+          "batch": 9,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.google.co.il/books/edition/LES_ELEMENS_D_EUCLIDE/N_93zzmDiRYC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Paris_1695": {
+      "item_id": "Paris_1695",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Bernard Lamy",
+        "city": "Paris",
+        "format": "12",
+        "key": "Paris_1695",
+        "language": "FRENCH",
+        "notes": "https://catalogue.bnf.fr/ark:/12148/cb30730879p",
+        "short_title": "Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône",
+        "ustc_id": "6101501",
+        "year": "1695"
+      },
+      "imported_title": "Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône ...",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb30730879p",
+          "http_status": 200,
+          "resolved_url": "https://catalogue.bnf.fr/ark:/12148/cb30730879p",
+          "content_type": "text/html;charset=utf-8",
+          "bytes_read": 74269,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "6f0a94ebacd3b259f2830de16342cf37b63187250ec47ff5f97cd60f03f876c0"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1695 AND (creator:\"Lamy\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1695+AND+%28creator%3A%22Lamy%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Bernard Lamy 1695 Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analis digitized",
+          "batch": 9,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://bibpatrimoniales.iib.unam.mx/Record/000003346",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Rome_1629": {
+      "item_id": "Rome_1629",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Christopher Clavius, Christoph Grienberger",
+        "city": "Rome",
+        "format": "12",
+        "key": "Rome_1629",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1629"
+      },
+      "imported_title": "EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM\nLibri cum parte Vndecimi Ex maioribus CLAVII Commentariis in commodiorem formam contracti. RERVMQ. MATHEMATI-CARVM CHRISTOPHORI GRIENBERGERI OENOHALLENSIS è Societate IESV OPUSCVLVM PRIMVM.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1629 AND (creator:\"Clavius\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1629+AND+%28creator%3A%22Clavius%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Christopher Clavius, Christoph Grienberger 1629 EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM\nLibri cum parte Vndecimi Ex maioribus CLAVII Commentari digitized",
+          "batch": 9,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://opac.braidense.it/bid/CFIE024347",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Rouen_1649": {
+      "item_id": "Rouen_1649",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Rouen",
+        "format": "8",
+        "key": "Rouen_1649",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les quinze livres des éléments, , traduicts de latin en françois par D. Henrion",
+        "ustc_id": "6811239",
+        "year": "1649"
+      },
+      "imported_title": "LES QVINZE LIVRES DES ELEMENTS D’EVCLIDE. Traduicts de Latin en François: Par D. HENRION Mathematicien. CINQVIESME EDITION. Reueuë, corrigée, & de beaucoup augmentée",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1649 AND (creator:\"Henrion\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1649+AND+%28creator%3A%22Henrion%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Denis Henrion 1649 Les quinze livres des éléments, , traduicts de latin en françois par D. Henrion digitized",
+          "batch": 10,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/0019052205",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Rouen_and_Paris_1677": {
+      "item_id": "Rouen_and_Paris_1677",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Rouen, Paris",
+        "format": "8",
+        "key": "Rouen_and_Paris_1677",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1677"
+      },
+      "imported_title": "Les quinze livres des elemens geometriques d’Euclide. Traduits et commentez par D. Henrion Mathematicien. Derniere edition. Reveuë et augmentée de plusieurs figures, et du Livre des Donnez du même Auteur.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1677 AND (creator:\"Henrion\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1677+AND+%28creator%3A%22Henrion%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Denis Henrion 1677 Les quinze livres des elemens geometriques d’Euclide. Traduits et commentez par D. Henrion Mathemati digitized",
+          "batch": 10,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://books.google.com/books/about/Les_quinze_livres_des_%C3%A9l%C3%A9ments_g%C3%A9om%C3%A9.html?id=pGs7QxJAIJwC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Rouen_and_Paris_1685": {
+      "item_id": "Rouen_and_Paris_1685",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Rouen, Paris",
+        "format": "8",
+        "key": "Rouen_and_Paris_1685",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les quinze livres des Elemens geometriques d'Euclide; et son Livre des donnez avec des commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes, et un Traité sommaire de l'algebre par le Sieur Henrion.",
+        "ustc_id": "3142241",
+        "year": "1685"
+      },
+      "imported_title": "[Vol. 1]: LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE, Et son Livre des DONNEZ, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes; Et un Traité sommaire de l’Algebre. Par le Sieur HENRION. TOME I.\n[Vol. 2]: LES QUINZE LIVRES DES ELEMENS GEOMETRIQUES D’EUCLIDE, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes. Par le Sieur HENRION. TOME II.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1685 AND (creator:\"Henrion\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1685+AND+%28creator%3A%22Henrion%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Denis Henrion 1685 Les quinze livres des Elemens geometriques d'Euclide; et son Livre des donnez avec des commentaires  digitized",
+          "batch": 10,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://wellcomecollection.org/works/byf2thv8",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Strasbourg_1529": {
+      "item_id": "Strasbourg_1529",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Johann Vögelin",
+        "city": "Strasbourg",
+        "format": "",
+        "key": "Strasbourg_1529",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Elementale geometricum, ex Euclidis geometria",
+        "ustc_id": "710249",
+        "year": "1529"
+      },
+      "imported_title": "ELEMEN-\nTALE GEOMETRICVM, EX EVCLI-\ndis Geometria, à Ioanne Vœgelin, Haylpronensi,\nad omnium Mathematicæ studiosorum\nutilitatem decerptum.\nGERARDVS NOVIOMAGVS\nLectori:\nQuid punctum, quid linea, circulus, angulus, orbis\nDesignet; paucis haec elementa docent.\nSydereos cursus hinc disces; ut venerere\nPatrem, qui terras condidit, astra, polos.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://search.proquest.com/docview/2090320510",
+          "result": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+        },
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.google.com/books/edition/Elementale_geometricum/mN9RAAAAcAAJ",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=mN9RAAAAcAAJ&newbks=0&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 56489,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "06cbe466ad0b31a778d59303183427c04f6e906f86f6e24c9d2e79222dbfb5e8"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1529 AND (creator:\"Vögelin\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1529+AND+%28creator%3A%22V%C3%B6gelin%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Johann Vögelin 1529 Elementale geometricum, ex Euclidis geometria digitized",
+          "batch": 10,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.huntington.org/collections/lib-707111",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://www.google.com/books/edition/Elementale_geometricum/mN9RAAAAcAAJ",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://search.proquest.com/docview/2090320510",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Strasbourg_1599": {
+      "item_id": "Strasbourg_1599",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Conrad Dasypodius (?)",
+        "city": "Strasbourg",
+        "format": "8",
+        "key": "Strasbourg_1599",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1599"
+      },
+      "imported_title": "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΠΡΩΤΟΝ. EVCLIDIS ELE-\nMENTVM primum. PRO ACADEMIA ARgentinensi.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1599 AND (creator:\"Dasypodius\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1599+AND+%28creator%3A%22Dasypodius%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Conrad Dasypodius (?) 1599 ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΠΡΩΤΟΝ. EVCLIDIS ELE-\nMENTVM primum. PRO ACADEMIA ARgentinensi. digitized",
+          "batch": 11,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Valencia_1673": {
+      "item_id": "Valencia_1673",
+      "initial_status": "no_local_image",
+      "final_status": "matched",
+      "bibliographic_target": {
+        "author_or_editor": "José Zaragoza",
+        "city": "Valencia",
+        "format": "",
+        "key": "Valencia_1673",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1673"
+      },
+      "imported_title": "EVCLIDES\nNOVO-ANTIQUVS\nSINGVLARI METHOD O,\nILLVSTRATVS,\nAVTHORE\nR. P. IOSEPHO ZARAGOZA E SOCIETATE IESV.\nIn Suprema Hispaniarum Inquisitione propositionum Fidei censore,\nolim in Collegijs Balearico, Barcinonensi, & Valentino Scholasticæ Theologiæ,\nmodo in Matritensi Academiæ Imperialis\nCollegij Matheseos Professore\nRegio.\nAD PERILLVSTREM DOMINVM\nD. DIDACVM DE LA TORRE\nMarchionem de Casaliche, in Consilio\nBelli & Status Secretarium\nregium, &c.\nSECVNDA EDITIO.\nVALENTIAE.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "http://hdl.handle.net/2027/ucm.5327127680",
+          "result": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "method": "recorded_source_link",
+          "url": "https://books.google.com/books?id=TdL1lYO2z6cC",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=TdL1lYO2z6cC&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 43387,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "eb4be342a5a446b41f80ae9e7e3b3796fe63e6f97d79addd4c33a4141d307c04"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1673 AND (creator:\"Zaragoza\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1673+AND+%28creator%3A%22Zaragoza%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 6,
+          "leads": [
+            {
+              "creator": "Universidad de Zaragoza. Fiscal",
+              "date": "1673-01-01T00:00:00Z",
+              "identifier": "A11110825",
+              "title": "In processu procuratoris fiscalis uniuersitatis Caesaraugustae : dubia super criminali, clarissimo viro D.D.D. Michali Marta, & Mendoza ... ]"
+            },
+            {
+              "creator": "Santa Iglesia del Pilar (Zaragoza)",
+              "date": "1673-01-01T00:00:00Z",
+              "identifier": "A10911806",
+              "title": "Exmo Señor. El Syndico de la Vniversidad Literaria de Zaragoça, dize Que aiendo por el julio del año passado de 1672 puesto en manos de su magestad (Dios la guarde) vn Memorial y Discurso informatiuo, en que represento el origen progressos y estado de las diferencias de las dos Iglesias Metropolitana y la de Nuestra Señora del Pilar"
+            },
+            {
+              "creator": [
+                "Zaragoza, José, (S.I.), 1627-1678",
+                "Vilagrasa, Jerónimo"
+              ],
+              "date": "1673-01-01T00:00:00Z",
+              "identifier": "A0270611",
+              "title": "Trigonometria hispana : resolutio triangulorum plani, & sphaerici, constructio sinuum, tangentium, secantium & logarithmorum, eorumque vsus"
+            },
+            {
+              "creator": [
+                "Universidad de Zaragoza. Fiscal",
+                "Yanguas García, Baltasar de"
+              ],
+              "date": "1673-01-01T00:00:00Z",
+              "identifier": "A11110826",
+              "title": "Por el Fiscal de la Uniuersidad, y Estudio General de la ciudad de Zaragoza : respondiendo a las dudas que se han dado en favor de los acusados]"
+            },
+            {
+              "creator": "José Zaragoza",
+              "date": "1673-01-01T00:00:00Z",
+              "identifier": "bub_gb_VYbU8cK4QRQC",
+              "title": "Euclides novoantiquus singulari methodo illustratus"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "José Zaragoza 1673 EVCLIDES\nNOVO-ANTIQUVS\nSINGVLARI METHOD O,\nILLVSTRATVS,\nAVTHORE\nR. P. IOSEPHO ZARAGOZA E SOCIETATE I digitized",
+          "batch": 11,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://archive.org/metadata/bub_gb_VYbU8cK4QRQC",
+          "identifier": "bub_gb_VYbU8cK4QRQC",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": "Internet Archive /download/.../page/nX.jpg responses were not assumed to be scan leaf X; exact JP2 indices checked separately."
+        }
+      ],
+      "witness": {
+        "source_url": "https://archive.org/details/bub_gb_VYbU8cK4QRQC",
+        "facsimile_url": "https://archive.org/details/bub_gb_VYbU8cK4QRQC/page/n0/mode/1up",
+        "image_url": "https://archive.org/download/bub_gb_VYbU8cK4QRQC/bub_gb_VYbU8cK4QRQC_jp2.zip/bub_gb_VYbU8cK4QRQC_jp2/bub_gb_VYbU8cK4QRQC_0000.jp2",
+        "leaf_reference": "JP2 scan leaf 0",
+        "image_sha256": "af2dad6b30e5878dcade5f950b72cea1dc7cd6d49b8ed1def0ea9a1a7ce00979",
+        "image_format": "JPEG2000",
+        "holding_institution": "Biblioteca Nazionale Centrale di Roma",
+        "shelfmark": "",
+        "edition_identity": "Zaragoza, Euclides novo-antiquus; SECUNDA EDITIO, Valentiae, Villagrasa and M.DC.LXXIII agree. Attribution, institutional credentials and dedication agree. Ownership marks excluded; not a diplomatic proofread.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://archive.org/metadata/bub_gb_VYbU8cK4QRQC",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "comparison_result": "Zaragoza, Euclides novo-antiquus; SECUNDA EDITIO, Valentiae, Villagrasa and M.DC.LXXIII agree. Attribution, institutional credentials and dedication agree. Ownership marks excluded; not a diplomatic proofread.",
+      "rights": "Public Domain Mark 1.0; no image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.google.com/books/edition/Euclides_novo_antiquus_singulari_methodo/jnuBFEIHGMgC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://brumario.usal.es/record=b1684227:019567",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://bibliotecaforal.bizkaia.net/record=b1113947",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://hdl.handle.net/2027/ucm.5327127680",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://books.google.com/books?id=3jeVm9EROm4C",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://books.google.com/books?id=BfjEu-2mhHsC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://books.google.com/books?id=TdL1lYO2z6cC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Venice_1498": {
+      "item_id": "Venice_1498",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Giorgio Valla",
+        "city": "Venice",
+        "format": "2",
+        "key": "Venice_1498",
+        "language": "LATIN",
+        "notes": "rendering doesn't work LIRI",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1498"
+      },
+      "imported_title": "Georgio Valla Placentino Interprete. Hoc in volumine hec con-tinentur. Nicephori logica[.] Georgij valle libellus de argumentis[.] Euclidis quartus decimus elementorum.  Hypsiclis interpretatio\neiusdem libri euclidis [etc]",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://www.google.com/books/edition/Georgio_Valla_Placentino_interprete_Hoc/EKC8AXlrV30C",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=EKC8AXlrV30C&newbks=0&redir_esc=y",
+          "content_type": "text/html; charset=ISO-8859-1",
+          "bytes_read": 47325,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "0e19d6dcdd2c77b4834f78c2c4dc6177c7798f2d4db2e73e66ef187423a4f5c3"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1498 AND (creator:\"Valla\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1498+AND+%28creator%3A%22Valla%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Giorgio Valla 1498 Georgio Valla Placentino Interprete. Hoc in volumine hec con-tinentur. Nicephori logica[.] Georgij v digitized",
+          "batch": 11,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://hwastro.univie.ac.at/rare/1498_nice.htm",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb310145707",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://www.google.com/books/edition/Georgio_Valla_Placentino_interprete_Hoc/EKC8AXlrV30C",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "Venice_1641": {
+      "item_id": "Venice_1641",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Caterino Doino",
+        "city": "Venice",
+        "format": "12",
+        "key": "Venice_1641",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1641"
+      },
+      "imported_title": "EVCLIDIS ELEMENTORVM Libri VI Ad Per Illm. et Eccum. D.\nD. Ioannem Libiolam Philosophum. ac Medicum. insignum:",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1641 AND (creator:\"Doino\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1641+AND+%28creator%3A%22Doino%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 1,
+          "leads": [
+            {
+              "creator": [
+                "Doino, Catarino, fl. 1596-1640",
+                "Cariola, Antonio"
+              ],
+              "date": "1641-01-01T00:00:00Z",
+              "identifier": "ritrattidesermip00doin",
+              "title": "Ritratti de sermi. principi d'Este sigri. di Ferrara : con l'aggionta de loro fatti più memorabili ridotti in sommario"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Caterino Doino 1641 EVCLIDIS ELEMENTORVM Libri VI Ad Per Illm. et Eccum. D.\nD. Ioannem Libiolam Philosophum. ac Medicum. digitized",
+          "batch": 11,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "Wittenberg_1661": {
+      "item_id": "Wittenberg_1661",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Ambrosius Rhode",
+        "city": "Wittenberg",
+        "format": "8",
+        "key": "Wittenberg_1661",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Euclidis Elementorum Libri XIII., Succinctis & perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum Super: Professore publico in Academia Leucorea: Editio novissima, priore Correctior & Emendatior",
+        "ustc_id": "2589624",
+        "year": "1661"
+      },
+      "imported_title": "EUCLIDIS ELEMENTORUM LIBRI XIII. Succinctis & per-\nspicuis demonstrationibus comprehensi à D. Ambrosio Rhodio, Kembergensi, Mathematum Super: Professore publico in Academia Leucorea. Editio novissima, priore Correctior & Emendatior.",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1661 AND (creator:\"Rhode\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1661+AND+%28creator%3A%22Rhode%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Ambrosius Rhode 1661 Euclidis Elementorum Libri XIII., Succinctis & perspicuis demonstrationibus comprehensi a D. Ambrosi digitized",
+          "batch": 12,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.wbc.poznan.pl/publication/510036/edition/414098/",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "XHZ2XV": {
+      "item_id": "XHZ2XV",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Elie Vinet",
+        "city": "Tournon",
+        "format": "12",
+        "key": "XHZ2XV",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Arithmetica, musica et geometria: Procli sphaera",
+        "ustc_id": "110639",
+        "year": "1592"
+      },
+      "imported_title": "MICHAELIS PSELLI\nARITHMETICA,\nMVSICA, ET GEO-\nMETRIA:\nItem\nPROCLI SPHÆRA,\nElia Vineto Santone interprete.\n\nAccessit in hac vltima editione singulorum librorum\nin capita, necnon capitum in sectiones\npercommoda distributio:\n\nIn vsum studiosæ Iuventutis Academiæ\nTurnoniæ Societ. IESV.",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://books.google.fr/books?id=O71pAAAAcAAJ&hl=iw&pg=PA1#v=onepage&q&f=false",
+          "http_status": 200,
+          "resolved_url": "https://books.google.fr/books?id=O71pAAAAcAAJ&hl=iw&pg=PA1#v=onepage&q&f=false",
+          "content_type": "text/html; charset=windows-1255",
+          "bytes_read": 30600,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "82b432f3ffe4baa15b574e19da302b630a7410fb3a1a2b8a8fe0ff254a6a1eff"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1592 AND (creator:\"Vinet\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1592+AND+%28creator%3A%22Vinet%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Elie Vinet 1592 Arithmetica, musica et geometria: Procli sphaera digitized",
+          "batch": 12,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://books.google.fr/books?id=O71pAAAAcAAJ&hl=iw&pg=PA1#v=onepage&q&f=false",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-14": {
+      "item_id": "bib-14",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Luca Pacioli",
+        "city": "Venice",
+        "format": "",
+        "key": "bib-14",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Somma di arithmetica, geometria, proporzioni e proporzionalità",
+        "ustc_id": "",
+        "year": "1494"
+      },
+      "imported_title": "Suma de Arithmetica Geometria Proportioni & Proportionalita",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "http://fondosdigitales.us.es/books/digitalbook_view?oid_page=218154",
+          "http_status": 200,
+          "resolved_url": "https://archive.org/details/bibliotecauniversitariadesevilla",
+          "content_type": "text/html; charset=UTF-8",
+          "bytes_read": 2046,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "329de0d85f6904215feec653c153fdc1f7f8807e3bfaedb8c05542fcf3c2419f"
+        },
+        {
+          "method": "recorded_source_link",
+          "url": "https://search.proquest.com/docview/2090348977",
+          "result": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1494 AND (creator:\"Pacioli\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1494+AND+%28creator%3A%22Pacioli%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 4,
+          "leads": [
+            {
+              "creator": "Luca Pacioli",
+              "date": "1494-01-01T00:00:00Z",
+              "identifier": "sucho-id-suma-de-arithmetica-geometria-proportioni-et-proportionalita",
+              "title": "Sũma De Arithmetica Geometria Proportioni Et Proportionalita"
+            },
+            {
+              "creator": [
+                "Pacioli, Luca, approximately 1445-1517",
+                "Burndy Library, donor. DSI"
+              ],
+              "date": "1494-01-01T00:00:00Z",
+              "identifier": "summadearithmeti00paci",
+              "title": "Su[m]ma de arithmetica geometria proportioni [et] proportionalita"
+            },
+            {
+              "creator": [
+                "Pacioli, Luca, ca. 1445-1517",
+                "Paganini, Paganinus de"
+              ],
+              "date": "1494-01-01T00:00:00Z",
+              "identifier": "A335068",
+              "title": "Su[m]ma de Arithmetica Geometria Proportioni [et] Proportionalità"
+            },
+            {
+              "creator": "Pacioli, Luca, ca. 1445-1517",
+              "date": "1494-01-01T00:00:00Z",
+              "identifier": "ljs488",
+              "title": "Cose di geometria"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Luca Pacioli 1494 Somma di arithmetica, geometria, proporzioni e proporzionalità digitized",
+          "batch": 12,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://library.si.edu/digital-library/book/summadearithmeti00paci",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://digi.ub.uni-heidelberg.de/diglit/il00315000",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://www.google.com/books/edition/S%C5%A9ma_de_arithmetica_geometria_proportio/HzLM_2s-8MAC",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://digital.bodleian.ox.ac.uk/inquire/p/3e2fc55c-b7cc-45c8-8a7c-5d0cccddf9b0",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://diglib.hab.de/inkunabeln/83-1-quod-2f/start.htm",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "http://fondosdigitales.us.es/books/digitalbook_view?oid_page=218154",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        },
+        {
+          "url": "https://search.proquest.com/docview/2090348977",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-170": {
+      "item_id": "bib-170",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Oronce Finé, Nicolas Savetier",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-170",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Aequatorium planetarum unico instrumento comprehensum omnium antehac excogitatorum, et intellectu et usu facillimum",
+        "ustc_id": "184559",
+        "year": "1526"
+      },
+      "imported_title": "Aequatorium planetarum, vnico instrumento conprehensum, omnium antehac excogitatorum, & intellectu & vsu facillimum ...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1526 AND (creator:\"Finé\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1526+AND+%28creator%3A%22Fin%C3%A9%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Oronce Finé, Nicolas Savetier 1526 Aequatorium planetarum unico instrumento comprehensum omnium antehac excogitatorum, et intellectu et digitized",
+          "batch": 12,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://bp16.bnf.fr/ark:/12148/cb41878188w/",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-184": {
+      "item_id": "bib-184",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Adriaan Metius",
+        "city": "Leiden",
+        "format": "",
+        "key": "bib-184",
+        "language": "LATIN",
+        "notes": "Another edition? at USTC 1007091",
+        "short_title": "Arithmeticae et geometriæ practica",
+        "ustc_id": "1010632",
+        "year": "1611"
+      },
+      "imported_title": "Arithmeticae et geometriæ practica ...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1611 AND (creator:\"Metius\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1611+AND+%28creator%3A%22Metius%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Adriaan Metius 1611 Arithmeticae et geometriæ practica digitized",
+          "batch": 13,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [],
+      "lead_outcome": "No useful matching digitized-copy lead established in bounded searches; batch discovery results and IA hits remain recorded without acceptance."
+    },
+    "bib-220": {
+      "item_id": "bib-220",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Richard Witt",
+        "city": "London",
+        "format": "",
+        "key": "bib-220",
+        "language": "ENGLISH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1613"
+      },
+      "imported_title": "Arithmeticall questions, ...",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://archive.org/details/bim_early-english-books-1475-1640_arithmeticall-questions-_witt-richard_1613",
+          "http_status": 200,
+          "resolved_url": "https://archive.org/details/bim_early-english-books-1475-1640_arithmeticall-questions-_witt-richard_1613",
+          "content_type": "text/html; charset=UTF-8",
+          "bytes_read": 274608,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "048b2968ccd890f5189f850a255c9461463ad65e8dd7e0625e5dd73a763ee10f"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1613 AND (creator:\"Witt\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1613+AND+%28creator%3A%22Witt%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 1,
+          "leads": [
+            {
+              "creator": "Witt, Richard.",
+              "date": "1613-01-01T00:00:00Z",
+              "identifier": "bim_early-english-books-1475-1640_arithmeticall-questions-_witt-richard_1613",
+              "title": "Arithmeticall questions, ... 1613"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Richard Witt 1613 Arithmeticall questions, ... digitized",
+          "batch": 13,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://archive.org/details/bim_early-english-books-1475-1640_arithmeticall-questions-_witt-richard_1613",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-232": {
+      "item_id": "bib-232",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Johannes Wolf, Sebald Heyden",
+        "city": "Nuremberg",
+        "format": "",
+        "key": "bib-232",
+        "language": "LATIN",
+        "notes": "Specified in source\" referenced this as the link for some reason or by mistake: https://makingscience.royalsociety.org/items/clp_25/classified-papers-volume-25-concerning-politics-and-trades\nbib-233,\"Traite de la parole, langue et ecritures contenant la steganographie impenetrable",
+        "short_title": "Rudimenta arithmetices",
+        "ustc_id": "691615",
+        "year": "1527"
+      },
+      "imported_title": "Rudimenta arithmetices",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://makingscience.royalsociety.org/items/clp_25/classified-papers-volume-25-concerning-politics-and-trades",
+          "result": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)>"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1527 AND (creator:\"Wolf\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1527+AND+%28creator%3A%22Wolf%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Johannes Wolf, Sebald Heyden 1527 Rudimenta arithmetices digitized",
+          "batch": 13,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://sclib.svkk.sk/his01/Record/000006564",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-263": {
+      "item_id": "bib-263",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Pierre Forcadel",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-263",
+        "language": "FRENCH",
+        "notes": "https://catalogue.bnf.fr/ark:/12148/cb30449051z",
+        "short_title": "L'arithmetique par les gects",
+        "ustc_id": "23232",
+        "year": "1558"
+      },
+      "imported_title": "L'arithmetique par les gects",
+      "attempts": [
+        {
+          "method": "recorded_source_link",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb30449051z",
+          "http_status": 200,
+          "resolved_url": "https://catalogue.bnf.fr/ark:/12148/cb30449051z",
+          "content_type": "text/html;charset=utf-8",
+          "bytes_read": 73294,
+          "result": "Access response only; not visual verification.",
+          "response_sha256": "afa461a9b227af8083f248161017fc77b405192e215c87aa4f3d9a099668a85c"
+        },
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1558 AND (creator:\"Forcadel\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1558+AND+%28creator%3A%22Forcadel%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Pierre Forcadel 1558 L'arithmetique par les gects digitized",
+          "batch": 13,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.e-rara.ch/zut/content/titleinfo/3286339",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-268": {
+      "item_id": "bib-268",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Samuel Marolois",
+        "city": "Amsterdam",
+        "format": "",
+        "key": "bib-268",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et fortification Ausquels sont aioints les fondaments de la perspective & architecture",
+        "ustc_id": "1009154",
+        "year": "1625"
+      },
+      "imported_title": "Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et fortification Ausquels sont aioints les fondaments de la perspective & architecture ...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1625 AND (creator:\"Marolois\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1625+AND+%28creator%3A%22Marolois%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Samuel Marolois 1625 Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et for digitized",
+          "batch": 14,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/353700",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-3": {
+      "item_id": "bib-3",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Jean Bullant",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-3",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Petit traicte de geometrie et d'horologiographie pratique",
+        "ustc_id": "23239",
+        "year": "1562"
+      },
+      "imported_title": "Petit traicte de geometrie et d'horologiographie pratique",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1562 AND (creator:\"Bullant\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1562+AND+%28creator%3A%22Bullant%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Jean Bullant 1562 Petit traicte de geometrie et d'horologiographie pratique digitized",
+          "batch": 14,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://architectura.univ-tours.fr/livres-notice/ensbales0130a/",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-30": {
+      "item_id": "bib-30",
+      "initial_status": "no_local_image",
+      "final_status": "corrected",
+      "bibliographic_target": {
+        "author_or_editor": "Johann Ardüser",
+        "city": "Zurich",
+        "format": "",
+        "key": "bib-30",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "Geometriae, Theoricae Et Practicae. XII. Bücher: Inn welchen die Geometrischen Fundament Euclidis, unnd der selben gebrauch, auff das kürtzest, unnd leichtest, als in einem Handbuch beschriben werden ; Allen Baw- und Kriegs verstendigen, Feldmessern, und",
+        "ustc_id": "2046300",
+        "year": "1627"
+      },
+      "imported_title": "Geometriae, Theoricae Et Practicae. XII. Bücher:\nInn welchen die Geometrischen Fundament Euclidis, unnd der selben gebrauch,\nauff das kürtzest, unnd leichtest, als in einem Handbuch beschriben werden;\nAllen Baw- und Kriegs verstendigen, Feldmessern, und …",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1627 AND (creator:\"Ardüser\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1627+AND+%28creator%3A%22Ard%C3%BCser%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 0,
+          "leads": [],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Johann Ardüser 1627 Geometriae, Theoricae Et Practicae. XII. Bücher: Inn welchen die Geometrischen Fundament Euclidis, u digitized",
+          "batch": 14,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        },
+        {
+          "method": "targeted digital-copy follow-up",
+          "metadata_url": "https://www.e-rara.ch/i3f/v20/3220270/manifest",
+          "identifier": "3220270",
+          "result": "Inspected initial leaves; see witness or rejection below.",
+          "page_label_warning": ""
+        }
+      ],
+      "witness": {
+        "source_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+        "facsimile_url": "https://www.e-rara.ch/zuz/content/pageview/3220277",
+        "image_url": "https://www.e-rara.ch/i3f/v20/3220277/full/1000,/0/default.jpg",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277",
+        "image_sha256": "b66b8dafe89efab31c065f45649b35337d35dcb2f636fc10f9b87c113bf3e704",
+        "image_format": "JPEG",
+        "holding_institution": "Zentralbibliothek Zürich",
+        "shelfmark": "Rx 159",
+        "edition_identity": "Ardüser, XII books; engraved primary title, Zürich, Bodmer and 1627 agree. Imported text truncated after audience; expanded from inspected leaf, with normalized line breaks, long s and typographic variants; manuscript notes and device motto excluded.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "comparison_result": "Ardüser, XII books; engraved primary title, Zürich, Bodmer and 1627 agree. Imported text truncated after audience; expanded from inspected leaf, with normalized line breaks, long s and typographic variants; manuscript notes and device motto excluded.",
+      "rights": "Public Domain Mark 1.0; no image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    },
+    "bib-37": {
+      "item_id": "bib-37",
+      "initial_status": "no_local_image",
+      "final_status": "unverified",
+      "bibliographic_target": {
+        "author_or_editor": "Pierre Bourdín",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-37",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1639"
+      },
+      "imported_title": "Le Premier Inventaire des termes et pieces de la fortification.\nPrimvs Nomenclator Militaris ...",
+      "attempts": [
+        {
+          "method": "Internet Archive exact-year/person catalogue search",
+          "query": "mediatype:texts AND year:1639 AND (creator:\"Bourdín\")",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1639+AND+%28creator%3A%22Bourd%C3%ADn%22%29&output=json&rows=5&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator",
+          "num_found": 1,
+          "leads": [
+            {
+              "creator": "Pierre Bourdin",
+              "date": "1639-01-01T00:00:00Z",
+              "identifier": "bub_gb_Cet6utUmXigC",
+              "title": "Prima geometriae elementa ad vsum Academiae Mathematicae Collegij Claromontani Societatis Iesu, Parisijs Petrus Bourdin"
+            }
+          ],
+          "result": "Catalogue leads only; edition and title-leaf identity unverified."
+        },
+        {
+          "method": "general web discovery search",
+          "query": "Pierre Bourdín 1639 Le Premier Inventaire des termes et pieces de la fortification.\nPrimvs Nomenclator Militaris ... digitized",
+          "batch": 14,
+          "result": "See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch."
+        }
+      ],
+      "witness": null,
+      "comparison_result": "No inspected matching title leaf established in this bounded pass.",
+      "rights": "No newly accepted witness rights established. Historical lead-specific rights, where supplied, are preserved in recorded_source_rights; no new image redistributed.",
+      "recorded_source_rights": [],
+      "useful_leads": [
+        {
+          "url": "https://architectura.univ-tours.fr/livres-notice/l602/",
+          "status": "discovery lead; work/printing/leaf identity not accepted unless separately recorded as witness",
+          "qualification": "Related catalogue or digitization; date and title leaf still require checking."
+        }
+      ]
+    }
+  },
+  "web_leads_reference": "review/web_search_leads.json"
+}

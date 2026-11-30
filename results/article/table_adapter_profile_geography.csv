@@ -1,0 +1,6 @@
+extent,profiles,profile_n,profiles_percent,items,item_n,items_percent
+single_city,85,115,73.9,138,272,50.7
+single_region,15,115,13.0,56,272,20.6
+two_regions,14,115,12.2,65,272,23.9
+three_plus_regions,1,115,0.9,13,272,4.8
+Total,115,115,100.0,272,272,100.0

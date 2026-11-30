@@ -1,0 +1,900 @@
+{
+  "review_date": "2026-11-22",
+  "decision_source": "Assistant findings supplied by author; subsequent clarification explicitly replaces HFRLRC with the 1622 edition rather than removing it.",
+  "method": "Explicit additive overlays; frozen inputs preserved. Attached images visually read; catalogue pages retrieved separately. No semantic classifications or new image release permissions inferred.",
+  "items": {
+    "66HH5T": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Henri Guenon",
+        "city": "Paris",
+        "format": "8",
+        "key": "66HH5T",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Pratique nouvelle et universelle de la perspective sur les seules parties égales du compas de proportion, sans y adjouster aucune ligne d'optique",
+        "ustc_id": "6028505",
+        "year": "1640"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
+    },
+    "77RUJE": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Samuel Marolois",
+        "city": "The Hague",
+        "format": "2",
+        "key": "77RUJE",
+        "language": "LATIN",
+        "notes": "This work was\nreprinted often, among the years of publication are 1628, 1638, 1647 and 1662;\nit appeared in Dutch, German, French, and Latin separately and as part of\nMarolois’s Opera mathematical Œuvres mathematiques which appeared from\n1614 onwards. There is some language confusion in several of the editions\ntheir title page being in one language and the main text in another.",
+        "short_title": "Perspective contenant la theorie, et practique, d'icelle",
+        "ustc_id": "1021274",
+        "year": "1614"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
+    },
+    "E7J0Y4": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Pierre Forcadel",
+        "city": "Paris",
+        "format": "4",
+        "key": "E7J0Y4",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Le second livre de l'arithmetique ",
+        "ustc_id": "23228",
+        "year": "1556"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
+    },
+    "V3JZK3": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Erhard Schön",
+        "city": "Nuremberg",
+        "format": "4",
+        "key": "V3JZK3",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "Unnderweissung der proportzion unnd stellung der possen, liegent unnd stehend ab gestolen wie man das vor augen sicht in dem puchlein fur die jungenu geselenn unnd jungen zu unntherrichtung die zu der kunst lieb thragenn und in denn truck gepracht.1538.",
+        "ustc_id": "701822",
+        "year": "1538"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
+    },
+    "ZNLALU": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Gemma Frisius, Pierre Forcadel",
+        "city": "Paris",
+        "format": "4",
+        "key": "ZNLALU",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "L'arithmetique ",
+        "ustc_id": "37755",
+        "year": "1560"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
+    },
+    "70Q8M8": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Thomas Bradwardine, Pedro Ciruelo",
+        "city": "Paris",
+        "format": "4",
+        "key": "70Q8M8",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Breve compendium artis geometrie",
+        "ustc_id": "201284",
+        "year": "1495"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Author reports that this book has no title page, 22 November 2026."
+    },
+    "OT231L": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Hans Vredeman de Vries",
+        "city": "Antwerp",
+        "format": "2",
+        "key": "OT231L",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "Scenographiae, sive perspectivae",
+        "ustc_id": "409189",
+        "year": "1560"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Author reports that this book has no title page, 22 November 2026."
+    },
+    "DDUZGF": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Erhard Ratdolt",
+        "city": "Augsburg",
+        "format": "4",
+        "key": "DDUZGF",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "De institutione arithmetica",
+        "ustc_id": "743530",
+        "year": "1488"
+      },
+      "previous_source_evidence": {},
+      "outcome": "accepted supplied leaf; new visual transcription",
+      "source_url": "https://archive.org/details/ita-bnc-in1-00000520-001/page/n13/mode/2up",
+      "development_image": "review/research_assistant_2026-11-22/images/DDUZGF.png",
+      "image_sha256": "3ae096520a31a0e312a6b9fcaa3b415098ac44d5e83d26b36080ee8369f844ea"
+    },
+    "HFRLRC": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Hendrik Hondius",
+        "city": "The Hague",
+        "format": "2",
+        "key": "HFRLRC",
+        "language": "DUTCH",
+        "notes": "",
+        "short_title": "Onderwijsinge in de perspective conste",
+        "ustc_id": "1018598",
+        "year": "1623"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1622 throughout current item dating by author instruction, 22 November 2026; former date 1623 retained in provenance.",
+      "source_url": "https://www.google.co.il/books/edition/Onderwijsinge_in_de_perspective_conste/crlmAAAAcAAJ?hl=en&gbpv=1&dq=Onderwijsinge+in+de+perspective+conste&pg=PP7&printsec=frontcover",
+      "development_image": "review/research_assistant_2026-11-22/images/HFRLRC.png",
+      "image_sha256": "92a6d07bb5583cb704eb6a4d5f6cba9ea0a8994eb424d48d94fc1fecc881da11",
+      "catalogue_reference": "#/catalogue_records/1011178"
+    },
+    "UOH868": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Hans Lencker",
+        "city": "Nuremberg",
+        "format": "2",
+        "key": "UOH868",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "Perspectiva literaria. Das ist ein clerliche fuerreyssung wie man alle buchstaben des gantzen alphabets antiquitetischer oder roemischer schrifften auff mancherley art und stellung durch sondere kunstliche behende weys und weg so bißhero nit ans liecht kommen in die perspectif einer flachen ebnen bringen mag",
+        "ustc_id": "683517",
+        "year": "1567"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Excluded from current corpus and dependent exports."
+    },
+    "VQDBOK": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Claude Mydorge",
+        "city": "Paris",
+        "format": "8",
+        "key": "VQDBOK",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Examen du livre des Recreations mathematiques [with the text] et de ses problémes en geometric, mechanique, optique, & catoptrique Par C. Mydorge. (La Seconde (-Troisiesme) partie des Recreations mathematiques, etc.-Nottes sur les Recreations mathema",
+        "ustc_id": "6004199",
+        "year": "1638"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1639 throughout current item dating by author instruction, 22 November 2026; former date 1638 retained in provenance.",
+      "source_url": "https://www.google.co.il/books/edition/Examen_du_livre_des_recreations_mathemat/NwMOAAAAQAAJ?hl=en&gbpv=1&dq=Examen+du+livre+des+Recreations+mathematiques&pg=PA1&printsec=frontcover",
+      "development_image": "review/research_assistant_2026-11-22/images/VQDBOK.png",
+      "image_sha256": "0d19012bda0247bb6320983e4f194131223786f122a96a93e62732f9fe90e9ce",
+      "catalogue_reference": "#/catalogue_records/6814183"
+    },
+    "bib-174": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Charles de Bovelles, Jacques Lefèvre d'Étaples, Josse Clichtove",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-174",
+        "language": "LATIN",
+        "notes": "There is a handwritten \"title\" in the facsimilie. Transcription:\n\nEpitome compendiosaque introductio in libros arithmeticos divi Severini Boetii, adiecto familiari [Clichtovei] commentario dilucidata. Praxis numerandi certis quibusdam regulis (auctore Clichtoveo). Introductio in geometriam Caroli Bovilli. Astronomicon Stapulensis.\n\nTranslation:\n\nA concise and summary introduction to the arithmetical books of Saint Severinus Boethius, explained with an accessible commentary by [Clichtoveus].\nThe practice of calculation according to certain fixed rules (by Clichtoveus).\nAn introduction to geometry by Charles Bovillus (Charles de Bovelles).\nThe Astronomicon of the Stapulensian (i.e., Lefèvre d’Étaples).",
+        "short_title": "Epitome compendiosaque introductio in libros arithmeticos divi Severini Boetii, adjecto familiari commentario dilucidata. Praxis numerandi certis quibusdam regulis constricta. Introductio in geometriam sex libris distincta",
+        "ustc_id": "142874",
+        "year": "1503"
+      },
+      "previous_source_evidence": {
+        "title_page_status": "handwritten_substitute",
+        "notes": "Author decision: analyse the handwritten title as a title-page substitute on the same terms as a printed title. The supplied catalogue transcription has not yet been verified against the handwriting; no title transcription or segment is supplied on that basis alone."
+      },
+      "outcome": "Author reports that this book has no title page, 22 November 2026. Supersedes the earlier permission to analyse an unavailable handwritten substitute."
+    },
+    "Frankfurt_1506": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Imported title is only a question-mark placeholder, not a usable transcription. No title-page analysis exported."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Ambrosius Lacher",
+        "city": "Frankfurt",
+        "format": "4",
+        "key": "Frankfurt_1506",
+        "language": "LATIN",
+        "notes": "I suspect this is not a title page, but only a title. From eip: \"Preclarissimus liber elementorum Euclidis perspicacissimi. in artem Geometrie incipit quamfoelicissime\"",
+        "short_title": "Algorithmus mercatorrum variis proposicionibus eorundem contractibus inseruientibus multum decoratus",
+        "ustc_id": "610758",
+        "year": "1506"
+      },
+      "previous_source_evidence": {},
+      "outcome": "accepted supplied leaf; new visual transcription",
+      "source_url": "https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN769046347",
+      "development_image": "review/research_assistant_2026-11-22/images/Frankfurt_1506.png",
+      "image_sha256": "ac91e73178334f0ea537dbca1a299a9f871bff78f9c8580aef4e4cad0d166d55"
+    },
+    "Vicenza_1491": {
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Imported title is only a question-mark placeholder, not a usable transcription. No title-page analysis exported."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Leonardo Achati",
+        "city": "Vicenza",
+        "format": "2",
+        "key": "Vicenza_1491",
+        "language": "LATIN",
+        "notes": "We don't have the title page, and from the wording of the title we do have, I suspect there is no title page� The EiP title is: Preclarissimus liber elementorum Euclidis perspicacissimi: in artem Geometrie incipit quamfœlicissime:",
+        "short_title": "",
+        "ustc_id": "-",
+        "year": "1491"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
+    },
+    "bib-253": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-253_tp.png",
+        "image_sha256": "75599867767546acf2f885958b9e54d0ee933bd565265a6ed46e84b2b9dda94f",
+        "notes": "Image and transcription imprint read 1585, while retained item year is 1583 (also the starting year of ephemerides coverage). Printing/date association requires bibliographic resolution."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Johannes Stadius",
+        "city": "Lyon",
+        "format": "",
+        "key": "bib-253",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1583"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1585 throughout current item dating by author instruction, 22 November 2026; former date 1583 retained in provenance."
+    },
+    "bib-269": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-269_tp.png",
+        "image_sha256": "b5153d51ac5f885dc4c0a224bb1eff641790396edd767211ffd4a99119e2f655",
+        "notes": "Local image and imported transcription show 1625; retained item year is 1652. Work matches, printing/date association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Simon Stevin, Albert Girard",
+        "city": "Leiden",
+        "format": "",
+        "key": "bib-269",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "L'arithmetique",
+        "ustc_id": "1011749",
+        "year": "1625"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1625 throughout current item dating by author instruction, 22 November 2026; former date 1625 retained in provenance."
+    },
+    "bib-273": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-273_tp.png",
+        "image_sha256": "ed49e0887bbd4a5f7dad3662c678bd95bd9f0a0999fe1a2f4c13bbbb946d0488",
+        "notes": "Local image and imported transcription show 1684; retained item year is 1685. Work matches, printing/date association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Alain Manesson Mallet",
+        "city": "Amsterdam",
+        "format": "",
+        "key": "bib-273",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1685"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Author accepts printed date 1684 and publication/item date 1685. Keep 1685 item dating and 1684 on the leaf; printing/publication explanation is the accepted assistant assessment, not independently reconstructed issue history."
+    },
+    "bib-50": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-50_tp.png",
+        "image_sha256": "ebb8142774413b9bf634e2409a752ff57b573d6766159f4cdfdd73dc88394858",
+        "notes": "Image and imported transcription date 1577; retained item year is 1570. Work matches but printing/date association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Abel Foullon, Johann Niklaus Stupanus",
+        "city": "Basel",
+        "format": "",
+        "key": "bib-50",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1570"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1577 throughout current item dating by author instruction, 22 November 2026; former date 1570 retained in provenance."
+    },
+    "bib-99": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "bib-99_tp.png",
+        "image_sha256": "41f2f6f940258b5f81cd498968b8cf8ae3e671946d76fac2dda9dc5d00bf7b92",
+        "notes": "Image and imported transcription date 1697; retained item year is 1679. Work matches but printing/date association unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Johann Sebastian Gruber",
+        "city": "Nuremberg",
+        "format": "",
+        "key": "bib-99",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1697"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1697 throughout current item dating by author instruction, 22 November 2026; former date 1697 retained in provenance."
+    },
+    "ustc-15": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "ustc-7_tp.jpeg",
+        "image_sha256": "d268c56722032c776113dc06927b9d8ebf000a1128e4d77394e17cada92892ee",
+        "notes": "Correct-work image and imported text say 1634; frozen bibliographic year is 1630. Copy/year identity unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Jean Boulenger",
+        "city": "Paris",
+        "format": "",
+        "key": "ustc-15",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "La Géométrie pratique des lignes, des superficies et des corps",
+        "ustc_id": "6019393",
+        "year": "1630"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1634 throughout current item dating by author instruction, 22 November 2026; former date 1630 retained in provenance.",
+      "catalogue_reference": "#/catalogue_records/6035078"
+    },
+    "ustc-23": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "ustc-23_tp.jpeg",
+        "image_sha256": "af32384bdf160943178254ab9d5c60a1c02bce8269163dc1a864a7ef0410ce9e",
+        "notes": "Attached image is Malthus 1629 (now correctly associated with ustc-6), not Logocanon 1626. A matching Logocanon title has not yet been found locally."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Paris",
+        "format": "",
+        "key": "ustc-23",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Logocanon, ou Règle proportionnelle sur laquelle sont appliquées plusieurs lignes et figures... en faveur de ceux qui se délectent en la practique des divines mathématiques, par D. Henrion",
+        "ustc_id": "6018893",
+        "year": "1626"
+      },
+      "previous_source_evidence": {},
+      "outcome": "accepted supplied leaf; new visual transcription",
+      "source_url": "https://www.proquest.com/docview/2090304769?sourcetype=Books&imgSeq=8",
+      "development_image": "review/research_assistant_2026-11-22/images/ustc-23.png",
+      "image_sha256": "9ea296d91b916260cf0542e5e44534abd60c3b532f3d62a01edb9cf716f8622e"
+    },
+    "ustc-26": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "ustc-19_tp.jpeg",
+        "image_sha256": "1301b7f940072703405e7e2af4904284294d1bcd5c6c99ae384b15cdaabbab95",
+        "notes": "Correct-work image and imported first-volume text say 1623; frozen metadata says 1627, possibly a multi-volume/issue distinction. Do not silently assign this 1623 leaf to the 1627 item."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Paris",
+        "format": "",
+        "key": "ustc-26",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Mémoires mathématiques recueillis et dressez en faveur de la noblesse françoise. Premier [-second] volume",
+        "ustc_id": "6031841",
+        "year": "1627"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Selected first volume dates to 1623 by author finding and inspected PREMIER VOLUME / M. DC. XXIII leaf. It explicitly advertises SECONDE EDITION. Possible second-volume date 1627 and its earlier/reprint history remain uncertain; no second-volume title or date range is inferred. Existing USTC 6031841 is retained as the broader set reference, not independently verified as a first-volume-only record."
+    },
+    "ustc-8": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "ustc-25_tp.jpeg",
+        "image_sha256": "467c262bf221bc2d788a87fa2ecc5834f23a408d890f0a738ae534fea21266f4",
+        "notes": "Correct-work image and imported text say 1610; frozen bibliographic year is 1605. Copy/year identity unresolved."
+      },
+      "previous_metadata": {
+        "author_or_editor": "Charles de Bovelles",
+        "city": "Paris",
+        "format": "",
+        "key": "ustc-8",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Géométrie practique composée par... Charles de Bouëlles avec un Traicté des mesures géométriques, des hauteurs accessibles ou inaccessibles et de toutes choses pleines ou profondes, selon leur longueur, largeur et profondité, par M. Jean-Pierre de Mes",
+        "ustc_id": "6014616",
+        "year": "1605"
+      },
+      "previous_source_evidence": {},
+      "outcome": "Use 1610 throughout current item dating by author instruction, 22 November 2026; former date 1605 retained in provenance.",
+      "catalogue_notification": {
+        "status": "draft_not_sent",
+        "catalogue_year": "1605",
+        "requested_year": "1610",
+        "draft_path": "review/research_assistant_2026-11-22/ustc-6014616-notification.txt",
+        "note": "Live record still lists 1605. Exact image has atypical date M. DC V X.; preserve printed form and request catalogue review rather than silently regularizing it."
+      }
+    }
+  },
+  "catalogue_records": {
+    "1011178": {
+      "source_url": "https://www.ustc.ac.uk/editions/1011178",
+      "retrieved_date": "2026-11-22",
+      "response_sha256": "aa053288a9feb163bb6bf9942a55807aed1d3e8c348de216fa88c35be710bd1d",
+      "edition": {
+        "id": 691865,
+        "status": "Publish",
+        "status_detail": "Existing NB",
+        "type": "Book",
+        "sn": "1011178",
+        "heading": null,
+        "author_role_1": null,
+        "author_name_1": "Hondius, Henricus I",
+        "author_role_2": null,
+        "author_name_2": null,
+        "author_role_3": null,
+        "author_name_3": null,
+        "author_role_4": "",
+        "author_name_4": "",
+        "author_role_5": "",
+        "author_name_5": "",
+        "author_role_6": "",
+        "author_name_6": "",
+        "author_role_7": "",
+        "author_name_7": "",
+        "author_role_8": "",
+        "author_name_8": "",
+        "std_title": "Onderwijsinge in de perspective conste",
+        "std_imprint": "Den Haag, [Henricus I Hondius], Rotterdam, sold by Jan van III Waesberge, 1622",
+        "std_colophon": "",
+        "country": "Netherlands",
+        "region": "Netherlands (Northern)",
+        "place": "Rotterdam",
+        "printer_name_1": "Hondius, Henricus (I)",
+        "printer_name_2": "Waesberge, Jan van (III)",
+        "printer_name_3": null,
+        "printer_name_4": null,
+        "year": "1622",
+        "format": "2°",
+        "pagination": "ff. [50]",
+        "signatures": "?2 A-C4 (and 36 engraved folia) ",
+        "fingerprint_LOC": null,
+        "fingerprint_STCN": "162202 - b1 A ic : b2 C3 ken ",
+        "classification_1": "Art and Architecture",
+        "classification_2": null,
+        "classification_3": null,
+        "classification_4": null,
+        "language_1": "Dutch",
+        "language_2": null,
+        "language_3": null,
+        "language_4": null,
+        "female_author": 0,
+        "female_printer": 0,
+        "created_by": "",
+        "updated_by": "",
+        "created_at": null,
+        "updated_at": null
+      },
+      "digitisations": [
+        {
+          "ustc_edition_sn": "1011178",
+          "provider": "University of Amsterdam",
+          "url": "https://books.google.co.uk/books?id=crlmAAAAcAAJ&newbks=1&newbks_redir=0&dq=Onderwijsinge%20in%20de%20perspective%20conste&pg=PP3#v=onepage&q=Onderwijsinge%20in%20de%20perspective%20conste&f=false"
+        }
+      ],
+      "copies": [
+        {
+          "id": 565903,
+          "shelfmark": "OG 80-69",
+          "name": "Universiteitsbibliotheek Universiteit van Amsterdam",
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "icon": "country-flags/nl.png"
+        },
+        {
+          "id": 565904,
+          "shelfmark": "51 A 17:2",
+          "name": "Stadsbibliotheek",
+          "city": "Haarlem",
+          "country": "Netherlands",
+          "icon": "country-flags/nl.png"
+        },
+        {
+          "id": 565905,
+          "shelfmark": "716.k.6:4",
+          "name": "British Library",
+          "city": "London",
+          "country": "United Kingdom",
+          "icon": "country-flags/gb.png"
+        },
+        {
+          "id": 557477,
+          "shelfmark": "Ashm. 1753",
+          "name": "Bodleian Library",
+          "city": "Oxford",
+          "country": "United Kingdom",
+          "icon": "country-flags/gb.png"
+        }
+      ]
+    },
+    "6814183": {
+      "source_url": "https://www.ustc.ac.uk/editions/6814183",
+      "retrieved_date": "2026-11-22",
+      "response_sha256": "1907d96d71fda89f688ca3b3f4969d81f7c5f275f2d612f4a81e27180280a11c",
+      "edition": {
+        "id": 16530,
+        "status": "Publish",
+        "status_detail": "",
+        "type": "Book",
+        "sn": "6814183",
+        "heading": null,
+        "author_role_1": null,
+        "author_name_1": "Mydorge, Claude",
+        "author_role_2": null,
+        "author_name_2": null,
+        "author_role_3": null,
+        "author_name_3": null,
+        "author_role_4": null,
+        "author_name_4": null,
+        "author_role_5": null,
+        "author_name_5": null,
+        "author_role_6": null,
+        "author_name_6": null,
+        "author_role_7": "",
+        "author_name_7": "",
+        "author_role_8": "",
+        "author_name_8": "",
+        "std_title": "Examen du liure des Recreations mathematiques:",
+        "std_imprint": "Rouen, chez Charles Osmont, 1639",
+        "std_colophon": "",
+        "country": "France",
+        "region": "France",
+        "place": "Rouen",
+        "printer_name_1": "Osmont, Charles",
+        "printer_name_2": null,
+        "printer_name_3": null,
+        "printer_name_4": null,
+        "year": "1639",
+        "format": "8°",
+        "pagination": "pp. [16] 280, 106, 12, 39 [1]",
+        "signatures": "A-F8 G6 H-R8 S4, 2A-D8 2A-2C8 2D4, A-B8 C4",
+        "fingerprint_LOC": "o-a- ur3. i-m- mesa 3 1639R 1",
+        "fingerprint_STCN": null,
+        "classification_1": "Mathematics",
+        "classification_2": null,
+        "classification_3": null,
+        "classification_4": null,
+        "language_1": "French",
+        "language_2": null,
+        "language_3": null,
+        "language_4": null,
+        "female_author": 0,
+        "female_printer": 0,
+        "created_by": "",
+        "updated_by": "",
+        "created_at": null,
+        "updated_at": null
+      },
+      "digitisations": [],
+      "copies": [
+        {
+          "id": 2629951,
+          "shelfmark": "",
+          "name": "Centrale Bibliotheek van de Universiteit Gent",
+          "city": "Gent",
+          "country": "Belgium",
+          "icon": "country-flags/be.png"
+        },
+        {
+          "id": 2629873,
+          "shelfmark": "",
+          "name": "Bibliothèque municipale",
+          "city": "Châlons-en-Champagne",
+          "country": "France",
+          "icon": "country-flags/fr.png"
+        },
+        {
+          "id": 6907409,
+          "shelfmark": null,
+          "name": "Bibliothèque-discothèque intercommunale",
+          "city": "Verdun",
+          "country": "France",
+          "icon": "country-flags/fr.png"
+        },
+        {
+          "id": 6907408,
+          "shelfmark": "F.B. in-8° AT 1",
+          "name": "Bibliothèque municipale",
+          "city": "Versailles",
+          "country": "France",
+          "icon": "country-flags/fr.png"
+        },
+        {
+          "id": 6907406,
+          "shelfmark": "33/473 Bd. 1",
+          "name": "Universitäts- und Landesbibliothek",
+          "city": "Darmstadt",
+          "country": "Germany",
+          "icon": "country-flags/de.png"
+        },
+        {
+          "id": 6907407,
+          "shelfmark": null,
+          "name": "Slotts Biblioteket",
+          "city": "Skokloster",
+          "country": "Sweden",
+          "icon": "country-flags/se.png"
+        }
+      ]
+    },
+    "6035078": {
+      "source_url": "https://www.ustc.ac.uk/editions/6035078",
+      "retrieved_date": "2026-11-22",
+      "response_sha256": "c24b0ec8996d2ea1e39a114f213ca7e1937d52c1740b2b7e5357bf9766377b5a",
+      "edition": {
+        "id": 788943,
+        "status": "Publish",
+        "status_detail": "",
+        "type": "Book",
+        "sn": "6035078",
+        "heading": null,
+        "author_role_1": null,
+        "author_name_1": "Boulenger, Jean",
+        "author_role_2": null,
+        "author_name_2": null,
+        "author_role_3": "",
+        "author_name_3": "",
+        "author_role_4": "",
+        "author_name_4": "",
+        "author_role_5": "",
+        "author_name_5": "",
+        "author_role_6": "",
+        "author_name_6": "",
+        "author_role_7": "",
+        "author_name_7": "",
+        "author_role_8": "",
+        "author_name_8": "",
+        "std_title": "La Géométrie pratique, ou Nouvelle méthode de toiser et arpenter toutes sortes de grandeurs",
+        "std_imprint": "Paris, Pierre Charpentier, 1634",
+        "std_colophon": "",
+        "country": "France",
+        "region": "France",
+        "place": "Paris",
+        "printer_name_1": "Charpentier, Pierre",
+        "printer_name_2": "",
+        "printer_name_3": "",
+        "printer_name_4": "",
+        "year": "1634",
+        "format": "4°",
+        "pagination": "pp. XII, 214",
+        "signatures": null,
+        "fingerprint_LOC": "",
+        "fingerprint_STCN": "",
+        "classification_1": "Mathematics",
+        "classification_2": null,
+        "classification_3": null,
+        "classification_4": null,
+        "language_1": "French",
+        "language_2": null,
+        "language_3": null,
+        "language_4": null,
+        "female_author": 0,
+        "female_printer": 0,
+        "created_by": "",
+        "updated_by": "",
+        "created_at": null,
+        "updated_at": null
+      },
+      "digitisations": [],
+      "copies": [
+        {
+          "id": 1891151,
+          "shelfmark": "",
+          "name": "Bibliothèque nationale de France",
+          "city": "Paris",
+          "country": "France",
+          "icon": "country-flags/fr.png"
+        }
+      ]
+    },
+    "6014616": {
+      "source_url": "https://www.ustc.ac.uk/editions/6014616",
+      "retrieved_date": "2026-11-22",
+      "response_sha256": "8bbf84041fb2783b6395e58a0444f0cf14f86c09fe8f36bf29f353d1e2d33524",
+      "edition": {
+        "id": 146418,
+        "status": "Publish",
+        "status_detail": "",
+        "type": "Book",
+        "sn": "6014616",
+        "heading": null,
+        "author_role_1": null,
+        "author_name_1": "Bovelles, Charles de",
+        "author_role_2": null,
+        "author_name_2": null,
+        "author_role_3": "",
+        "author_name_3": "",
+        "author_role_4": "",
+        "author_name_4": "",
+        "author_role_5": "",
+        "author_name_5": "",
+        "author_role_6": "",
+        "author_name_6": "",
+        "author_role_7": "",
+        "author_name_7": "",
+        "author_role_8": "",
+        "author_name_8": "",
+        "std_title": "Géométrie practique composée par... Charles de Bouëlles avec un Traicté des mesures géométriques, des hauteurs accessibles ou inaccessibles et de toutes choses pleines ou profondes, selon leur longueur, largeur et profondité, par M. Jean-Pierre de Mes",
+        "std_imprint": "Paris, Denise Cavellat, 1605",
+        "std_colophon": "",
+        "country": "France",
+        "region": "France",
+        "place": "Paris",
+        "printer_name_1": "Cavellat, Denise",
+        "printer_name_2": "",
+        "printer_name_3": "",
+        "printer_name_4": "",
+        "year": "1605",
+        "format": "8°",
+        "pagination": "pp. 316",
+        "signatures": null,
+        "fingerprint_LOC": "",
+        "fingerprint_STCN": "",
+        "classification_1": "Mathematics",
+        "classification_2": null,
+        "classification_3": null,
+        "classification_4": null,
+        "language_1": "French",
+        "language_2": null,
+        "language_3": null,
+        "language_4": null,
+        "female_author": 0,
+        "female_printer": 0,
+        "created_by": "",
+        "updated_by": "",
+        "created_at": null,
+        "updated_at": null
+      },
+      "digitisations": [
+        {
+          "ustc_edition_sn": "6014616",
+          "provider": "ProQuest Early European Books",
+          "url": "https://search.proquest.com/docview/2090298556"
+        }
+      ],
+      "copies": [
+        {
+          "id": 3597721,
+          "shelfmark": "",
+          "name": "Bibliothèque nationale de France",
+          "city": "Paris",
+          "country": "France",
+          "icon": "country-flags/fr.png"
+        }
+      ]
+    }
+  },
+  "duplicate_candidate": {
+    "items": [
+      "ustc-15",
+      "ustc-34"
+    ],
+    "ustc_id": "6035078",
+    "status": "matching copy and edition; not merged in this intake",
+    "reason": "Correction introduces same catalogue identity; same diagram, manuscript inscriptions and stamps on two independently imported image files. Membership consolidation remains explicit follow-up."
+  },
+  "populations": {
+    "previous": {
+      "items": 842,
+      "in_comparison_1482_1705": 810,
+      "in_geography_1482_1705": 288,
+      "in_elements_representatives_1482_1705": 259
+    },
+    "current": {
+      "items": 841,
+      "in_comparison_1482_1705": 809,
+      "in_geography_1482_1705": 288,
+      "in_elements_representatives_1482_1705": 259
+    },
+    "reason": "UOH868 removed; HFRLRC and VQDBOK replaced under stable keys. Boulenger duplicate not yet consolidated."
+  }
+}

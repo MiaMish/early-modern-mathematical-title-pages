@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Focused source-level rights review before private publication export; original scientific records and historical rights fields retained.",
+  "author_confirmations": {
+    "euclid_in_print_version": "May 2025, version 2",
+    "other_transcriptions": "Non-EiP title-page texts independently transcribed from historical facsimiles during the study",
+    "source": "Author replies in this publication-export chat, 30 November 2026",
+    "facsimile_metadata": "Author explicitly treats rights information in elements-dh/ocrflow/store/items_metadata as validated."
+  },
+  "euclid_in_print": {
+    "title": "Euclid in print, 1482–1703. A catalogue of the editions of the Elements and other Euclidean works",
+    "creators": [
+      "Benjamin Wardhaugh",
+      "Philip Beeley",
+      "Yelda Nasifoglu"
+    ],
+    "version": "2",
+    "release_date": "May 2025",
+    "url": "https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf",
+    "sha256": "3d3f45e2281362403b3fdb461a5057691d13f6a4106fb9c14dc554f8973a8942",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "license_location": "PDF page 2; release number and date on the same page.",
+    "scope": "Catalogue-derived text and contents retain attribution and noncommercial conditions. No transfer of facsimile permissions or relicensing under the study CC BY grant.",
+    "version_note": "The author confirms version 2 as the import source. The older 2020 DOI 10.5281/zenodo.4269490 identifies release 1, which separately has the same licence; it is not mislabelled as the version-2 file."
+  },
+  "bnf": {
+    "license": "Etalab Open Licence",
+    "terms_urls": [
+      "https://www.bnf.fr/fr/conditions-de-reutilisations-des-donnees-de-la-bnf",
+      "https://catalogue.bnf.fr/conditions.do"
+    ],
+    "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+    "scope": "BnF descriptive bibliographic/authority metadata, not Gallica image bytes or other institutions’ records.",
+    "attribution": "Bibliothèque nationale de France; preserve ARK/source URLs. Retained dataset/crawl snapshot captured 21 November 2026; source-level review 30 November 2026. Original remote retrieval dates were not recorded and are not invented."
+  },
+  "ustc": {
+    "operator": "Universal Short Title Catalogue, University of St Andrews",
+    "urls_checked": [
+      "https://www.ustc.ac.uk/",
+      "https://www.ustc.ac.uk/about",
+      "https://www.st-andrews.ac.uk/terms/"
+    ],
+    "finding": "USTC states free access but no explicit metadata redistribution licence was found in its about page, site routes or displayed application terms/footer. JavaScript library MIT notices apply to software, not catalogue metadata. General University terms reserve rights, but their precise application to the selected USTC extract is not assumed.",
+    "status": "unresolved_source_level_reuse_basis",
+    "decision_needed": "Confirm an existing USTC reuse agreement or obtain source-level confirmation for the selected catalogue snapshot and derivative metadata before public release. No external message sent."
+  },
+  "independent_transcriptions": {
+    "basis": "Author confirms non-EiP texts independently transcribed during the study from historical facsimiles.",
+    "license": "CC-BY-4.0 for the research contribution to the extent rights subsist; underlying historical text remains distinct.",
+    "scope": "Non-EiP text group and explicitly documented new study transcriptions. This does not transfer rights in facsimile image representations."
+  },
+  "validated_metadata": {
+    "source": "elements-dh/ocrflow/store/items_metadata/shelfmarks.csv",
+    "sha256": "c30d7d262a1ffd1ff2e651be86885c04c832b31758931c74df57512ba1794bde",
+    "policy": "Only exact source-copy matches on item ID, volume, scan URL, image filename and shelfmark; no permission transfer across copies. No new images bundled."
+  }
+}

@@ -1,0 +1,10 @@
+category_id,label,total,yes,no,uncertain,unknown,unassessed,binary_n,percent_all,percent_binary
+euclid_use_foundation,Foundation,52,25,27,0,0,0,52,48.1,48.1
+euclid_use_practical_foundation,Practical foundation,52,21,31,0,0,0,52,40.4,40.4
+euclid_use_extraction_incorporation,Extraction or incorporation,52,19,33,0,0,0,52,36.5,36.5
+euclid_use_interpretation,Interpretation,52,15,36,1,0,0,51,28.8,29.4
+euclid_use_authority,Authority,52,7,45,0,0,0,52,13.5,13.5
+euclid_use_accompanying_work,Accompanying work,52,7,45,0,0,0,52,13.5,13.5
+euclid_use_reorganization,Reorganization,52,6,46,0,0,0,52,11.5,11.5
+euclid_use_methodological_model,Methodological model,52,3,49,0,0,0,52,5.8,5.8
+euclid_use_correction_contestation,Correction or contestation,52,3,48,1,0,0,51,5.8,5.9

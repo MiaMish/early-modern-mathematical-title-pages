@@ -1,0 +1,96 @@
+{
+  "snapshot_date": "2026-11-21",
+  "sources": [
+    {
+      "name": "items",
+      "origin": "euclid-title-pages-research",
+      "path": "data/metadata/items_print.csv",
+      "sha256": "390a074c215ba8ced05993977cfd2eaf479b3259553a8dcd9e9a68f1b1802499",
+      "purpose": "Frozen research input"
+    },
+    {
+      "name": "elements",
+      "origin": "euclid-title-pages-research",
+      "path": "data/metadata/metadata_elements_print.csv",
+      "sha256": "189fef2278d5ceb71260201beb372ffa4046448c69907d171e066a612d9f5fef",
+      "purpose": "Frozen research input"
+    },
+    {
+      "name": "features",
+      "origin": "euclid-title-pages-research",
+      "path": "data/analysis_ready/title_page_corpus.csv",
+      "sha256": "2c9293355ceeb86bdf5ae9b612b40db67dc1a7fe725a81bd892c154d5fa84819",
+      "purpose": "Frozen research input"
+    },
+    {
+      "name": "ecology",
+      "origin": "euclid-title-pages-research",
+      "path": "data/analysis_ready/elements_ecology.csv",
+      "sha256": "ea161baec0d0487f4776e57af66f8b571c19eb88542532843cd6575558c58e05",
+      "purpose": "Frozen research input"
+    },
+    {
+      "name": "mapping",
+      "origin": "euclid-title-pages-research",
+      "path": "data/raw/title_page_to_subject_representative_map.csv",
+      "sha256": "e1110587f26277e120db89e9c907afc90ae6678da60d394d5bc9c899539a4804",
+      "purpose": "Frozen research input"
+    },
+    {
+      "name": "transcriptions",
+      "origin": "elements-dh",
+      "path": "ocrflow/store/items_metadata/paratext_transcriptions.csv",
+      "sha256": "56e624f5d8bf56a5fc1c87b612e8a2776adfc2f02d1bb730bcf2afb12e8f32b6",
+      "purpose": "Additive primary-evidence import; no replacement of frozen analytical metadata"
+    },
+    {
+      "name": "source_copies",
+      "origin": "elements-dh",
+      "path": "ocrflow/store/items_metadata/shelfmarks.csv",
+      "sha256": "7cf3b64ddc0a14c9475dfff2888b6e61b79f91a10d22019690c6ff8e8371377f",
+      "purpose": "Additive primary-evidence import; no replacement of frozen analytical metadata"
+    },
+    {
+      "name": "corpus_memberships",
+      "origin": "elements-dh",
+      "path": "ocrflow/store/items_metadata/corpuses.csv",
+      "sha256": "5b36669340b4c0a936c1278ea9d479d4e9571921494d4a8bc67b0e6948386fb3",
+      "purpose": "Additive primary-evidence import; no replacement of frozen analytical metadata"
+    },
+    {
+      "name": "related_items",
+      "origin": "elements-dh",
+      "path": "ocrflow/store/items_metadata/items_print_elements_or_selected_studies.csv",
+      "sha256": "97a6138f6188224535cd71674e5db7ee752ccafb5a354507c14e62bf9e6579e3",
+      "purpose": "Additive primary-evidence import; no replacement of frozen analytical metadata"
+    },
+    {
+      "name": "reprint_clusters",
+      "origin": "elements-dh",
+      "path": "ocrflow/store/items_metadata/clusters.csv",
+      "sha256": "8dbcb029d3e98bf0df2e9bd1620e2c864c6ea439a09d69b459daf61388439ac8",
+      "purpose": "Additive primary-evidence import; no replacement of frozen analytical metadata"
+    },
+    {
+      "name": "cluster_items",
+      "origin": "elements-dh",
+      "path": "ocrflow/store/items_metadata/cluster_items.csv",
+      "sha256": "646539143dc5ee000b333414aa31bb107f298a8ab5bfd5eedeb8c2a1e7dfdc54",
+      "purpose": "Additive primary-evidence import; no replacement of frozen analytical metadata"
+    },
+    {
+      "name": "manuscript",
+      "origin": "euclid-title-pages-research",
+      "path": "writing/working-draft/main.tex",
+      "sha256": "ebbbb6fffee74a779c6d95c322db1c840eb86864470b74b326959a1c33626ce7",
+      "purpose": "Frozen research input"
+    },
+    {
+      "name": "geography_keys",
+      "origin": "euclid-title-pages-research",
+      "path": "data/base_keys/title_page_elements_print_geography_keys.txt",
+      "sha256": "695e54a646bbff256ac7d111738e08660bbe75cf08f4f4886528f81da54ebb06",
+      "purpose": "Frozen research input"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "date": "2026-11-22",
+  "author_rule": "If an edition appears in eip_corpus, its title-page text is verified even when no local image is retained. No new image inspection or redistribution permission inferred.",
+  "membership_evidence": "Frozen corpus_memberships origin_eip_csv in research_inputs.json;222 retained members.",
+  "Chinese_titles": "Author explicitly confirms the four-character headings are complete title texts.",
+  "selected_volumes": "Author selects volume1 for Florence1690 andRouen_and_Paris1685; preserve full imports below.",
+  "items": {
+    "Beijing_1607": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Beijing_1607. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "幾何原本\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "88bedaad71ce1fe3e9722bf6cc4afd62f0d60c2dbd993220d64b45eb2d7ecf9f"
+    },
+    "Beijing_1611": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Beijing_1611. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "幾何原本\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "88bedaad71ce1fe3e9722bf6cc4afd62f0d60c2dbd993220d64b45eb2d7ecf9f"
+    },
+    "Beijing_1629": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Beijing_1629. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "天學初函\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "589afc9b50ba0e99b066fe93390eb5e1eb3fe6291bfa84b72b527291c195d5a7"
+    },
+    "Brussels_1701": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Brussels_1701. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "LOS SEIS PRIMEROS LIBROS, ONZE, Y DOZE, DE LOS ELEMENTOS GEOMETRICOS DEL FAMOSO PHILOSOPHO\nEUCLIDES MEGARENSE, Amplificado de nuevas Demonstraciones, Por el Sargento General de Batalla Don SEBASTIAN FERNANDEZ DE MEDRANO, Director de la Academia Real y Militar de los Payses-Bajos. Y que Dirije Al Exmo. Señor Marques de BEDMAR, y de ASSENTAR, &c.\n\nEN BRUSELAS. En Casa de LAMBERTO MARCHANT\nMercader de Libros al Buen Pastor. CON PRIVILEGIO.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "d7d69561020e8230ff53a9f5efe920e497ee3b902b83dd1d28456700ab425dbc"
+    },
+    "Florence_1690": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Florence_1690. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "Vol. 1: ELEMENTI PIANI, E SOLIDI D’EVCLIDE AGL’-ILLVSTRISSIMI SIG. DELL’ACCADEMIA DE’ NOBILI.\nVol. 2: QVINTO LIBRO DEGLI ELEMENTI D’EVCLIDE, OVVERO SCIENZA VNIVERSALE DELLE PROPORZIONI SPIEGATA COLLA DOTTRINA DEL GALILEO, Con nuov’ordine\ndistesa, e pubblicata da Vincenzio Viviani ultimo suo Discepolo.\n\nVol. 1: IN FIRENZE, Da Cesare, e Francesco Bindi. 1690.\nPer il Carlieri all’Insegna di S. Luigi. Con Licenza de’ Superiori.\nVol. 2: IN FIRENZE, Per Cesare, e Francesco Bindi 1690. E si vende all’Insegna di San Luigi Con licenza de’ Super.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "c5d2a84e0162846bb24f000e56c5447df37b23198128a248dd301a4e1d7cce31"
+    },
+    "Kiel_Hamburg_and_Leipzig_1697": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Kiel_Hamburg_and_Leipzig_1697. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "Samuel Reyhers, JCti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutscher Sprache vorgestellter EUCLIDES, Dessen VI. erste Bücher auf sonderbahre Art, Mit Algebraischen Zeichen, also eingerichtet sind, daß man derselben Beweise auch in andern Sprachen gebrauchen kan.\n\nKiel, Bey Benjamin Schillern, in Hamburg und Leipzig zu bekommen, Jm Jahr 1697.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "3a40e0b74d57f6ee166b590ae488eba183ca6c7ff51d21f8c80928d628442350"
+    },
+    "Lausanne_1683": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lausanne_1683. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "LES ELEMENS D’EUCLIDE EXPLIQVEZ D’UNE MANIERE nouvelle & tres facile. AVEC L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques. PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES.\n\nA LAUSANNE, Chez DAVID GENTIL. M. DC. LXXXIII.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "c43d5a394dc0e120eb59e0f902d386c50019bf058f4c33f04f89617dc6a14626"
+    },
+    "London_1703": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/London_1703. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most Easy Method. With the Uses of each PROPOSI-TION In all the Parts of the MATHEMATICKS. By Claude Francois Milliet D’Chales, a Jesuite. Done out of FRENCH, Corrected and Augmented, and Illustrated with Nine Copper Plates, and the Effigies of EVCLID, By Reeve Williams, Philomath.\n\nLONDON; Printed for A. Lea, Globemaker, at the Atlas and Hercules in Cheap-side, near Friday-street, 1703.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "4243e3a05f6f6b3b150510e040fe4c3facfc39cf83d8e46aecdfe652578f9da6"
+    },
+    "Lyon_1646": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lyon_1646. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "LES QVINZE LIVRES DES ELEMENTS GEOMETRIQVES D’EVCLIDE MEGARIEN. Traduits de Grec en François, & augmentez de plusieurs figures & demonstrations, auec la correction des erreurs commises és autres traductions. Dediez à MONSEIGNEVR l’Illustrissime & Reuerendissime CARDINAL de Lyon. Par PIERRE MARDELÉ Professeur és Mathematiques.\n\nA LYON, Chez SIMON RIGAVD, Marchand Libraire, ruë Merciere, à l’Escu de Venize. M. DC. XLVI.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "63dc80b811d615ab7605912dd8a3032ff0761d0519a099470a63c3ff22f9d9e8"
+    },
+    "Lyon_1660": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lyon_1660. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "EVCLIDIS ELEMENTORVM Libri octo. Ad faciliorem captum accommodati. AVCTORE P. CLAVDIO FRANCISCO MILLIET\nDECHALES, Camberiensi Societ. IESV.\n\nLVGDVNI, Apud BENEDICTVM CORAL, in vico Mer-catorio. M. DC. LX. Cum Priuilegio Regis.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "4fdb1f22a76bc7a1c7476829577fe0d67104e7df27399450778b4903538f58de"
+    },
+    "Naples_1702": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Naples_1702. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "EVCLIDIS ELEMENTA ex Traditione Federici Commandini\n\nNEAPOL 1702 APVD CAROLVM PORPORA\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "c6b8ce78354495a06388ab0ef57f9ed9d2b6aaef8df5e9487968b02765ef4e9c"
+    },
+    "Paris_1545": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1545. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "Euclides.\n\nPARISIIS. Apud Lud. Grandinum, è regione gymnasij Mar-iani sub signo galli. 1545.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "893efdafa8ceb03aee508d8d2f0a0196b4b42d90715472a5b3688a2d96cb48c3"
+    },
+    "Paris_1552": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1552. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "Euclidis elementorum LIBER DECIMVS, PETRO Montaureo interprete. Ad Ioannem Bellaïum Cardinalem.\n\nLVTETIAE, Apud Vascosanum, uia Iacobæa ad insigne Fontis. M. D. LII. CVM PRIVILEGIO.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "7ea5fc20304f72d89ddfff3295074964ccb2e2678eaee21892af4f963ad80689"
+    },
+    "Paris_1602": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1602. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIAM, E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA, ADIMPLETIS PRAETER\nMAIORVM SPEM, QVAE HACTEnus deerant, solidorum regu-larium conferentijs ac inscriptionibus. Accessit decimussextus liber, ac solidorum regularium sibi inuicem inscriptorum collationibus. Nouissimè collati sunt decimusseptimus & decimusoctauus, priori editioni quodammodo polliciti, de componendorum, inscribendo-rum, & conferendorum compositorum solidorum inuentis, ordine & numero absoluti. AVTHORE D. FRANCISCO FLVSSATE CAN-DALLA. AD CAROLVM IX. CHRISTIANISSIMVM GALLIARVM REGEM.\n\nLVTETIAE PARISIORVM, ANNO 1602.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "8c1fb9a9c78a95f2748e01892c6f41f71db2382bdcb1fca133f75fe01dd0436c"
+    },
+    "Paris_1626a": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1626a. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "ELEMENTORVM EVCLIDIS LIBRI XVI. CVM ADDITION-IBVS MAVROLYCI ET CANDALLÆ. ET OPTICORVM LIBRI V.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "a89546fd2cc3e2edfe28316f58d646917cb3a4b856943cfdfd19df700d06bf6e"
+    },
+    "Paris_1630": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1630. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "LES SIX PREMIERS LIVRES DES ELEMENS D’EVCLIDE, Extraicts & tirez de ses Oeuures Mathematiques, Traduits de Latin en François, Par D. HENRION Mathematicien.\n\nA PARIS, Chez SAMVEL THIBOVST, au Palais en la gallerie des Prisonniers. M. DC. XXX. Auec Priuilege du Roy.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "332ac9b686ebf9aa8afeeab42a26c436ecf8e8eb288bc3cf95fee26dd55f307e"
+    },
+    "Paris_1682": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1682. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION.\n\nA PARIS, Chez ESTIENNE MICHALLET, ruë S. Jacques, à l’Image S. Paul, proche la Fontaine Saint Severin. M. DC. LXXXII. AVEC PRIVILEGE DV ROY.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "de86b2a4563550cdde1666cd712e233e070fc981bd473862f16c78b66d077b51"
+    },
+    "Rome_1629": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rome_1629. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM\nLibri cum parte Vndecimi Ex maioribus CLAVII Commentariis in commodiorem formam contracti. RERVMQ. MATHEMATI-CARVM CHRISTOPHORI GRIENBERGERI OENOHALLENSIS è Societate IESV OPUSCVLVM PRIMVM.\n\nROMAE, Apud Hæredem Bartholomæi Zannetti. 1629.\nSuperiorum permissu.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "e95e36332a0447a452e55611e4b3bb7426497eaf72b9d8c50d03e614b2655701"
+    },
+    "Rouen_1649": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_1649. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "LES QVINZE LIVRES DES ELEMENTS D’EVCLIDE. Traduicts de Latin en François: Par D. HENRION Mathematicien. CINQVIESME EDITION. Reueuë, corrigée, & de beaucoup augmentée\n\nA ROVEN, Chez CLEMENT MALASSIS, prés le grand Portail nostre Dame. M. DC. XLIX.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "0196be380bc79869ab3964ab2ef640b3f31aef8e603fa6594633200a51e51660"
+    },
+    "Rouen_and_Paris_1677": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_and_Paris_1677. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "Les quinze livres des elemens geometriques d’Euclide. Traduits et commentez par D. Henrion Mathematicien. Derniere edition. Reveuë et augmentée de plusieurs figures, et du Livre des Donnez du même Auteur.\n\nA Rouen, & se vend à Paris, chez Jean d’Houry, au bout du Pont-Neuf, sur le quay des Augustins, à l’image de S. Jean. M. DC. LXXVII\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "2c214614a29259d1a282c5ab2df6ab2b7a0a918b282fed2e2bce5f67ed2660a2"
+    },
+    "Rouen_and_Paris_1685": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_and_Paris_1685. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "[Vol. 1]: LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE, Et son Livre des DONNEZ, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes; Et un Traité sommaire de l’Algebre. Par le Sieur HENRION. TOME I.\n[Vol. 2]: LES QUINZE LIVRES DES ELEMENS GEOMETRIQUES D’EUCLIDE, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes. Par le Sieur HENRION. TOME II.\n\n[Vol. 1] Imprimez à Roüen, & se vendent A PARIS, Chez\nJ. JOMBERT, prês des Augustins, à l’Image Notre Dame. M. DC. LXXXV.\n[Vol. 2] Imprimez à Roüen, & se vendent A PARIS, Chez J. JOMBERT, prês des Augustins, à l’Image Notre-Dame. M. DC. LXXXV.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "66e66ddd8a03e436ee98e7e7d7f119b4ef1690da91abfbe6cb9f7353b82ee681"
+    },
+    "Strasbourg_1599": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Strasbourg_1599. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΠΡΩΤΟΝ. EVCLIDIS ELE-\nMENTVM primum. PRO ACADEMIA ARgentinensi.\n\nARGENTORATI TYPIS IOsiæ Rihelij, per Andream Rietschium. Anno 1599.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "b99830882322bc9114228710e795ee9acdc545d283b2b42e36f773535a9b90de"
+    },
+    "Venice_1641": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Venice_1641. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "EVCLIDIS ELEMENTORVM Libri VI Ad Per Illm. et Eccum. D.\nD. Ioannem Libiolam Philosophum. ac Medicum. insignum:\n\nVENETIIS M.D. C.XLI. APVD TVRRINVM.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "6c2e07c2d0c02c704398ccf3c62be40ffa8c9b11260e083b4f68610db47124f9"
+    },
+    "Wittenberg_1661": {
+      "previous_comparison": {
+        "status": "no_local_image",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Wittenberg_1661. Outcome remains unverified; access failures/empty results do not prove absence."
+      },
+      "previous_transcription": "EUCLIDIS ELEMENTORUM LIBRI XIII. Succinctis & per-\nspicuis demonstrationibus comprehensi à D. Ambrosio Rhodio, Kembergensi, Mathematum Super: Professore publico in Academia Leucorea. Editio novissima, priore Correctior & Emendatior.\n\nWITTEBERGÆ, Typis & impensis Jobi Wilh. Fincelij, Anno M. DC. LXI.\n",
+      "membership": "origin_eip_csv",
+      "verification": "Author-verified EiP text, no local image inspection.",
+      "verified_transcription_sha256": "4ffa3683061f51cc6bba89cc6ec0acd8724d45bcffee4b4b692eb17e81205c84"
+    }
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "date": "2026-11-21",
+  "method": "Explicit catalogue subject copied as bibliographic rationale; exact existing ID/year/place required. Excludes unresolved title-source conflicts, missing texts and no-title-page records. Never inferred from absence of an EiP tag. Item-specific visual rationales take precedence.",
+  "items": {
+    "0CKY65": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "45029",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/45029",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "4ZSED7": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "688550",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/688550",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "5J1UUA": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23254",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23254",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "6AMYTJ": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23230",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23230",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "6PMNRZ": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "145738",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/145738",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Amsterdam_1634": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "2022211",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/2022211",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "B80KIT": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "1731005",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/1731005",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "BKH4JK": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3071409",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3071409",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Basel_1558": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "654852",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/654852",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "E4JQEB": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23247",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23247",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "FA6MQ0": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "504669",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/504669",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Hardy-4": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6041292",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6041292",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Hardy-5": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6028221",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6028221",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Hardy-6": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6030807",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6030807",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "JT4H92": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Art and Architecture;Mathematics;Music. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3004814",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3004814",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "K7DERJ": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Art and Architecture;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "659349",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/659349",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Leipzig_1549": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "654436",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/654436",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "London_1651": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3067003",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3067003",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "London_1695": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3128413",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3128413",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "London_1696": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3130905",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3130905",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "London_1700": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3132716",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3132716",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Lyon_1669": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6099928",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6099928",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "MorisS-12-1": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6074752",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6074752",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "MorisS-7-1": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6040983",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6040983",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "NYJL4C": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3007428",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3007428",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "OGXS5A": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6902855",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6902855",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Paris_1545": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "200620",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/200620",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Paris_1609": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6026094",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6026094",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Paris_1630": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6003127",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6003127",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Paris_1661": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6164257",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6164257",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Paris_1695": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6101501",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6101501",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Rouen_1649": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6811239",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6811239",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Strasbourg_1529": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "710249",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/710249",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "TDJC06": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Almanacs, Calendars and Prognostications;Astrology and Cosmography;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "2536684",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/2536684",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "TJONV6": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23263",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23263",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "UEIZFO": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "19644",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/19644",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "UQI2BV": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "2031601",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/2031601",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "UX662Y": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "2004215",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/2004215",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "VWMZ7L": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "152233",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/152233",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "WWE4ON": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "1550212",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/1550212",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "Wittenberg_1661": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Classical Authors;Mathematics;Science. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "2589624",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/2589624",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "X5YBIB": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "39209",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/39209",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "XHZ2XV": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "110639",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/110639",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "YUHFFF": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Music. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "675926",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/675926",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-10": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23433",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23433",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-115": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3120650",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3120650",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-117": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "1012958",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/1012958",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-120": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3047920",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3047920",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-123": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "152457",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/152457",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-133": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3061501",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3061501",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-145": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "5056363",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/5056363",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-146": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "5056364",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/5056364",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-184": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "1010632",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/1010632",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-195": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3135222",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3135222",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-213": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Astrology and Cosmography;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "1035104",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/1035104",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-221": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3017439",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3017439",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-222": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "503714",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/503714",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-234": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3075243",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3075243",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-263": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23232",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23232",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-268": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "1009154",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/1009154",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-279": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "3133834",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/3133834",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-3": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "23239",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/23239",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "bib-7": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Travel. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "507303",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/507303",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-10": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6019018",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6019018",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-11": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6026871",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6026871",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-12": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6028259",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6028259",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-13": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Book Trade;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6040268",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6040268",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-14": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6018486",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6018486",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-16": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Astrology and Cosmography;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6014623",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6014623",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-17": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Economics;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6038799",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6038799",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-18": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6010564",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6010564",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-19": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Educational Books;Mathematics;Multilingual Book. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6036900",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6036900",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-2": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6010179",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6010179",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-20": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6029597",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6029597",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-21": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6020345",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6020345",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-24": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6033586",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6033586",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-25": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6028235",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6028235",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-27": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Educational Books;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6032117",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6032117",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-29": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6017214",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6017214",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-3": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6011987",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6011987",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-33": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6017044",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6017044",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-39": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6032076",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6032076",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-4": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6032559",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6032559",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-40": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6023406",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6023406",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-41": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Book Trade;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6032540",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6032540",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-45": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Religious. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6028340",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6028340",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-46": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6040009",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6040009",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-47": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6032521",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6032521",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-50": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6011994",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6011994",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-53": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6040979",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6040979",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-55": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6009866",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6009866",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-56": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6009758",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6009758",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-57": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6015020",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6015020",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-58": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6014004",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6014004",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-6": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Military Handbooks. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6022904",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6022904",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-60": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6033007",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6033007",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-63": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Travel. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6039095",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6039095",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-7": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6035084",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6035084",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-9": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6019182",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6019182",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+    },
+    "ustc-15": {
+      "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+      "ustc_id": "6035078",
+      "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6035078",
+      "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit. Former ustc-34 rationale retained on canonical ustc-15 after the author-confirmed duplicate merge."
+    }
+  }
+}

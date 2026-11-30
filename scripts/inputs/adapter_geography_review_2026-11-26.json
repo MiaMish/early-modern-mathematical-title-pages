@@ -1,0 +1,3748 @@
+{
+  "scheme_version": "adapter-profile-geography-1",
+  "date": "2026-11-26",
+  "provenance": "Authored fixed region map plus deterministic derivation from current active released bibliographic metadata; no transcriptions, source witnesses or individual-person authority enrichment.",
+  "prior_author_adjustments": {
+    "items": {
+      "Strasbourg_1538": {
+        "profile_id": "profile_42a26b8a7912260c",
+        "value": "single_city",
+        "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+      },
+      "Strasbourg_1559": {
+        "profile_id": "",
+        "value": "unassessed",
+        "rationale": "No imported adapter profile; retained in the active item denominator."
+      },
+      "Basel_1546a": {
+        "profile_id": "",
+        "value": "unassessed",
+        "rationale": "No imported adapter profile; retained in the active item denominator."
+      },
+      "Basel_1570": {
+        "profile_id": "",
+        "value": "unassessed",
+        "rationale": "No imported adapter profile; retained in the active item denominator."
+      },
+      "s.l_1650": {
+        "profile_id": "",
+        "value": "unassessed",
+        "rationale": "No imported adapter profile; retained in the active item denominator."
+      }
+    },
+    "profiles": {
+      "profile_42a26b8a7912260c": {
+        "profile_id": "profile_42a26b8a7912260c",
+        "profile_label": "Josias Rihel (?)",
+        "item_ids": [
+          "Strasbourg_1538"
+        ],
+        "place_ids": [
+          "place_ccfb0935d5defa3a"
+        ],
+        "region_ids": [
+          "german_lands"
+        ],
+        "missing_place_item_ids": [],
+        "value": "single_city"
+      }
+    }
+  },
+  "author_assignment_provenance": "scripts/inputs/adapter_profile_decisions_2026-11-26.json",
+  "scope_item_ids": [
+    "70Q8M8",
+    "8DP4C1",
+    "Alcala_1637",
+    "Amsterdam_1616",
+    "Amsterdam_1618",
+    "Amsterdam_1626",
+    "Amsterdam_1634",
+    "Amsterdam_1652",
+    "Amsterdam_1660",
+    "Amsterdam_1662",
+    "Amsterdam_1683",
+    "Amsterdam_1695",
+    "Amsterdam_1697",
+    "Amsterdam_1700",
+    "Amsterdam_1700b",
+    "Amsterdam_1701",
+    "Amsterdam_1701b",
+    "Amsterdam_1702",
+    "Ansbach_1610",
+    "Antwerp_1645",
+    "Antwerp_1654",
+    "Antwerp_1665",
+    "Antwerp_1672",
+    "Arnhem_1603",
+    "Arnhem_1605",
+    "Arnhem_1605a",
+    "Augsburg_1555",
+    "Bamberg_1677",
+    "Basel_1533",
+    "Basel_1537",
+    "Basel_1546",
+    "Basel_1546a",
+    "Basel_1550",
+    "Basel_1558",
+    "Basel_1562",
+    "Basel_1570",
+    "Bologna_1629",
+    "Bologna_1651",
+    "Bologna_1651a",
+    "Bologna_1684",
+    "Bologna_1686",
+    "Brussels_1688",
+    "Brussels_1689",
+    "Brussels_1701",
+    "Cambridge_1655",
+    "Cambridge_1657",
+    "Cambridge_1665",
+    "Cambridge_1703",
+    "Cologne_1556",
+    "Cologne_1564",
+    "Cologne_1580",
+    "Cologne_1587",
+    "Cologne_1591",
+    "Cologne_1600",
+    "Cologne_1602",
+    "Cologne_1607",
+    "Cologne_1607a",
+    "Cologne_1612",
+    "Cologne_1627",
+    "Douai_1620",
+    "Douai_1625",
+    "Douai_1633",
+    "Ferrara_1628",
+    "Florence_1573",
+    "Florence_1690",
+    "Frankfurt_1506",
+    "Frankfurt_1607",
+    "Frankfurt_1654",
+    "Frankfurt_1674",
+    "GY5QLD",
+    "Geneva_1610",
+    "Geneva_1611",
+    "Geneva_1628",
+    "Graz_1636",
+    "Hamburg_1633",
+    "Hamburg_1638",
+    "IC4Y79",
+    "Ingolstadt_1617",
+    "JTZKPV",
+    "Kiel_Hamburg_and_Leipzig_1697",
+    "Kiel_and_Leipzig_1699",
+    "Lausanne_1683",
+    "Le_Mans_1663",
+    "Leiden_1599",
+    "Leiden_1606",
+    "Leiden_1607",
+    "Leiden_1617",
+    "Leiden_1691",
+    "Leiden_1692",
+    "Leiden_and_Amsterdam_1673",
+    "Leipzig_1549",
+    "Leipzig_1577",
+    "London_1570",
+    "London_1620",
+    "London_1651",
+    "London_1654",
+    "London_1659",
+    "London_1660",
+    "London_1661",
+    "London_1678",
+    "London_1680–81",
+    "London_1685",
+    "London_1685a",
+    "London_1686",
+    "London_1687",
+    "London_1696",
+    "London_1703",
+    "London_1705",
+    "Lyon_1557",
+    "Lyon_1603",
+    "Lyon_1645",
+    "Lyon_1646",
+    "Lyon_1660",
+    "Lyon_1669",
+    "Lyon_1672",
+    "Lyon_1674",
+    "Lyon_1675",
+    "Lyon_1690",
+    "Lübeck_and_Frankfurt_1699",
+    "Madrid_1585",
+    "Madrid_1665",
+    "Mainz_1611_1612",
+    "Messina_1558",
+    "Milan_1671",
+    "Milan_1702",
+    "Naples_1679",
+    "Naples_1701",
+    "Naples_1702",
+    "Nuremberg_1625",
+    "Osnabrück_1676",
+    "Oxford_1685",
+    "Oxford_1701",
+    "Oxford_1703",
+    "Oxford_1705",
+    "Oxford_London_1700",
+    "Padua_1694",
+    "Paris_1500",
+    "Paris_1507",
+    "Paris_1511",
+    "Paris_1516",
+    "Paris_1516a",
+    "Paris_1527",
+    "Paris_1531",
+    "Paris_1536",
+    "Paris_1538",
+    "Paris_1544",
+    "Paris_1545",
+    "Paris_1549",
+    "Paris_1551",
+    "Paris_1551a",
+    "Paris_1552",
+    "Paris_1557",
+    "Paris_1557a",
+    "Paris_1557b",
+    "Paris_1558",
+    "Paris_1558a",
+    "Paris_1564",
+    "Paris_1565",
+    "Paris_1566",
+    "Paris_1566a",
+    "Paris_1566b",
+    "Paris_1573",
+    "Paris_1578",
+    "Paris_1598",
+    "Paris_1598a",
+    "Paris_1602",
+    "Paris_1604",
+    "Paris_1605",
+    "Paris_1609",
+    "Paris_1610",
+    "Paris_1612",
+    "Paris_1613",
+    "Paris_1615",
+    "Paris_1621",
+    "Paris_1622",
+    "Paris_1623",
+    "Paris_1624",
+    "Paris_1625",
+    "Paris_1626a",
+    "Paris_1629",
+    "Paris_1630",
+    "Paris_1631",
+    "Paris_1632",
+    "Paris_1632a",
+    "Paris_1634",
+    "Paris_1639",
+    "Paris_1640",
+    "Paris_1643",
+    "Paris_1643b",
+    "Paris_1644",
+    "Paris_1644a",
+    "Paris_1644b",
+    "Paris_1644c",
+    "Paris_1652",
+    "Paris_1654",
+    "Paris_1654a",
+    "Paris_1667",
+    "Paris_1675",
+    "Paris_1677a",
+    "Paris_1682",
+    "Paris_1682a",
+    "Paris_1683",
+    "Paris_1685",
+    "Paris_1690",
+    "Paris_1693",
+    "Paris_1697",
+    "Pesaro_1572",
+    "Pesaro_1619",
+    "Pesaro_1619a",
+    "Pisa_1658",
+    "Rome_1545",
+    "Rome_1545a",
+    "Rome_1574",
+    "Rome_1589",
+    "Rome_1591",
+    "Rome_1594",
+    "Rome_1603",
+    "Rome_1609",
+    "Rome_1629",
+    "Rome_1655",
+    "Rome_1679",
+    "Rome_1680",
+    "Rome_1695",
+    "Rotterdam_1632",
+    "Rotterdam_1647",
+    "Rotterdam_1661",
+    "Rotterdam_1681",
+    "Rouen_1649",
+    "Rouen_1676",
+    "Rouen_and_Paris_1677",
+    "Rouen_and_Paris_1683",
+    "Rouen_and_Paris_1685",
+    "Seville_1576",
+    "Siena_1691",
+    "Strasbourg_1538",
+    "Strasbourg_1557",
+    "Strasbourg_1559",
+    "Strasbourg_1564",
+    "Strasbourg_1564a",
+    "Strasbourg_1564b",
+    "Strasbourg_1566",
+    "Strasbourg_1570",
+    "Strasbourg_1570a",
+    "Strasbourg_1571",
+    "Strasbourg_1571a",
+    "Strasbourg_1572",
+    "Strasbourg_1599",
+    "T4DFPF",
+    "TTORPR",
+    "The_Hague_1690",
+    "Uppsala_1642",
+    "Urbino_1575",
+    "Utrecht_1647",
+    "Venice_1482",
+    "Venice_1498a",
+    "Venice_1505",
+    "Venice_1509",
+    "Venice_1510",
+    "Venice_1543",
+    "Venice_1565",
+    "Venice_1569",
+    "Venice_1575",
+    "Venice_1585",
+    "Venice_1586",
+    "Venice_1603",
+    "Venice_1641",
+    "Venice_1647",
+    "Vicenza_1491",
+    "Vienna_1694",
+    "WWE4ON",
+    "Wittenberg_1564",
+    "Wittenberg_1609",
+    "Wittenberg_1634",
+    "Wittenberg_1661",
+    "Würzburg_1661",
+    "ZNLALU",
+    "ZQA6JR",
+    "s.l_1650"
+  ],
+  "profiles": {
+    "profile_0025e77e83e2428b": {
+      "profile_id": "profile_0025e77e83e2428b",
+      "profile_label": "Marinus Neapolitanus",
+      "item_ids": [
+        "T4DFPF"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_006f509ccb86c2c6": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "profile_label": "Georges Fournier",
+      "item_ids": [
+        "Cambridge_1665",
+        "London_1654",
+        "Paris_1643b",
+        "Paris_1644a",
+        "Paris_1654",
+        "Paris_1654a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2fd95429758cb7f6",
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england",
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_02ca05911f284d3e": {
+      "profile_id": "profile_02ca05911f284d3e",
+      "profile_label": "Giovanni Alfonso Borelli",
+      "item_ids": [
+        "Pisa_1658",
+        "Rome_1679",
+        "Rome_1695"
+      ],
+      "place_ids": [
+        "place_3a5487d85516b7c1",
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_03452bcec3878656": {
+      "profile_id": "profile_03452bcec3878656",
+      "profile_label": "Jonas Moore",
+      "item_ids": [
+        "London_1680–81"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_043f8936afcf60a1": {
+      "profile_id": "profile_043f8936afcf60a1",
+      "profile_label": "Claude Richard",
+      "item_ids": [
+        "Antwerp_1645"
+      ],
+      "place_ids": [
+        "place_d868fedaeb7e1799"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_0474618bde4a90f9": {
+      "profile_id": "profile_0474618bde4a90f9",
+      "profile_label": "Pietro Antonio Cataldi",
+      "item_ids": [
+        "8DP4C1"
+      ],
+      "place_ids": [
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_05916625ad89aca6": {
+      "profile_id": "profile_05916625ad89aca6",
+      "profile_label": "Johannes Scheubel",
+      "item_ids": [
+        "Augsburg_1555",
+        "Basel_1550"
+      ],
+      "place_ids": [
+        "place_821aea3f9607c908",
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "german_lands",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_080ec56cc52e0940": {
+      "profile_id": "profile_080ec56cc52e0940",
+      "profile_label": "Simon Marius",
+      "item_ids": [
+        "Ansbach_1610"
+      ],
+      "place_ids": [
+        "place_081812eaf9a38dc5"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_0a88876712cb1bac": {
+      "profile_id": "profile_0a88876712cb1bac",
+      "profile_label": "Pedro Ambrosio Ondériz",
+      "item_ids": [
+        "Madrid_1585"
+      ],
+      "place_ids": [
+        "place_a155812d6814063c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_0a92b0c321d9b269": {
+      "profile_id": "profile_0a92b0c321d9b269",
+      "profile_label": "Valentin Naboth",
+      "item_ids": [
+        "Cologne_1556"
+      ],
+      "place_ids": [
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_1038704807ac0242": {
+      "profile_id": "profile_1038704807ac0242",
+      "profile_label": "Frans van Schooten",
+      "item_ids": [
+        "Amsterdam_1662",
+        "Leiden_1617"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_1211fc058c933fcc": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "profile_label": "Isaac Barrow",
+      "item_ids": [
+        "Cambridge_1655",
+        "Cambridge_1657",
+        "London_1659",
+        "London_1660",
+        "London_1678",
+        "London_1685",
+        "London_1686",
+        "London_1687",
+        "London_1705",
+        "Osnabrück_1676"
+      ],
+      "place_ids": [
+        "place_03bfe07684b6406a",
+        "place_2fd95429758cb7f6",
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_1331c45456c9289f": {
+      "profile_id": "profile_1331c45456c9289f",
+      "profile_label": "Giovanni Ricci",
+      "item_ids": [
+        "Bologna_1651",
+        "Bologna_1651a",
+        "Bologna_1686"
+      ],
+      "place_ids": [
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_16bf8f77319d80d7": {
+      "profile_id": "profile_16bf8f77319d80d7",
+      "profile_label": "Joachim Kammermeister, Georg Joachim Rhäticus",
+      "item_ids": [
+        "Leipzig_1549"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_175dc400d01612fc": {
+      "profile_id": "profile_175dc400d01612fc",
+      "profile_label": "Florimond du Puy",
+      "item_ids": [
+        "Paris_1612"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_17cb8bed2779eb92": {
+      "profile_id": "profile_17cb8bed2779eb92",
+      "profile_label": "Luca Pacioli",
+      "item_ids": [
+        "Venice_1509"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_183f302ebb28fb04": {
+      "profile_id": "profile_183f302ebb28fb04",
+      "profile_label": "Anton Ernst Burckhard von Pirckenstein",
+      "item_ids": [
+        "Lübeck_and_Frankfurt_1699",
+        "Vienna_1694"
+      ],
+      "place_ids": [
+        "place_09309c7f804d4a4d",
+        "place_b66f033c7a4bfb35",
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_1b7bca992ac9e7c1": {
+      "profile_id": "profile_1b7bca992ac9e7c1",
+      "profile_label": "Joannes Sthen",
+      "item_ids": [
+        "Wittenberg_1564"
+      ],
+      "place_ids": [
+        "place_76fab3abc2227ee8"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_1ba8fb6fc81cc791": {
+      "profile_id": "profile_1ba8fb6fc81cc791",
+      "profile_label": "D. Joanni Franciso Polo",
+      "item_ids": [
+        "Bologna_1684"
+      ],
+      "place_ids": [
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_1ff63b1e9927602a": {
+      "profile_id": "profile_1ff63b1e9927602a",
+      "profile_label": "Guiseppe Auria",
+      "item_ids": [
+        "Rome_1591",
+        "Rome_1609"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_22c4c56f2728b195": {
+      "profile_id": "profile_22c4c56f2728b195",
+      "profile_label": "Claas Janszen Vooght",
+      "item_ids": [
+        "Amsterdam_1695"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_2642ad4a63559af4": {
+      "profile_id": "profile_2642ad4a63559af4",
+      "profile_label": "Nasir al-Din al-Tusi",
+      "item_ids": [
+        "Rome_1594"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_2b55c20b49544634": {
+      "profile_id": "profile_2b55c20b49544634",
+      "profile_label": "Christopher Clavius, Christoph Grienberger",
+      "item_ids": [
+        "Rome_1629",
+        "Rome_1655",
+        "s.l_1650"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [
+        "s.l_1650"
+      ],
+      "value": "unassessed"
+    },
+    "profile_2da08f920a7d72fb": {
+      "profile_id": "profile_2da08f920a7d72fb",
+      "profile_label": "Jacques Peletier, Jean de Tournes",
+      "item_ids": [
+        "Geneva_1611",
+        "Geneva_1628"
+      ],
+      "place_ids": [
+        "place_4e671d402bbcff03"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_38a65e246e1e8824": {
+      "profile_id": "profile_38a65e246e1e8824",
+      "profile_label": "Charles Malapert de Mons",
+      "item_ids": [
+        "Douai_1620",
+        "Douai_1625",
+        "Douai_1633"
+      ],
+      "place_ids": [
+        "place_081df5729dc041e1"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_3db93f24e8f469c6": {
+      "profile_id": "profile_3db93f24e8f469c6",
+      "profile_label": "Leonardo Fioravanti",
+      "item_ids": [
+        "Naples_1679"
+      ],
+      "place_ids": [
+        "place_f4caef00e98759b2"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_42a26b8a7912260c": {
+      "profile_id": "profile_42a26b8a7912260c",
+      "profile_label": "Josias Rihel (?)",
+      "item_ids": [
+        "Strasbourg_1538",
+        "Strasbourg_1559"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_436a784545cc1976": {
+      "profile_id": "profile_436a784545cc1976",
+      "profile_label": "Honorat de Meynier",
+      "item_ids": [
+        "Paris_1624",
+        "Paris_1652"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_44fec511128bbb7d": {
+      "profile_id": "profile_44fec511128bbb7d",
+      "profile_label": "Ignazio Danti",
+      "item_ids": [
+        "Florence_1573"
+      ],
+      "place_ids": [
+        "place_0197a97f9d431f70"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_474b0945d65fe662": {
+      "profile_id": "profile_474b0945d65fe662",
+      "profile_label": "Henry Briggs",
+      "item_ids": [
+        "London_1620"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_49f52ef2354a4787": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "profile_label": "André Tacquet",
+      "item_ids": [
+        "Amsterdam_1683",
+        "Amsterdam_1701b",
+        "Antwerp_1654",
+        "Antwerp_1665",
+        "Antwerp_1672",
+        "Padua_1694",
+        "WWE4ON"
+      ],
+      "place_ids": [
+        "place_161311082323ac87",
+        "place_3205a9fac41f067f",
+        "place_a93158e39133612a",
+        "place_d868fedaeb7e1799"
+      ],
+      "region_ids": [
+        "italy",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_4b69d8c4536d8c12": {
+      "profile_id": "profile_4b69d8c4536d8c12",
+      "profile_label": "Pierre de Montdoré",
+      "item_ids": [
+        "Paris_1551a",
+        "Paris_1552"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_4b850f677b6a41ed": {
+      "profile_id": "profile_4b850f677b6a41ed",
+      "profile_label": "John Leeke, George Serle",
+      "item_ids": [
+        "London_1661"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_4ca23ad06fd2a65a": {
+      "profile_id": "profile_4ca23ad06fd2a65a",
+      "profile_label": "Claude Hardy",
+      "item_ids": [
+        "Paris_1625"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_4e813f5e5c7b8dca": {
+      "profile_id": "profile_4e813f5e5c7b8dca",
+      "profile_label": "Ambrosius Lacher",
+      "item_ids": [
+        "Frankfurt_1506"
+      ],
+      "place_ids": [
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_50caecb58b49f900": {
+      "profile_id": "profile_50caecb58b49f900",
+      "profile_label": "Martinus Erici Gestrinius",
+      "item_ids": [
+        "Uppsala_1642"
+      ],
+      "place_ids": [
+        "place_79b341254a4dd285"
+      ],
+      "region_ids": [
+        "scandinavia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_52055edf9eaa09ed": {
+      "profile_id": "profile_52055edf9eaa09ed",
+      "profile_label": "Sebastián Fernández de Medrano",
+      "item_ids": [
+        "Brussels_1688",
+        "Brussels_1701"
+      ],
+      "place_ids": [
+        "place_251e36de143906c0"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_5277bab7369766d1": {
+      "profile_id": "profile_5277bab7369766d1",
+      "profile_label": "Leonardo Achati",
+      "item_ids": [
+        "Vicenza_1491"
+      ],
+      "place_ids": [
+        "place_29f3c927ed57ab61"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_53036088f0e763d8": {
+      "profile_id": "profile_53036088f0e763d8",
+      "profile_label": "Antonio de Nájera, Juan de la Rocha",
+      "item_ids": [
+        "Madrid_1665"
+      ],
+      "place_ids": [
+        "place_a155812d6814063c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_536eecf07888b54f": {
+      "profile_id": "profile_536eecf07888b54f",
+      "profile_label": "Christian Herlin",
+      "item_ids": [
+        "Basel_1537",
+        "Basel_1546",
+        "Basel_1558"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_53bf141259e75f2c": {
+      "profile_id": "profile_53bf141259e75f2c",
+      "profile_label": "Niccolò Tartaglia",
+      "item_ids": [
+        "Venice_1543",
+        "Venice_1565",
+        "Venice_1569",
+        "Venice_1585",
+        "Venice_1586"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_54cf98f6536c0ca0": {
+      "profile_id": "profile_54cf98f6536c0ca0",
+      "profile_label": "Federico Commandino, Valerio Spacciuoli",
+      "item_ids": [
+        "Pesaro_1619",
+        "Pesaro_1619a",
+        "Urbino_1575"
+      ],
+      "place_ids": [
+        "place_0bc21329679fa59d",
+        "place_c34fbc0dd3d6a57d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_5509d3418f90dd0f": {
+      "profile_id": "profile_5509d3418f90dd0f",
+      "profile_label": "Jan Pietersz Dou, Sebastian Curtius",
+      "item_ids": [
+        "Amsterdam_1618",
+        "Amsterdam_1634"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_5682224260ddec10": {
+      "profile_id": "profile_5682224260ddec10",
+      "profile_label": "Pietro Paolo Caravaggi",
+      "item_ids": [
+        "Milan_1671",
+        "Milan_1702"
+      ],
+      "place_ids": [
+        "place_700d623a8572392b"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_578cb0634c7ac4e4": {
+      "profile_id": "profile_578cb0634c7ac4e4",
+      "profile_label": "Antonio Possevino",
+      "item_ids": [
+        "Cologne_1607a",
+        "Venice_1603"
+      ],
+      "place_ids": [
+        "place_2c8d33366efcc63c",
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_593b8eca1c0730e5": {
+      "profile_id": "profile_593b8eca1c0730e5",
+      "profile_label": "Christoffer Dybvad",
+      "item_ids": [
+        "Arnhem_1603",
+        "Arnhem_1605",
+        "Arnhem_1605a",
+        "Lyon_1603"
+      ],
+      "place_ids": [
+        "place_7ef484480d540b97",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_5949e6bad6d0be99": {
+      "profile_id": "profile_5949e6bad6d0be99",
+      "profile_label": "Gilles François Gottignies",
+      "item_ids": [
+        "ZQA6JR"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_5e072252dd7c4b35": {
+      "profile_id": "profile_5e072252dd7c4b35",
+      "profile_label": "Pierre Le Mardelé",
+      "item_ids": [
+        "Lyon_1645",
+        "Lyon_1646",
+        "Paris_1622",
+        "Paris_1632a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_5ea16f1dd2b7cd0c": {
+      "profile_id": "profile_5ea16f1dd2b7cd0c",
+      "profile_label": "Vitale Giordano da Bitonto",
+      "item_ids": [
+        "Rome_1680"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_5ebe3c489afea10b": {
+      "profile_id": "profile_5ebe3c489afea10b",
+      "profile_label": "John Keill",
+      "item_ids": [
+        "Oxford_1701"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6212974ae0d32afc": {
+      "profile_id": "profile_6212974ae0d32afc",
+      "profile_label": "Jean Prestet",
+      "item_ids": [
+        "Paris_1675"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6365f5288429ae41": {
+      "profile_id": "profile_6365f5288429ae41",
+      "profile_label": "Jacques Rohault, Claude Clerselier",
+      "item_ids": [
+        "Paris_1682a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_647e29c1531b9ffd": {
+      "profile_id": "profile_647e29c1531b9ffd",
+      "profile_label": "Thomas Rudd",
+      "item_ids": [
+        "London_1651"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6781c40d25940b6a": {
+      "profile_id": "profile_6781c40d25940b6a",
+      "profile_label": "Marin Mersenne (?)",
+      "item_ids": [
+        "Paris_1626a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6a6f8ce84db7d4f5": {
+      "profile_id": "profile_6a6f8ce84db7d4f5",
+      "profile_label": "Gemma Frisius, Pierre Forcadel",
+      "item_ids": [
+        "ZNLALU"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6b4034040d02b135": {
+      "profile_id": "profile_6b4034040d02b135",
+      "profile_label": "Simon Grynaeus",
+      "item_ids": [
+        "Basel_1533"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6d1da31d49efbc79": {
+      "profile_id": "profile_6d1da31d49efbc79",
+      "profile_label": "Claude-François Milliet Dechales, Amatus Varcin",
+      "item_ids": [
+        "Lyon_1690"
+      ],
+      "place_ids": [
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6d8e08c37218e10c": {
+      "profile_id": "profile_6d8e08c37218e10c",
+      "profile_label": "Jacobo Kresa",
+      "item_ids": [
+        "Brussels_1689"
+      ],
+      "place_ids": [
+        "place_251e36de143906c0"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_6ea7af957667ac19": {
+      "profile_id": "profile_6ea7af957667ac19",
+      "profile_label": "Johann Lanz",
+      "item_ids": [
+        "Bologna_1629",
+        "Ingolstadt_1617"
+      ],
+      "place_ids": [
+        "place_37df49a3fde81854",
+        "place_d0732809d104cc18"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_7220a77cfbe73289": {
+      "profile_id": "profile_7220a77cfbe73289",
+      "profile_label": "Unidentified adapter (Basel Boethius 1546/1570)",
+      "item_ids": [
+        "Basel_1546a",
+        "Basel_1570"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_726127e14d410495": {
+      "profile_id": "profile_726127e14d410495",
+      "profile_label": "Johannes de Sacrobosco",
+      "item_ids": [
+        "Paris_1500",
+        "Paris_1507",
+        "Paris_1511",
+        "Paris_1516a",
+        "Paris_1527",
+        "Paris_1531",
+        "Paris_1538"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_7f20f749ab83db30": {
+      "profile_id": "profile_7f20f749ab83db30",
+      "profile_label": "Caterino Doino",
+      "item_ids": [
+        "Ferrara_1628",
+        "Venice_1641",
+        "Venice_1647"
+      ],
+      "place_ids": [
+        "place_e43f23901930a2d2",
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_881cd45e9a5c0b39": {
+      "profile_id": "profile_881cd45e9a5c0b39",
+      "profile_label": "Gaspar Schott",
+      "item_ids": [
+        "Bamberg_1677",
+        "Frankfurt_1674",
+        "Würzburg_1661"
+      ],
+      "place_ids": [
+        "place_4608f473a0459978",
+        "place_d87bbba40456f5a5",
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_8897745856e39b92": {
+      "profile_id": "profile_8897745856e39b92",
+      "profile_label": "Denis Henrion",
+      "item_ids": [
+        "Paris_1615",
+        "Paris_1621",
+        "Paris_1623",
+        "Paris_1630",
+        "Paris_1631",
+        "Paris_1632",
+        "Rouen_1649",
+        "Rouen_1676",
+        "Rouen_and_Paris_1677",
+        "Rouen_and_Paris_1683",
+        "Rouen_and_Paris_1685"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_faa311f00af54684"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_9879ca6fb6374cf6": {
+      "profile_id": "profile_9879ca6fb6374cf6",
+      "profile_label": "Pierre de la Ramée",
+      "item_ids": [
+        "Paris_1545",
+        "Paris_1549",
+        "Paris_1558a"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_9e5465f0ae46cd0f": {
+      "profile_id": "profile_9e5465f0ae46cd0f",
+      "profile_label": "François de Foix-Candale",
+      "item_ids": [
+        "Cologne_1602",
+        "Paris_1566",
+        "Paris_1578",
+        "Paris_1602"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "france",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_9eaf51fc056c99ff": {
+      "profile_id": "profile_9eaf51fc056c99ff",
+      "profile_label": "Albrecht Dürer, Joachim Camerarius",
+      "item_ids": [
+        "JTZKPV"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_a2f95d15c0080b12": {
+      "profile_id": "profile_a2f95d15c0080b12",
+      "profile_label": "André Tacquet, William Whiston",
+      "item_ids": [
+        "Cambridge_1703"
+      ],
+      "place_ids": [
+        "place_ee8cb716aec4df76"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_a6e287294b913e0d": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "profile_label": "Conrad Dasypodius",
+      "item_ids": [
+        "Strasbourg_1557",
+        "Strasbourg_1564",
+        "Strasbourg_1564a",
+        "Strasbourg_1564b",
+        "Strasbourg_1570",
+        "Strasbourg_1570a",
+        "Strasbourg_1571",
+        "Strasbourg_1571a",
+        "Strasbourg_1572"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_a715b60e20a361ad": {
+      "profile_id": "profile_a715b60e20a361ad",
+      "profile_label": "Porpora",
+      "item_ids": [
+        "Naples_1702"
+      ],
+      "place_ids": [
+        "place_f4caef00e98759b2"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_a887d94f17ff3231": {
+      "profile_id": "profile_a887d94f17ff3231",
+      "profile_label": "Jacob Willemsz",
+      "item_ids": [
+        "Amsterdam_1660",
+        "Hamburg_1633",
+        "Hamburg_1638"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_f7b86edd31804c39"
+      ],
+      "region_ids": [
+        "german_lands",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_a891a8331a828131": {
+      "profile_id": "profile_a891a8331a828131",
+      "profile_label": "Samuel Reyher",
+      "item_ids": [
+        "Kiel_Hamburg_and_Leipzig_1697",
+        "Kiel_and_Leipzig_1699"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541",
+        "place_d5b4a27282994fef",
+        "place_f7b86edd31804c39"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_a9114e7779528e4f": {
+      "profile_id": "profile_a9114e7779528e4f",
+      "profile_label": "Johannes Vögelin, Johann Alexander Brassicanus",
+      "item_ids": [
+        "TTORPR"
+      ],
+      "place_ids": [
+        "place_b66f033c7a4bfb35"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_ab48841d020c7e80": {
+      "profile_id": "profile_ab48841d020c7e80",
+      "profile_label": "Pierre Bourdín",
+      "item_ids": [
+        "Paris_1643"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_ae1ad648cf5c694b": {
+      "profile_id": "profile_ae1ad648cf5c694b",
+      "profile_label": "Jacques-Alexandre Le Tenneur",
+      "item_ids": [
+        "Paris_1640"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_aed756f3492c9333": {
+      "profile_id": "profile_aed756f3492c9333",
+      "profile_label": "Pierre Hérigone",
+      "item_ids": [
+        "Paris_1634",
+        "Paris_1639",
+        "Paris_1644",
+        "Paris_1644b"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_af851c38a8082422": {
+      "profile_id": "profile_af851c38a8082422",
+      "profile_label": "Bartolomeo Zamberti",
+      "item_ids": [
+        "GY5QLD",
+        "Venice_1505",
+        "Venice_1510"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d",
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "italy",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_b01230b5c738fa58": {
+      "profile_id": "profile_b01230b5c738fa58",
+      "profile_label": "Christopher Clavius, Christoph Grienberger, Jacobus Honoratus Durandus",
+      "item_ids": [
+        "Graz_1636"
+      ],
+      "place_ids": [
+        "place_21c66f1c684fc2da"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_b0b98a93400a30a0": {
+      "profile_id": "profile_b0b98a93400a30a0",
+      "profile_label": "Jean de la Pène",
+      "item_ids": [
+        "Leiden_1599",
+        "Paris_1557a",
+        "Paris_1557b",
+        "Paris_1604"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "france",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_b6c22f1b35c7716a": {
+      "profile_id": "profile_b6c22f1b35c7716a",
+      "profile_label": "Jean Errard",
+      "item_ids": [
+        "Paris_1598a",
+        "Paris_1605",
+        "Paris_1629"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_b6f77e32514423ea": {
+      "profile_id": "profile_b6f77e32514423ea",
+      "profile_label": "Lucas Brunn",
+      "item_ids": [
+        "Nuremberg_1625"
+      ],
+      "place_ids": [
+        "place_acdf3ddcba1b64b2"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_bc09c2034b5274fc": {
+      "profile_id": "profile_bc09c2034b5274fc",
+      "profile_label": "Rodorigo de Zamorano",
+      "item_ids": [
+        "Seville_1576"
+      ],
+      "place_ids": [
+        "place_7e7af850ce55340f"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_bdb80c88e192e4d9": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "profile_label": "Jan Pietersz Dou",
+      "item_ids": [
+        "Amsterdam_1616",
+        "Amsterdam_1626",
+        "Amsterdam_1700b",
+        "Amsterdam_1701",
+        "Leiden_1606",
+        "Leiden_1607",
+        "Rotterdam_1632",
+        "Rotterdam_1647",
+        "Rotterdam_1661",
+        "Rotterdam_1681",
+        "Utrecht_1647"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_81810fa93421a129",
+        "place_825f96d5ecdb8021",
+        "place_c8b7d7846a861227"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_bdefa64e7e440dcb": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "profile_label": "Claude-François Milliet Dechales",
+      "item_ids": [
+        "Amsterdam_1700",
+        "Lausanne_1683",
+        "London_1696",
+        "Lyon_1660",
+        "Lyon_1672",
+        "Lyon_1674",
+        "Lyon_1675",
+        "Oxford_1685",
+        "Oxford_London_1700",
+        "Paris_1677a",
+        "Paris_1682",
+        "Paris_1683",
+        "Paris_1690"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842",
+        "place_2032f2f8767db8fe",
+        "place_2fd95429758cb7f6",
+        "place_3205a9fac41f067f",
+        "place_5ec75af2b4a32ba1",
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "england",
+        "france",
+        "low_countries",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "three_plus_regions"
+    },
+    "profile_c07e8a6ba9d5c127": {
+      "profile_id": "profile_c07e8a6ba9d5c127",
+      "profile_label": "David Gregory",
+      "item_ids": [
+        "Oxford_1703"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_c3608b48b9b4eead": {
+      "profile_id": "profile_c3608b48b9b4eead",
+      "profile_label": "Christian Melder",
+      "item_ids": [
+        "Leiden_and_Amsterdam_1673"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_c38e0cd539d7fde3": {
+      "profile_id": "profile_c38e0cd539d7fde3",
+      "profile_label": "Henry Billingsley, John Dee",
+      "item_ids": [
+        "London_1570"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_c4c4019e4cb20a6a": {
+      "profile_id": "profile_c4c4019e4cb20a6a",
+      "profile_label": "Jacques Rohault",
+      "item_ids": [
+        "The_Hague_1690"
+      ],
+      "place_ids": [
+        "place_e7bd6fbd5ec64616"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_c5a69d414cf43249": {
+      "profile_id": "profile_c5a69d414cf43249",
+      "profile_label": "Angelo Caiani",
+      "item_ids": [
+        "Rome_1545",
+        "Rome_1545a"
+      ],
+      "place_ids": [
+        "place_cb44cf392744d165"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_ca1ff0c9662dda94": {
+      "profile_id": "profile_ca1ff0c9662dda94",
+      "profile_label": "Francesco Maurolico",
+      "item_ids": [
+        "Messina_1558",
+        "Venice_1575"
+      ],
+      "place_ids": [
+        "place_ecefe9ccdcebc6a0",
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_cfebdf2d3a122b76": {
+      "profile_id": "profile_cfebdf2d3a122b76",
+      "profile_label": "Wilhelm Xylander",
+      "item_ids": [
+        "Basel_1562"
+      ],
+      "place_ids": [
+        "place_fb2cdf9a194b394a"
+      ],
+      "region_ids": [
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_d1fc6c755facb813": {
+      "profile_id": "profile_d1fc6c755facb813",
+      "profile_label": "Giorgio Valla",
+      "item_ids": [
+        "IC4Y79",
+        "Venice_1498a"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_d8ee27ebb484174b": {
+      "profile_id": "profile_d8ee27ebb484174b",
+      "profile_label": "Conrad Dasypodius, Christian Herlin",
+      "item_ids": [
+        "Strasbourg_1566"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_d8f27f832ac017a2": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "profile_label": "Christopher Clavius",
+      "item_ids": [
+        "Cologne_1591",
+        "Frankfurt_1607",
+        "Frankfurt_1654",
+        "Mainz_1611_1612",
+        "Rome_1574",
+        "Rome_1589",
+        "Rome_1603"
+      ],
+      "place_ids": [
+        "place_280264e0b0e25bce",
+        "place_2c8d33366efcc63c",
+        "place_cb44cf392744d165",
+        "place_dff939d093a51d77"
+      ],
+      "region_ids": [
+        "german_lands",
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_d909cd325ca4e1fe": {
+      "profile_id": "profile_d909cd325ca4e1fe",
+      "profile_label": "Roland Fréart",
+      "item_ids": [
+        "Le_Mans_1663"
+      ],
+      "place_ids": [
+        "place_5616bd51e21a027c"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_daed339770d41d4d": {
+      "profile_id": "profile_daed339770d41d4d",
+      "profile_label": "Conrad Dasypodius (?)",
+      "item_ids": [
+        "Strasbourg_1599"
+      ],
+      "place_ids": [
+        "place_ccfb0935d5defa3a"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_dbd8fcd23368f033": {
+      "profile_id": "profile_dbd8fcd23368f033",
+      "profile_label": "Marin Mersenne",
+      "item_ids": [
+        "Paris_1644c"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_dbda45d5ecc59e24": {
+      "profile_id": "profile_dbda45d5ecc59e24",
+      "profile_label": "Didier Dounot",
+      "item_ids": [
+        "Paris_1609",
+        "Paris_1610",
+        "Paris_1613"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_dc1c8b60cead8846": {
+      "profile_id": "profile_dc1c8b60cead8846",
+      "profile_label": "Erhard Ratdolt",
+      "item_ids": [
+        "Venice_1482"
+      ],
+      "place_ids": [
+        "place_f97bdbdda419ba8d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_dcbb7896f61fc399": {
+      "profile_id": "profile_dcbb7896f61fc399",
+      "profile_label": "Edmund Scarburgh",
+      "item_ids": [
+        "Oxford_1705"
+      ],
+      "place_ids": [
+        "place_1418bff78e91d842"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_df8c27694379d2fa": {
+      "profile_id": "profile_df8c27694379d2fa",
+      "profile_label": "Jacques Lefèvre d'Étaples",
+      "item_ids": [
+        "Paris_1516"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_e0775d93cde364d4": {
+      "profile_id": "profile_e0775d93cde364d4",
+      "profile_label": "Vincenzio Viviani",
+      "item_ids": [
+        "Florence_1690"
+      ],
+      "place_ids": [
+        "place_0197a97f9d431f70"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_e1263869f089f463": {
+      "profile_id": "profile_e1263869f089f463",
+      "profile_label": "Elias Astorinus",
+      "item_ids": [
+        "Naples_1701",
+        "Siena_1691"
+      ],
+      "place_ids": [
+        "place_5832aef5a9f6a6d6",
+        "place_f4caef00e98759b2"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_e2f7df80ee463abd": {
+      "profile_id": "profile_e2f7df80ee463abd",
+      "profile_label": "Claude-François Milliet Dechales, Reeve Williams",
+      "item_ids": [
+        "London_1685a",
+        "London_1703"
+      ],
+      "place_ids": [
+        "place_2fd95429758cb7f6"
+      ],
+      "region_ids": [
+        "england"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_e583790def9891f3": {
+      "profile_id": "profile_e583790def9891f3",
+      "profile_label": "Marcus Meibom",
+      "item_ids": [
+        "Amsterdam_1652"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_e752467248d660a4": {
+      "profile_id": "profile_e752467248d660a4",
+      "profile_label": "Federico Commandino",
+      "item_ids": [
+        "Pesaro_1572"
+      ],
+      "place_ids": [
+        "place_c34fbc0dd3d6a57d"
+      ],
+      "region_ids": [
+        "italy"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_eabc4dc564634a2f": {
+      "profile_id": "profile_eabc4dc564634a2f",
+      "profile_label": "Ambrosius Rhode",
+      "item_ids": [
+        "Wittenberg_1609",
+        "Wittenberg_1634",
+        "Wittenberg_1661"
+      ],
+      "place_ids": [
+        "place_76fab3abc2227ee8"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_ec0af3387e8536c2": {
+      "profile_id": "profile_ec0af3387e8536c2",
+      "profile_label": "Bernard Lamy",
+      "item_ids": [
+        "Paris_1685"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f085e71de8772993": {
+      "profile_id": "profile_f085e71de8772993",
+      "profile_label": "Luis Carducci",
+      "item_ids": [
+        "Alcala_1637"
+      ],
+      "place_ids": [
+        "place_85ce38bbf244f11c"
+      ],
+      "region_ids": [
+        "iberia"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f1aadefc0d719f7d": {
+      "profile_id": "profile_f1aadefc0d719f7d",
+      "profile_label": "Jacques Ozanam",
+      "item_ids": [
+        "Amsterdam_1697",
+        "Paris_1693",
+        "Paris_1697"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_3205a9fac41f067f"
+      ],
+      "region_ids": [
+        "france",
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_f2a7a6313328c944": {
+      "profile_id": "profile_f2a7a6313328c944",
+      "profile_label": "Pierre Forcadel",
+      "item_ids": [
+        "Paris_1564",
+        "Paris_1565",
+        "Paris_1566a",
+        "Paris_1566b"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f2cb5f69ddcefed7": {
+      "profile_id": "profile_f2cb5f69ddcefed7",
+      "profile_label": "Honoré Fabri",
+      "item_ids": [
+        "Lyon_1669"
+      ],
+      "place_ids": [
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f4cd89c52bf7b404": {
+      "profile_id": "profile_f4cd89c52bf7b404",
+      "profile_label": "Henrick Coets",
+      "item_ids": [
+        "Amsterdam_1702",
+        "Leiden_1691",
+        "Leiden_1692"
+      ],
+      "place_ids": [
+        "place_3205a9fac41f067f",
+        "place_825f96d5ecdb8021"
+      ],
+      "region_ids": [
+        "low_countries"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_region"
+    },
+    "profile_f4f1aacd9ac76df7": {
+      "profile_id": "profile_f4f1aacd9ac76df7",
+      "profile_label": "Antoine Arnauld",
+      "item_ids": [
+        "Paris_1667"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f8e4678bab563bbc": {
+      "profile_id": "profile_f8e4678bab563bbc",
+      "profile_label": "Joachim Kammermeister, Moritz Valentin Steinmetz",
+      "item_ids": [
+        "Leipzig_1577"
+      ],
+      "place_ids": [
+        "place_7a2b92ab2d5cd541"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f8f7c7f9bf892a02": {
+      "profile_id": "profile_f8f7c7f9bf892a02",
+      "profile_label": "Jacques Peletier",
+      "item_ids": [
+        "Geneva_1610",
+        "Lyon_1557"
+      ],
+      "place_ids": [
+        "place_4e671d402bbcff03",
+        "place_aba4380f0cdf7c6a"
+      ],
+      "region_ids": [
+        "france",
+        "swiss_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    },
+    "profile_f95849e0d20d4f65": {
+      "profile_id": "profile_f95849e0d20d4f65",
+      "profile_label": "Étienne Gracile",
+      "item_ids": [
+        "Cologne_1612"
+      ],
+      "place_ids": [
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_f9c7f699d313aa9a": {
+      "profile_id": "profile_f9c7f699d313aa9a",
+      "profile_label": "Thomas Bradwardine, Pedro Ciruelo",
+      "item_ids": [
+        "70Q8M8"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_fa30fa15f9eb7b3f": {
+      "profile_id": "profile_fa30fa15f9eb7b3f",
+      "profile_label": "Oronce Finé",
+      "item_ids": [
+        "Paris_1536",
+        "Paris_1544",
+        "Paris_1551"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe"
+      ],
+      "region_ids": [
+        "france"
+      ],
+      "missing_place_item_ids": [],
+      "value": "single_city"
+    },
+    "profile_fec31d755eb5bdf5": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "profile_label": "Jean Magnien, Étienne Gracile",
+      "item_ids": [
+        "Cologne_1564",
+        "Cologne_1580",
+        "Cologne_1587",
+        "Cologne_1600",
+        "Cologne_1607",
+        "Cologne_1627",
+        "Paris_1557",
+        "Paris_1558",
+        "Paris_1573",
+        "Paris_1598"
+      ],
+      "place_ids": [
+        "place_2032f2f8767db8fe",
+        "place_2c8d33366efcc63c"
+      ],
+      "region_ids": [
+        "france",
+        "german_lands"
+      ],
+      "missing_place_item_ids": [],
+      "value": "two_regions"
+    }
+  },
+  "items": {
+    "70Q8M8": {
+      "profile_id": "profile_f9c7f699d313aa9a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "8DP4C1": {
+      "profile_id": "profile_0474618bde4a90f9",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Alcala_1637": {
+      "profile_id": "profile_f085e71de8772993",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1616": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1618": {
+      "profile_id": "profile_5509d3418f90dd0f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1626": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1634": {
+      "profile_id": "profile_5509d3418f90dd0f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1652": {
+      "profile_id": "profile_e583790def9891f3",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1660": {
+      "profile_id": "profile_a887d94f17ff3231",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1662": {
+      "profile_id": "profile_1038704807ac0242",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1683": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1695": {
+      "profile_id": "profile_22c4c56f2728b195",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1697": {
+      "profile_id": "profile_f1aadefc0d719f7d",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1700": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1700b": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1701": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1701b": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Amsterdam_1702": {
+      "profile_id": "profile_f4cd89c52bf7b404",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Ansbach_1610": {
+      "profile_id": "profile_080ec56cc52e0940",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Antwerp_1645": {
+      "profile_id": "profile_043f8936afcf60a1",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Antwerp_1654": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Antwerp_1665": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Antwerp_1672": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Arnhem_1603": {
+      "profile_id": "profile_593b8eca1c0730e5",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Arnhem_1605": {
+      "profile_id": "profile_593b8eca1c0730e5",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Arnhem_1605a": {
+      "profile_id": "profile_593b8eca1c0730e5",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Augsburg_1555": {
+      "profile_id": "profile_05916625ad89aca6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Bamberg_1677": {
+      "profile_id": "profile_881cd45e9a5c0b39",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1533": {
+      "profile_id": "profile_6b4034040d02b135",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1537": {
+      "profile_id": "profile_536eecf07888b54f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1546": {
+      "profile_id": "profile_536eecf07888b54f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1546a": {
+      "profile_id": "profile_7220a77cfbe73289",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1550": {
+      "profile_id": "profile_05916625ad89aca6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1558": {
+      "profile_id": "profile_536eecf07888b54f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1562": {
+      "profile_id": "profile_cfebdf2d3a122b76",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Basel_1570": {
+      "profile_id": "profile_7220a77cfbe73289",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Bologna_1629": {
+      "profile_id": "profile_6ea7af957667ac19",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Bologna_1651": {
+      "profile_id": "profile_1331c45456c9289f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Bologna_1651a": {
+      "profile_id": "profile_1331c45456c9289f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Bologna_1684": {
+      "profile_id": "profile_1ba8fb6fc81cc791",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Bologna_1686": {
+      "profile_id": "profile_1331c45456c9289f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Brussels_1688": {
+      "profile_id": "profile_52055edf9eaa09ed",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Brussels_1689": {
+      "profile_id": "profile_6d8e08c37218e10c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Brussels_1701": {
+      "profile_id": "profile_52055edf9eaa09ed",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cambridge_1655": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cambridge_1657": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cambridge_1665": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cambridge_1703": {
+      "profile_id": "profile_a2f95d15c0080b12",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1556": {
+      "profile_id": "profile_0a92b0c321d9b269",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1564": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1580": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1587": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1591": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1600": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1602": {
+      "profile_id": "profile_9e5465f0ae46cd0f",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1607": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1607a": {
+      "profile_id": "profile_578cb0634c7ac4e4",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1612": {
+      "profile_id": "profile_f95849e0d20d4f65",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Cologne_1627": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Douai_1620": {
+      "profile_id": "profile_38a65e246e1e8824",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Douai_1625": {
+      "profile_id": "profile_38a65e246e1e8824",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Douai_1633": {
+      "profile_id": "profile_38a65e246e1e8824",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Ferrara_1628": {
+      "profile_id": "profile_7f20f749ab83db30",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Florence_1573": {
+      "profile_id": "profile_44fec511128bbb7d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Florence_1690": {
+      "profile_id": "profile_e0775d93cde364d4",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Frankfurt_1506": {
+      "profile_id": "profile_4e813f5e5c7b8dca",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Frankfurt_1607": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Frankfurt_1654": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Frankfurt_1674": {
+      "profile_id": "profile_881cd45e9a5c0b39",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "GY5QLD": {
+      "profile_id": "profile_af851c38a8082422",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Geneva_1610": {
+      "profile_id": "profile_f8f7c7f9bf892a02",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Geneva_1611": {
+      "profile_id": "profile_2da08f920a7d72fb",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Geneva_1628": {
+      "profile_id": "profile_2da08f920a7d72fb",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Graz_1636": {
+      "profile_id": "profile_b01230b5c738fa58",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Hamburg_1633": {
+      "profile_id": "profile_a887d94f17ff3231",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Hamburg_1638": {
+      "profile_id": "profile_a887d94f17ff3231",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "IC4Y79": {
+      "profile_id": "profile_d1fc6c755facb813",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Ingolstadt_1617": {
+      "profile_id": "profile_6ea7af957667ac19",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "JTZKPV": {
+      "profile_id": "profile_9eaf51fc056c99ff",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Kiel_Hamburg_and_Leipzig_1697": {
+      "profile_id": "profile_a891a8331a828131",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Kiel_and_Leipzig_1699": {
+      "profile_id": "profile_a891a8331a828131",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lausanne_1683": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Le_Mans_1663": {
+      "profile_id": "profile_d909cd325ca4e1fe",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_1599": {
+      "profile_id": "profile_b0b98a93400a30a0",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_1606": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_1607": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_1617": {
+      "profile_id": "profile_1038704807ac0242",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_1691": {
+      "profile_id": "profile_f4cd89c52bf7b404",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_1692": {
+      "profile_id": "profile_f4cd89c52bf7b404",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leiden_and_Amsterdam_1673": {
+      "profile_id": "profile_c3608b48b9b4eead",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leipzig_1549": {
+      "profile_id": "profile_16bf8f77319d80d7",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Leipzig_1577": {
+      "profile_id": "profile_f8e4678bab563bbc",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1570": {
+      "profile_id": "profile_c38e0cd539d7fde3",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1620": {
+      "profile_id": "profile_474b0945d65fe662",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1651": {
+      "profile_id": "profile_647e29c1531b9ffd",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1654": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1659": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1660": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1661": {
+      "profile_id": "profile_4b850f677b6a41ed",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1678": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1680–81": {
+      "profile_id": "profile_03452bcec3878656",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1685": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1685a": {
+      "profile_id": "profile_e2f7df80ee463abd",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1686": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1687": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1696": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1703": {
+      "profile_id": "profile_e2f7df80ee463abd",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "London_1705": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1557": {
+      "profile_id": "profile_f8f7c7f9bf892a02",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1603": {
+      "profile_id": "profile_593b8eca1c0730e5",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1645": {
+      "profile_id": "profile_5e072252dd7c4b35",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1646": {
+      "profile_id": "profile_5e072252dd7c4b35",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1660": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1669": {
+      "profile_id": "profile_f2cb5f69ddcefed7",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1672": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1674": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1675": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lyon_1690": {
+      "profile_id": "profile_6d1da31d49efbc79",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Lübeck_and_Frankfurt_1699": {
+      "profile_id": "profile_183f302ebb28fb04",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Madrid_1585": {
+      "profile_id": "profile_0a88876712cb1bac",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Madrid_1665": {
+      "profile_id": "profile_53036088f0e763d8",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Mainz_1611_1612": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Messina_1558": {
+      "profile_id": "profile_ca1ff0c9662dda94",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Milan_1671": {
+      "profile_id": "profile_5682224260ddec10",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Milan_1702": {
+      "profile_id": "profile_5682224260ddec10",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Naples_1679": {
+      "profile_id": "profile_3db93f24e8f469c6",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Naples_1701": {
+      "profile_id": "profile_e1263869f089f463",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Naples_1702": {
+      "profile_id": "profile_a715b60e20a361ad",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Nuremberg_1625": {
+      "profile_id": "profile_b6f77e32514423ea",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Osnabrück_1676": {
+      "profile_id": "profile_1211fc058c933fcc",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Oxford_1685": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Oxford_1701": {
+      "profile_id": "profile_5ebe3c489afea10b",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Oxford_1703": {
+      "profile_id": "profile_c07e8a6ba9d5c127",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Oxford_1705": {
+      "profile_id": "profile_dcbb7896f61fc399",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Oxford_London_1700": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Padua_1694": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1500": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1507": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1511": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1516": {
+      "profile_id": "profile_df8c27694379d2fa",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1516a": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1527": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1531": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1536": {
+      "profile_id": "profile_fa30fa15f9eb7b3f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1538": {
+      "profile_id": "profile_726127e14d410495",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1544": {
+      "profile_id": "profile_fa30fa15f9eb7b3f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1545": {
+      "profile_id": "profile_9879ca6fb6374cf6",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1549": {
+      "profile_id": "profile_9879ca6fb6374cf6",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1551": {
+      "profile_id": "profile_fa30fa15f9eb7b3f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1551a": {
+      "profile_id": "profile_4b69d8c4536d8c12",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1552": {
+      "profile_id": "profile_4b69d8c4536d8c12",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1557": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1557a": {
+      "profile_id": "profile_b0b98a93400a30a0",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1557b": {
+      "profile_id": "profile_b0b98a93400a30a0",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1558": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1558a": {
+      "profile_id": "profile_9879ca6fb6374cf6",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1564": {
+      "profile_id": "profile_f2a7a6313328c944",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1565": {
+      "profile_id": "profile_f2a7a6313328c944",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1566": {
+      "profile_id": "profile_9e5465f0ae46cd0f",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1566a": {
+      "profile_id": "profile_f2a7a6313328c944",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1566b": {
+      "profile_id": "profile_f2a7a6313328c944",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1573": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1578": {
+      "profile_id": "profile_9e5465f0ae46cd0f",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1598": {
+      "profile_id": "profile_fec31d755eb5bdf5",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1598a": {
+      "profile_id": "profile_b6c22f1b35c7716a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1602": {
+      "profile_id": "profile_9e5465f0ae46cd0f",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1604": {
+      "profile_id": "profile_b0b98a93400a30a0",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1605": {
+      "profile_id": "profile_b6c22f1b35c7716a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1609": {
+      "profile_id": "profile_dbda45d5ecc59e24",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1610": {
+      "profile_id": "profile_dbda45d5ecc59e24",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1612": {
+      "profile_id": "profile_175dc400d01612fc",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1613": {
+      "profile_id": "profile_dbda45d5ecc59e24",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1615": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1621": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1622": {
+      "profile_id": "profile_5e072252dd7c4b35",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1623": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1624": {
+      "profile_id": "profile_436a784545cc1976",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1625": {
+      "profile_id": "profile_4ca23ad06fd2a65a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1626a": {
+      "profile_id": "profile_6781c40d25940b6a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1629": {
+      "profile_id": "profile_b6c22f1b35c7716a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1630": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1631": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1632": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1632a": {
+      "profile_id": "profile_5e072252dd7c4b35",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1634": {
+      "profile_id": "profile_aed756f3492c9333",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1639": {
+      "profile_id": "profile_aed756f3492c9333",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1640": {
+      "profile_id": "profile_ae1ad648cf5c694b",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1643": {
+      "profile_id": "profile_ab48841d020c7e80",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1643b": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1644": {
+      "profile_id": "profile_aed756f3492c9333",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1644a": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1644b": {
+      "profile_id": "profile_aed756f3492c9333",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1644c": {
+      "profile_id": "profile_dbd8fcd23368f033",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1652": {
+      "profile_id": "profile_436a784545cc1976",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1654": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1654a": {
+      "profile_id": "profile_006f509ccb86c2c6",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1667": {
+      "profile_id": "profile_f4f1aacd9ac76df7",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1675": {
+      "profile_id": "profile_6212974ae0d32afc",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1677a": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1682": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1682a": {
+      "profile_id": "profile_6365f5288429ae41",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1683": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1685": {
+      "profile_id": "profile_ec0af3387e8536c2",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1690": {
+      "profile_id": "profile_bdefa64e7e440dcb",
+      "value": "three_plus_regions",
+      "rationale": "Complete literal adapter profile spans 6 distinct printing places and 4 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1693": {
+      "profile_id": "profile_f1aadefc0d719f7d",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Paris_1697": {
+      "profile_id": "profile_f1aadefc0d719f7d",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Pesaro_1572": {
+      "profile_id": "profile_e752467248d660a4",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Pesaro_1619": {
+      "profile_id": "profile_54cf98f6536c0ca0",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Pesaro_1619a": {
+      "profile_id": "profile_54cf98f6536c0ca0",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Pisa_1658": {
+      "profile_id": "profile_02ca05911f284d3e",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1545": {
+      "profile_id": "profile_c5a69d414cf43249",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1545a": {
+      "profile_id": "profile_c5a69d414cf43249",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1574": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1589": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1591": {
+      "profile_id": "profile_1ff63b1e9927602a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1594": {
+      "profile_id": "profile_2642ad4a63559af4",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1603": {
+      "profile_id": "profile_d8f27f832ac017a2",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1609": {
+      "profile_id": "profile_1ff63b1e9927602a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1629": {
+      "profile_id": "profile_2b55c20b49544634",
+      "value": "unassessed",
+      "rationale": "Profile has an item with missing printing-place metadata; geographical extent unassessed."
+    },
+    "Rome_1655": {
+      "profile_id": "profile_2b55c20b49544634",
+      "value": "unassessed",
+      "rationale": "Profile has an item with missing printing-place metadata; geographical extent unassessed."
+    },
+    "Rome_1679": {
+      "profile_id": "profile_02ca05911f284d3e",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1680": {
+      "profile_id": "profile_5ea16f1dd2b7cd0c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rome_1695": {
+      "profile_id": "profile_02ca05911f284d3e",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rotterdam_1632": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rotterdam_1647": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rotterdam_1661": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rotterdam_1681": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rouen_1649": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rouen_1676": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rouen_and_Paris_1677": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rouen_and_Paris_1683": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Rouen_and_Paris_1685": {
+      "profile_id": "profile_8897745856e39b92",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Seville_1576": {
+      "profile_id": "profile_bc09c2034b5274fc",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Siena_1691": {
+      "profile_id": "profile_e1263869f089f463",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1538": {
+      "profile_id": "profile_42a26b8a7912260c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1557": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1559": {
+      "profile_id": "profile_42a26b8a7912260c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1564": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1564a": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1564b": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1566": {
+      "profile_id": "profile_d8ee27ebb484174b",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1570": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1570a": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1571": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1571a": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1572": {
+      "profile_id": "profile_a6e287294b913e0d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Strasbourg_1599": {
+      "profile_id": "profile_daed339770d41d4d",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "T4DFPF": {
+      "profile_id": "profile_0025e77e83e2428b",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "TTORPR": {
+      "profile_id": "profile_a9114e7779528e4f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "The_Hague_1690": {
+      "profile_id": "profile_c4c4019e4cb20a6a",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Uppsala_1642": {
+      "profile_id": "profile_50caecb58b49f900",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Urbino_1575": {
+      "profile_id": "profile_54cf98f6536c0ca0",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Utrecht_1647": {
+      "profile_id": "profile_bdb80c88e192e4d9",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1482": {
+      "profile_id": "profile_dc1c8b60cead8846",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1498a": {
+      "profile_id": "profile_d1fc6c755facb813",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1505": {
+      "profile_id": "profile_af851c38a8082422",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1509": {
+      "profile_id": "profile_17cb8bed2779eb92",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1510": {
+      "profile_id": "profile_af851c38a8082422",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1543": {
+      "profile_id": "profile_53bf141259e75f2c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1565": {
+      "profile_id": "profile_53bf141259e75f2c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1569": {
+      "profile_id": "profile_53bf141259e75f2c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1575": {
+      "profile_id": "profile_ca1ff0c9662dda94",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1585": {
+      "profile_id": "profile_53bf141259e75f2c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1586": {
+      "profile_id": "profile_53bf141259e75f2c",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1603": {
+      "profile_id": "profile_578cb0634c7ac4e4",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1641": {
+      "profile_id": "profile_7f20f749ab83db30",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Venice_1647": {
+      "profile_id": "profile_7f20f749ab83db30",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 2 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Vicenza_1491": {
+      "profile_id": "profile_5277bab7369766d1",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Vienna_1694": {
+      "profile_id": "profile_183f302ebb28fb04",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "WWE4ON": {
+      "profile_id": "profile_49f52ef2354a4787",
+      "value": "two_regions",
+      "rationale": "Complete literal adapter profile spans 4 distinct printing places and 2 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Wittenberg_1564": {
+      "profile_id": "profile_1b7bca992ac9e7c1",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Wittenberg_1609": {
+      "profile_id": "profile_eabc4dc564634a2f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Wittenberg_1634": {
+      "profile_id": "profile_eabc4dc564634a2f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Wittenberg_1661": {
+      "profile_id": "profile_eabc4dc564634a2f",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "Würzburg_1661": {
+      "profile_id": "profile_881cd45e9a5c0b39",
+      "value": "single_region",
+      "rationale": "Complete literal adapter profile spans 3 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "ZNLALU": {
+      "profile_id": "profile_6a6f8ce84db7d4f5",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "ZQA6JR": {
+      "profile_id": "profile_5949e6bad6d0be99",
+      "value": "single_city",
+      "rationale": "Complete literal adapter profile spans 1 distinct printing places and 1 fixed study regions across its active Elements items. Joint profiles remain joint."
+    },
+    "s.l_1650": {
+      "profile_id": "profile_2b55c20b49544634",
+      "value": "unassessed",
+      "rationale": "Profile has an item with missing printing-place metadata; geographical extent unassessed."
+    }
+  }
+}

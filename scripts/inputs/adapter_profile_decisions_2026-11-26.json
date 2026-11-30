@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-26",
+  "author_instruction": "use for both \"**Josias Rihel (?)\"**\n`Basel_1546a` / `Basel_1570` -> same situation, we do not know who is the adapter, but it's the same one, and he was probably not appearing in other... so just set as a single adaptaer and count it\n`s.l_1650` -> should be the same adapter as Rome 1629/Graz 1636 - who was it?",
+  "author_clarification": {
+    "question": "For s.l_1650, use Rome 1629’s existing joint profile Christopher Clavius, Christoph Grienberger, or Grienberger alone? Printing place remains unknown.",
+    "answer": "Use the Rome 1629 joint profile"
+  },
+  "earlier_author_statement": "Strasbourg_1559 is a reimpression of Strasbourg 1538",
+  "items": {
+    "Strasbourg_1538": {
+      "profile_label": "Josias Rihel (?)",
+      "basis": "Author explicitly confirms using the uncertain Josias Rihel (?) adapter label for both Strasbourg 1538 and its 1559 reimpression.",
+      "identity_note": "Author-confirmed use of the uncertain literal label Josias Rihel (?); uncertainty retained, no authority disambiguation or verified editorial-role claim."
+    },
+    "Strasbourg_1559": {
+      "profile_label": "Josias Rihel (?)",
+      "basis": "Author identifies this item as a reimpression of Strasbourg_1538 and explicitly assigns the same uncertain adapter label.",
+      "identity_note": "Author-confirmed use of the uncertain literal label Josias Rihel (?); uncertainty retained, no authority disambiguation or verified editorial-role claim."
+    },
+    "Basel_1546a": {
+      "profile_label": "Unidentified adapter (Basel Boethius 1546/1570)",
+      "basis": "Author requests that Basel_1546a and Basel_1570 count under one shared unidentified adapter profile, without attaching that unknown identity to any other item.",
+      "identity_note": "Explicit anonymous grouping placeholder for Basel_1546a and Basel_1570 only, created by author instruction. Not an identified person, printed name or authority identity. Shared attribution is the author’s counting decision; no wider identity claim."
+    },
+    "Basel_1570": {
+      "profile_label": "Unidentified adapter (Basel Boethius 1546/1570)",
+      "basis": "Author requests that Basel_1546a and Basel_1570 count under one shared unidentified adapter profile, without attaching that unknown identity to any other item.",
+      "identity_note": "Explicit anonymous grouping placeholder for Basel_1546a and Basel_1570 only, created by author instruction. Not an identified person, printed name or authority identity. Shared attribution is the author’s counting decision; no wider identity claim."
+    },
+    "s.l_1650": {
+      "profile_label": "Christopher Clavius, Christoph Grienberger",
+      "basis": "Author selects the existing Rome_1629 joint profile for this item. Grienberger is the abridger from Clavius’s commentaries; Graz’s separate Durandus trigonometry contribution is not inherited. Printing place remains unknown, and the original presumed textual relationship is not upgraded to a verified genealogy.",
+      "identity_note": "Existing literal bibliographic name; the s.l_1650 association is an author decision, not a title-page attribution or new authority identification."
+    }
+  },
+  "limits": "Author-directed bibliographic/profile assignments, not inherited title-page semantic readings. Do not infer a printing place, merge items or reprints, remove uncertainty, identify the Basel placeholder with other adapters, or apply title-page name references to s.l_1650.",
+  "additional_author_clarification": "we don't know if `s.l_1650` was printed in rome! only tat it's the same text as Rome 1629/Graz 1636 - so only thing that should be imported from Rome 1629/Graz 1636 is the adapters",
+  "s_l_1650_protected_metadata": {
+    "item_id": "s.l_1650",
+    "short_title": "",
+    "year_start": "1650",
+    "year_end": "1650",
+    "ustc_id": "",
+    "bibliographic_category": "Elements",
+    "format": "Octavo",
+    "languages": "Latin",
+    "elements_books": "1-6",
+    "suspected_reprint_of": ""
+  },
+  "s_l_1650_protected_title_page": {
+    "item_id": "s.l_1650",
+    "title_page_status": "absent",
+    "source_comparison_status": "absent",
+    "holding_institution": "",
+    "shelfmark": "",
+    "source_url": "https://digital.slub-dresden.de/werkansicht/dlf/26307/1",
+    "facsimile_url": "https://digital.slub-dresden.de/werkansicht/dlf/26307/1",
+    "image_path": "",
+    "transcription_path": "",
+    "transcription_source": "",
+    "transcription_method": "unknown",
+    "image_examined": "unknown",
+    "has_illustration": "no",
+    "image_rights_statement": "",
+    "image_rights_url": "",
+    "image_redistribution_status": "unclear",
+    "rights_basis": "No unambiguous redistribution permission recorded for this source copy.",
+    "rights_checked_date": "2026-11-21",
+    "transcription_rights_statement": "unknown",
+    "notes": "Selected image/access source: source_66ac4a48b2b87576. Author decision, supported by source metadata: the sole known Dresden copy lacks a title page. Retained as a bibliographic record; its supplied heading is not a title-page substitute and is excluded from title-page transcription, segmentation and semantic classifications. Source comparison: Author decision, supported by source metadata: the sole known Dresden copy lacks a title page. Retained as a bibliographic record; its supplied heading is not a title-page substitute and is excluded from title-page transcription, segmentation and semantic classifications. Review record: scripts/inputs/source_comparison.json#/items/s.l_1650. Illustration review: scripts/inputs/illustration_review_2026-11-23.json#/items/s.l_1650. No qualifying subject illustration: text only, ornament, generic framing, arms, religious emblem or printer/publisher device. No usable title transcription supplied; title-page segmentation and semantic classifications are unassessed."
+  },
+  "item_overrides": {
+    "Strasbourg_1538": {
+      "metadata": {
+        "author_or_editor": "Josias Rihel (?)"
+      },
+      "adapter_decision_reference": "scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Strasbourg_1538",
+      "adapter_identity_note": "Author-confirmed use of the uncertain literal label Josias Rihel (?); uncertainty retained, no authority disambiguation or verified editorial-role claim.",
+      "adapter_relationship_note": "Author explicitly confirms using the uncertain Josias Rihel (?) adapter label for both Strasbourg 1538 and its 1559 reimpression. Author decision; no fresh source inspection. Exact historical roles and uncertainties are preserved.",
+      "note": "Author adapter-profile decision, 26 November 2026: Author explicitly confirms using the uncertain Josias Rihel (?) adapter label for both Strasbourg 1538 and its 1559 reimpression. Source: scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Strasbourg_1538"
+    },
+    "Strasbourg_1559": {
+      "metadata": {
+        "author_or_editor": "Josias Rihel (?)"
+      },
+      "adapter_decision_reference": "scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Strasbourg_1559",
+      "adapter_identity_note": "Author-confirmed use of the uncertain literal label Josias Rihel (?); uncertainty retained, no authority disambiguation or verified editorial-role claim.",
+      "adapter_relationship_note": "Author identifies this item as a reimpression of Strasbourg_1538 and explicitly assigns the same uncertain adapter label. Author decision; no fresh source inspection. Exact historical roles and uncertainties are preserved.",
+      "related_item": "Strasbourg_1538",
+      "note": "Author adapter-profile decision, 26 November 2026: Author identifies this item as a reimpression of Strasbourg_1538 and explicitly assigns the same uncertain adapter label. Source: scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Strasbourg_1559"
+    },
+    "Basel_1546a": {
+      "bibliographic_category": "Elements",
+      "note": "Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json. Author confirms imported Dutch is an error; Latin only.\nAuthor adapter-profile decision, 26 November 2026: Author requests that Basel_1546a and Basel_1570 count under one shared unidentified adapter profile, without attaching that unknown identity to any other item. Source: scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Basel_1546a",
+      "languages": [
+        "Latin"
+      ],
+      "metadata": {
+        "author_or_editor": "Unidentified adapter (Basel Boethius 1546/1570)"
+      },
+      "adapter_decision_reference": "scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Basel_1546a",
+      "adapter_identity_note": "Explicit anonymous grouping placeholder for Basel_1546a and Basel_1570 only, created by author instruction. Not an identified person, printed name or authority identity. Shared attribution is the author’s counting decision; no wider identity claim.",
+      "adapter_relationship_note": "Author requests that Basel_1546a and Basel_1570 count under one shared unidentified adapter profile, without attaching that unknown identity to any other item. Author decision; no fresh source inspection. Exact historical roles and uncertainties are preserved."
+    },
+    "Basel_1570": {
+      "bibliographic_category": "Elements",
+      "note": "Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json. Author confirms imported Dutch is an error; Latin only.\nAuthor adapter-profile decision, 26 November 2026: Author requests that Basel_1546a and Basel_1570 count under one shared unidentified adapter profile, without attaching that unknown identity to any other item. Source: scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Basel_1570",
+      "languages": [
+        "Latin"
+      ],
+      "metadata": {
+        "author_or_editor": "Unidentified adapter (Basel Boethius 1546/1570)"
+      },
+      "adapter_decision_reference": "scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/Basel_1570",
+      "adapter_identity_note": "Explicit anonymous grouping placeholder for Basel_1546a and Basel_1570 only, created by author instruction. Not an identified person, printed name or authority identity. Shared attribution is the author’s counting decision; no wider identity claim.",
+      "adapter_relationship_note": "Author requests that Basel_1546a and Basel_1570 count under one shared unidentified adapter profile, without attaching that unknown identity to any other item. Author decision; no fresh source inspection. Exact historical roles and uncertainties are preserved."
+    },
+    "s.l_1650": {
+      "metadata": {
+        "author_or_editor": "Christopher Clavius, Christoph Grienberger"
+      },
+      "adapter_decision_reference": "scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/s.l_1650",
+      "adapter_relationship_note": "Author selects the existing Rome_1629 joint profile for this item. Grienberger is the abridger from Clavius’s commentaries; Graz’s separate Durandus trigonometry contribution is not inherited. Printing place remains unknown, and the original presumed textual relationship is not upgraded to a verified genealogy. Author decision; no fresh source inspection. Exact historical roles and uncertainties are preserved.",
+      "note": "Author adapter-profile decision, 26 November 2026: Author selects the existing Rome_1629 joint profile for this item. Grienberger is the abridger from Clavius’s commentaries; Graz’s separate Durandus trigonometry contribution is not inherited. Printing place remains unknown, and the original presumed textual relationship is not upgraded to a verified genealogy. Source: scripts/inputs/adapter_profile_decisions_2026-11-26.json#/items/s.l_1650"
+    }
+  }
+}

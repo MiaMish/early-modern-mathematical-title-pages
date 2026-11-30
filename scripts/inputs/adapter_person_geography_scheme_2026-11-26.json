@@ -1,0 +1,27 @@
+{
+  "version": "adapter-person-geography-1",
+  "date": "2026-11-26",
+  "category_id": "adapter_person_print_extents",
+  "label": "Per-adapter printing-geography assignments",
+  "definition": "For each active Elements item, a JSON object maps every recorded adapter person_id to that adapter identity’s geographical extent across all their active Elements items, pooling all complete joint profiles. An item with several adapters appears in each individual’s record. Only adapter relationships count, not source_author/editor/author_presenter title references. This is a recorded-name analysis, not new authority disambiguation. The author-assigned shared unidentified Basel group is explicitly included as one unidentified adapter entity.",
+  "scope": "278 active Elements items; retained reprints counted separately and fixed holds excluded.",
+  "regional_scheme": "scripts/inputs/adapter_geography_scheme_2026-11-26.json",
+  "extent_values": [
+    "single_city",
+    "single_region",
+    "two_regions",
+    "three_plus_regions",
+    "unassessed"
+  ],
+  "rules": [
+    "Pool by existing person_id across relationship_type=adapter associations only, deduplicating person-item pairs. Preserve existing uncertain name identities; do not merge aliases or infer identities.",
+    "Use the same fixed place-region mapping and extent rules as the separate joint-profile table. Any missing place among a person’s associated active items makes that person’s full extent unassessed; known places remain known.",
+    "A joint item contributes once to each credited adapter. Person/adapter-entity totals partition by extent. Adapter-item associations partition by extent and sum to 315; this is not an edition count.",
+    "Distinct items are deduplicated within each extent row, but may occur in more than one row if credited adapters fall in different extent categories. Overall unique-item denominator remains 278. Display this overlap explicitly; do not sum row-unique counts as a corpus total.",
+    "Count the one scoped unidentified Basel 1546/1570 entity as requested by the author, separately identifying it from the 125 recorded named identities. The total 126 is not a claim of 126 independently disambiguated named people.",
+    "No change to joint-profile annotations, bibliographic items, relationships, places, source evidence, identity records or title-page semantic readings. Store a new separate per-item adapter-to-extent mapping."
+  ],
+  "author_request": "can you do iy?",
+  "context": "User asks for the separate person-based analysis just explained: an item attributed to Clavius and Grienberger contributes to both individual records, rather than only its complete joint profile. Earlier traceability requirement and scoped author adapter assignments remain in force.",
+  "annotator": "Codex deterministic analysis over released adapter/person links and the existing authored region scheme; no new person identity or place assignment."
+}

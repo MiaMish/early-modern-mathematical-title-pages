@@ -1,0 +1,440 @@
+{
+  "date": "2026-11-21",
+  "meaning": "Captured metadata extracts for the bounded follow-up, not proof of title identity without visual inspection. Licence statements are witness-specific.",
+  "records": {
+    "Leiden_1607": {
+      "item_id": "Leiden_1607",
+      "site": "erara",
+      "identifier": "3282384",
+      "files": [
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3282386/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282386",
+          "label": "[1]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3282387/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282387",
+          "label": "[2]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3282388/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282388",
+          "label": "[3]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3282390/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282390",
+          "label": "[4]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3282391/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391",
+          "label": "[5]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3282392/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282392",
+          "label": "[6]"
+        }
+      ],
+      "metadata_url": "https://www.e-rara.ch/i3f/v20/3282384/manifest",
+      "metadata": [
+        {
+          "value": "De ses eerste Boucken Euclidis, van de beginselen ende fondamente der Geometri ... / door Ian Pieterszoon Dov",
+          "label": "Titel"
+        },
+        {
+          "value": "Dou, Jan Pieterszoon [1573-1635] ",
+          "label": "Autor, Beteiligte"
+        },
+        {
+          "value": "Tot Leyden : voor Ian Insz. Orler ..., 1607",
+          "label": "Impressum"
+        },
+        {
+          "value": "[6] S., 164 S. : Ill. ; 19 cm",
+          "label": "Umfang"
+        },
+        {
+          "value": "ETH-Bibliothek Zürich, Rar 5386: 1",
+          "label": "Besitzende Institution"
+        },
+        {
+          "value": "13.6.2012",
+          "label": "Online seit"
+        },
+        {
+          "value": "https://doi.org/10.3931/e-rara-10966",
+          "label": "DOI"
+        }
+      ],
+      "license": null,
+      "attribution": "e-rara, the platform for digitized rare books from Swiss institutions",
+      "canvases": [
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282386",
+          "label": "[1]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282387",
+          "label": "[2]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282388",
+          "label": "[3]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282390",
+          "label": "[4]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391",
+          "label": "[5]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282392",
+          "label": "[6]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282393",
+          "label": "[7]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282394",
+          "label": "[8]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282395",
+          "label": "[9]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282396",
+          "label": "[10]"
+        }
+      ]
+    },
+    "bib-30": {
+      "item_id": "bib-30",
+      "site": "erara",
+      "identifier": "3220270",
+      "files": [
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3220272/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220272",
+          "label": "1"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3220273/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220273",
+          "label": "2"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3220274/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220274",
+          "label": "3"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3220275/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220275",
+          "label": "4"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3220277/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277",
+          "label": "6"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/3220278/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220278",
+          "label": "7"
+        }
+      ],
+      "metadata_url": "https://www.e-rara.ch/i3f/v20/3220270/manifest",
+      "metadata": [
+        {
+          "value": "Geometriae, theoricae et practicae : XII. Bücher, jnn welchen die geometrischen Fundament Euclidis unnd der selben Gebrauch auff das kürtzest unnd leichtest als in einem Handbuch beschrieben werden ... / durch Johann Ardüser, der loblichen Statt Zürich bestelten Ingenieur",
+          "label": "Titel"
+        },
+        {
+          "value": "Ardüser, Johann [1584-1665] ",
+          "label": "Autor, Beteiligte"
+        },
+        {
+          "value": "Getruckt zu Zürich : bey Johann Jacob Bodmer, 1627",
+          "label": "Impressum"
+        },
+        {
+          "value": "[6] Bl., 279, [1] Bl., Taf. : Ill. ; 21 cm (4°)",
+          "label": "Umfang"
+        },
+        {
+          "value": "Zentralbibliothek Zürich, Rx 159",
+          "label": "Besitzende Institution"
+        },
+        {
+          "value": "26.6.2012",
+          "label": "Online seit"
+        },
+        {
+          "value": "https://doi.org/10.3931/e-rara-10719",
+          "label": "DOI"
+        }
+      ],
+      "license": null,
+      "attribution": "e-rara, the platform for digitized rare books from Swiss institutions",
+      "canvases": [
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220272",
+          "label": "1"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220273",
+          "label": "2"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220274",
+          "label": "3"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220275",
+          "label": "4"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277",
+          "label": "6"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220278",
+          "label": "7"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220279",
+          "label": "8"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220280",
+          "label": "9"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220281",
+          "label": "10"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220282",
+          "label": "11"
+        }
+      ]
+    },
+    "Paris_1552": {
+      "item_id": "Paris_1552",
+      "site": "erara",
+      "identifier": "9843466",
+      "files": [
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/9843467/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843467",
+          "label": "[1]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/9843468/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843468",
+          "label": "[2]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/9843469/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843469",
+          "label": "[3]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/9843471/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843471",
+          "label": "[4]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/9843472/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843472",
+          "label": "[5]"
+        },
+        {
+          "url": "https://www.e-rara.ch/i3f/v20/9843473/full/1000,/0/default.jpg",
+          "canvas_id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843473",
+          "label": "[6]"
+        }
+      ],
+      "metadata_url": "https://www.e-rara.ch/i3f/v20/9843466/manifest",
+      "metadata": [
+        {
+          "value": "Euclidis elementorum liber decimus / Euclides ; Petro Montaureo interprete ...",
+          "label": "Titel"
+        },
+        {
+          "value": "Euclides [ca. v3. Jh] ",
+          "label": "Autor, Beteiligte"
+        },
+        {
+          "value": "Montdoré, Pierre de [1505-1570] ",
+          "label": "Autor, Beteiligte"
+        },
+        {
+          "value": "Lutetiae [Paris] : apud Vascosanum, MDLI [1551]",
+          "label": "Impressum"
+        },
+        {
+          "value": "Titelblatt, [17] Bl., 140 Bl. : Ill. ; 24 cm",
+          "label": "Umfang"
+        },
+        {
+          "value": "ETH-Bibliothek Zürich, Rar 2783",
+          "label": "Besitzende Institution"
+        },
+        {
+          "value": "17.6.2015",
+          "label": "Online seit"
+        },
+        {
+          "value": "https://doi.org/10.3931/e-rara-30187",
+          "label": "DOI"
+        }
+      ],
+      "license": null,
+      "attribution": "e-rara, the platform for digitized rare books from Swiss institutions",
+      "canvases": [
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843467",
+          "label": "[1]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843468",
+          "label": "[2]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843469",
+          "label": "[3]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843471",
+          "label": "[4]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843472",
+          "label": "[5]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843473",
+          "label": "[6]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843474",
+          "label": "[7]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843475",
+          "label": "[8]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843476",
+          "label": "[9]"
+        },
+        {
+          "id": "https://www.e-rara.ch/i3f/v20/9843466/canvas/9843477",
+          "label": "[10]"
+        }
+      ]
+    },
+    "MorisS-3-1": {
+      "item_id": "MorisS-3-1",
+      "site": "ia",
+      "identifier": "abregdesprecep00bill",
+      "files": [
+        {
+          "url": "https://archive.org/download/abregdesprecep00bill/page/n3.jpg",
+          "leaf": 3
+        }
+      ],
+      "metadata_url": "https://archive.org/metadata/abregdesprecep00bill",
+      "title_leaf_numbers": [
+        3
+      ],
+      "rights_excerpt": {
+        "rights": null,
+        "licenseurl": null,
+        "contributor": "Fisher - University of Toronto",
+        "date": "1637",
+        "title": "Abregé des preceptes d'algebre",
+        "publisher": "Reims, F. Bernard"
+      }
+    },
+    "N000JX": {
+      "item_id": "N000JX",
+      "site": "ia",
+      "identifier": "ARes14408",
+      "files": [
+        {
+          "url": "https://archive.org/download/ARes14408/page/n21.jpg",
+          "leaf": 21
+        }
+      ],
+      "metadata_url": "https://archive.org/metadata/ARes14408",
+      "title_leaf_numbers": [
+        21
+      ],
+      "rights_excerpt": {
+        "rights": null,
+        "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "contributor": "Biblioteca de la Universidad de Sevilla",
+        "date": "1516",
+        "title": "Cursus quattuor mathematicarum artium liberalium",
+        "publisher": "Compluti Arnaldus Guillelmus Brocarius"
+      }
+    },
+    "Valencia_1673": {
+      "item_id": "Valencia_1673",
+      "site": "ia",
+      "identifier": "bub_gb_VYbU8cK4QRQC",
+      "files": [
+        {
+          "url": "https://archive.org/download/bub_gb_VYbU8cK4QRQC/page/n4.jpg",
+          "leaf": 4
+        },
+        {
+          "url": "https://archive.org/download/bub_gb_VYbU8cK4QRQC/page/n5.jpg",
+          "leaf": 5
+        }
+      ],
+      "metadata_url": "https://archive.org/metadata/bub_gb_VYbU8cK4QRQC",
+      "title_leaf_numbers": [],
+      "rights_excerpt": {
+        "rights": null,
+        "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "contributor": "National Central Library of Rome",
+        "date": "1673",
+        "title": "Euclides novoantiquus singulari methodo illustratus ",
+        "publisher": "apud Hieronimum Villagrassa"
+      }
+    },
+    "Oxford_1705": {
+      "item_id": "Oxford_1705",
+      "site": "ia",
+      "identifier": "b30452806",
+      "files": [
+        {
+          "url": "https://archive.org/download/b30452806/page/n5.jpg",
+          "leaf": 5
+        }
+      ],
+      "metadata_url": "https://archive.org/metadata/b30452806",
+      "title_leaf_numbers": [
+        5
+      ],
+      "rights_excerpt": {
+        "rights": "<a href=\"http://creativecommons.org/publicdomain/mark/1.0/\" rel=\"ugc nofollow\">This work is available under the Creative Commons, Public Domain Mark</a>",
+        "licenseurl": null,
+        "contributor": "Wellcome Library",
+        "date": "1705",
+        "title": "The English Euclide, being the first six elements of geometry, translated out of the Greek, with annotations and useful supplements",
+        "publisher": "Oxford : Printed at the [Sheldonian Theater]"
+      }
+    }
+  }
+}

@@ -1,0 +1,2721 @@
+{
+  "date": "2026-11-21",
+  "author_instruction": "let’s add the Symbolic and philological methods? why not?",
+  "decision": "Activate both categories in the source-reviewed scheme. This supersedes the earlier all-unassessed/no-counts policy; retain category-specific denominators and uncertainty.",
+  "previous_scheme": "scripts/inputs/history/approved_classification_scheme_approved-1.json",
+  "prior_method_decisions": {
+    "Venice_1491": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "4ZSED7": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "MM0YD0": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "9D1KT8": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Basel_1550": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Brussels_1689": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Cologne_1564": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "D40ZCO": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Oxford_1705": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "GY5QLD": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "London_1678": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Strasbourg_1570": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Venice_1569": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Paris_1578": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Paris_1605": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Paris_1654a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Pesaro_1572": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Rome_1680": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "Leiden_1607": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "bib-30": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+      }
+    },
+    "ustc-27": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; not counted.",
+        "evidence": {
+          "locator": "Whole identified title leaf visually inspected."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; not counted.",
+        "evidence": {
+          "locator": "Whole identified title leaf visually inspected."
+        }
+      }
+    },
+    "ustc-33": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; not counted.",
+        "evidence": {
+          "locator": "Whole identified title leaf visually inspected."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; not counted.",
+        "evidence": {
+          "locator": "Whole identified title leaf visually inspected."
+        }
+      }
+    },
+    "0CKY65": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "0NKS71": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "10AUQ5": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "1QQS64": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "22INUJ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "2BRI1Z": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "2I9HSY": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "35H84Y": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "3WRC2Y": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "3WV6N7": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "4C287U": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "5J1UUA": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "5KCP5R": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "5V691B": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "5YK5ZF": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "612FNN": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "6AMYTJ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "6MOFBH": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "6PMNRZ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "6X6R6Y": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "93LJS8": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "93PZQ5": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "99CARP": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "9TXK4F": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "AVXGNJ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "AWKSO4": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Alcala_1637": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1616": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1618": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1626": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1634": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1660": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1660a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1662": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1672": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1683": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1695": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1697": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1700": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1700b": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1701": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1701b": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Amsterdam_1702": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Ansbach_1610": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Antwerp_1645": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Antwerp_1654": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Antwerp_1665": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Antwerp_1672": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Arnhem_1603": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Arnhem_1605": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Arnhem_1605a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Arnhem_1620": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Augsburg_1555": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "B80KIT": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "B9OW5O": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "BCYM68": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "BFI81M": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "BKH4JK": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1533": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1537": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1546": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1546a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1546b": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1558": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1562": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Basel_1570": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Beaulieu-1": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1620": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1629": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1629a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1651": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1651a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1663": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1684": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1686": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Bologna_1693": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Brussels_1688": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "C8SLYQ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "CG8KPH": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "CYFAY3": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cambridge_1655": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cambridge_1657": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1556": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1580": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1587": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1591": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1600": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1602": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1607": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1607a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Cologne_1627": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "DA54XK": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "DMOHT7": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Douai_1620": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Douai_1625": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Douai_1633": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "E4JQEB": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "E8K2CK": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "EFXRG3": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "EJGRZN": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "EN496R": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Ferrara_1587": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Ferrara_1628": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Florence_1573": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Florence_1674": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Frankfurt_1607": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Frankfurt_1674": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "G2T7OK": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "G5IUDY": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "GD0NV0": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "GGD02E": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Geneva_1610": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Geneva_1611": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Geneva_1628": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Graz_1636": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Hamburg_1633": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Hamburg_1638": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Hardy-1": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Hardy-2": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Hardy-3": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "I9PE2Y": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "IC4Y79": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Ingolstadt_1617": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Innsbruck_1634": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "JT4H92": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "JTRIRS": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "JTZKPV": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "JXC181": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "JZ3MT9": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Jena_1628": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "K7DERJ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "KLSGAN": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Kiel_and_Leipzig_1699": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "L3XLGB": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "LQNZBJ": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Le_Mans_1663": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leiden_1599": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leiden_1606": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leiden_1617": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leiden_1691": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leiden_1692": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leiden_and_Amsterdam_1673": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leipzig_1549": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "Leipzig_1577": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1570": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1620": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1651": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1654": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1659": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1660": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1678a": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    },
+    "London_1680–81": {
+      "philological_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "symbolic_method": {
+        "value": "unassessed",
+        "rationale": "Provisional by author decision; excluded from counts.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    }
+  },
+  "reviewed_item_ids": [
+    "Venice_1491",
+    "4ZSED7",
+    "MM0YD0",
+    "9D1KT8",
+    "Basel_1550",
+    "Brussels_1689",
+    "Cologne_1564",
+    "D40ZCO",
+    "Oxford_1705",
+    "GY5QLD",
+    "London_1678",
+    "Strasbourg_1570",
+    "Venice_1569",
+    "Paris_1578",
+    "Paris_1605",
+    "Paris_1654a",
+    "Pesaro_1572",
+    "Rome_1680",
+    "Leiden_1607",
+    "bib-30",
+    "Kiel_and_Leipzig_1699",
+    "London_1680–81",
+    "Basel_1546a",
+    "Basel_1570",
+    "6PMNRZ",
+    "Cologne_1607",
+    "Cologne_1627",
+    "London_1620"
+  ],
+  "scope": "Initial targeted method review: the 20 complete pilot witnesses plus eight directly inspected method test/boundary cases. Not a corpus prevalence estimate.",
+  "other_superseded_decisions": {
+    "6PMNRZ": {
+      "euclid_named": {
+        "value": "no",
+        "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      },
+      "euclid_relation": {
+        "value": "none",
+        "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+        "evidence": {
+          "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+        }
+      }
+    }
+  }
+}

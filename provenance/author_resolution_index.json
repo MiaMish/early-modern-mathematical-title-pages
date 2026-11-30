@@ -1,0 +1,211 @@
+{
+  "scope": "Six indispensable author-resolution references identified in publication audit. Historical agent proposals are not final author decisions. Original full conversation and attachment bytes are not distributed. No annotation changed.",
+  "historical_question_file_sha256": "b67742b52f8874c28cc1dbcb929d9b9bdce37c74b4eb78b63c4e76b12df9896e",
+  "items": {
+    "Venice_1509": {
+      "historical_question_reference": "review/parallel_2026-11-22/questions_c.json#/items/Venice_1509",
+      "question_context": {
+        "wording": "Figuras centum et vndetriginta que in alijs codicibus inuerse et deformate erant: ad rectam symmetriam concinnauit",
+        "problem": "Correction of 129 figures explicitly refers to other codices, but does this state an identifiable textual-comparison procedure, or only geometric repair with source criticism?",
+        "proposed": "Propose philological_method=no: no explicit collation, copy comparison or variant-reading operation; figure correction geometric. Other categories clear: translation, correction, addition, commentary, ease yes."
+      },
+      "question_status": "resolved_applied",
+      "final_author_record_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/readings/Venice_1509/author_finalized_decisions",
+      "decisions": {
+        "philological_method": {
+          "recorded_author_finalized_decision": {
+            "value": "yes",
+            "rationale": "Author decision: explicit comparison of defective figures in other codices and their correction is sufficient source-based figure/codex comparison. Subtype=codices_figure_comparison.",
+            "evidence": {
+              "wording": "in alijs codicibus inuerse et deformate erant",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 434,
+              "end_offset": 479
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "yes",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/Venice_1509/decisions/philological_method"
+        }
+      }
+    },
+    "bib-12": {
+      "historical_question_reference": "review/parallel_2026-11-22/questions_c.json#/items/bib-12",
+      "question_context": {
+        "wording": "EUCLIDES [label beneath portrait, upper left of engraved frame]",
+        "problem": "Euclid named only in engraved author portrait label, not main title wording. Is this within printed title-leaf name category, or treated as excluded device lettering?",
+        "proposed": "Propose euclid_named=yes and euclid_relation=foundational_reference: portrait explicitly presents Euclid among mathematical exemplars. Main body independently advertises additions and correction omitted from retained transcription."
+      },
+      "question_status": "resolved_applied",
+      "final_author_record_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/readings/bib-12/author_finalized_decisions",
+      "decisions": {
+        "euclid_named": {
+          "recorded_author_finalized_decision": {
+            "value": "yes",
+            "rationale": "Author decision: printed Euclid label beneath engraved exemplar portrait counts as explicit naming. Subtype=iconographic_label.",
+            "evidence": {
+              "wording": "EUCLIDES",
+              "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+              "alignment_status": "image_only"
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "yes",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-12/decisions/euclid_named"
+        },
+        "euclid_relation": {
+          "recorded_author_finalized_decision": {
+            "value": "foundational_reference",
+            "rationale": "Author decision: engraved Euclid exemplar portrait establishes foundational reference; subtype=iconographic_reference, not primary Euclid text.",
+            "evidence": {
+              "wording": "EUCLIDES",
+              "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+              "alignment_status": "image_only"
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "foundational_reference",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-12/decisions/euclid_relation"
+        }
+      }
+    },
+    "bib-137": {
+      "historical_question_reference": "review/parallel_2026-11-22/questions_c.json#/items/bib-137",
+      "question_context": {
+        "wording": "In tyronum usum pro Collegiis privatis adornata",
+        "problem": "Collegia privata may mean private classes/lecture groups rather than named institutional colleges; novice readership clear.",
+        "proposed": "Propose institutional_audience=no because private instruction groups not institutional membership; audience=yes for tyrones. Ask whether author includes pro Collegiis privatis within institutional audience."
+      },
+      "question_status": "resolved_applied",
+      "final_author_record_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/readings/bib-137/author_finalized_decisions",
+      "decisions": {
+        "institutional_audience": {
+          "recorded_author_finalized_decision": {
+            "value": "yes",
+            "rationale": "Author decision: pro Collegiis privatis qualifies; subtype=private_classes. No identification with a specific named college inferred.",
+            "evidence": {
+              "wording": "pro Collegiis privatis",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 414,
+              "end_offset": 436
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "yes",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-137/decisions/institutional_audience"
+        }
+      }
+    },
+    "bib-162": {
+      "historical_question_reference": "review/parallel_2026-11-22/questions_c.json#/items/bib-162",
+      "question_context": {
+        "wording": "ANALYSE DES INFINIMENT PETITS, Pour l’intelligence des lignes courbes.",
+        "problem": "Here Analyse is not separately listed general content: infinitesimal analysis explicitly targeted at understanding curved lines. Does this count algebraic/symbolic procedure under active method definition?",
+        "proposed": "Propose symbolic_method=yes and algebraic_content=yes for explicit infinitesimal analysis applied to curves; if calculus excluded from algebraic scope, both no. Ask author for category scope rather than importing historical work contents."
+      },
+      "question_status": "resolved_applied",
+      "final_author_record_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/readings/bib-162/author_finalized_decisions",
+      "decisions": {
+        "algebraic_content": {
+          "recorded_author_finalized_decision": {
+            "value": "no",
+            "rationale": "Author decision: infinitesimal analysis does not count as algebraic content under this version’s category definition.",
+            "evidence": {
+              "wording": "ANALYSE\nDES\nINFINIMENT PETITS",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 0,
+              "end_offset": 29
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "no",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-162/decisions/algebraic_content"
+        },
+        "symbolic_method": {
+          "recorded_author_finalized_decision": {
+            "value": "no",
+            "rationale": "Author decision: infinitesimal analysis targeted at curved-line understanding does not qualify as symbolic/algebraic treatment under this version’s category scope.",
+            "evidence": {
+              "wording": "Pour l’intelligence des lignes courbes",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 31,
+              "end_offset": 69
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "no",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-162/decisions/symbolic_method"
+        }
+      }
+    },
+    "bib-276": {
+      "historical_question_reference": "review/parallel_2026-11-22/questions_c.json#/items/bib-276",
+      "question_context": {
+        "wording": "Scholiis, & Figuris, quæ in græco codice omnes desiderabantur, aucti",
+        "problem": "Figures/scholia supplied that were missing in Greek codex; no explicit collation of multiple witnesses. Closely related to Venice1509 codices boundary.",
+        "proposed": "Propose philological_method=no unless author treats explicit identification/repair of omissions in Greek codex as sufficient source-based procedure. Translation/correction/addition/commentary clear."
+      },
+      "question_status": "resolved_applied",
+      "final_author_record_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/readings/bib-276/author_finalized_decisions",
+      "decisions": {
+        "philological_method": {
+          "recorded_author_finalized_decision": {
+            "value": "no",
+            "rationale": "Author decision: supplying omitted scholia/figures from a Greek codex does not identify sufficient collation or variant-reading procedure; do not equate additions with philological method.",
+            "evidence": {
+              "wording": "in græco codice omnes desiderabantur",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 329,
+              "end_offset": 365
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "no",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-276/decisions/philological_method"
+        }
+      }
+    },
+    "bib-68": {
+      "historical_question_reference": "review/parallel_2026-11-22/questions_c.json#/items/bib-68",
+      "question_context": {
+        "wording": "AD ANGVLARIVM SECTIONVM ANALYTICEN. THEOREMATA. ΚΑΘΟΛΙΚΩΤΕΡΑ.",
+        "problem": "Analyticen explicitly names angle-section analysis but not algebraic signs/procedure; Vieta name alone cannot transfer known algebraic identity.",
+        "proposed": "Propose algebraic_content=uncertain and symbolic_method=uncertain for version 1 unless author recognizes this phrase as explicit algebraic analysis applied to angular sections. Demonstration=yes clear from Anderson confirmations."
+      },
+      "question_status": "resolved_applied",
+      "final_author_record_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/readings/bib-68/author_finalized_decisions",
+      "decisions": {
+        "algebraic_content": {
+          "recorded_author_finalized_decision": {
+            "value": "uncertain",
+            "rationale": "Author decision: retain uncertainty for version 1; Analyticen alone does not securely settle algebraic content here.",
+            "evidence": {
+              "wording": "ANGVLARIVM\nSECTIONVM\nANALYTICEN",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 3,
+              "end_offset": 34
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "uncertain",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-68/decisions/algebraic_content"
+        },
+        "symbolic_method": {
+          "recorded_author_finalized_decision": {
+            "value": "uncertain",
+            "rationale": "Author decision: retain uncertainty for version 1; angle-section Analyticen does not securely identify algebraic/symbolic procedure without further evidence.",
+            "evidence": {
+              "wording": "ANGVLARIVM\nSECTIONVM\nANALYTICEN",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 3,
+              "end_offset": 34
+            },
+            "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+          },
+          "current_value": "uncertain",
+          "current_reference": "scripts/inputs/semantic_review.json#/items/bib-68/decisions/symbolic_method"
+        }
+      }
+    }
+  }
+}

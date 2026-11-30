@@ -1,0 +1,1227 @@
+{
+  "source_repository": "MiaMish/elements-dh",
+  "commit": "675d6cda51e876cf9610a685c7adf9a9f9e2a6bb",
+  "parent": "fb8b7b0c92bd881abd9995a65036f31d4a0690d4",
+  "commit_message": "metadata edit",
+  "import_date": "2026-11-21",
+  "source_url": "https://github.com/MiaMish/elements-dh/commit/675d6cda51e876cf9610a685c7adf9a9f9e2a6bb",
+  "method": "Import exact specified-commit deltas, not the source checkout working tree. Full changed CSV rows are retained below. Apply selected-item corrections as overlays; frozen research inputs and population memberships remain unchanged. Visually inspect the two new committed images; preserve them in development review, without release redistribution permission. Source-copy identifiers in this package remain stable when a row is revised.",
+  "frozen_input_sha256": "7d3687227d8ef453a49907afee2b252754d20097a55ef07082e265af4223930b",
+  "files": {
+    "ocrflow/store/items_metadata/items_print.csv": {
+      "before_blob": "b6506a14dbcbf0eef237a0a7affdc34432c73fcd",
+      "after_blob": "bd6650109437d60d5444264eae0b268dee89d21a",
+      "changes": [
+        {
+          "row_identity": [
+            "136K7I"
+          ],
+          "before": {
+            "key": "136K7I",
+            "short_title": "Invention nouvelle en l'algebre",
+            "short_title_source": "Provided by catalog",
+            "year": "1629",
+            "city": "Amsterdam",
+            "language": "FRENCH",
+            "author_or_editor": "Albert Girard",
+            "publisher": "Willem Jansz Blaeu",
+            "format": "4",
+            "volumes": "1",
+            "ustc_id": "1016604",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "after": {
+            "key": "136K7I",
+            "short_title": "Invention nouvelle en l'algebre",
+            "short_title_source": "Provided by catalog",
+            "year": "1629",
+            "city": "Amsterdam",
+            "language": "FRENCH",
+            "author_or_editor": "Albert Girard",
+            "publisher": "Guillaume Jansson Blaeuw",
+            "format": "4",
+            "volumes": "1",
+            "ustc_id": "1016604",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "changed_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "row_identity": [
+            "Alcala_1637"
+          ],
+          "before": {
+            "key": "Alcala_1637",
+            "short_title": "",
+            "short_title_source": "",
+            "year": "1637",
+            "city": "Alcala",
+            "language": "DUTCH, LATIN",
+            "author_or_editor": "Luis Carducci",
+            "publisher": "",
+            "format": "4",
+            "volumes": "1",
+            "ustc_id": "",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "after": {
+            "key": "Alcala_1637",
+            "short_title": "Elementos geometricos de Euclides philosopho megarense",
+            "short_title_source": "Provided by catalog",
+            "year": "1637",
+            "city": "Alcala",
+            "language": "SPANISH",
+            "author_or_editor": "Luis Carducci",
+            "publisher": "",
+            "format": "4",
+            "volumes": "1",
+            "ustc_id": "",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "changed_fields": [
+            "short_title",
+            "short_title_source",
+            "language"
+          ]
+        },
+        {
+          "row_identity": [
+            "IZ7AER"
+          ],
+          "before": {
+            "key": "IZ7AER",
+            "short_title": "Mathematici Tractatus Duo Nuper Germanice Editi, Johannis Faulhaberi ... Continentes, Prior, Novas Geometricas Et Opticas Aliquot Singularium Instrumentorum inventiones, Posterior, Usum Instrumenti Cuiusdam Belgae De Novo Excogitatum, Dimetiendis [et] des",
+            "short_title_source": "Provided by catalog",
+            "year": "1610",
+            "city": "Frankfurt am Main",
+            "language": "LATIN",
+            "author_or_editor": "Johannes Faulhaber",
+            "publisher": "Anton Humm, Johann Bringer",
+            "format": "4",
+            "volumes": "1",
+            "ustc_id": "2002596",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "after": {
+            "key": "IZ7AER",
+            "short_title": "Mathematici Tractatus Duo Nuper Germanice Editi, Johannis Faulhaberi ... Continentes, Prior, Novas Geometricas Et Opticas Aliquot Singularium Instrumentorum inventiones, Posterior, Usum Instrumenti Cuiusdam Belgae De Novo Excogitatum, Dimetiendis [et] des",
+            "short_title_source": "Provided by catalog",
+            "year": "1610",
+            "city": "Frankfurt",
+            "language": "LATIN",
+            "author_or_editor": "Johannes Faulhaber",
+            "publisher": "Anton Humm, Johann Bringer",
+            "format": "4",
+            "volumes": "1",
+            "ustc_id": "2002596",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "changed_fields": [
+            "city"
+          ]
+        },
+        {
+          "row_identity": [
+            "JOKTJ5"
+          ],
+          "before": {
+            "key": "JOKTJ5",
+            "short_title": "Von Kayserlichem kriegßrechten malefitz und schuldhaendlen ordnung und Regiment sampt derselbigen und andern hoch oder niderigen befelch bestallung staht und empter in zehen buecher abgetheilt von neuwem beschrieben und an tag geben. Mit schoenen neuwen figuren und einem ordenlichen register. jetzt von neuwem mit sonderm fleiß ubersehen und an vielen oerten gemehrt und gebessert.",
+            "short_title_source": "Provided by catalog",
+            "year": "1571",
+            "city": "Frankfurt am Main",
+            "language": "GERMAN",
+            "author_or_editor": "Leonhardt Fronsberger, Jost Amman",
+            "publisher": "Hieronymus Feyerabend, Sigmund Feyerabend, Martin Lechler",
+            "format": "2",
+            "volumes": "1",
+            "ustc_id": "703977",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "after": {
+            "key": "JOKTJ5",
+            "short_title": "Von Kayserlichem kriegßrechten malefitz und schuldhaendlen ordnung und Regiment sampt derselbigen und andern hoch oder niderigen befelch bestallung staht und empter in zehen buecher abgetheilt von neuwem beschrieben und an tag geben. Mit schoenen neuwen figuren und einem ordenlichen register. jetzt von neuwem mit sonderm fleiß ubersehen und an vielen oerten gemehrt und gebessert.",
+            "short_title_source": "Provided by catalog",
+            "year": "1571",
+            "city": "Frankfurt",
+            "language": "GERMAN",
+            "author_or_editor": "Leonhardt Fronsberger, Jost Amman",
+            "publisher": "Hieronymus Feyerabend, Sigmund Feyerabend, Martin Lechler",
+            "format": "2",
+            "volumes": "1",
+            "ustc_id": "703977",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "changed_fields": [
+            "city"
+          ]
+        },
+        {
+          "row_identity": [
+            "Rome_1574"
+          ],
+          "before": {
+            "key": "Rome_1574",
+            "short_title": "Euclidis elementorum libri XV",
+            "short_title_source": "Specified in source",
+            "year": "1574",
+            "city": "Rome",
+            "language": "LATIN",
+            "author_or_editor": "Christopher Clavius",
+            "publisher": "Vincentium Accoltum",
+            "format": "8",
+            "volumes": "1",
+            "ustc_id": "828480",
+            "notes": "This facsimile contains all 16 books in one volume: https://dlc.mpg.de/!metadata/868386588/5/-/.",
+            "has_diagrams": ""
+          },
+          "after": {
+            "key": "Rome_1574",
+            "short_title": "Euclidis elementorum libri XV",
+            "short_title_source": "Specified in source",
+            "year": "1574",
+            "city": "Rome",
+            "language": "LATIN",
+            "author_or_editor": "Christopher Clavius",
+            "publisher": "Vincentium Accoltum",
+            "format": "8",
+            "volumes": "1",
+            "ustc_id": "828480",
+            "notes": "",
+            "has_diagrams": ""
+          },
+          "changed_fields": [
+            "notes"
+          ]
+        }
+      ]
+    },
+    "ocrflow/store/items_metadata/metadata_elements_print.csv": {
+      "before_blob": "275f01d448f64fac95ebadc5cc76c42f8236fc1f",
+      "after_blob": "f30b4b1962f63ab890ed042f53cc1f4485177bb9",
+      "changes": [
+        {
+          "row_identity": [
+            "Alcala_1637"
+          ],
+          "before": {
+            "key": "Alcala_1637",
+            "elements_books": "1–6",
+            "additional_content": "",
+            "wardhaugh_classification": "ZAMBERTI/GRYNAEUS (THEON)"
+          },
+          "after": {
+            "key": "Alcala_1637",
+            "elements_books": "1-6",
+            "additional_content": "",
+            "wardhaugh_classification": "ZAMBERTI/GRYNAEUS (THEON)"
+          },
+          "changed_fields": [
+            "elements_books"
+          ]
+        },
+        {
+          "row_identity": [
+            "Rome_1679"
+          ],
+          "before": null,
+          "after": {
+            "key": "Rome_1679",
+            "elements_books": "",
+            "additional_content": "",
+            "wardhaugh_classification": ""
+          },
+          "changed_fields": [
+            "key",
+            "elements_books",
+            "additional_content",
+            "wardhaugh_classification"
+          ]
+        }
+      ]
+    },
+    "ocrflow/store/items_metadata/cluster_items.csv": {
+      "before_blob": "6cd0d192e20520e8c7339df883a1eebb3d96b912",
+      "after_blob": "84fcd5f2e1b8ed1af0898deea16ca1451da217bf",
+      "changes": [
+        {
+          "row_identity": [
+            "Y63G5P_Rome_1574"
+          ],
+          "before": {
+            "key": "Y63G5P_Rome_1574",
+            "cluster_key": "Y63G5P",
+            "item_key": "Rome_1574"
+          },
+          "after": null,
+          "changed_fields": [
+            "key",
+            "cluster_key",
+            "item_key"
+          ]
+        }
+      ]
+    },
+    "ocrflow/store/items_metadata/paratext_transcriptions.csv": {
+      "before_blob": "c3f24cc9139750061c2640dfc08781efe2655a3a",
+      "after_blob": "8b8ff0548579131721df52b05c72ce984459fdd7",
+      "changes": [
+        {
+          "row_identity": [
+            "136K7I"
+          ],
+          "before": {
+            "key": "136K7I",
+            "title": "",
+            "imprint": "",
+            "colophon": "",
+            "frontispiece": ""
+          },
+          "after": {
+            "key": "136K7I",
+            "title": "Invention nouvelle\nEN\nL'ALGEBRE,\nPAR\nALBERT GIRARD\nMATHEMATICIEN.\nTant pour la ſolution des equations, que pour recognoiſtre le\nnombre des ſolutions qu'elles reçoivent, avec pluſieurs\nchoſes qui ſont neceſſaires à la perfection\nde ceſte divine ſcience.",
+            "imprint": "A AMSTERDAM.\nChez Guillaume Ianſſon Blaeuw.\nM. DC. XXIX.",
+            "colophon": "",
+            "frontispiece": ""
+          },
+          "changed_fields": [
+            "title",
+            "imprint"
+          ]
+        },
+        {
+          "row_identity": [
+            "5ZF83O"
+          ],
+          "before": {
+            "key": "5ZF83O",
+            "title": "",
+            "imprint": "",
+            "colophon": "",
+            "frontispiece": ""
+          },
+          "after": {
+            "key": "5ZF83O",
+            "title": "TABLES\nDES SINVS TAN-\nGENTES & SECANTES,\nSELON LE RAID DE\n100000 PARTIES.\nAvec la Trigonometrie tant plane que Sphe-\nriqꝫ, Contenant ſuccinctement pluſieurs\nOperations non veuës auparavant, & or-\nnée de quelques autres Tables ne-\nceſſaires a la practique.\nLe tout reveu, corrigé, & augmenté d'une Ap-\npendice à la fin, par l'Autheur meſme, où ſe\nvoit une nouvelle & tresfacile Invention des\nReciproques, leſquels avec les Conſorts, com-\nprenent brievement une bonne partie de la\nTrigonometrie Spherique, incogneuë juſques\nà preſent.\nPar ALBERT GIRARD, Mathem.",
+            "imprint": "A LA HAYE,\nChez IACOB ELZEVIR, 1627.\nAvec Privilege.",
+            "colophon": "",
+            "frontispiece": ""
+          },
+          "changed_fields": [
+            "title",
+            "imprint"
+          ]
+        }
+      ]
+    },
+    "ocrflow/store/items_metadata/shelfmarks.csv": {
+      "before_blob": "4b1e45a300202602c70a2e444bba5ba472b47244",
+      "after_blob": "1ee6c96d9671bc9425e681bde3f0c718c66fcf0b",
+      "changes": [
+        {
+          "row_identity": [
+            "136K7I",
+            "1",
+            "https://search.proquest.com/docview/2090351232"
+          ],
+          "before": {
+            "key": "136K7I",
+            "volume": "1",
+            "scan": "https://search.proquest.com/docview/2090351232",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "136K7I",
+            "volume": "1",
+            "scan": "https://search.proquest.com/docview/2090351232",
+            "title_page_img": "136k7i_tp_n64j9d.jpg",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "ProQuest",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_65b824fea307",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "title_page_img",
+            "copyright",
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Apply source-copy correction in memory during build; original input row remains frozen."
+        },
+        {
+          "row_identity": [
+            "1QQS64",
+            "1",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k10432175"
+          ],
+          "before": {
+            "key": "1QQS64",
+            "volume": "1",
+            "scan": "https://gallica.bnf.fr/ark:/12148/bpt6k10432175",
+            "title_page_img": "1QQS64_tp_1.jpeg",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "1QQS64",
+            "volume": "1",
+            "scan": "https://gallica.bnf.fr/ark:/12148/bpt6k10432175",
+            "title_page_img": "1QQS64_tp_1.jpeg",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_9251983416b3",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Bookkeeping-only source ID/status fields outside published schema; preserved in this audit."
+        },
+        {
+          "row_identity": [
+            "5ZF83O",
+            "1",
+            "https://search.proquest.com/docview/2090364692"
+          ],
+          "before": {
+            "key": "5ZF83O",
+            "volume": "1",
+            "scan": "https://search.proquest.com/docview/2090364692",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "5ZF83O",
+            "volume": "1",
+            "scan": "https://search.proquest.com/docview/2090364692",
+            "title_page_img": "5zf83o_tp_msb2yg.jpg",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "ProQuest",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_76e99b8e9c2c",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "title_page_img",
+            "copyright",
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Apply source-copy correction in memory during build; original input row remains frozen."
+        },
+        {
+          "row_identity": [
+            "70Q8M8",
+            "1",
+            "https://archive.org/details/OEXV810_3_P2/page/n9/mode/2up"
+          ],
+          "before": null,
+          "after": {
+            "key": "70Q8M8",
+            "volume": "1",
+            "scan": "https://archive.org/details/OEXV810_3_P2/page/n9/mode/2up",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "Public Domain",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_d9a01212d976",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "key",
+            "volume",
+            "scan",
+            "title_page_img",
+            "frontispiece_img",
+            "annotations",
+            "shelf_mark",
+            "copyright",
+            "transcription_available",
+            "note",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Apply source-copy correction in memory during build; original input row remains frozen."
+        },
+        {
+          "row_identity": [
+            "Alcala_1637",
+            "",
+            "https://www.google.com/books/edition/Elementos_geometricos_de_Euclides_philos/9GH8RqDkKmsC"
+          ],
+          "before": {
+            "key": "Alcala_1637",
+            "volume": "",
+            "scan": "https://www.google.com/books/edition/Elementos_geometricos_de_Euclides_philos/9GH8RqDkKmsC",
+            "title_page_img": "Alcala_1637_tp.png",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "Alcala_1637",
+            "volume": "",
+            "scan": "https://www.google.com/books/edition/Elementos_geometricos_de_Euclides_philos/9GH8RqDkKmsC",
+            "title_page_img": "Alcala_1637_tp.png",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_01d1c9b3a6d7",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Bookkeeping-only source ID/status fields outside published schema; preserved in this audit."
+        },
+        {
+          "row_identity": [
+            "Frankfurt_1607",
+            "1",
+            "https://dlc.mpg.de/!metadata/868386588/5/-/"
+          ],
+          "before": null,
+          "after": {
+            "key": "Frankfurt_1607",
+            "volume": "1",
+            "scan": "https://dlc.mpg.de/!metadata/868386588/5/-/",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "https://dlc.mpg.de/!metadata/868386588/5/-/",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_1c04ab655379",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "key",
+            "volume",
+            "scan",
+            "title_page_img",
+            "frontispiece_img",
+            "annotations",
+            "shelf_mark",
+            "copyright",
+            "transcription_available",
+            "note",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Apply source-copy correction in memory during build; original input row remains frozen."
+        },
+        {
+          "row_identity": [
+            "IZ7AER",
+            "1",
+            "http://digital.slub-dresden.de/ppn27260884X"
+          ],
+          "before": {
+            "key": "IZ7AER",
+            "volume": "1",
+            "scan": "http://digital.slub-dresden.de/ppn27260884X",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "IZ7AER",
+            "volume": "1",
+            "scan": "http://digital.slub-dresden.de/ppn27260884X",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_0848d9b3f9bf",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Outside retained selected population; source delta preserved only."
+        },
+        {
+          "row_identity": [
+            "IZ7AER",
+            "1",
+            "https://app.transkribus.org/sites/noscemus/doc/918652?colId=88639"
+          ],
+          "before": {
+            "key": "IZ7AER",
+            "volume": "1",
+            "scan": "https://app.transkribus.org/sites/noscemus/doc/918652?colId=88639",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "CC BY 4.0 (NOSCEMUS)",
+            "transcription_available": "external",
+            "note": "Transkribus: Faulhaber Johannes & Remmelin, Johann - Mathematici tractatus duo. Frankfurt am Main 1610.pdf",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "IZ7AER",
+            "volume": "1",
+            "scan": "https://app.transkribus.org/sites/noscemus/doc/918652?colId=88639",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "CC BY 4.0 (NOSCEMUS)",
+            "transcription_available": "external",
+            "note": "Transkribus: Faulhaber Johannes & Remmelin, Johann - Mathematici tractatus duo. Frankfurt am Main 1610.pdf",
+            "id": "shm_79b971190816",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Outside retained selected population; source delta preserved only."
+        },
+        {
+          "row_identity": [
+            "JOKTJ5",
+            "1",
+            "http://resolver.staatsbibliothek-berlin.de/SBB00018A1000000000"
+          ],
+          "before": {
+            "key": "JOKTJ5",
+            "volume": "1",
+            "scan": "http://resolver.staatsbibliothek-berlin.de/SBB00018A1000000000",
+            "title_page_img": "joktj5_tp_0u2xis.png",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "JOKTJ5",
+            "volume": "1",
+            "scan": "http://resolver.staatsbibliothek-berlin.de/SBB00018A1000000000",
+            "title_page_img": "joktj5_tp_0u2xis.png",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_9303f11a28e3",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Outside retained selected population; source delta preserved only."
+        },
+        {
+          "row_identity": [
+            "Rome_1574",
+            "1",
+            "https://dlc.mpg.de/!metadata/868386588/5/-/"
+          ],
+          "before": {
+            "key": "Rome_1574",
+            "volume": "1",
+            "scan": "https://dlc.mpg.de/!metadata/868386588/5/-/",
+            "title_page_img": "rome_1574_tp_wv9gqt.jpg",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "Public Domain",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_3487897b7b2f",
+            "structural_metadata_available": "none"
+          },
+          "after": null,
+          "changed_fields": [
+            "key",
+            "volume",
+            "scan",
+            "title_page_img",
+            "frontispiece_img",
+            "annotations",
+            "shelf_mark",
+            "copyright",
+            "transcription_available",
+            "note",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Apply source-copy correction in memory during build; original input row remains frozen."
+        },
+        {
+          "row_identity": [
+            "Rome_1574",
+            "1",
+            "https://dlc.mpg.de/image/1860505074/5/"
+          ],
+          "before": {
+            "key": "Rome_1574",
+            "volume": "1",
+            "scan": "https://dlc.mpg.de/image/1860505074/5/",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "Public Domain",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_559a86acf307",
+            "structural_metadata_available": "none"
+          },
+          "after": {
+            "key": "Rome_1574",
+            "volume": "1",
+            "scan": "https://dlc.mpg.de/image/1860505074/5/",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "Public Domain Mark 1.0",
+            "transcription_available": "none",
+            "note": "Contains both volumes 1 and 2",
+            "id": "shm_559a86acf307",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "copyright",
+            "note"
+          ],
+          "disposition": "Apply source-copy correction in memory during build; original input row remains frozen."
+        },
+        {
+          "row_identity": [
+            "Rome_1679",
+            "",
+            "https://www.google.com/books/edition/Euclides_restitutus_denu%C3%B2_limatus_siue/8n07S9c7y6wC"
+          ],
+          "before": {
+            "key": "Rome_1679",
+            "volume": "",
+            "scan": "https://www.google.com/books/edition/Euclides_restitutus_denu%C3%B2_limatus_siue/8n07S9c7y6wC",
+            "title_page_img": "Rome_1679_tp.png",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "Rome_1679",
+            "volume": "",
+            "scan": "https://www.google.com/books/edition/Euclides_restitutus_denu%C3%B2_limatus_siue/8n07S9c7y6wC",
+            "title_page_img": "Rome_1679_tp.png",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_f4d4e601064f",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Bookkeeping-only source ID/status fields outside published schema; preserved in this audit."
+        },
+        {
+          "row_identity": [
+            "Rome_1679",
+            "1",
+            "http://books.google.com/books?vid=IBNR:CR000422315"
+          ],
+          "before": {
+            "key": "Rome_1679",
+            "volume": "1",
+            "scan": "http://books.google.com/books?vid=IBNR:CR000422315",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "",
+            "note": "",
+            "id": "",
+            "structural_metadata_available": ""
+          },
+          "after": {
+            "key": "Rome_1679",
+            "volume": "1",
+            "scan": "http://books.google.com/books?vid=IBNR:CR000422315",
+            "title_page_img": "",
+            "frontispiece_img": "",
+            "annotations": "",
+            "shelf_mark": "",
+            "copyright": "",
+            "transcription_available": "none",
+            "note": "",
+            "id": "shm_e0650698fcbc",
+            "structural_metadata_available": "none"
+          },
+          "changed_fields": [
+            "transcription_available",
+            "id",
+            "structural_metadata_available"
+          ],
+          "disposition": "Bookkeeping-only source ID/status fields outside published schema; preserved in this audit."
+        }
+      ]
+    },
+    "ocrflow/store/items_metadata/translations.csv": {
+      "before_blob": "6951b0f360b7afce51fc53dc5d8f517e1a466d60",
+      "after_blob": "4623ee38b1913e208b306458a5d976b72988eabd",
+      "changes": [
+        {
+          "row_identity": [
+            "136K7I",
+            "imprint",
+            "AT AMSTERDAM.\nAt the house of Guillaume Jansson Blaeuw.\n1629.",
+            ""
+          ],
+          "before": null,
+          "after": {
+            "key": "136K7I",
+            "field": "imprint",
+            "en": "AT AMSTERDAM.\nAt the house of Guillaume Jansson Blaeuw.\n1629.",
+            "source": ""
+          },
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "136K7I",
+            "title",
+            "New Invention\nIN\nALGEBRA,\nBY\nALBERT GIRARD\nMATHEMATICIAN.\nAs much for the solution of equations, as for recognizing the\nnumber of solutions that they admit, with several\nthings which are necessary to the perfection\nof this divine science.",
+            ""
+          ],
+          "before": null,
+          "after": {
+            "key": "136K7I",
+            "field": "title",
+            "en": "New Invention\nIN\nALGEBRA,\nBY\nALBERT GIRARD\nMATHEMATICIAN.\nAs much for the solution of equations, as for recognizing the\nnumber of solutions that they admit, with several\nthings which are necessary to the perfection\nof this divine science.",
+            "source": ""
+          },
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "5ZF83O",
+            "imprint",
+            "AT THE HAGUE,\nAt the house of JACOB ELZEVIR, 1627.\nWith Privilege.",
+            ""
+          ],
+          "before": null,
+          "after": {
+            "key": "5ZF83O",
+            "field": "imprint",
+            "en": "AT THE HAGUE,\nAt the house of JACOB ELZEVIR, 1627.\nWith Privilege.",
+            "source": ""
+          },
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "5ZF83O",
+            "title",
+            "TABLES\nOF SINES, TAN-\nGENTS & SECANTS,\nACCORDING TO THE RADIUS OF\n100000 PARTS.\nWith Trigonometry both plane and Sphe-\nrical, Containing succinctly several\nOperations not seen before, & adorned\nwith some other Tables nec-\nessary for practice.\nThe whole revised, corrected, & augmented with an Ap-\npendix at the end, by the Author himself, where is\nseen a new & very easy Invention of\nReciprocals, which together with the Consorts, com-\nprise briefly a good part of\nSpherical Trigonometry, unknown up\nuntil now.\nBy ALBERT GIRARD, Mathem[atician].",
+            ""
+          ],
+          "before": null,
+          "after": {
+            "key": "5ZF83O",
+            "field": "title",
+            "en": "TABLES\nOF SINES, TAN-\nGENTS & SECANTS,\nACCORDING TO THE RADIUS OF\n100000 PARTS.\nWith Trigonometry both plane and Sphe-\nrical, Containing succinctly several\nOperations not seen before, & adorned\nwith some other Tables nec-\nessary for practice.\nThe whole revised, corrected, & augmented with an Ap-\npendix at the end, by the Author himself, where is\nseen a new & very easy Invention of\nReciprocals, which together with the Consorts, com-\nprise briefly a good part of\nSpherical Trigonometry, unknown up\nuntil now.\nBy ALBERT GIRARD, Mathem[atician].",
+            "source": ""
+          },
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "Alcala_1637",
+            "imprint",
+            "IN ALCALA BY ANTONo DVPLASTe YEAR OF 1637",
+            ""
+          ],
+          "before": null,
+          "after": {
+            "key": "Alcala_1637",
+            "field": "imprint",
+            "en": "IN ALCALA BY ANTONo DVPLASTe YEAR OF 1637",
+            "source": ""
+          },
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "Alcala_1637",
+            "imprint",
+            "IN ALCALA BY ANTONo DVPLASTe YEAR OF 1637",
+            "summer_2025"
+          ],
+          "before": {
+            "key": "Alcala_1637",
+            "field": "imprint",
+            "en": "IN ALCALA BY ANTONo DVPLASTe YEAR OF 1637",
+            "source": "summer_2025"
+          },
+          "after": null,
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "Alcala_1637",
+            "title",
+            "GEOMETRIC ELEMENTS OF EUCLID THE MEGAREAN PHILOSOPHER HIS SIX FIRST BOOKS. TO THE Most Excellent Mr. GASPAR DE GUZMAN COUNT OF OLIVARES DUKE OF S. LUCAR LA MAYOR CHAMBERLAIN AND CHIEF KNIGHT OF HIS MAJESTY &. Translated the text and commented by LUIS CARDUCHI Mathematician of his Majesty",
+            ""
+          ],
+          "before": null,
+          "after": {
+            "key": "Alcala_1637",
+            "field": "title",
+            "en": "GEOMETRIC ELEMENTS OF EUCLID THE MEGAREAN PHILOSOPHER HIS SIX FIRST BOOKS. TO THE Most Excellent Mr. GASPAR DE GUZMAN COUNT OF OLIVARES DUKE OF S. LUCAR LA MAYOR CHAMBERLAIN AND CHIEF KNIGHT OF HIS MAJESTY &. Translated the text and commented by LUIS CARDUCHI Mathematician of his Majesty",
+            "source": ""
+          },
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        },
+        {
+          "row_identity": [
+            "Alcala_1637",
+            "title",
+            "GEOMETRIC ELEMENTS OF EUCLID THE MEGAREAN PHILOSOPHER HIS SIX FIRST BOOKS. TO THE Most Excellent Mr. GASPAR DE GUZMAN COUNT OF OLIVARES DUKE OF S. LUCAR LA MAYOR CHAMBERLAIN AND CHIEF KNIGHT OF HIS MAJESTY &. Translated the text and commented by LUIS CARDUCHI Mathematician of his Majesty",
+            "summer_2025"
+          ],
+          "before": {
+            "key": "Alcala_1637",
+            "field": "title",
+            "en": "GEOMETRIC ELEMENTS OF EUCLID THE MEGAREAN PHILOSOPHER HIS SIX FIRST BOOKS. TO THE Most Excellent Mr. GASPAR DE GUZMAN COUNT OF OLIVARES DUKE OF S. LUCAR LA MAYOR CHAMBERLAIN AND CHIEF KNIGHT OF HIS MAJESTY &. Translated the text and commented by LUIS CARDUCHI Mathematician of his Majesty",
+            "source": "summer_2025"
+          },
+          "after": null,
+          "changed_fields": [
+            "key",
+            "field",
+            "en",
+            "source"
+          ]
+        }
+      ]
+    }
+  },
+  "source_copy_changes": [
+    {
+      "before": {
+        "key": "136K7I",
+        "volume": "1",
+        "scan": "https://search.proquest.com/docview/2090351232",
+        "title_page_img": "",
+        "shelf_mark": "",
+        "copyright": "",
+        "note": "",
+        "image_available": false
+      },
+      "after": {
+        "key": "136K7I",
+        "volume": "1",
+        "scan": "https://search.proquest.com/docview/2090351232",
+        "title_page_img": "136k7i_tp_n64j9d.jpg",
+        "shelf_mark": "",
+        "copyright": "ProQuest",
+        "note": "",
+        "image_available": true
+      },
+      "source_reference": "scripts/inputs/upstream_assistant_commit_675d6cd.json#/files/ocrflow~1store~1items_metadata~1shelfmarks.csv"
+    },
+    {
+      "before": {
+        "key": "5ZF83O",
+        "volume": "1",
+        "scan": "https://search.proquest.com/docview/2090364692",
+        "title_page_img": "",
+        "shelf_mark": "",
+        "copyright": "",
+        "note": "",
+        "image_available": false
+      },
+      "after": {
+        "key": "5ZF83O",
+        "volume": "1",
+        "scan": "https://search.proquest.com/docview/2090364692",
+        "title_page_img": "5zf83o_tp_msb2yg.jpg",
+        "shelf_mark": "",
+        "copyright": "ProQuest",
+        "note": "",
+        "image_available": true
+      },
+      "source_reference": "scripts/inputs/upstream_assistant_commit_675d6cd.json#/files/ocrflow~1store~1items_metadata~1shelfmarks.csv"
+    },
+    {
+      "before": null,
+      "after": {
+        "key": "70Q8M8",
+        "volume": "1",
+        "scan": "https://archive.org/details/OEXV810_3_P2/page/n9/mode/2up",
+        "title_page_img": "",
+        "shelf_mark": "",
+        "copyright": "Public Domain",
+        "note": "",
+        "image_available": false
+      },
+      "source_reference": "scripts/inputs/upstream_assistant_commit_675d6cd.json#/files/ocrflow~1store~1items_metadata~1shelfmarks.csv"
+    },
+    {
+      "before": null,
+      "after": {
+        "key": "Frankfurt_1607",
+        "volume": "1",
+        "scan": "https://dlc.mpg.de/!metadata/868386588/5/-/",
+        "title_page_img": "",
+        "shelf_mark": "",
+        "copyright": "https://dlc.mpg.de/!metadata/868386588/5/-/",
+        "note": "",
+        "image_available": false
+      },
+      "source_reference": "scripts/inputs/upstream_assistant_commit_675d6cd.json#/files/ocrflow~1store~1items_metadata~1shelfmarks.csv"
+    },
+    {
+      "before": {
+        "key": "Rome_1574",
+        "volume": "1",
+        "scan": "https://dlc.mpg.de/!metadata/868386588/5/-/",
+        "title_page_img": "rome_1574_tp_wv9gqt.jpg",
+        "shelf_mark": "",
+        "copyright": "Public Domain",
+        "note": "",
+        "image_available": true
+      },
+      "after": null,
+      "source_reference": "scripts/inputs/upstream_assistant_commit_675d6cd.json#/files/ocrflow~1store~1items_metadata~1shelfmarks.csv"
+    },
+    {
+      "before": {
+        "key": "Rome_1574",
+        "volume": "1",
+        "scan": "https://dlc.mpg.de/image/1860505074/5/",
+        "title_page_img": "",
+        "shelf_mark": "",
+        "copyright": "Public Domain",
+        "note": "",
+        "image_available": false
+      },
+      "after": {
+        "key": "Rome_1574",
+        "volume": "1",
+        "scan": "https://dlc.mpg.de/image/1860505074/5/",
+        "title_page_img": "",
+        "shelf_mark": "",
+        "copyright": "Public Domain Mark 1.0",
+        "note": "Contains both volumes 1 and 2",
+        "image_available": false
+      },
+      "source_reference": "scripts/inputs/upstream_assistant_commit_675d6cd.json#/files/ocrflow~1store~1items_metadata~1shelfmarks.csv"
+    }
+  ],
+  "item_outcomes": {
+    "136K7I": {
+      "action": "Recovered missing title/imprint transcription and matching committed image; identity visually checked against person/title/imprint and retained year/place.",
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "image": {
+        "source_path": "ocrflow/store/data/tps/imgs/136k7i_tp_n64j9d.jpg",
+        "git_blob": "f0486b41d59388c20fa8f15e3620bae8ccfc7e6f",
+        "sha256": "8fa94c5e1ff9b0c9158043559c744f0de27fe242f67f5ab83d90a982c4da18b4",
+        "review_path": "review/upstream_assistant_675d6cd/images/136k7i_tp_n64j9d.jpg",
+        "release_redistribution": "Not cleared. ProQuest image; retained only as development review evidence."
+      },
+      "transcription_scope": "Committed title and imprint only. Ownership inscriptions, stamps, ProQuest footer and device motto are outside this transcription; not an exhaustive diplomatic transcription of every printed mark.",
+      "translation_scope": "Committed English translation retained in the source-row audit, separately from the historical printed text; no English-translation resource is added to the dataset schema."
+    },
+    "5ZF83O": {
+      "action": "Recovered missing title/imprint transcription and matching committed image; identity visually checked against person/title/imprint and retained year/place.",
+      "previous_comparison": {
+        "status": "missing_transcription",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      },
+      "image": {
+        "source_path": "ocrflow/store/data/tps/imgs/5zf83o_tp_msb2yg.jpg",
+        "git_blob": "33cd447493c72d7a45fa358f116851b0a730a485",
+        "sha256": "273711c744f5bf3ad74e82fa40cf150e3c6b708c60bf0e44e90d8588ebea3ff6",
+        "review_path": "review/upstream_assistant_675d6cd/images/5zf83o_tp_msb2yg.jpg",
+        "release_redistribution": "Not cleared. ProQuest image; retained only as development review evidence."
+      },
+      "transcription_scope": "Committed title and imprint only. Ownership inscriptions, stamps, ProQuest footer and device motto are outside this transcription; not an exhaustive diplomatic transcription of every printed mark.",
+      "translation_scope": "Committed English translation retained in the source-row audit, separately from the historical printed text; no English-translation resource is added to the dataset schema."
+    },
+    "Alcala_1637": {
+      "action": "Spanish already corrected here; adopt committed identifying short title and 1-6 book-range spelling (same coverage).",
+      "previous_short_title_correction": {
+        "short_title": "Elementos geometricos de Euclides",
+        "source_reference": "scripts/inputs/semantic_review.json#/items/Alcala_1637",
+        "note": "Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata."
+      },
+      "previous_curation": {
+        "languages": [
+          "Spanish"
+        ],
+        "note": "Bibliographic language corrected to Spanish by author decision; the source metadata recorded Dutch, Latin. Assistant commit 675d6cd confirms Spanish and normalizes the same six-book range to 1-6; see scripts/inputs/upstream_assistant_commit_675d6cd.json.",
+        "elements_books": "1-6"
+      }
+    },
+    "Rome_1574": {
+      "action": "Remove the misassigned MPG 868386588 source row; update the retained MPG 1860505074 source statement to Public Domain Mark 1.0 and note that it contains both volumes. Cluster membership removal has no current dataset effect: the selected snapshot has neither that cluster-derived pair nor a related-item link for this key. Frozen root cluster metadata is not changed."
+    },
+    "Frankfurt_1607": {
+      "action": "Add MPG 868386588 access reference under the correct item. URL stored in upstream copyright field is not an explicit reuse licence; no image or physical-copy verification inferred from this link. Existing inspected title, transcription and semantic reviews remain unchanged."
+    },
+    "70Q8M8": {
+      "action": "Add the assistant’s Internet Archive source lead and source-record Public Domain statement; no title-leaf image or transcription is supplied in this commit. Remains missing_transcription pending inspection/recovery."
+    },
+    "Rome_1679": {
+      "action": "New upstream Elements row with unknown book coverage confirms the existing author decision; no membership change."
+    },
+    "JOKTJ5": {
+      "action": "City normalization to Frankfurt preserved in the commit audit; item lies outside this package’s selected population, so no new item is introduced."
+    },
+    "IZ7AER": {
+      "action": "City normalization to Frankfurt preserved in the commit audit; item lies outside this package’s selected population, so no new item is introduced."
+    },
+    "cluster_ordering": {
+      "action": "Reordered memberships for 1QQS64, JOKTJ5 and Rome_1679 are unchanged sets, not removals/reclassifications."
+    }
+  },
+  "population_effect": {
+    "items": 0,
+    "comparison": 0,
+    "elements_representatives": 0,
+    "elements_geography": 0,
+    "accepted_title_leaves": 2,
+    "missing_transcriptions": -2,
+    "exported_transcriptions": 2
+  }
+}

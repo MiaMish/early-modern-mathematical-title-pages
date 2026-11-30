@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-22",
+  "source": "Author replies in current research chat; exact answers summarized below.",
+  "scope_decisions": {
+    "Hardy-3 / Rome_1593": "Exclude both from release analyses; retain source/correction history as nonmathematical historical witnesses.",
+    "Venice_1491 / 4ZSED7 / D40ZCO": "All three mathematical books, not Elements."
+  },
+  "previous_item_decisions": {
+    "Hardy-3": null,
+    "Rome_1593": {
+      "bibliographic_category": "other mathematical book",
+      "elements_books": "",
+      "metadata": {
+        "city": "Lyon",
+        "short_title": "Iudicium de Nuæ militis Galli, Ioannis Bodini, Philippi Mornai, & Nicolai Machiauelli quibusdam scriptis",
+        "format": ""
+      },
+      "note": "Stable key retained, but author-selected title is Possevino, Iudicium, Lyon, Jean-Baptiste Buisson, 1593, rather than Bibliotheca selecta, Rome. Former folio format and Elements book coverage belonged to the superseded record and are cleared. Removed from Elements-only analysis scopes; retained in comparison as requested. Its mathematical-corpus inclusion needs a separate boundary decision. Source: scripts/inputs/research_assistant_findings.json#/items/Rome_1593.",
+      "related_item": ""
+    },
+    "Venice_1491": null,
+    "4ZSED7": null,
+    "D40ZCO": null
+  },
+  "populations": {
+    "previous": {
+      "items": 839,
+      "in_comparison_1482_1705": 807,
+      "in_geography_1482_1705": 288,
+      "in_elements_representatives_1482_1705": 259
+    },
+    "current": {
+      "items": 839,
+      "in_comparison_1482_1705": 805,
+      "in_geography_1482_1705": 286,
+      "in_elements_representatives_1482_1705": 257
+    },
+    "comparison_categories": {
+      "Elements": 257,
+      "other mathematical book": 548
+    },
+    "retained_outside_comparison": 34
+  },
+  "semantic_changes": {
+    "London_1700": {
+      "category": "audience",
+      "previous": {
+        "value": "uncertain",
+        "rationale": "Author question pending: customs used by artificers may describe practices without expressly addressing these users. Practical application is independently explicit.",
+        "evidence": {
+          "wording": "Artificers",
+          "locator": "Printed wording on this item’s own inspected title leaf.",
+          "start_offset": 428,
+          "end_offset": 438
+        }
+      }
+    },
+    "MIZPJ8": {
+      "category": "dedication",
+      "previous": {
+        "value": "uncertain",
+        "rationale": "Collective honour formula may be dedication; author clarification requested.",
+        "evidence": {
+          "wording": "zu Ehrn",
+          "locator": "Printed wording on this item’s own inspected title leaf.",
+          "start_offset": 543,
+          "end_offset": 550
+        }
+      }
+    },
+    "EW54CX": {
+      "category": "dedication",
+      "previous": {
+        "value": "uncertain",
+        "rationale": "Collective honour to ancient authors could be dedicatory rhetoric, but no clear formal dedicatory address; uncertainty retained.",
+        "evidence": {
+          "locator": "Literal distributed transcription span checked against this item’s inspected image.",
+          "wording": "den Alten AVTHO-\nRIBVS zu ehren",
+          "start_offset": 222,
+          "end_offset": 253
+        }
+      }
+    }
+  },
+  "author_boundary_decisions": {
+    "audience": "London_1700 artificers qualify as intended users; practical_application=yes.",
+    "dedication": "Explicit collective honour qualifies; devotional dedication qualifies with subtype.",
+    "MorisS-12-1": "Keep symbolic/algebraic-method uncertainty for version 1."
+  },
+  "Cambridge_1703": {
+    "source_url": "https://www.google.com/books/edition/Elementa_geometri%C3%A6_plan%C3%A6_ac_solid%C3%A6_Eu/9gHKKwQnFngC?gbpv=1",
+    "development_image": "review/author_evidence_2026-11-22/Cambridge_1703.png",
+    "image_sha256": "fe5720f90b7f889391d18014c94b1fbf8eeaea1913894cb0efbd03cfee732783",
+    "previous_comparison": {
+      "status": "matched",
+      "image_filename": "Cambridge_1703_tp.png",
+      "image_sha256": "71401939adea235cdcee3d7d1946ec49951f4eea766e5bc75aac1f59da038e6e",
+      "notes": "Title identity and Whiston additions agree; bottom of the image is cropped, so the imported 1703 imprint is not visually verified."
+    },
+    "reading": "CANTABRIGIÆ, TYPIS ACADEMICIS. Impensis CORN. CROWNFIELD. MDCCIII.",
+    "redistribution": "Not cleared; development evidence only."
+  },
+  "new_full_reviews_from_author_answers": [
+    "Cambridge_1703",
+    "Madrid_1665",
+    "MorisS-12-1"
+  ]
+}

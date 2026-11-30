@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-22",
+  "source": "Author explicitly counts Jeake terminology symbols/characters/abbreviations and asks that symbolic language be understood broadly.",
+  "previous_category": {
+    "category_id": "symbolic_method",
+    "label": "Explicit symbolic/algebraic treatment",
+    "definition": "The wording explicitly connects signs, symbols, or algebraic procedures with the mathematical exposition, solution or demonstrations. Record the target text/component; algebra listed as separate content is distinct.",
+    "exclusions": "A separate algebra treatise/rules, numerical examples, geometria speciosa alone, or absence of letter labels does not itself establish symbolic/algebraic treatment of the advertised exposition.",
+    "allowed_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "unassessed"
+    ],
+    "provisional": false,
+    "publication_policy": "Active by author instruction, 21 November 2026. Report only individually reviewed decisions, explicit yes/no denominators, uncertainty and unassessed counts. No transfer from broad correction/algebra markers.",
+    "clarifications": "Author counts Henrion’s algebra summary explicitly offered to facilitate interpretation of Euclid Book X as positive: the interpretive target is explicit. Not restricted to demonstrations."
+  },
+  "consistency_review": {
+    "scope": "Smallest consistency audit of concrete prior symbol/name/character-list no/uncertain records following author bib190 broad symbolic-language decision. No whole algebra-content audit. Both candidate exact own images re-inspected and SHA256 verified.",
+    "patches": [
+      {
+        "item_id": "Amsterdam_1662",
+        "category": "symbolic_method",
+        "old_value": "uncertain",
+        "decision": {
+          "value": "yes",
+          "rationale": "Explicit appended introduction to mathematical names and characters qualifies under author-approved broad symbolic-language sense, including terminology/sign glossaries; no claim that Euclidean proofs are algebraized.",
+          "evidence": {
+            "locator": "Literal distributed transcription wording checked against this exact leaf.",
+            "wording": "Mathematische Namen ende Coracteren",
+            "start_offset": 360,
+            "end_offset": 395
+          },
+          "subtype": "terminology and sign introduction",
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "witness": {
+          "source_url": "https://books.google.nl/books/edition/De_15_boecken_der_elementen_met_korte_ve/tYgf9NvGwggC",
+          "facsimile_url": "https://books.google.nl/books/edition/De_15_boecken_der_elementen_met_korte_ve/tYgf9NvGwggC",
+          "image_filename": "Amsterdam_1662_tp.png",
+          "image_sha256": "8f5ee8f148dd27a02722d71b1233b977ffef04ef7fe3bfff195430ec459705fd",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/Amsterdam_1662",
+          "visual_method": "Whole identified title leaf read using contact display and individual images as needed; no representative inheritance.",
+          "image_redistributed": false
+        }
+      }
+    ],
+    "pending_author": [
+      {
+        "item_id": "bib-158",
+        "wording": "An explanation of the Vulgar Notes used every Year",
+        "proposed_value": "yes",
+        "rationale": "Calendar notation explained; whether broad symbolic-language definition includes conventional calendar signs asked promptly through root.",
+        "witness": {
+          "source_url": "https://www.proquest.com/docview/2264202387",
+          "facsimile_url": "https://www.proquest.com/docview/2264202387",
+          "image_filename": "bib-158_tp.jpg",
+          "image_sha256": "897f6cf2ac0d38dd86ed5195e784d8617740311541ae9bff7b8767e4a05d3c6c",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/bib-158",
+          "visual_method": "Whole selected leaf read directly in this session; contact display and full transcription used together, with individual enlargement when needed. Own-file SHA-256 checked.",
+          "image_redistributed": false
+        }
+      }
+    ],
+    "unchanged_concrete_cases": [
+      {
+        "item_id": "Basel_1550",
+        "value": "no",
+        "reason": "absque literarum notis explicitly says without letter-signs, not affirmative symbolic-language promise."
+      },
+      {
+        "item_ids": [
+          "Strasbourg_1570",
+          "Strasbourg_1571"
+        ],
+        "value": "no",
+        "reason": "Geometrical vocabula/terms alone no explicit signs or characters."
+      },
+      {
+        "item_id": "Venice_1509",
+        "value": "no",
+        "reason": "Characteribus elegantissimis describes printer typography."
+      }
+    ],
+    "other_scanned_wording": "Other Notes/notis hits denote commentary; insignis/literarum/machinamenta incidental word forms; no further concrete symbolism contradiction found."
+  },
+  "superseded_decisions": {
+    "Amsterdam_1662": {
+      "value": "uncertain",
+      "rationale": "An appended introduction to mathematical names and characters explicitly names signs, but it is not clear whether this describes a sign glossary or symbolic treatment of the mathematical exposition. No claim that the Euclidean proofs are algebraized.",
+      "evidence": {
+        "locator": "Literal distributed transcription wording checked against this exact leaf.",
+        "wording": "Mathematische Namen ende Coracteren",
+        "start_offset": 360,
+        "end_offset": 395
+      }
+    }
+  },
+  "calendar_prior_decision": {
+    "value": "no",
+    "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Compared rules/tables/calculations with authors and observations is numerical/empirical checking, not comparison of textual exemplars or variants; philological method no. No explicit errors/revision correction claim. Calculations/tables not symbolic algebra, new English availability not translation. Generic practitioners no institutional office.",
+    "evidence": {
+      "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+    }
+  },
+  "calendar_author_decision": "Yes; record calendrical-notation subtype."
+}

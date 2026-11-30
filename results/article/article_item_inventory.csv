@@ -1,0 +1,763 @@
+item_id,corpus,year,language,cities,period,tp_selection,tp_addition,tp_translation,tp_commentary_explanation,tp_demonstration,tp_correction,tp_brevity,tp_restoration_claim,tp_philological_method,tp_symbolic_method,tp_euclid_named,tp_book_coverage_explicit,tp_ease,tp_general_benefit,tp_practical_application,tp_institutional_credential,tp_jesuit_affiliation,tp_ancient_scholar_authority,tp_adapter_explanatory_role,has_clavius_reference,has_commandino_reference
+0CKY65,other mathematical book,1557,French,Paris,1550–1599,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+0NKS71,other mathematical book,1568,French,Paris,1550–1599,no,no,no,no,uncertain,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+10AUQ5,other mathematical book,1509,"French, Latin",Toul,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+136K7I,other mathematical book,1629,French,Amsterdam,1600–1649,no,no,no,no,no,no,no,no,no,yes,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+144JC3,other mathematical book,1586,Italian,Ferrara,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,yes,no,no,no,no,no,unassessed,unassessed,unassessed
+1496,other mathematical book,1496,Latin,,1482–1549,yes,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+22INUJ,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+2BRI1Z,other mathematical book,1598,English,Oxford,1550–1599,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+2I9HSY,other mathematical book,1560,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+35H84Y,other mathematical book,1642,Latin,Bologna,1600–1649,yes,yes,no,no,yes,no,no,no,no,no,yes,unassessed,yes,yes,yes,yes,yes,no,unassessed,unassessed,unassessed
+3WRC2Y,other mathematical book,1649,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,yes,no,unassessed,unassessed,unassessed
+3WV6N7,other mathematical book,1642,French,Paris,1600–1649,yes,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+4C287U,other mathematical book,1626,French,The Hague,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+4ZSED7,other mathematical book,1589,Latin,Leipzig,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,yes,no,yes,unassessed,unassessed,unassessed
+5J1UUA,other mathematical book,1573,French,Paris,1550–1599,uncertain,yes,no,no,no,yes,yes,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+5KCP5R,other mathematical book,1553,Dutch,Antwerp,1550–1599,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+5V691B,other mathematical book,1583,Latin,Basel,1550–1599,no,no,no,yes,yes,no,no,no,no,no,yes,unassessed,no,no,no,no,no,uncertain,unassessed,unassessed,unassessed
+5YK5ZF,other mathematical book,1648,Latin,Rome,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+5ZF83O,other mathematical book,1627,French,The Hague,1600–1649,no,yes,no,no,no,yes,yes,no,no,no,no,unassessed,yes,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+612FNN,other mathematical book,1583,Italian,Rome,1550–1599,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+6AMYTJ,other mathematical book,1557,French,Paris,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+6MOFBH,other mathematical book,1671,Latin,Nuremberg,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+6PMNRZ,other mathematical book,1526,Latin,Paris,1482–1549,no,no,no,no,no,yes,no,no,uncertain,no,yes,unassessed,yes,no,yes,no,no,yes,unassessed,unassessed,unassessed
+6X6R6Y,other mathematical book,1547,German,Nuremberg,1482–1549,no,no,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,yes,unassessed,unassessed,unassessed
+93LJS8,other mathematical book,1625,Italian,Florence,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+93PZQ5,other mathematical book,1505,"French, Latin",Toul,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+99CARP,other mathematical book,1646,Latin,Paris,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+9D1KT8,other mathematical book,1682,Italian,Siena,1650–1705,no,no,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+9TXK4F,other mathematical book,1612,French,Frankfurt,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,yes,no,no,unassessed,unassessed,unassessed
+AVXGNJ,other mathematical book,1633,German,Ulm,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+AWKSO4,other mathematical book,1642,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,yes,no,unassessed,unassessed,unassessed
+Alcala_1637,Elements,1637,Spanish,Alcala,1600–1649,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Amsterdam_1616,Elements,1616,Dutch,Amsterdam,1600–1649,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Amsterdam_1618,Elements,1618,German,Amsterdam,1600–1649,yes,yes,yes,no,yes,no,no,no,no,no,yes,yes,no,yes,yes,yes,no,yes,no,no,no
+Amsterdam_1626,Elements,1626,Dutch,Amsterdam,1600–1649,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Amsterdam_1634,Elements,1634,"German, Latin",Amsterdam,1600–1649,yes,yes,yes,no,yes,no,no,no,no,no,yes,yes,no,yes,yes,yes,no,yes,no,no,no
+Amsterdam_1652,Elements,1652,Latin,Amsterdam,1650–1705,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no,no,no,no,no,yes,no,no
+Amsterdam_1660,Elements,1660,Dutch,Amsterdam,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Amsterdam_1660a,other mathematical book,1660,Latin,Amsterdam,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Amsterdam_1662,Elements,1662,Dutch,Amsterdam,1650–1705,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,no,yes,no,yes,no,no,yes,yes,no
+Amsterdam_1672,other mathematical book,1672,Dutch,Amsterdam,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+Amsterdam_1683,Elements,1683,Latin,Amsterdam,1650–1705,yes,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Amsterdam_1695,Elements,1695,Dutch,Amsterdam,1650–1705,no,yes,uncertain,no,no,no,yes,no,no,no,yes,yes,yes,no,no,no,no,yes,no,no,no
+Amsterdam_1697,Elements,1697,French,Amsterdam,1650–1705,no,no,no,no,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no
+Amsterdam_1700,Elements,1700,French,Amsterdam,1650–1705,no,no,no,yes,no,yes,no,no,no,no,yes,no,yes,yes,uncertain,yes,yes,no,yes,no,no
+Amsterdam_1700b,Elements,1700,Dutch,Amsterdam,1650–1705,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Amsterdam_1701,Elements,1701,Dutch,Amsterdam,1650–1705,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Amsterdam_1701b,Elements,1701,Latin,Amsterdam,1650–1705,yes,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Amsterdam_1702,Elements,1702,Dutch,Amsterdam,1650–1705,yes,no,no,no,yes,no,yes,no,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no
+Ansbach_1610,Elements,1610,"German, Latin",Ansbach,1600–1649,yes,yes,yes,yes,yes,no,no,no,no,no,yes,yes,yes,yes,yes,yes,no,no,yes,no,no
+Antwerp_1645,Elements,1645,Latin,Antwerp,1600–1649,yes,yes,no,yes,yes,no,no,no,no,no,yes,yes,no,yes,no,yes,yes,yes,yes,no,no
+Antwerp_1654,Elements,1654,Latin,Antwerp,1650–1705,yes,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Antwerp_1665,Elements,1665,Latin,Antwerp,1650–1705,yes,yes,no,no,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Antwerp_1672,Elements,1672,Latin,Antwerp,1650–1705,yes,yes,no,no,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Arnhem_1603,Elements,1603,Latin,Arnhem,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Arnhem_1605,Elements,1605,Latin,Arnhem,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Arnhem_1605a,Elements,1605,Latin,Arnhem,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Arnhem_1620,other mathematical book,1620,Latin,Arnhem,1600–1649,no,no,yes,no,yes,yes,no,no,no,no,yes,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+Augsburg_1555,Elements,1555,German,Augsburg,1550–1599,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no
+B80KIT,other mathematical book,1653,Italian,Bologna,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+B9OW5O,other mathematical book,1583,German,Vienna,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+BCYM68,other mathematical book,1638,French,Paris,1600–1649,yes,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+BFI81M,other mathematical book,1629,Italian,Padua,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+BKH4JK,other mathematical book,1656,Latin,Oxford,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+Bamberg_1677,Elements,1677,Latin,Bamberg,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,no,yes,yes,no,yes,yes,no,no,no,no
+Basel_1533,Elements,1533,"Greek, Latin",Basel,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Basel_1537,Elements,1537,Latin,Basel,1482–1549,no,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Basel_1546,Elements,1546,Latin,Basel,1482–1549,no,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Basel_1546a,Elements,1546,Latin,Basel,1482–1549,no,yes,no,yes,yes,yes,no,yes,yes,no,no,no,no,yes,no,no,no,yes,yes,no,no
+Basel_1546b,other mathematical book,1546,Latin,Basel,1482–1549,no,yes,yes,yes,no,no,no,no,no,no,yes,unassessed,no,no,no,no,no,yes,unassessed,unassessed,unassessed
+Basel_1550,Elements,1550,Latin,Basel,1550–1599,yes,yes,no,no,yes,no,no,no,no,no,yes,yes,no,yes,no,yes,no,yes,no,no,no
+Basel_1558,Elements,1558,Latin,Basel,1550–1599,no,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Basel_1562,Elements,1562,German,Basel,1550–1599,yes,yes,yes,yes,no,no,no,no,no,no,yes,yes,yes,yes,yes,no,no,uncertain,yes,no,no
+Basel_1570,Elements,1570,Latin,Basel,1550–1599,no,yes,no,yes,yes,yes,no,yes,uncertain,no,no,no,yes,yes,no,no,no,yes,yes,no,no
+Beaulieu-1,other mathematical book,1676,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+Bologna_1620,other mathematical book,1620,Italian,Bologna,1600–1649,yes,no,no,no,no,no,no,no,no,no,yes,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+Bologna_1629,Elements,1629,Latin,Bologna,1600–1649,yes,no,uncertain,uncertain,no,no,no,no,no,no,yes,yes,no,yes,no,yes,yes,no,uncertain,no,no
+Bologna_1629a,other mathematical book,1629,Latin,Bologna,1600–1649,no,uncertain,no,yes,yes,no,no,no,no,no,yes,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+Bologna_1651,Elements,1651,Italian,Bologna,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Bologna_1651a,Elements,1651,Italian,Bologna,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Bologna_1663,other mathematical book,1663,Italian,Bologna,1650–1705,no,no,yes,no,yes,yes,yes,uncertain,no,no,yes,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+Bologna_1684,Elements,1684,Latin,Bologna,1650–1705,yes,no,no,no,yes,no,yes,no,no,no,yes,yes,yes,yes,no,no,no,no,no,no,no
+Bologna_1686,Elements,1686,Italian,Bologna,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Bologna_1693,other mathematical book,1693,Latin,Bologna,1650–1705,no,no,no,yes,yes,no,no,no,no,no,yes,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+Brussels_1688,Elements,1688,Spanish,Brussels,1650–1705,yes,yes,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no
+Brussels_1689,Elements,1689,Spanish,Brussels,1650–1705,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,yes,yes,no,yes,no,no
+Brussels_1701,Elements,1701,Spanish,Brussels,1650–1705,yes,yes,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+C8SLYQ,other mathematical book,1531,German,Simmern,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+CG8KPH,other mathematical book,1648,French,La Flèche,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,uncertain,no,yes,no,no,no,unassessed,unassessed,unassessed
+CYFAY3,other mathematical book,1504,Latin,Florence,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+Cambridge_1655,Elements,1655,Latin,Cambridge,1650–1705,no,no,no,no,yes,no,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Cambridge_1657,Elements,1657,Latin,Cambridge,1650–1705,no,yes,no,no,yes,yes,yes,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Cambridge_1665,Elements,1665,Latin,Cambridge,1650–1705,yes,yes,no,no,yes,yes,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Cambridge_1703,Elements,1703,Latin,Cambridge,1650–1705,yes,yes,no,yes,no,yes,no,no,no,no,no,no,no,yes,no,yes,yes,no,yes,no,no
+Cologne_1556,Elements,1556,Latin,Cologne,1550–1599,yes,yes,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Cologne_1564,Elements,1564,Latin,Cologne,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,no,no,yes,no,no,no
+Cologne_1580,Elements,1580,Latin,Cologne,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,no,no,no,no,no,no
+Cologne_1587,Elements,1587,Latin,Cologne,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,no,no,no,no,no,no
+Cologne_1591,Elements,1591,Latin,Cologne,1550–1599,no,yes,no,yes,yes,yes,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Cologne_1600,Elements,1600,Latin,Cologne,1600–1649,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,no,no,no,no,no,no
+Cologne_1602,Elements,1602,Latin,Cologne,1600–1649,no,yes,no,no,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Cologne_1607,Elements,1607,Latin,Cologne,1600–1649,no,yes,no,no,no,yes,no,no,yes,no,yes,yes,no,no,no,yes,yes,no,no,yes,no
+Cologne_1607a,Elements,1607,Latin,Cologne,1600–1649,uncertain,yes,no,no,no,yes,no,no,no,no,no,no,no,yes,no,yes,yes,no,no,no,no
+Cologne_1612,Elements,1612,Latin,Cologne,1600–1649,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,no,no,no,no,no,no
+Cologne_1627,Elements,1627,Latin,Cologne,1600–1649,no,yes,no,no,no,yes,no,no,yes,no,yes,yes,no,no,no,yes,yes,no,no,yes,no
+D40ZCO,other mathematical book,1628,German,Jena,1600–1649,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+DA54XK,other mathematical book,1644,French,Annecy,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+DDUZGF,other mathematical book,1488,Latin,Augsburg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+DMOHT7,other mathematical book,1647,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,yes,no,unassessed,unassessed,unassessed
+Douai_1620,Elements,1620,Latin,Douai,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Douai_1625,Elements,1625,Latin,Douai,1600–1649,yes,no,no,no,yes,yes,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Douai_1633,Elements,1633,Latin,Douai,1600–1649,yes,no,no,no,yes,yes,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+E4JQEB,other mathematical book,1570,French,Paris,1550–1599,no,no,yes,yes,yes,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+E8K2CK,other mathematical book,1659,Latin,Bologna,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+EFXRG3,other mathematical book,1631,French,Paris,1600–1649,uncertain,no,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+EJGRZN,other mathematical book,1671,French,Paris,1650–1705,yes,no,no,no,no,no,yes,no,no,no,yes,unassessed,yes,no,no,yes,yes,yes,unassessed,unassessed,unassessed
+EN496R,other mathematical book,1617,French,Amsterdam,1600–1649,no,uncertain,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+EW54CX,other mathematical book,1599,German,Nuremberg,1550–1599,yes,no,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+Ferrara_1587,other mathematical book,1587,Italian,Ferrara,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,yes,no,no,no,no,no,unassessed,unassessed,unassessed
+Ferrara_1628,Elements,1628,Latin,Ferrara,1600–1649,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Florence_1573,Elements,1573,Italian,Florence,1550–1599,no,no,yes,yes,no,no,no,no,no,no,yes,no,no,no,uncertain,yes,no,no,yes,no,no
+Florence_1674,other mathematical book,1674,Italian,Florence,1650–1705,yes,yes,no,yes,uncertain,no,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Florence_1690,Elements,1690,Italian,Florence,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no
+Frankfurt_1506,Elements,1506,Latin,Frankfurt,1482–1549,no,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no
+Frankfurt_1607,Elements,1607,Latin,Frankfurt,1600–1649,no,yes,no,yes,yes,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Frankfurt_1654,Elements,1654,Latin,Frankfurt,1650–1705,yes,yes,no,yes,yes,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Frankfurt_1674,Elements,1674,Latin,Frankfurt,1650–1705,no,yes,no,no,uncertain,no,no,no,no,no,no,no,yes,no,uncertain,yes,yes,no,no,no,no
+G2T7OK,other mathematical book,1625,French,The Hague,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+G5IUDY,other mathematical book,1623,German,Nuremberg,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+GD0NV0,other mathematical book,1631,Latin,Rome,1600–1649,no,no,no,yes,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+GDC2CP,other mathematical book,1615,Latin,Paris,1600–1649,no,no,no,yes,yes,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+GDIHEX,other mathematical book,1638,Italian,Ravenna,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+GGD02E,other mathematical book,1596,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+GY5QLD,Elements,1537,Latin,Basel,1482–1549,no,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Geneva_1610,Elements,1610,Latin,Geneva,1600–1649,uncertain,yes,no,no,yes,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Geneva_1611,Elements,1611,French,Geneva,1600–1649,yes,no,yes,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Geneva_1628,Elements,1628,French,Geneva,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Graz_1636,Elements,1636,Latin,Graz,1600–1649,yes,yes,no,yes,no,no,yes,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+HFRLRC,other mathematical book,1622,Dutch,The Hague,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Hamburg_1633,Elements,1633,Dutch,Hamburg,1600–1649,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Hamburg_1638,Elements,1638,Dutch,Hamburg,1600–1649,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Hardy-1,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,yes,uncertain,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Hardy-2,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,yes,uncertain,no,no,no,no,no,unassessed,uncertain,no,no,no,no,no,unassessed,unassessed,unassessed
+I9PE2Y,other mathematical book,1609,Latin,Heidelberg,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+IC4Y79,Elements,1501,Latin,Venice,1482–1549,no,uncertain,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,yes,yes,no,no
+Ingolstadt_1617,Elements,1617,Latin,Ingolstadt,1600–1649,yes,no,uncertain,uncertain,no,no,no,no,no,no,yes,yes,no,yes,no,yes,yes,no,uncertain,no,no
+Innsbruck_1634,other mathematical book,1634,Latin,Innsbruck,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,unassessed,yes,no,no,yes,yes,no,unassessed,unassessed,unassessed
+JT4H92,other mathematical book,1611,English,London,1600–1649,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+JTZKPV,Elements,1532,Latin,Paris,1482–1549,no,no,yes,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no
+JXC181,other mathematical book,1568,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+JZ3MT9,other mathematical book,1593,Latin,Antwerp,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+K7DERJ,other mathematical book,1567,German,Augsburg,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+KLSGAN,other mathematical book,1610,German,Frankfurt,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+Kiel_Hamburg_and_Leipzig_1697,Elements,1697,German,Hamburg; Leipzig,1650–1705,yes,no,no,no,yes,no,no,no,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no
+Kiel_and_Leipzig_1699,Elements,1699,German,Kiel; Leipzig,1650–1705,yes,no,uncertain,no,yes,no,no,no,no,yes,yes,yes,yes,no,no,yes,no,no,no,no,no
+L3XLGB,other mathematical book,1564,French,Poitiers,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+LQNZBJ,other mathematical book,1572,French,Paris,1550–1599,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+Lausanne_1683,Elements,1683,French,Lausanne,1650–1705,no,no,no,yes,no,no,no,no,no,no,yes,no,yes,yes,no,no,no,no,yes,no,no
+Le_Mans_1663,Elements,1663,French,Le Mans,1650–1705,no,no,yes,no,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no
+Leiden_1599,Elements,1599,Latin,Leiden,1550–1599,no,no,yes,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Leiden_1606,Elements,1606,Dutch,Leiden,1600–1649,yes,yes,yes,yes,no,no,yes,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Leiden_1607,Elements,1607,Dutch,Leiden,1600–1649,yes,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Leiden_1615,other mathematical book,1615,Latin,Leiden,1600–1649,no,no,yes,no,no,no,no,no,no,yes,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+Leiden_1617,Elements,1617,Dutch,Leiden,1600–1649,yes,no,yes,yes,no,no,yes,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Leiden_1691,Elements,1691,Latin,Leiden,1650–1705,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Leiden_1692,Elements,1692,Latin,Leiden,1650–1705,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Leiden_and_Amsterdam_1673,Elements,1673,Latin,Amsterdam; Leiden,1650–1705,yes,no,no,no,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Leipzig_1549,Elements,1549,Latin,Leipzig,1482–1549,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Leipzig_1577,Elements,1577,Latin,Leipzig,1550–1599,yes,yes,yes,no,yes,no,no,no,no,no,yes,yes,no,yes,no,no,no,no,no,no,no
+London_1570,Elements,1570,English,London,1550–1599,no,yes,yes,yes,no,no,no,no,no,no,yes,no,no,yes,uncertain,no,no,yes,yes,no,no
+London_1620,Elements,1620,"Greek, Latin",London,1600–1649,yes,no,yes,no,no,yes,no,yes,uncertain,no,yes,yes,no,no,no,no,no,no,no,no,yes
+London_1651,Elements,1651,English,London,1650–1705,yes,yes,no,no,yes,no,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1654,Elements,1654,Latin,London,1650–1705,yes,yes,no,no,yes,yes,yes,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+London_1659,Elements,1659,Latin,London,1650–1705,no,no,no,no,yes,no,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1660,Elements,1660,English,London,1650–1705,no,no,yes,no,yes,no,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1661,Elements,1661,English,London,1650–1705,no,yes,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,yes
+London_1678,Elements,1678,Latin,London,1650–1705,no,no,no,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1678a,other mathematical book,1678,Latin,London,1650–1705,no,no,no,no,yes,no,yes,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+London_1680–81,Elements,1680,English,London,1650–1705,yes,no,no,no,yes,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,no,no,no
+London_1685,Elements,1685,Latin,London,1650–1705,no,no,no,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1685a,Elements,1685,English,London,1650–1705,no,yes,yes,yes,yes,yes,no,no,no,no,yes,no,yes,yes,no,yes,yes,yes,yes,no,no
+London_1686,Elements,1686,English,London,1650–1705,no,no,yes,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1687,Elements,1687,Latin,London,1650–1705,no,no,no,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+London_1695,other mathematical book,1695,English,London,1650–1705,yes,no,no,no,yes,no,yes,no,no,yes,yes,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+London_1696,Elements,1696,English,London,1650–1705,no,no,yes,yes,no,yes,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+London_1700,other mathematical book,1700,English,London,1650–1705,yes,yes,no,no,yes,no,yes,no,no,yes,yes,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+London_1703,Elements,1703,English,London,1650–1705,no,yes,yes,yes,yes,yes,no,no,no,no,yes,no,yes,yes,no,yes,yes,yes,yes,no,no
+London_1705,Elements,1705,English,London,1650–1705,no,yes,yes,no,yes,no,yes,no,no,no,yes,yes,no,no,no,yes,no,yes,no,no,no
+Lyon_1557,Elements,1557,Latin,Lyon,1550–1599,no,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Lyon_1603,Elements,1603,Latin,Leiden,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Lyon_1645,Elements,1645,French,Lyon,1600–1649,no,yes,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Lyon_1646,Elements,1646,French,Lyon,1600–1649,no,yes,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Lyon_1660,Elements,1660,Latin,Lyon,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Lyon_1669,Elements,1669,Latin,Lyon,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Lyon_1672,Elements,1672,French,Lyon,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Lyon_1674,Elements,1674,Latin,Lyon,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,yes,yes,yes,no,no,no,no
+Lyon_1675,Elements,1675,Latin,Lyon,1650–1705,yes,no,no,no,no,yes,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Lyon_1690,Elements,1690,Latin,Lyon,1650–1705,yes,yes,no,no,no,yes,no,no,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,no
+Lübeck_and_Frankfurt_1699,Elements,1699,German,Frankfurt; Lübeck,1650–1705,yes,no,no,no,yes,no,no,no,no,no,yes,yes,yes,yes,yes,no,no,no,no,no,no
+MIZPJ8,other mathematical book,1568,German,Nuremberg,1550–1599,no,no,no,yes,no,no,no,no,no,no,yes,unassessed,yes,no,yes,no,no,uncertain,unassessed,unassessed,unassessed
+MM0YD0,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,uncertain,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MMJVXG,other mathematical book,1625,French,Leiden,1600–1649,no,yes,no,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MYFHIS,other mathematical book,1584,Italian,Venice,1550–1599,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+Madrid_1585,Elements,1585,Spanish,Madrid,1550–1599,no,no,yes,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Madrid_1665,Elements,1665,Spanish,Madrid,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,yes,yes,no,no,no,no,no
+Mainz_1611_1612,Elements,1611,Latin,Mainz,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,yes,no
+Messina_1558,Elements,1558,Latin,Messina,1550–1599,no,no,no,no,yes,no,yes,no,no,no,yes,no,no,no,yes,no,no,uncertain,no,no,no
+Milan_1671,Elements,1671,Italian,Milan,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Milan_1702,Elements,1702,Italian,Milan,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+MorisS-1-1,other mathematical book,1612,French,Lyon,1600–1649,yes,no,no,no,yes,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-10-1,other mathematical book,1646,Latin,Lyon,1600–1649,yes,no,no,yes,yes,no,no,no,no,no,no,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-10-3,other mathematical book,1659,Latin,Rome,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-12-1,other mathematical book,1657,Latin,Paris,1650–1705,no,yes,no,no,no,no,no,no,no,uncertain,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-13-1,other mathematical book,1632,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-13-2,other mathematical book,1642,Latin,Paris,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-13-3,other mathematical book,1642,Latin,Paris,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-13-4,other mathematical book,1646,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,yes,no,unassessed,unassessed,unassessed
+MorisS-13-5,other mathematical book,1647,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,yes,unassessed,unassessed,unassessed
+MorisS-15-1,other mathematical book,1630,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-16-10,other mathematical book,1627,French,Lyon,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-16-11,other mathematical book,1630,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-16-3,other mathematical book,1618,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-16-4,other mathematical book,1619,French,Paris,1600–1649,yes,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-16-5,other mathematical book,1620,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-16-6,other mathematical book,1620,French,Paris,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-16-7,other mathematical book,1623,French,Paris,1600–1649,no,no,no,no,no,no,yes,no,no,yes,yes,unassessed,yes,yes,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-17-3,other mathematical book,1642,Latin,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-18-1,other mathematical book,1651,Latin,Toulouse,1650–1705,no,yes,no,no,yes,no,no,yes,no,no,no,unassessed,no,no,no,yes,yes,yes,unassessed,unassessed,unassessed
+MorisS-18-4,other mathematical book,1660,Latin,Toulouse,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-2-1,other mathematical book,1636,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-20-5,other mathematical book,1622,Latin,Pont-à-Mousson,1600–1649,yes,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-20-6,other mathematical book,1626,French,Pont-à-Mousson,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-21-1,other mathematical book,1626,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-21-11,other mathematical book,1644,Latin,Paris,1600–1649,no,no,no,yes,yes,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-21-12,other mathematical book,1647,Latin,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-21-13,other mathematical book,1651,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-21-2,other mathematical book,1627,French,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-21-5,other mathematical book,1634,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-21-6,other mathematical book,1634,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-21-7,other mathematical book,1636,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-21-8,other mathematical book,1636,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-21-9,other mathematical book,1639,French,Paris,1600–1649,no,no,yes,no,yes,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-22-2,other mathematical book,1631,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-22-3,other mathematical book,1633,Latin,Paris,1600–1649,no,yes,no,no,yes,no,yes,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-22-4,other mathematical book,1640,Latin,Paris,1600–1649,no,no,no,no,no,no,no,yes,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-22-5,other mathematical book,1647,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-22-6,other mathematical book,1657,French,Paris,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-22-7,other mathematical book,1661,Latin,The Hague,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-23-1,other mathematical book,1630,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-23-2,other mathematical book,1631,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-24-2,other mathematical book,1641,French,Paris,1600–1649,no,yes,yes,yes,no,no,no,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-25-3,other mathematical book,1665,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-25-8,other mathematical book,1659,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,uncertain,no,no,no,unassessed,unassessed,unassessed
+MorisS-26-1,other mathematical book,1634,French,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-26-2,other mathematical book,1665,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-27-1,other mathematical book,1636,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-27-2,other mathematical book,1644,Latin,Paris,1600–1649,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+MorisS-28-1,other mathematical book,1631,French,Brussels,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+MorisS-3-1,other mathematical book,1637,French,Reims,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-3-2,other mathematical book,1643,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,yes,no,unassessed,no,yes,no,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-3-3,other mathematical book,1656,Latin,Dijon,1650–1705,no,yes,no,yes,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-3-4,other mathematical book,1658,Latin,Paris,1650–1705,no,yes,no,no,no,no,no,no,no,yes,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-3-5,other mathematical book,1660,Latin,Paris,1650–1705,no,yes,no,yes,no,no,no,no,no,yes,no,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-3-6,other mathematical book,1661,Latin,Dijon,1650–1705,no,no,no,yes,no,no,yes,no,no,no,no,unassessed,yes,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+MorisS-4-1,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,uncertain,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-4-2,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-4-3,other mathematical book,1645,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-4-4,other mathematical book,1648,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-4-5,other mathematical book,1653,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-4-6,other mathematical book,1659,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-4-7,other mathematical book,1664,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-5-1,other mathematical book,1638,Latin,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-5-2,other mathematical book,1639,Latin,Amsterdam,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-5-3,other mathematical book,1645,Latin,Paris,1600–1649,no,yes,no,no,yes,no,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+MorisS-5-4,other mathematical book,1657,Latin,Paris,1650–1705,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+MorisS-9-3,other mathematical book,1637,French,Leiden,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+N1D1J1,other mathematical book,1646,Latin,Rome,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,no,yes,yes,no,unassessed,unassessed,unassessed
+N61RR8,other mathematical book,1605,Dutch,Leiden,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+NYJL4C,other mathematical book,1617,Latin,Edinburgh,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+Naples_1679,Elements,1679,Latin,Naples,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,yes
+Naples_1701,Elements,1701,Latin,Naples,1650–1705,no,no,no,no,yes,yes,yes,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Naples_1702,Elements,1702,Latin,Naples,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,yes
+Nuremberg_1539,other mathematical book,1539,German,Nuremberg,1482–1549,yes,no,no,no,no,no,yes,no,no,no,yes,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+Nuremberg_1625,Elements,1625,German,Nuremberg,1600–1649,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,no,no,no
+OGXS5A,other mathematical book,1620,Latin,Lyon,1600–1649,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,yes,no,no,no,no,no,unassessed,unassessed,unassessed
+OQBIL8,other mathematical book,1626,German,Augsburg,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+OQE4ZD,other mathematical book,1625,German,Augsburg,1600–1649,no,no,no,yes,yes,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+Osnabrück_1676,Elements,1676,Latin,Osnabrück,1650–1705,no,no,no,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Oxford_1685,Elements,1685,English,Oxford,1650–1705,no,no,yes,yes,no,yes,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+Oxford_1701,Elements,1701,Latin,Oxford,1650–1705,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,yes
+Oxford_1703,Elements,1703,"Greek, Latin",Oxford,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Oxford_1705,Elements,1705,English,Oxford,1650–1705,yes,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,yes,no,yes,no,no,yes,no,no
+Oxford_London_1700,Elements,1700,English,London; Oxford,1650–1705,no,no,yes,yes,no,yes,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+P3JCQH,other mathematical book,1652,Latin,Leuven,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Padua_1694,Elements,1694,Latin,Padua,1650–1705,yes,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+Paris_1500,Elements,1500,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1507,Elements,1507,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1511,Elements,1511,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1516,Elements,1516,Latin,Paris,1482–1549,no,no,yes,yes,no,no,no,no,no,no,yes,yes,no,yes,no,no,no,yes,no,no,no
+Paris_1516a,Elements,1516,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1527,Elements,1527,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1531,Elements,1531,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1532,other mathematical book,1532,Latin,Paris,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,yes,no,no,unassessed,unassessed,unassessed
+Paris_1536,Elements,1536,"Greek, Latin",Paris,1482–1549,yes,no,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Paris_1538,Elements,1538,Latin,Paris,1482–1549,no,yes,no,yes,no,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,uncertain,no,no
+Paris_1544,Elements,1544,Latin,Paris,1482–1549,yes,yes,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Paris_1545,Elements,1545,Latin,Paris,1482–1549,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no
+Paris_1549,Elements,1549,Latin,Paris,1482–1549,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no
+Paris_1551,Elements,1551,Latin,Paris,1550–1599,yes,yes,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Paris_1551a,Elements,1551,Latin,Paris,1550–1599,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1552,Elements,1552,Latin,Paris,1550–1599,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1557,Elements,1557,Latin,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,no,no,no,no,no,no
+Paris_1557a,Elements,1557,Latin,Paris,1550–1599,no,yes,yes,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Paris_1557b,Elements,1557,"Greek, Latin",Paris,1550–1599,no,no,yes,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Paris_1558,Elements,1558,Latin,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,no,no,uncertain,no,no,no
+Paris_1558a,Elements,1558,Latin,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1564,Elements,1564,French,Paris,1550–1599,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Paris_1565,Elements,1565,French,Paris,1550–1599,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Paris_1565a,other mathematical book,1565,French,Paris,1550–1599,no,no,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+Paris_1566,Elements,1566,Latin,Paris,1550–1599,no,yes,no,no,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Paris_1566a,Elements,1566,French,Paris,1550–1599,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Paris_1566b,Elements,1566,French,Paris,1550–1599,no,no,yes,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Paris_1573,Elements,1573,Latin,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,no,no,yes,no,no,no
+Paris_1578,Elements,1578,Latin,Paris,1550–1599,no,yes,no,no,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Paris_1598,Elements,1598,Latin,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,no,no,yes,no,no,no
+Paris_1598a,Elements,1598,French,Paris,1550–1599,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Paris_1602,Elements,1602,Latin,Paris,1600–1649,no,yes,no,no,no,yes,no,yes,no,no,yes,yes,yes,no,no,no,no,yes,no,no,no
+Paris_1604,Elements,1604,Latin,Paris,1600–1649,no,yes,yes,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Paris_1605,Elements,1605,French,Paris,1600–1649,yes,no,yes,yes,no,yes,no,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Paris_1609,Elements,1609,French,Paris,1600–1649,no,yes,yes,no,no,no,yes,yes,no,no,yes,yes,no,no,no,yes,no,yes,no,no,no
+Paris_1610,Elements,1610,French,Paris,1600–1649,no,yes,yes,no,no,no,yes,yes,no,no,yes,yes,no,no,no,yes,no,yes,no,no,no
+Paris_1612,Elements,1612,Latin,Paris,1600–1649,yes,no,no,no,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1613,Elements,1613,French,Paris,1600–1649,no,yes,yes,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Paris_1615,Elements,1615,French,Paris,1600–1649,no,yes,yes,no,no,no,yes,no,no,yes,yes,yes,yes,yes,no,no,no,no,yes,no,no
+Paris_1621,Elements,1621,French,Paris,1600–1649,no,yes,yes,no,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1622,Elements,1622,"French, Latin",Paris,1600–1649,no,yes,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1623,Elements,1623,French,Paris,1600–1649,no,yes,yes,no,no,yes,yes,no,no,yes,yes,yes,yes,yes,no,no,no,no,yes,no,no
+Paris_1624,Elements,1624,French,Paris,1600–1649,no,no,no,no,no,no,yes,no,no,no,yes,no,no,yes,yes,no,no,yes,no,no,no
+Paris_1625,Elements,1625,"Greek, Latin",Paris,1600–1649,no,yes,yes,yes,no,no,no,yes,no,no,yes,no,no,yes,no,yes,no,yes,yes,no,no
+Paris_1626,other mathematical book,1626,French,Paris,1600–1649,yes,no,no,no,no,no,yes,no,no,no,yes,unassessed,no,yes,yes,no,no,yes,unassessed,unassessed,unassessed
+Paris_1626a,Elements,1626,Latin,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1629,Elements,1629,French,Paris,1600–1649,yes,no,yes,yes,no,yes,no,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,no
+Paris_1630,Elements,1630,French,Paris,1600–1649,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1631,Elements,1631,French,Paris,1600–1649,no,yes,yes,no,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Paris_1632,Elements,1632,French,Paris,1600–1649,no,yes,yes,yes,no,yes,no,no,no,no,yes,yes,yes,no,no,no,no,no,yes,no,no
+Paris_1632a,Elements,1632,French,Paris,1600–1649,no,yes,yes,no,yes,yes,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Paris_1634,Elements,1634,"French, Latin",Paris,1600–1649,no,no,no,no,yes,no,yes,no,no,yes,no,no,yes,no,no,no,no,no,no,no,no
+Paris_1639,Elements,1639,French,Paris,1600–1649,yes,yes,no,yes,yes,no,yes,no,no,yes,yes,yes,yes,no,no,no,no,no,yes,no,no
+Paris_1640,Elements,1640,French,Paris,1600–1649,yes,yes,no,yes,yes,yes,yes,no,no,no,yes,yes,yes,no,no,no,no,no,no,no,no
+Paris_1643,Elements,1643,French,Paris,1600–1649,yes,no,no,no,yes,no,yes,no,no,no,yes,no,yes,yes,no,yes,yes,no,no,no,no
+Paris_1643b,Elements,1643,Latin,Paris,1600–1649,yes,no,no,no,yes,no,yes,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Paris_1644,Elements,1644,French,Paris,1600–1649,yes,yes,no,yes,yes,no,yes,no,no,yes,yes,yes,yes,no,no,yes,no,no,yes,no,no
+Paris_1644a,Elements,1644,Latin,Paris,1600–1649,yes,no,no,no,yes,no,yes,no,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no
+Paris_1644b,Elements,1644,"French, Latin",Paris,1600–1649,no,no,no,no,yes,no,yes,no,no,yes,no,no,yes,no,no,no,no,no,no,no,no
+Paris_1644c,Elements,1644,Latin,Paris,1600–1649,no,no,no,no,yes,no,yes,no,no,no,no,no,no,no,no,yes,no,no,no,no,no
+Paris_1652,Elements,1652,French,Paris,1650–1705,no,no,no,no,no,no,yes,no,no,no,yes,no,no,yes,yes,no,no,yes,no,no,no
+Paris_1654,Elements,1654,Latin,Paris,1650–1705,yes,no,no,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no
+Paris_1654a,Elements,1654,French,Paris,1650–1705,no,no,no,yes,no,no,no,no,no,no,yes,no,no,no,no,yes,yes,no,yes,no,no
+Paris_1661,other mathematical book,1661,French,Paris,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+Paris_1667,Elements,1667,French,Paris,1650–1705,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+Paris_1675,Elements,1675,French,Paris,1650–1705,no,no,no,no,yes,no,yes,no,no,yes,no,no,yes,no,no,no,no,no,no,no,no
+Paris_1677a,Elements,1677,French,Paris,1650–1705,no,no,no,yes,no,no,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+Paris_1682,Elements,1682,French,Paris,1650–1705,no,no,no,yes,no,no,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+Paris_1682a,Elements,1682,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+Paris_1683,Elements,1683,French,Paris,1650–1705,no,no,no,yes,no,no,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+Paris_1685,Elements,1685,French,Paris,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,no,no,no,yes,yes,no,yes,no,no,no
+Paris_1689,other mathematical book,1689,French,Paris,1650–1705,no,yes,no,yes,yes,yes,no,no,no,yes,no,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+Paris_1690,Elements,1690,French,Paris,1650–1705,no,no,no,yes,no,yes,no,no,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,no
+Paris_1693,Elements,1693,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,no,no,yes,no,yes,no,no,no,no,no
+Paris_1697,Elements,1697,"French, Latin",Paris,1650–1705,no,no,no,no,no,yes,no,no,no,no,yes,no,no,yes,no,no,no,no,no,no,no
+Pesaro_1572,Elements,1572,Latin,Pesaro,1550–1599,no,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,yes,no,yes
+Pesaro_1619,Elements,1619,Latin,Pesaro,1600–1649,no,no,yes,yes,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,yes
+Pesaro_1619a,Elements,1619,Italian,Pesaro,1600–1649,no,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,yes,no,yes
+Pisa_1658,Elements,1658,Latin,Pisa,1650–1705,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,no,no,yes,no,no,no,no,no
+Q4F538,other mathematical book,1571,German,Nuremberg,1550–1599,no,no,no,yes,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+QR4DDA,other mathematical book,1644,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+QWCWLH,other mathematical book,1545,"French, Italian",Paris,1482–1549,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+RH6KEE,other mathematical book,1618,French,Leiden,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+Rome_1545,Elements,1545,Greek,Rome,1482–1549,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Rome_1545a,Elements,1545,Latin,Rome,1482–1549,no,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Rome_1574,Elements,1574,Latin,Rome,1550–1599,no,yes,no,yes,yes,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Rome_1589,Elements,1589,Latin,Rome,1550–1599,no,yes,no,yes,yes,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Rome_1591,Elements,1591,Latin,Rome,1550–1599,no,yes,yes,yes,no,no,yes,no,no,no,yes,no,no,no,no,no,no,yes,yes,no,no
+Rome_1594,Elements,1594,"Arabic, Latin",Rome,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Rome_1603,Elements,1603,Latin,Rome,1600–1649,no,yes,no,yes,yes,no,no,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Rome_1609,Elements,1609,Latin,Rome,1600–1649,no,yes,yes,yes,no,no,yes,no,no,no,yes,no,no,no,no,no,no,yes,yes,no,no
+Rome_1629,Elements,1629,Latin,Rome,1600–1649,yes,no,no,yes,no,no,yes,no,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no
+Rome_1655,Elements,1655,Latin,Rome,1650–1705,yes,yes,no,yes,no,no,yes,no,no,no,yes,yes,yes,no,no,yes,yes,uncertain,yes,yes,no
+Rome_1679,Elements,1679,Latin,Rome,1650–1705,no,yes,no,no,yes,yes,yes,yes,no,no,yes,no,yes,no,no,no,no,no,no,no,no
+Rome_1680,Elements,1680,Italian,Rome,1650–1705,no,no,no,no,yes,uncertain,no,yes,no,no,yes,yes,yes,no,no,yes,no,yes,no,no,no
+Rome_1695,Elements,1695,Latin,Rome,1650–1705,no,yes,no,no,no,no,yes,yes,no,no,yes,no,yes,no,no,no,no,no,no,no,no
+Rotterdam_1632,Elements,1632,Dutch,Rotterdam,1600–1649,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,no,yes,no,no,yes,no,no
+Rotterdam_1647,Elements,1647,Dutch,Rotterdam,1600–1649,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,no,yes,no,no,yes,no,no
+Rotterdam_1661,Elements,1661,Dutch,Rotterdam,1650–1705,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,yes,yes,no,no,yes,no,no
+Rotterdam_1681,Elements,1681,Dutch,Rotterdam,1650–1705,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,no,yes,no,no,yes,no,no
+Rouen_1649,Elements,1649,French,Rouen,1600–1649,no,yes,yes,no,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Rouen_1676,Elements,1676,French,Rouen,1650–1705,no,yes,yes,yes,no,yes,no,no,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no
+Rouen_and_Paris_1677,Elements,1677,French,Paris; Rouen,1650–1705,no,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,yes,no,no
+Rouen_and_Paris_1683,Elements,1683,French,Paris; Rouen,1650–1705,no,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,yes,no,no
+Rouen_and_Paris_1685,Elements,1685,French,Paris; Rouen,1650–1705,no,yes,no,yes,no,no,yes,no,no,no,yes,yes,yes,no,no,no,no,no,yes,no,no
+S105XB,other mathematical book,1564,German,Frankfurt,1550–1599,no,no,no,yes,no,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+Seville_1576,Elements,1576,Spanish,Seville,1550–1599,yes,no,yes,no,no,no,no,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,no
+Siena_1691,Elements,1691,Latin,Siena,1650–1705,no,no,no,no,yes,no,yes,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Strasbourg_1538,Elements,1538,"Greek, Latin",Strasbourg,1482–1549,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Strasbourg_1557,Elements,1557,"Greek, Latin",Strasbourg,1550–1599,no,no,yes,yes,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no
+Strasbourg_1559,Elements,1559,"Greek, Latin",Strasbourg,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Strasbourg_1564,Elements,1564,"Greek, Latin",Strasbourg,1550–1599,yes,yes,no,yes,no,no,yes,no,no,no,yes,yes,yes,yes,no,yes,no,yes,yes,no,no
+Strasbourg_1564a,Elements,1564,"Greek, Latin",Strasbourg,1550–1599,yes,yes,no,yes,yes,no,no,no,no,no,yes,yes,no,no,no,yes,no,yes,no,no,no
+Strasbourg_1564b,Elements,1564,Latin,Strasbourg,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,yes,no,no,no,no,no
+Strasbourg_1566,Elements,1566,"Greek, Latin",Strasbourg,1550–1599,yes,no,no,yes,no,no,yes,no,no,no,yes,yes,no,no,no,no,no,no,yes,no,no
+Strasbourg_1570,Elements,1570,"Greek, Latin",Strasbourg,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,yes,no,no,no,no,no,no,no
+Strasbourg_1570a,Elements,1570,"Greek, Latin",Strasbourg,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Strasbourg_1571,Elements,1571,Latin,Strasbourg,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Strasbourg_1571a,Elements,1571,Latin,Strasbourg,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no,no
+Strasbourg_1572,Elements,1572,Latin,Strasbourg,1550–1599,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+Strasbourg_1599,Elements,1599,Latin,Strasbourg,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Strasbourg_1625,other mathematical book,1625,Latin,Strasbourg,1600–1649,yes,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+T4DFPF,Elements,1558,Latin,Basel,1550–1599,no,yes,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,yes,no,no,no
+TDJC06,other mathematical book,1612,Latin,Mainz,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+TJONV6,other mathematical book,1585,French,Paris,1550–1599,no,yes,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+TMVVZN,other mathematical book,1584,Italian,Milan,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+TTORPR,Elements,1528,Latin,Vienna,1482–1549,yes,no,no,no,no,no,yes,no,no,no,yes,no,no,yes,no,yes,no,no,no,no,no
+The_Hague_1690,Elements,1690,French,The Hague,1650–1705,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+Tours_1593,other mathematical book,1593,Latin,Tours,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Turin_1671,other mathematical book,1671,Latin,Turin,1650–1705,yes,yes,no,no,yes,no,yes,no,no,no,yes,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+UEIZFO,other mathematical book,1565,French,Paris,1550–1599,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+UQI2BV,other mathematical book,1620,Latin,Strasbourg,1600–1649,yes,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+UX662Y,other mathematical book,1616,German,Augsburg,1600–1649,yes,no,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,yes,no,no,yes,unassessed,unassessed,unassessed
+Uppsala_1642,Elements,1642,Latin,Uppsala,1600–1649,no,no,no,yes,yes,no,yes,no,no,no,yes,yes,yes,no,no,no,no,no,yes,no,no
+Urbino_1575,Elements,1575,Italian,Urbino,1550–1599,no,no,yes,yes,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,yes,yes,no,yes
+Utrecht_1647,Elements,1647,Dutch,Utrecht,1600–1649,yes,yes,yes,yes,no,yes,no,no,no,no,yes,yes,no,yes,no,yes,no,no,yes,no,no
+VQDBOK,other mathematical book,1639,French,Rouen,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+VRHOHN,other mathematical book,1626,French,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+VT5JVX,other mathematical book,1645,Italian,Venice,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+VWMZ7L,other mathematical book,1557,Latin,Paris,1550–1599,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Valencia_1569,other mathematical book,1569,Latin,Valencia,1550–1599,yes,no,no,no,no,no,no,no,no,no,yes,unassessed,no,yes,no,no,no,yes,unassessed,unassessed,unassessed
+Valencia_1673,other mathematical book,1673,Latin,Valencia,1650–1705,no,no,no,yes,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+Venice_1491,other mathematical book,1491,Latin,Venice,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Venice_1498a,Elements,1498,Latin,Venice,1482–1549,yes,no,yes,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,uncertain,no,no
+Venice_1505,Elements,1505,Latin,Venice,1482–1549,no,yes,yes,yes,no,yes,no,yes,yes,no,yes,yes,no,no,no,no,no,yes,no,no,no
+Venice_1509,Elements,1509,Latin,Venice,1482–1549,no,yes,yes,yes,no,yes,no,no,yes,no,yes,no,yes,no,no,no,no,yes,yes,no,no
+Venice_1510,Elements,1510,Latin,Venice,1482–1549,yes,yes,yes,yes,no,yes,no,no,yes,no,yes,yes,no,yes,no,no,no,yes,no,no,no
+Venice_1543,Elements,1543,Italian,Venice,1482–1549,no,yes,yes,yes,no,yes,no,yes,yes,no,yes,no,yes,yes,no,no,no,yes,yes,no,no
+Venice_1565,Elements,1565,Latin,Venice,1550–1599,no,yes,yes,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,yes,no,yes,yes,no,no
+Venice_1569,Elements,1569,Latin,Venice,1550–1599,no,yes,yes,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,no,no,yes,yes,no,no
+Venice_1575,Elements,1575,Latin,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no
+Venice_1585,Elements,1585,Latin,Venice,1550–1599,no,yes,no,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,no,no,yes,yes,no,no
+Venice_1586,Elements,1586,Latin,Venice,1550–1599,no,yes,yes,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,yes,no,yes,yes,no,no
+Venice_1603,Elements,1603,Latin,Venice,1600–1649,yes,yes,no,no,no,yes,no,no,no,no,no,no,yes,yes,no,yes,yes,no,no,no,no
+Venice_1641,Elements,1641,Latin,Venice,1600–1649,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Venice_1647,Elements,1647,Latin,Venice,1600–1649,yes,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no
+Vienna_1694,Elements,1694,German,Vienna,1650–1705,yes,no,no,no,yes,no,no,no,no,no,yes,yes,yes,yes,yes,no,no,no,no,no,no
+WHEESV,other mathematical book,1600,Latin,Pesaro,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+WNYVAP,other mathematical book,1629,French,The Hague,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,no,no,no,no,unassessed,unassessed,unassessed
+WOQG2Q,other mathematical book,1627,French,Amsterdam,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+WWE4ON,Elements,1656,Latin,Leuven,1650–1705,no,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,no,no,no,no
+Wittenberg_1564,Elements,1564,"Greek, Latin",Wittenberg,1550–1599,yes,no,no,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,yes,no,no
+Wittenberg_1609,Elements,1609,Latin,Wittenberg,1600–1649,yes,no,no,no,yes,no,yes,no,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no
+Wittenberg_1634,Elements,1634,Latin,Wittenberg,1600–1649,yes,no,no,no,yes,yes,yes,no,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no
+Wittenberg_1661,Elements,1661,Latin,Wittenberg,1650–1705,yes,no,no,no,yes,yes,yes,no,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no
+Würzburg_1661,Elements,1661,Latin,Würzburg,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,no,yes,yes,no,yes,yes,no,no,no,no
+X2T7PY,other mathematical book,1586,Latin,Rome,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,yes,no,unassessed,unassessed,unassessed
+X5YBIB,other mathematical book,1586,French,Paris,1550–1599,no,no,yes,no,yes,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+XAFNOE,other mathematical book,1629,German,Frankfurt,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+XCQGKZ,other mathematical book,1620,Italian,Milan,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+XOIASP,other mathematical book,1630,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+XP5WU4,other mathematical book,1573,Latin,Bordeaux,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+XXI4KS,other mathematical book,1509,German,Nuremberg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+YB32U5,other mathematical book,1604,French,Leiden,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+YBCWZV,other mathematical book,1569,French,Paris,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+YCXMIJ,other mathematical book,1565,French,Paris,1550–1599,no,no,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+YPQYIR,other mathematical book,1565,French,Paris,1550–1599,yes,no,yes,yes,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+YSF4K5,other mathematical book,1613,Latin,Antwerp,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,yes,yes,no,unassessed,unassessed,unassessed
+YUHFFF,other mathematical book,1591,Latin,Heidelberg,1550–1599,no,no,yes,no,no,no,yes,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+Z0K13S,other mathematical book,1543,Latin,Nuremberg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+Z26G13,other mathematical book,1615,German,Leipzig; Nuremberg,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ZGOHUR,other mathematical book,1581,Latin,Rome,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+ZN24V0,other mathematical book,1543,German,Nuremberg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ZQA6JR,Elements,1669,Latin,Rome,1650–1705,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+ZQIHYL,other mathematical book,1531,Latin,Lyon,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ZYVGSH,other mathematical book,1662,Latin,Oxford,1650–1705,yes,yes,no,yes,no,no,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-10,other mathematical book,1570,French,Paris,1550–1599,no,no,yes,no,yes,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-100,other mathematical book,1674,Italian,Turin,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-101,other mathematical book,1650,German,Frankfurt,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+bib-102,other mathematical book,1653,German,Jena,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-103,other mathematical book,1604,German,Frankfurt,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-104,other mathematical book,1681,Latin,Rome,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,no,yes,unassessed,unassessed,unassessed
+bib-105,other mathematical book,1594,Latin,Nuremberg,1550–1599,no,yes,no,no,yes,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-106,other mathematical book,1621,Latin,Hanau,1600–1649,no,yes,no,yes,no,yes,yes,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-107,other mathematical book,1661,Latin,Oxford,1650–1705,no,yes,no,yes,no,no,yes,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-108,other mathematical book,1617,Latin,Hanau,1600–1649,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-110,other mathematical book,1692,French,Paris,1650–1705,yes,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,no,yes,unassessed,unassessed,unassessed
+bib-111,other mathematical book,1682,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-112,other mathematical book,1669,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-113,other mathematical book,1690,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-114,other mathematical book,1669,English,London,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-115,other mathematical book,1690,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-116,other mathematical book,1630,Italian,Florence,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-117,other mathematical book,1630,Latin,Amsterdam,1600–1649,no,no,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-119,other mathematical book,1634,Dutch,Amsterdam,1600–1649,no,yes,no,yes,no,no,yes,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-12,other mathematical book,1614,French,The Hague,1600–1649,no,yes,no,no,no,yes,no,no,no,no,yes,unassessed,no,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-120,other mathematical book,1648,Latin,London,1600–1649,yes,yes,no,yes,no,yes,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-121,other mathematical book,1652,Latin,Oxford,1650–1705,no,yes,no,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-122,other mathematical book,1689,Latin,Naples,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-123,other mathematical book,1558,Italian,Lyon,1550–1599,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,no,no,no,no,unassessed,unassessed,unassessed
+bib-124,other mathematical book,1624,Italian,Rome,1600–1649,yes,no,no,yes,no,no,no,no,no,no,yes,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-125,other mathematical book,1691,Italian,Rome,1650–1705,yes,no,no,yes,no,no,no,no,no,no,yes,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-126,other mathematical book,1667,Italian,Rome,1650–1705,yes,no,no,yes,no,no,no,no,no,no,yes,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-127,other mathematical book,1598,Latin,Nuremberg,1550–1599,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-128,other mathematical book,1580,Latin,Basel,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-129,other mathematical book,1569,Latin,Basel,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-13,other mathematical book,1575,French,Paris,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-130,other mathematical book,1627,Latin,Frankfurt,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-131,other mathematical book,1574,English,London,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-132,other mathematical book,1647,Dutch,Leeuwarden,1600–1649,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-133,other mathematical book,1650,English,London,1650–1705,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-134,other mathematical book,1641,German,Nuremberg,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-135,other mathematical book,1667,German,Nuremberg,1650–1705,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-136,other mathematical book,1634,French,Leiden,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-137,other mathematical book,1693,Latin,Altdorf,1650–1705,no,yes,no,no,no,yes,yes,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-138,other mathematical book,1641,Latin,Leuven,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+bib-139,other mathematical book,1673,Dutch,Amsterdam,1650–1705,no,yes,yes,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-140,other mathematical book,1644,Dutch,Arnhem,1600–1649,no,yes,yes,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-141,other mathematical book,1672,Dutch,Arnhem,1650–1705,yes,yes,yes,yes,no,yes,no,no,no,no,no,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-142,other mathematical book,1663,Dutch,Arnhem,1650–1705,no,yes,yes,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-143,other mathematical book,1690,Latin,Rome,1650–1705,no,yes,no,yes,no,no,yes,no,no,no,no,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-144,other mathematical book,1668,Latin,Paris,1650–1705,no,yes,no,yes,no,no,yes,no,no,no,no,unassessed,yes,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-145,other mathematical book,1678,Spanish,Madrid,1650–1705,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,yes,yes,no,unassessed,unassessed,unassessed
+bib-146,other mathematical book,1671,Spanish,Valencia,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-147,other mathematical book,1557,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-148,other mathematical book,1598,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-149,other mathematical book,1606,"Italian, Latin",Milan,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-15,other mathematical book,1554,French,Lyon,1550–1599,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-150,other mathematical book,1598,English,London,1550–1599,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-151,other mathematical book,1567,Italian,Brescia,1550–1599,no,yes,no,yes,no,no,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-152,other mathematical book,1583,Italian,Venice,1550–1599,yes,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-153,other mathematical book,1579,English,London,1550–1599,yes,yes,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-154,other mathematical book,1590,English,London,1550–1599,yes,yes,no,no,no,yes,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-155,other mathematical book,1503,Latin,Freiburg,1482–1549,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,no,no,yes,unassessed,unassessed,unassessed
+bib-156,other mathematical book,1581,Italian,Venice,1550–1599,no,no,yes,yes,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-157,other mathematical book,1649,English,London,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-158,other mathematical book,1649,English,London,1600–1649,no,yes,no,yes,no,no,yes,no,no,yes,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-159,other mathematical book,1652,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-16,other mathematical book,1572,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-160,other mathematical book,1656,Latin,Amsterdam,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-161,other mathematical book,1649,Latin,Leiden,1600–1649,no,no,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-162,other mathematical book,1696,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-167,other mathematical book,1511,Latin,Paris,1482–1549,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-169,other mathematical book,1552,French,Paris,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-17,other mathematical book,1573,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+bib-171,other mathematical book,1515,Latin,Augsburg,1482–1549,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,uncertain,unassessed,unassessed,unassessed
+bib-176,other mathematical book,1514,Latin,Paris,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-179,other mathematical book,1641,Dutch,Haarlem,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-18,other mathematical book,1568,Spanish,Salamanca,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-180,other mathematical book,1628,Dutch,Rotterdam,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-181,other mathematical book,1584,Latin,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-182,other mathematical book,1626,Latin,Leiden,1600–1649,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-183,other mathematical book,1614,Dutch,Franeker,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-185,other mathematical book,1582,Dutch,Antwerp,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-186,other mathematical book,1585,French,Leiden,1550–1599,yes,yes,yes,yes,no,no,no,no,no,no,yes,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-187,other mathematical book,1615,Dutch,Leiden,1600–1649,no,yes,no,no,yes,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-188,other mathematical book,1619,Latin,Leiden,1600–1649,no,yes,yes,yes,no,no,no,no,no,yes,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-189,other mathematical book,1615,Dutch,Leiden,1600–1649,no,no,no,no,no,no,no,no,no,yes,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-19,other mathematical book,1583,Spanish,Alcala,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-190,other mathematical book,1701,English,London,1650–1705,no,yes,no,yes,no,no,yes,no,no,yes,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-191,other mathematical book,1649,English,London,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-193,other mathematical book,1700,English,London,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-194,other mathematical book,1700,English,London,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-195,other mathematical book,1700,English,London,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-197,other mathematical book,1702,English,London,1650–1705,no,no,no,yes,yes,no,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-198,other mathematical book,1673,English,London,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,yes,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-199,other mathematical book,1672,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-2,other mathematical book,1547,French,Paris,1482–1549,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-20,other mathematical book,1599,Italian,Rome,1550–1599,yes,no,no,yes,no,no,no,no,no,no,yes,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-202,other mathematical book,1649,Dutch,Middelburg,1600–1649,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-203,other mathematical book,1690,Dutch,Utrecht,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+bib-204,other mathematical book,1658,Dutch,Middelburg,1650–1705,no,yes,yes,yes,no,yes,no,no,no,no,no,unassessed,no,yes,no,yes,no,no,unassessed,unassessed,unassessed
+bib-205,other mathematical book,1664,Dutch,Dordrecht,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-206,other mathematical book,1677,German,Frankfurt; Leipzig,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-207,other mathematical book,1669,Dutch,Dordrecht,1650–1705,no,yes,no,yes,yes,yes,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-208,other mathematical book,1689,Dutch,Dordrecht,1650–1705,no,yes,no,yes,yes,no,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-209,other mathematical book,1600,Dutch,Leiden,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-210,other mathematical book,1600,Dutch,Leiden,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-211,other mathematical book,1547,Dutch,Antwerp,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-212,other mathematical book,1603,Dutch,Amsterdam,1600–1649,no,no,no,no,no,no,yes,no,no,yes,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-213,other mathematical book,1608,Dutch,Rees,1600–1649,yes,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-214,other mathematical book,1691,French,Amsterdam; Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-215,other mathematical book,1653,English,London,1650–1705,yes,yes,yes,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-216,other mathematical book,1694,English,London,1650–1705,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-217,other mathematical book,1496,Latin,Paris,1482–1549,no,no,no,no,yes,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-218,other mathematical book,1634,English,London,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-219,other mathematical book,1647,English,London,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-22,other mathematical book,1504,Latin,Strasbourg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-221,other mathematical book,1634,English,London,1600–1649,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-222,other mathematical book,1546,English,London,1482–1549,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-223,other mathematical book,1572,German,Frankfurt,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-224,other mathematical book,1520,German,Augsburg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,yes,no,no,unassessed,unassessed,unassessed
+bib-225,other mathematical book,1518,German,Augsburg,1482–1549,no,no,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+bib-226,other mathematical book,1657,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-227,other mathematical book,1700,French,Brussels; Paris,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-228,other mathematical book,1698,French,Paris,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-229,other mathematical book,1694,French,Lyon,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-23,other mathematical book,1556,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-230,other mathematical book,1694,French,Paris,1650–1705,yes,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-231,other mathematical book,1694,French,The Hague,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-234,other mathematical book,1660,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-235,other mathematical book,1702,English,London,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-236,other mathematical book,1654,English,London,1650–1705,no,no,no,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-237,other mathematical book,1673,English,London,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-239,other mathematical book,1521,German,Nuremberg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,uncertain,unassessed,unassessed,unassessed
+bib-24,other mathematical book,1575,Latin,Bordeaux,1550–1599,yes,no,no,yes,no,no,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-247,other mathematical book,1484,Italian,Venice,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-248,other mathematical book,1491,Italian,Florence,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-25,other mathematical book,1577,French,Bordeaux,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-250,other mathematical book,1694,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-251,other mathematical book,1560,Latin,Cologne,1550–1599,no,yes,no,yes,yes,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-252,other mathematical book,1570,Latin,,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-253,other mathematical book,1585,Latin,Lyon,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-255,other mathematical book,1574,Latin,Cologne,1550–1599,no,yes,no,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-256,other mathematical book,1677,English,London,1650–1705,no,no,no,yes,no,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-257,other mathematical book,1694,English,London,1650–1705,no,yes,no,no,no,no,no,no,no,yes,no,unassessed,yes,yes,no,yes,no,no,unassessed,unassessed,unassessed
+bib-258,other mathematical book,1585,Dutch,Leiden,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-259,other mathematical book,1591,Latin,Tours,1550–1599,no,yes,yes,no,no,no,no,no,no,no,no,unassessed,yes,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-260,other mathematical book,1659,Dutch,Dordrecht,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-261,other mathematical book,1683,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-262,other mathematical book,1582,French,Antwerp,1550–1599,no,yes,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-264,other mathematical book,1573,French,Antwerp,1550–1599,no,yes,no,yes,yes,yes,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-265,other mathematical book,1609,French,Rotterdam,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-266,other mathematical book,1563,French,Antwerp,1550–1599,no,yes,yes,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-267,other mathematical book,1651,French,Paris,1650–1705,yes,no,yes,yes,no,no,yes,no,no,yes,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-27,other mathematical book,1565,Italian,Venice,1550–1599,no,yes,yes,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-270,other mathematical book,1668,Dutch,Vlissingen,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-271,other mathematical book,1645,Dutch,Middelburg,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-272,other mathematical book,1654,French,Paris,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-273,other mathematical book,1685,French,Amsterdam,1650–1705,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-274,other mathematical book,1607,Latin,Padua,1600–1649,no,no,no,yes,no,no,no,no,no,no,yes,unassessed,yes,no,yes,no,no,uncertain,unassessed,unassessed,unassessed
+bib-275,other mathematical book,1623,Latin,Franeker,1600–1649,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,yes,no,no,yes,unassessed,unassessed,unassessed
+bib-276,other mathematical book,1560,Latin,Padua,1550–1599,yes,yes,yes,yes,no,yes,no,no,no,no,yes,unassessed,no,no,no,no,no,yes,unassessed,unassessed,unassessed
+bib-277,other mathematical book,1514,German,Augsburg,1482–1549,no,no,no,no,no,yes,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-278,other mathematical book,1527,German,Augsburg,1482–1549,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-279,other mathematical book,1696,English,London,1650–1705,no,no,no,yes,no,no,yes,no,no,yes,no,unassessed,yes,yes,no,no,no,no,unassessed,unassessed,unassessed
+bib-28,other mathematical book,1576,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-280,other mathematical book,1600,French,Paris,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-282,other mathematical book,1563,French,Paris,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-283,other mathematical book,1603,English,London,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-284,other mathematical book,1687,English,London,1650–1705,no,yes,no,no,no,yes,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-285,other mathematical book,1564,English,London,1550–1599,no,no,no,no,no,yes,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-29,other mathematical book,1582,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-30,other mathematical book,1627,German,Zurich,1600–1649,no,no,no,no,no,no,yes,no,no,no,yes,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-31,other mathematical book,1646,German,Zurich,1600–1649,no,yes,no,no,no,no,no,no,no,no,yes,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-33,other mathematical book,1564,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,yes,yes,no,yes,unassessed,unassessed,unassessed
+bib-35,other mathematical book,1585,Latin,Turin,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-38,other mathematical book,1673,German,Nuremberg,1650–1705,no,yes,no,yes,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-39,other mathematical book,1564,Italian,Venice,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-40,other mathematical book,1596,German,Delft,1550–1599,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-41,other mathematical book,1558,Latin,Venice,1550–1599,no,no,no,yes,yes,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-42,other mathematical book,1570,Latin,Pesaro,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-44,other mathematical book,1567,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-45,other mathematical book,1587,Italian,Venice,1550–1599,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-47,other mathematical book,1561,French,Paris,1550–1599,no,no,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-48,other mathematical book,1564,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-49,other mathematical book,1567,French,Paris,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-50,other mathematical book,1577,Latin,Basel,1550–1599,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-51,other mathematical book,1643,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-52,other mathematical book,1592,Latin,Venice,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-53,other mathematical book,1684,German,Basel,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-54,other mathematical book,1677,French,Paris,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-55,other mathematical book,1652,French,Paris,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-57,other mathematical book,1684,French,Paris,1650–1705,no,no,no,no,yes,no,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-58,other mathematical book,1700,French,Paris,1650–1705,no,yes,no,yes,yes,yes,yes,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-59,other mathematical book,1594,Latin,Leiden,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-6,other mathematical book,1604,Latin,Rome,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-60,other mathematical book,1615,Italian,Venice,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-61,other mathematical book,1646,Latin,Leiden,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-62,other mathematical book,1618,German,Nuremberg,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-63,other mathematical book,1605,Latin,Leiden,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-64,other mathematical book,1579,Latin,Paris,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-66,other mathematical book,1593,Latin,Tours,1550–1599,yes,yes,no,no,no,no,no,yes,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-67,other mathematical book,1595,Latin,Paris,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-68,other mathematical book,1615,Latin,Paris,1600–1649,no,yes,no,no,yes,no,no,no,no,uncertain,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-69,other mathematical book,1646,Latin,Leiden,1600–1649,no,no,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-7,other mathematical book,1571,English,London,1550–1599,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-70,other mathematical book,1628,French,Lyon,1600–1649,no,yes,no,no,yes,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-71,other mathematical book,1567,Latin,Venice,1550–1599,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+bib-72,other mathematical book,1613,Latin,Herborn,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-73,other mathematical book,1623,Latin,Herborn,1600–1649,no,no,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-74,other mathematical book,1684,English,London,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-76,other mathematical book,1598,Latin,Venice,1550–1599,no,yes,no,yes,no,yes,yes,no,no,no,no,unassessed,yes,no,no,no,no,yes,unassessed,unassessed,unassessed
+bib-77,other mathematical book,1595,Italian,Venice,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-78,other mathematical book,1699,French,Paris,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-79,other mathematical book,1665,Italian,Padua,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-8,other mathematical book,1525,German,Nuremberg,1482–1549,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-80,other mathematical book,1691,French,Paris,1650–1705,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-82,other mathematical book,1554,Latin,Lyon,1550–1599,no,no,no,yes,no,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-83,other mathematical book,1559,Latin,Lyon,1550–1599,no,no,no,yes,no,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-84,other mathematical book,1673,Italian,Cremona,1650–1705,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-85,other mathematical book,1685,Italian,Bologna,1650–1705,no,yes,no,no,yes,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-86,other mathematical book,1664,Latin,Bologna,1650–1705,no,no,no,no,yes,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-87,other mathematical book,1584,Italian,Brescia,1550–1599,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-88,other mathematical book,1682,Italian,Brescia,1650–1705,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+bib-89,other mathematical book,1678,Latin,Milan,1650–1705,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-9,other mathematical book,1544,Latin,Strasbourg,1482–1549,no,no,no,no,yes,no,no,no,no,no,yes,unassessed,no,no,yes,yes,no,yes,unassessed,unassessed,unassessed
+bib-90,other mathematical book,1585,French,Paris,1550–1599,no,no,no,yes,yes,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-91,other mathematical book,1563,Italian,Venice,1550–1599,no,no,no,yes,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+bib-92,other mathematical book,1692,Italian,Venice,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-93,other mathematical book,1603,Italian,Venice,1600–1649,no,no,no,no,no,yes,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-94,other mathematical book,1682,Italian,Siena,1650–1705,no,no,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+bib-95,other mathematical book,1668,Latin,Cambridge,1650–1705,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,no,yes,yes,no,unassessed,unassessed,unassessed
+bib-96,other mathematical book,1675,Latin,Caen,1650–1705,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,yes,no,unassessed,unassessed,unassessed
+bib-97,other mathematical book,1627,Latin,Naples,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-98,other mathematical book,1639,Latin,Naples,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+bib-99,other mathematical book,1697,German,Nuremberg,1650–1705,yes,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-10,other mathematical book,1626,French,Paris,1600–1649,no,yes,yes,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-11,other mathematical book,1624,French,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-12,other mathematical book,1636,French,Paris,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-13,other mathematical book,1639,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+ustc-14,other mathematical book,1608,French,Paris,1600–1649,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,yes,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-15,other mathematical book,1634,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-16,other mathematical book,1604,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-17,other mathematical book,1647,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-18,other mathematical book,1613,French,Paris,1600–1649,no,yes,no,yes,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-19,other mathematical book,1644,French,Paris,1600–1649,yes,yes,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+ustc-2,other mathematical book,1613,French,Paris,1600–1649,yes,no,yes,no,yes,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-20,other mathematical book,1641,French,Paris,1600–1649,no,no,no,yes,no,no,no,no,no,no,no,unassessed,yes,yes,no,no,no,no,unassessed,unassessed,unassessed
+ustc-21,other mathematical book,1624,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-23,other mathematical book,1626,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+ustc-24,other mathematical book,1634,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-25,other mathematical book,1635,French,Paris,1600–1649,no,no,no,no,yes,no,no,no,no,no,no,unassessed,yes,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-26,other mathematical book,1623,French,Paris,1600–1649,no,yes,no,yes,no,yes,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-27,other mathematical book,1632,French,Paris,1600–1649,no,no,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-28,other mathematical book,1631,French,Rouen,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-29,other mathematical book,1602,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+ustc-3,other mathematical book,1617,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-32,other mathematical book,1578,French,Paris,1550–1599,no,yes,yes,no,yes,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-33,other mathematical book,1618,French,Paris,1600–1649,no,yes,yes,yes,no,no,no,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-35,other mathematical book,1640,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-36,other mathematical book,1622,French,Rouen,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-38,other mathematical book,1626,French,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-39,other mathematical book,1621,French,Paris,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-4,other mathematical book,1625,French,Paris,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-40,other mathematical book,1627,French,Paris,1600–1649,no,yes,no,yes,no,yes,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+ustc-41,other mathematical book,1630,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+ustc-42,other mathematical book,1660,French,Paris,1650–1705,no,yes,no,yes,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-44,other mathematical book,1555,French,Paris,1550–1599,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-45,other mathematical book,1634,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,no,no,no,no,unassessed,unassessed,unassessed
+ustc-46,other mathematical book,1638,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-47,other mathematical book,1630,French,Paris,1600–1649,no,no,yes,yes,no,no,no,no,no,yes,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-48,other mathematical book,1630,French,Paris,1600–1649,no,no,yes,no,no,no,no,no,no,no,no,unassessed,no,no,no,yes,no,no,unassessed,unassessed,unassessed
+ustc-49,other mathematical book,1630,French,Paris,1600–1649,no,yes,yes,yes,no,no,no,no,no,uncertain,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-50,other mathematical book,1626,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-53,other mathematical book,1646,French,Paris,1600–1649,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,yes,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-54,other mathematical book,1608,French,Paris,1600–1649,yes,yes,no,yes,no,no,no,no,no,no,yes,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-55,other mathematical book,1620,French,Paris,1600–1649,no,no,no,yes,no,no,yes,no,no,no,no,unassessed,no,no,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-56,other mathematical book,1618,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,yes,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-57,other mathematical book,1619,French,Paris,1600–1649,no,yes,no,no,no,yes,no,no,no,no,no,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-58,other mathematical book,1620,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-6,other mathematical book,1629,French,Paris,1600–1649,no,yes,no,no,no,no,yes,no,no,no,no,unassessed,no,yes,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-60,other mathematical book,1623,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,yes,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed
+ustc-63,other mathematical book,1640,French,Paris,1600–1649,no,no,no,no,no,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-7,other mathematical book,1639,French,Paris,1600–1649,no,yes,no,no,yes,no,no,no,no,no,no,unassessed,yes,no,yes,no,no,no,unassessed,unassessed,unassessed
+ustc-8,other mathematical book,1610,French,Paris,1600–1649,yes,yes,no,yes,no,no,no,no,no,no,yes,unassessed,no,no,yes,yes,no,no,unassessed,unassessed,unassessed
+ustc-9,other mathematical book,1626,French,Paris,1600–1649,no,yes,no,no,no,no,no,no,no,no,no,unassessed,no,no,no,no,no,no,unassessed,unassessed,unassessed

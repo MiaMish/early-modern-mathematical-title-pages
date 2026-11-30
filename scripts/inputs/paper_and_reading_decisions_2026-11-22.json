@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-22",
+  "source": "Author answers in current research chat",
+  "paper_scope": {
+    "adapter_geography": "Calculate one-city versus multi-city literal metadata author/editor profiles. Do not equate profiles with individuals; no regional reconstruction.",
+    "illustrations": "Use final Elements source-coverage counts; omit illustration-presence counts.",
+    "French_translations": "Authorize bounded translation/population and printing-place calculation for French Elements claim."
+  },
+  "readings": {
+    "MorisS-23-1": {
+      "restoration_claim": "no",
+      "correction": "no",
+      "reason": "Physical experiences re-established; no explicit textual restoration or correction claim."
+    },
+    "MorisS-4-1": {
+      "demonstration": "uncertain",
+      "reason": "Author retains version-1 uncertainty about technical trait à preuves."
+    },
+    "P3JCQH": {
+      "euclid_relation": "foundational_reference"
+    },
+    "Paris_1625": {
+      "restoration_claim": "yes",
+      "philological_method": "no",
+      "reason": "Restoration of geometrical analysis qualifies; no textual-critical operation."
+    },
+    "Paris_1639": {
+      "symbolic_method": "yes",
+      "reason": "Notes contrasting with sans Notes denotes symbolic notation; apply the same explicit formulation to each own inspected Herigone title."
+    },
+    "Paris_1644c": {
+      "other_religious_credential": "yes",
+      "reason": "Author accepts printed Minim abbreviation."
+    },
+    "Paris_1685": {
+      "algebraic_content": "no",
+      "symbolic_method": "no",
+      "reason": "Analyse as separately listed content is insufficient from this wording alone."
+    },
+    "Venice_1543 / Venice_1585": {
+      "philological_method": "yes",
+      "reason": "Author accepts explicit two-translation basis as identifiable textual-critical procedure."
+    },
+    "Venice_1603": {
+      "dedication": "yes",
+      "reason": "Title explicitly identifies addressee of the dedicatory letter, even though the letter is elsewhere."
+    },
+    "Z0K13S": {
+      "restoration_claim": "no",
+      "correction": "no",
+      "reason": "Reconstructed stellar motions/observations, not textual or mathematical-discipline restoration."
+    }
+  },
+  "bilingual_presentation": "Parallel full titles qualify as observed title display; record subtype, without claiming the book contents are bilingual. Incidental epigraphs/devices do not qualify."
+}

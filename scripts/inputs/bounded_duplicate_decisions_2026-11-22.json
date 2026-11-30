@@ -1,0 +1,1443 @@
+{
+  "date": "2026-11-22",
+  "authorization": "Author explicitly approved the bounded existing same-author/title/year audit; distinct titles, languages, imprints and components were not automatically merged.",
+  "method": "Both selected own witnesses visually compared for title, setting, advertised contents, date and imprint. Image identity noted when the same physical leaf is recognizable. No classification transferred between distinct publications.",
+  "cases": {
+    "MorisS-14-1": {
+      "canonical_item": "4C287U",
+      "reason": "Girard trigonometric tables, The Hague, Jacob Elzevir, 1626; identical full setting and imprint.",
+      "historical_metadata": {
+        "author_or_editor": "Albert Girard",
+        "city": "The Hague",
+        "format": "",
+        "key": "MorisS-14-1",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1626"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "MorisS-14-1_tp.png",
+        "image_sha256": "0027249a59ec5f3a62d57218e5b52152bd96350c25e5e8e3910c939bfc64b2d1",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "4c287u_tp_aavh3a.png",
+        "image_sha256": "67a671ee87d82e214020eb7a027e493208a8144b9c025de5f5a6f15ab1498227",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "inspected_images": {
+        "MorisS-14-1": {
+          "filename": "MorisS-14-1_tp.png",
+          "sha256": "0027249a59ec5f3a62d57218e5b52152bd96350c25e5e8e3910c939bfc64b2d1"
+        },
+        "4C287U": {
+          "filename": "4c287u_tp_aavh3a.png",
+          "sha256": "67a671ee87d82e214020eb7a027e493208a8144b9c025de5f5a6f15ab1498227"
+        }
+      },
+      "prior_semantic_review": {
+        "item_id": "MorisS-14-1",
+        "year": "1626",
+        "languages": "French",
+        "source_comparison_status": "matched",
+        "witness": {
+          "source_url": "https://www.google.com/books/edition/Tables_des_Sinus_tangentes_et_secantes/xAYHAAAAcAAJ",
+          "facsimile_url": "https://www.google.com/books/edition/Tables_des_Sinus_tangentes_et_secantes/xAYHAAAAcAAJ",
+          "image_filename": "MorisS-14-1_tp.png",
+          "image_sha256": "0027249a59ec5f3a62d57218e5b52152bd96350c25e5e8e3910c939bfc64b2d1",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/MorisS-14-1",
+          "visual_method": "Whole selected leaf read directly in this session; contact display and full transcription used together, with individual enlargement when needed. Own-file SHA-256 checked.",
+          "image_redistributed": false
+        },
+        "transcription_sha256": "782d76fe8e9d4d92caa0a562f5b7f6eff04008cf27a8455231c069cff57c5935",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "addition": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "brevity": {
+            "value": "yes",
+            "rationale": "Explicit brevity of the trigonometric treatise.",
+            "evidence": {
+              "wording": "traité succinct",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 81,
+              "end_offset": 96
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "yes",
+            "rationale": "Utility and necessity expressly claimed.",
+            "evidence": {
+              "wording": "tres-utiles &\nnecessaires",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 235,
+              "end_offset": 260
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "audience": {
+            "value": "yes",
+            "rationale": "Learners and learned mathematical practitioners explicitly addressed.",
+            "evidence": {
+              "wording": "aux apprentifs;\nmais aussi aux plus doctes practiciens\ndes Mathematiques",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 276,
+              "end_offset": 348
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. New trigonometric operations do not specify an external professional task, symbolic/algebraic procedure or proof. Numerical radius of tables does not itself establish symbolic method; multiple contents do not establish new additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "0027249a59ec5f3a62d57218e5b52152bd96350c25e5e8e3910c939bfc64b2d1",
+          "notes": "Both methods assessed from this own leaf; no historical marker or representative inheritance."
+        },
+        "review_date": "2026-11-22"
+      },
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "bib-65": {
+      "canonical_item": "Tours_1593",
+      "reason": "Viète Responsorum liber VIII, Tours, Jamet Mettayer, 1593; same title setting, device and imprint.",
+      "historical_metadata": {
+        "author_or_editor": "François Viète",
+        "city": "Tours",
+        "format": "",
+        "key": "bib-65",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1593"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "bib-65_tp.png",
+        "image_sha256": "7bab5c3ad0765b3b5e9a0fc7221dd99534477eca00a210af657006797255ca40",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "Tours_1593_tp.png",
+        "image_sha256": "19e039752dc9a8e6e52b714a65dfd1c198154899b6fa64dec08b14b0f1a978b9",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "inspected_images": {
+        "bib-65": {
+          "filename": "bib-65_tp.png",
+          "sha256": "7bab5c3ad0765b3b5e9a0fc7221dd99534477eca00a210af657006797255ca40"
+        },
+        "Tours_1593": {
+          "filename": "Tours_1593_tp.png",
+          "sha256": "19e039752dc9a8e6e52b714a65dfd1c198154899b6fa64dec08b14b0f1a978b9"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "Jena_1628": {
+      "canonical_item": "D40ZCO",
+      "reason": "Hofmann Teutscher Euclides, Jena, Johann Weidner widow, author-financed, 1628; same printed title setting. Both current records are already other mathematical book.",
+      "historical_metadata": {
+        "author_or_editor": "Heinrich Hofmann",
+        "city": "Jena",
+        "format": "",
+        "key": "Jena_1628",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1628"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "Jena_1628_tp.png",
+        "image_sha256": "6cf9a32175b8432dc45407dac6eb660437d649dcfb9cfb9e5e911c26a3e80aa4",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "d40zco_tp_s7mphk.jpg",
+        "image_sha256": "d3a2d29f46eebf99fa4a7ebe3606227b1291bd0d10f3ee2cdff348b1c7430916",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "inspected_images": {
+        "Jena_1628": {
+          "filename": "Jena_1628_tp.png",
+          "sha256": "6cf9a32175b8432dc45407dac6eb660437d649dcfb9cfb9e5e911c26a3e80aa4"
+        },
+        "D40ZCO": {
+          "filename": "d40zco_tp_s7mphk.jpg",
+          "sha256": "d3a2d29f46eebf99fa4a7ebe3606227b1291bd0d10f3ee2cdff348b1c7430916"
+        }
+      },
+      "prior_semantic_review": {
+        "item_id": "Jena_1628",
+        "reviewer": "dataset agent; direct visual and textual reading under author-approved scheme",
+        "witness": {
+          "source_url": "https://www.google.com/books/edition/Heinrici_Hofmanni_Professoris_Mathematic/sswGAAAAcAAJ",
+          "facsimile_url": "https://www.google.com/books/edition/Heinrici_Hofmanni_Professoris_Mathematic/sswGAAAAcAAJ",
+          "image_filename": "Jena_1628_tp.png",
+          "image_sha256": "6cf9a32175b8432dc45407dac6eb660437d649dcfb9cfb9e5e911c26a3e80aa4",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/Jena_1628",
+          "visual_method": "Whole identified title leaf read using contact display and individual images as needed; no representative inheritance.",
+          "image_redistributed": false
+        },
+        "transcription_sha256": "fa45a36fa30b7f6511d1fe5766d3980fa96b387ef4f63ea7555b57363993ea10",
+        "decisions": {
+          "euclid_named": {
+            "value": "yes",
+            "rationale": "Explicit printed Euclid name, independently of generic geometry or metadata.",
+            "evidence": {
+              "wording": "Eu-\nCLIDES",
+              "start_offset": 77,
+              "end_offset": 87,
+              "locator": "Exact item transcription span checked against the identified title leaf."
+            }
+          },
+          "euclid_relation": {
+            "value": "primary_work",
+            "rationale": "The title presents a Euclidean text as its main work.",
+            "evidence": {
+              "wording": "Eu-\nCLIDES",
+              "start_offset": 77,
+              "end_offset": 87,
+              "locator": "Exact item transcription span checked against the identified title leaf."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole selected title/imprint and visible frame inspected. No textual collation, variant handling or manuscript-aided emendation is specified.",
+            "evidence": {
+              "locator": "Entire own identified title leaf and imprint, including legible engraved title wording; exclude manuscript additions, ownership, separate leaves and printer-device slogans."
+            }
+          },
+          "addition": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "audience": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "yes",
+            "rationale": "Explicit Jena university professorship.",
+            "evidence": {
+              "wording": "in der Universität Jehna",
+              "start_offset": 42,
+              "end_offset": 66,
+              "locator": "Exact item transcription span checked against the identified title leaf."
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole legible selected title leaf inspected; no qualifying claim under the approved definition.",
+            "evidence": {
+              "locator": "Whole identified primary title leaf; manuscript additions and printer-device wording excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Whole selected title/imprint and visible frame inspected. No explicit symbolic/sign-based or algebraic treatment of exposition/solutions/proofs is specified.",
+            "evidence": {
+              "locator": "Entire own identified title leaf and imprint, including legible engraved title wording; exclude manuscript additions, ownership, separate leaves and printer-device slogans."
+            }
+          }
+        },
+        "named_references": [],
+        "qualification": "Title presents Hofmann’s Teutscher Euclides as primary geometrical work. German designation alone is not translation; first part of his geometry is not explicit numbered Euclidean book selection. Bibliographic category left separate.",
+        "method_review": {
+          "scheme_version": "approved-2",
+          "review_date": "2026-11-21",
+          "image_sha256": "6cf9a32175b8432dc45407dac6eb660437d649dcfb9cfb9e5e911c26a3e80aa4",
+          "reviewer": "dataset agent; fresh own-image method reading",
+          "scope": "Both active methods assessed from this item’s own selected title leaf, independently of its prior broad lexical markers.",
+          "source_reference": "scripts/inputs/method_completion_2026-11-21.json#/items/Jena_1628"
+        }
+      },
+      "prior_metadata_correction": {
+        "short_title": "Teutscher Euclides",
+        "source_reference": "scripts/inputs/semantic_review.json#/items/Jena_1628",
+        "note": "Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata."
+      },
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "MorisS-24-1": {
+      "canonical_item": "BCYM68",
+      "reason": "Niceron Perspective curieuse, Paris, Pierre Billaine, 1638; same physical title leaf including stamps.",
+      "historical_metadata": {
+        "author_or_editor": "Jean François Niceron",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-24-1",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1638"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "MorisS-24-1_tp.png",
+        "image_sha256": "11b4020bdd4294b6d72f4259e9f77da3f78d96b7208421b5ace447c2caf30dfc",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "bcym68_tp_euccgh.png",
+        "image_sha256": "952750460299273e7c15ce429082191e5aca1e921c770be13d17b8496a835119",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "inspected_images": {
+        "MorisS-24-1": {
+          "filename": "MorisS-24-1_tp.png",
+          "sha256": "11b4020bdd4294b6d72f4259e9f77da3f78d96b7208421b5ace447c2caf30dfc"
+        },
+        "BCYM68": {
+          "filename": "bcym68_tp_euccgh.png",
+          "sha256": "952750460299273e7c15ce429082191e5aca1e921c770be13d17b8496a835119"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "MorisS-24-3": {
+      "canonical_item": "99CARP",
+      "reason": "Niceron Thaumaturgus opticus pars prima, Paris, François Langlois, 1646; same full title setting, dedication and imprint.",
+      "historical_metadata": {
+        "author_or_editor": "Jean François Niceron",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-24-3",
+        "language": "LATIN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1646"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "MorisS-24-3_tp.png",
+        "image_sha256": "2c88a2e80bfba99a981790788b51712e830053bc072b06a3d63d9eb29774ce70",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "99carp_tp_dxmzgh.png",
+        "image_sha256": "d6ee56a521cf6bf678ce8dad30aca10619a5e65a221c549213473aab03df3502",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "inspected_images": {
+        "MorisS-24-3": {
+          "filename": "MorisS-24-3_tp.png",
+          "sha256": "2c88a2e80bfba99a981790788b51712e830053bc072b06a3d63d9eb29774ce70"
+        },
+        "99CARP": {
+          "filename": "99carp_tp_dxmzgh.png",
+          "sha256": "d6ee56a521cf6bf678ce8dad30aca10619a5e65a221c549213473aab03df3502"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "ustc-5": {
+      "canonical_item": "ustc-45",
+      "reason": "Mersenne Questions théologiques, Paris, Henry Guenon, 1634; same physical title leaf, including inscriptions and stamps. Canonical record retains catalogue-backed format.",
+      "historical_metadata": {
+        "author_or_editor": "Marin Mersenne",
+        "city": "Paris",
+        "format": "",
+        "key": "ustc-5",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Les Questions theologiques, physiques, morales, et mathématiques, où chacun trouuera du contentement, ou de l'exercice",
+        "ustc_id": "6003678",
+        "year": "1634"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "ustc-22_tp.jpeg",
+        "image_sha256": "cf961f77c7789046a14a805199112c9842ff8f6d592e7a5c4d5b1fbbe67bc547",
+        "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+      },
+      "canonical_source_comparison": {
+        "status": "corrected",
+        "image_filename": "ustc-45_tp.jpeg",
+        "image_sha256": "88ac2ff61319cdfc6105175e1e48da7fd64a346f4034a65e053dc8ccd9498ac5",
+        "notes": "Source-based correction: Author name Mersenne is supplied by handwriting after printed Composées par le P. M.; imported transcription must distinguish supplied name from printed initials. Identity comparison is not a complete diplomatic proofread.",
+        "original_discrepancy": "Author name Mersenne is supplied by handwriting after printed Composées par le P. M.; imported transcription must distinguish supplied name from printed initials.",
+        "transcription": "LES\nQVESTIONS\nTHEOLOGIQVES.\nPHYSIQVES, MORALES,\nET MATHEMATIQVES.\nOù chacun trouuera du contentement,\nou de l'exercice.\nComposées par le P. M.\n\nA PARIS, M. DC. XXXIV.\nChez HENRY GVENON, rue sain&\nIacques, prés les Iacobins, à l'ima-\nge sainct Bernard.\nAuec Priuilege & Approbation."
+      },
+      "inspected_images": {
+        "ustc-5": {
+          "filename": "ustc-22_tp.jpeg",
+          "sha256": "cf961f77c7789046a14a805199112c9842ff8f6d592e7a5c4d5b1fbbe67bc547"
+        },
+        "ustc-45": {
+          "filename": "ustc-45_tp.jpeg",
+          "sha256": "88ac2ff61319cdfc6105175e1e48da7fd64a346f4034a65e053dc8ccd9498ac5"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": {
+        "format": "Octavo",
+        "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6003678",
+        "note": " Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown."
+      },
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": {
+        "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Philosophy and Morality;Religious. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+        "ustc_id": "6003678",
+        "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6003678",
+        "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+      }
+    },
+    "YQDZSW": {
+      "canonical_item": "Paris_1565a",
+      "reason": "Forcadel/Archimedes Premier livre des choses egallement pesantes, Paris, Charles Perier, 1565; same title setting and imprint. Canonical author-corrected record and fresh review retained.",
+      "historical_metadata": {
+        "author_or_editor": "Pierre Forcadel",
+        "city": "Paris",
+        "format": "4",
+        "key": "YQDZSW",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "Le premier livre des choses egallement pesantes ",
+        "ustc_id": "24408",
+        "year": "1565"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "YQDZSW_tp_1.png",
+        "image_sha256": "80a8e3dbea6a7c4cc39f28dfd65914b31a8bb49c3dfd5429eb97b3ceaf3cdb2c",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "corrected",
+        "image_filename": "Paris_1565a_tp.png",
+        "image_sha256": "fc3ba5598bacf6487b40028311f66c242f211f6ae3e321eaba4959959d338249",
+        "notes": "Assistant finding incorporated by author request, 21 November 2026. Retranscribe. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance. Imported feature strings and historical semantic assignments describe the superseded work/page and are withheld pending fresh classification.",
+        "transcription": "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nChez Charles Perier, ruë S. Iean de Beauuais,\nau Bellerophon.\n1565.",
+        "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+        "withhold_historical_classifications": true,
+        "withhold_local_image": true
+      },
+      "inspected_images": {
+        "YQDZSW": {
+          "filename": "YQDZSW_tp_1.png",
+          "sha256": "80a8e3dbea6a7c4cc39f28dfd65914b31a8bb49c3dfd5429eb97b3ceaf3cdb2c"
+        },
+        "Paris_1565a": {
+          "filename": "Paris_1565a_tp.png",
+          "sha256": "fc3ba5598bacf6487b40028311f66c242f211f6ae3e321eaba4959959d338249"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "bib-269": {
+      "canonical_item": "MMJVXG",
+      "reason": "Stevin/Girard arithmetic, Leiden, Elzevir, 1625; same engraved title/plate and complete printed wording. Prior normalized L omission is not a printing distinction.",
+      "historical_metadata": {
+        "author_or_editor": "Simon Stevin, Albert Girard",
+        "city": "Leiden",
+        "format": "",
+        "key": "bib-269",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "L'arithmetique",
+        "ustc_id": "1011749",
+        "year": "1625"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "bib-269_tp.png",
+        "image_sha256": "b5153d51ac5f885dc4c0a224bb1eff641790396edd767211ffd4a99119e2f655",
+        "notes": "Use 1625 throughout current item dating by author instruction, 22 November 2026; former date 1625 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "mmjvxg_tp_3r1fkj.png",
+        "image_sha256": "8aab07bbeb0585c85cff7f6eaba015f2fe507fa3731925db7ebc7906381e1283",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "inspected_images": {
+        "bib-269": {
+          "filename": "bib-269_tp.png",
+          "sha256": "b5153d51ac5f885dc4c0a224bb1eff641790396edd767211ffd4a99119e2f655"
+        },
+        "MMJVXG": {
+          "filename": "mmjvxg_tp_3r1fkj.png",
+          "sha256": "8aab07bbeb0585c85cff7f6eaba015f2fe507fa3731925db7ebc7906381e1283"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": {
+        "year": 1625,
+        "source_date": "1625",
+        "note": "Use 1625 throughout current item dating by author instruction, 22 November 2026; former date 1625 retained in provenance.",
+        "source_reference": "scripts/inputs/research_assistant_completion_2026-11-22.json#/items/bib-269"
+      },
+      "prior_catalogue_inclusion": null
+    },
+    "bib-75": {
+      "canonical_item": "bib-31",
+      "reason": "Ardüser Geometriae theoricae et practicae, fourteen books, Zurich, Johann Jacob Bodmer, 1646; identical engraved title including two-new-books clause omitted in one transcription.",
+      "historical_metadata": {
+        "author_or_editor": "Johann Ardüser",
+        "city": "Zurich",
+        "format": "",
+        "key": "bib-75",
+        "language": "GERMAN",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1646"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "bib-75_tp.png",
+        "image_sha256": "2eaf00c149b3dd75628f8fc613172e7ef32dc81969933f1f0a5013bf400ba74b",
+        "notes": "Printed attribution is Joh. Ardüser, confirming that the same title associated with bib-31 has an incorrect imported personal attribution there. Title, work and imprint match this item."
+      },
+      "canonical_source_comparison": {
+        "status": "corrected",
+        "image_filename": "bib-31_tp.png",
+        "image_sha256": "92ed58bdd9da162f263784c97ac318cc4e2d40fc7be3c90464bf3d38145d67ab",
+        "notes": "Source-based correction: Printed attribution is Hauptmann Joh. Ardüser (also clearly visible on independently inspected bib-75 image); imported title wrongly attributes Jos. Job. Frölich. Work and 1646 imprint otherwise match. Identity comparison is not a complete diplomatic proofread.",
+        "original_discrepancy": "Printed attribution is Hauptmann Joh. Ardüser (also clearly visible on independently inspected bib-75 image); imported title wrongly attributes Jos. Job. Frölich. Work and 1646 imprint otherwise match.",
+        "transcription": "GEOMETRIA\nTheorica und Practica\nOder\nVon dem Feldmäsßen\n14. Bücher.\n\nIn welchen die Fundament Euclidis und derselbigen Gebrauch,\nim Abmäsßen und Visieren aller Längen, Flächen und Cörpern:\nmit dem Feld-, Wein-, Treit- und Gwicht-Ruthen begriffen;\nAllen so sich im Bauen, Feldmäsßen und Visieren zu üben begehren,\nzu Nutz und Gefallen beschrieben.\n\nDurch Hauptmann Joh. Ardüser.\n\nZürich, Johann Jakob Bodmer, 1646."
+      },
+      "inspected_images": {
+        "bib-75": {
+          "filename": "bib-75_tp.png",
+          "sha256": "2eaf00c149b3dd75628f8fc613172e7ef32dc81969933f1f0a5013bf400ba74b"
+        },
+        "bib-31": {
+          "filename": "bib-31_tp.png",
+          "sha256": "92ed58bdd9da162f263784c97ac318cc4e2d40fc7be3c90464bf3d38145d67ab"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    },
+    "bib-5": {
+      "canonical_item": "bib-90",
+      "reason": "Chauvet Pratique universelle, Paris, Henry Thierry, 1585; same physical title leaf including ownership inscription and R mark. Canonical record retains source-specific visual transcription.",
+      "historical_metadata": {
+        "author_or_editor": "Jacques Chauvet",
+        "city": "Paris",
+        "format": "",
+        "key": "bib-5",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1585"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "bib-5_tp.png",
+        "image_sha256": "41655f3cf6149777a267537201f2c281ddfda2782d2080d26f877136ec0634da",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "canonical_source_comparison": {
+        "status": "matched",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      },
+      "inspected_images": {
+        "bib-5": {
+          "filename": "bib-5_tp.png",
+          "sha256": "41655f3cf6149777a267537201f2c281ddfda2782d2080d26f877136ec0634da"
+        },
+        "bib-90": {
+          "filename": "bib-90_tp.png",
+          "sha256": "daf1ca56eab833e95d3498cac03ec905a55bbb2ff584f53b3dcc224472b4ee84"
+        }
+      },
+      "prior_semantic_review": null,
+      "prior_metadata_correction": null,
+      "prior_date_decision": null,
+      "prior_catalogue_inclusion": null
+    }
+  },
+  "populations": {
+    "previous": {
+      "items": 837,
+      "in_comparison_1482_1705": 803,
+      "in_geography_1482_1705": 286,
+      "in_elements_representatives_1482_1705": 257
+    },
+    "current": {
+      "items": 827,
+      "in_comparison_1482_1705": 794,
+      "in_geography_1482_1705": 286,
+      "in_elements_representatives_1482_1705": 257
+    }
+  },
+  "preservation": "Frozen research_inputs and all original source-copy rows retained. Aliased active reviews/corrections preserved above; canonical own-leaf reviews remain. No new media redistribution permission inferred.",
+  "unresolved": [
+    "JTRIRS / JXC181 printing/date and engraved/printed leaf relation",
+    "9D1KT8 / bib-94 bottom crop versus imprint variant",
+    "Venice_1498 / Venice_1498a bibliographic duplicate with formerly unavailable witness",
+    "MorisS-21-10 / Paris_1644c category conflict for source-confirmed duplicate"
+  ],
+  "retained_distinct": [
+    "Bologna_1651 / Bologna_1651a: Ferroni versus Longhi imprint.",
+    "Other existing groups with explicitly different titles, book numbers, languages or components; no volume genealogy undertaken."
+  ],
+  "frozen_candidate_inventory": [
+    {
+      "author_year_city": [
+        "abraham bosse",
+        "1643",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-4-1",
+        "MorisS-4-2"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "albert girard",
+        "1626",
+        "the hague"
+      ],
+      "item_ids": [
+        "4C287U",
+        "MorisS-14-1"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "albert girard",
+        "1629",
+        "amsterdam"
+      ],
+      "item_ids": [
+        "136K7I",
+        "MorisS-14-3"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "angelo caiani",
+        "1545",
+        "rome"
+      ],
+      "item_ids": [
+        "Rome_1545",
+        "Rome_1545a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "christoffer dybvad",
+        "1605",
+        "arnhem"
+      ],
+      "item_ids": [
+        "Arnhem_1605",
+        "Arnhem_1605a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "claude françois milliet dechales",
+        "1677",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1677a",
+        "bib-54"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "claude hardy",
+        "1643",
+        "paris"
+      ],
+      "item_ids": [
+        "Hardy-1",
+        "Hardy-2",
+        "Hardy-4"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "conrad dasypodius",
+        "1564",
+        "strasbourg"
+      ],
+      "item_ids": [
+        "Strasbourg_1564",
+        "Strasbourg_1564a",
+        "Strasbourg_1564b"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "conrad dasypodius",
+        "1570",
+        "strasbourg"
+      ],
+      "item_ids": [
+        "Strasbourg_1570",
+        "Strasbourg_1570a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "conrad dasypodius",
+        "1571",
+        "strasbourg"
+      ],
+      "item_ids": [
+        "Strasbourg_1571",
+        "Strasbourg_1571a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "daniele barbaro",
+        "1569",
+        "venice"
+      ],
+      "item_ids": [
+        "JTRIRS",
+        "JXC181"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "denis henrion",
+        "1618",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-16-3",
+        "ustc-33"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "denis henrion",
+        "1620",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-16-5",
+        "ustc-55",
+        "ustc-58"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "denis henrion",
+        "1623",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-16-1",
+        "MorisS-16-7",
+        "Paris_1623",
+        "ustc-26",
+        "ustc-60"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "denis henrion",
+        "1626",
+        "paris"
+      ],
+      "item_ids": [
+        "ustc-23",
+        "ustc-50"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "denis henrion",
+        "1630",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-16-11",
+        "Paris_1630"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "federico commandino valerio spacciuoli",
+        "1619",
+        "pesaro"
+      ],
+      "item_ids": [
+        "Pesaro_1619",
+        "Pesaro_1619a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "françois viète",
+        "1593",
+        "tours"
+      ],
+      "item_ids": [
+        "Tours_1593",
+        "bib-65",
+        "bib-66"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "françois viète",
+        "1630",
+        "paris"
+      ],
+      "item_ids": [
+        "ustc-47",
+        "ustc-48",
+        "ustc-49"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "georges fournier",
+        "1643",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1643b",
+        "bib-51"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "georges fournier",
+        "1654",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1654",
+        "Paris_1654a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "giorgio valla",
+        "1498",
+        "venice"
+      ],
+      "item_ids": [
+        "Venice_1498",
+        "Venice_1498a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "giovanni ricci",
+        "1651",
+        "bologna"
+      ],
+      "item_ids": [
+        "Bologna_1651",
+        "Bologna_1651a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "heinrich hofmann",
+        "1628",
+        "jena"
+      ],
+      "item_ids": [
+        "D40ZCO",
+        "Jena_1628"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "jacques chauvet",
+        "1585",
+        "paris"
+      ],
+      "item_ids": [
+        "bib-5",
+        "bib-90"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "jean de la pène",
+        "1557",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1557a",
+        "Paris_1557b"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "jean du breuil",
+        "1642",
+        "paris"
+      ],
+      "item_ids": [
+        "3WV6N7",
+        "AWKSO4"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "jean françois niceron",
+        "1638",
+        "paris"
+      ],
+      "item_ids": [
+        "BCYM68",
+        "MorisS-24-1"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "jean françois niceron",
+        "1646",
+        "paris"
+      ],
+      "item_ids": [
+        "99CARP",
+        "MorisS-24-3"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "johan sems jan pietersz dou",
+        "1600",
+        "leiden"
+      ],
+      "item_ids": [
+        "bib-209",
+        "bib-210"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "johann ardüser",
+        "1646",
+        "zurich"
+      ],
+      "item_ids": [
+        "bib-31",
+        "bib-75"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "lorenzo forestani",
+        "1682",
+        "siena"
+      ],
+      "item_ids": [
+        "9D1KT8",
+        "bib-94"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "ludolph van ceulen",
+        "1615",
+        "leiden"
+      ],
+      "item_ids": [
+        "Leiden_1615",
+        "bib-187",
+        "bib-189"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "marin mersenne",
+        "1626",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-21-1",
+        "Paris_1626a"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "marin mersenne",
+        "1634",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-21-4",
+        "MorisS-21-5",
+        "MorisS-21-6",
+        "ustc-24",
+        "ustc-45",
+        "ustc-5"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "marin mersenne",
+        "1636",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-21-7",
+        "MorisS-21-8"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "marin mersenne",
+        "1644",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-21-10",
+        "MorisS-21-11",
+        "Paris_1644c"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "pierre forcadel",
+        "1557",
+        "paris"
+      ],
+      "item_ids": [
+        "0CKY65",
+        "6AMYTJ"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "pierre forcadel",
+        "1565",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1565",
+        "Paris_1565a",
+        "UEIZFO",
+        "YCXMIJ",
+        "YPQYIR",
+        "YQDZSW"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "pierre forcadel",
+        "1566",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1566a",
+        "Paris_1566b"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "pierre gassendi",
+        "1642",
+        "paris"
+      ],
+      "item_ids": [
+        "MorisS-13-2",
+        "MorisS-13-3"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "pierre hérigone",
+        "1644",
+        "paris"
+      ],
+      "item_ids": [
+        "Paris_1644",
+        "Paris_1644b"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "samuel marolois",
+        "1614",
+        "the hague"
+      ],
+      "item_ids": [
+        "77RUJE",
+        "bib-12"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "simon stevin",
+        "1585",
+        "leiden"
+      ],
+      "item_ids": [
+        "bib-186",
+        "bib-258"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "simon stevin",
+        "1605",
+        "leiden"
+      ],
+      "item_ids": [
+        "N61RR8",
+        "bib-63"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "simon stevin albert girard",
+        "1625",
+        "leiden"
+      ],
+      "item_ids": [
+        "MMJVXG",
+        "bib-269"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    },
+    {
+      "author_year_city": [
+        "william leybourn",
+        "1700",
+        "london"
+      ],
+      "item_ids": [
+        "bib-193",
+        "bib-194",
+        "bib-195"
+      ],
+      "status": "candidate_only; distinct works/printings possible"
+    }
+  ],
+  "screening_rule": "Within the frozen 47 author-year-city groups, compare selected title headings and language first. Pairs with different titles, book numbers, components or languages were outside the authorized same-title check; no chronological/volume genealogy inferred. Same-title candidates were then inspected against own witnesses."
+}

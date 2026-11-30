@@ -1,0 +1,11 @@
+category_id,label,total,yes,no,uncertain,unknown,unassessed,binary_n,percent_all,percent_binary
+tp_selection,Selection or extraction,272,124,146,2,0,0,270,45.6,45.9
+tp_addition,Additions or supplementation,272,118,153,1,0,0,271,43.4,43.5
+tp_translation,Translation,272,106,162,4,0,0,268,39.0,39.6
+tp_commentary_explanation,Commentary or explanation,272,97,173,2,0,0,270,35.7,35.9
+tp_demonstration,Demonstrations or proofs,272,82,189,1,0,0,271,30.1,30.3
+tp_correction,Correction or revision,272,81,190,1,0,0,271,29.8,29.9
+tp_brevity,Brevity,272,55,217,0,0,0,272,20.2,20.2
+tp_restoration_claim,Restoration,272,22,250,0,0,0,272,8.1,8.1
+tp_philological_method,Philological method,272,12,258,2,0,0,270,4.4,4.4
+tp_symbolic_method,Symbolic or algebraic method,272,11,261,0,0,0,272,4.0,4.0

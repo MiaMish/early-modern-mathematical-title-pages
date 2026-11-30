@@ -1,0 +1,2037 @@
+{
+  "date": "2026-11-22",
+  "source": "Author replies in current research chat; explicit decisions, not inferred defaults.",
+  "previous_populations": {
+    "items": 822,
+    "in_comparison_1482_1705": 789,
+    "in_geography_1482_1705": 285,
+    "in_elements_representatives_1482_1705": 256
+  },
+  "scope": {
+    "bib-168": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-175": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-178": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-173": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-177": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-172": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-34": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-26": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-32": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-254": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-36": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "bib-43": {
+      "decision": "Exclude from release analyses; retain record, readings and source histories.",
+      "previous_curation": null
+    },
+    "Basel_1546a": {
+      "decision": "Author expressly retains Elements membership.",
+      "previous_curation": null
+    },
+    "Basel_1570": {
+      "decision": "Author expressly retains Elements membership.",
+      "previous_curation": null
+    },
+    "Paris_1626b": {
+      "decision": "Author expressly retains Elements membership.",
+      "previous_curation": null
+    },
+    "bib-181": {
+      "decision": "Retain mathematical comparator.",
+      "rationale": "Author retains as mathematical-education comparator: Testamentum publishes the endowed mathematics chair.",
+      "same_work_application": false
+    },
+    "bib-227": {
+      "decision": "Retain mathematical comparator.",
+      "rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "same_work_application": true
+    },
+    "bib-228": {
+      "decision": "Retain mathematical comparator.",
+      "rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "same_work_application": true
+    },
+    "bib-229": {
+      "decision": "Retain mathematical comparator.",
+      "rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "same_work_application": false
+    },
+    "bib-230": {
+      "decision": "Retain mathematical comparator.",
+      "rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "same_work_application": true
+    },
+    "bib-231": {
+      "decision": "Retain mathematical comparator.",
+      "rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "same_work_application": false
+    }
+  },
+  "readings": {
+    "bib-190": {
+      "previous_decision": {
+        "value": "yes",
+        "rationale": "Author explicitly counts advertised Symbols, Characters and Abbreviations for terminology as symbolic language in a broad sense; no particular algebraic procedure inferred.",
+        "evidence": {
+          "wording": "Symbols, Characters,\nand Abbreviations",
+          "locator": "Own identified title image; printed wording read visually, no unique literal transcription alignment.",
+          "alignment_status": "image_only"
+        }
+      },
+      "symbolic_method": "yes",
+      "reason": "Author includes terminology Symbols, Characters and Abbreviations in broad symbolic-language sense."
+    },
+    "bib-155": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit Euclid name in printed woodcut figure label beside liberal-arts diagram.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "locator": "Visually read on identified image; no unique literal transcription alignment.",
+            "alignment_status": "image_only"
+          },
+          "subtype": "iconographic_label",
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "euclid_relation": {
+          "value": "foundational_reference",
+          "rationale": "Author confirms printed EUCLIDES label in liberal-arts allegory qualifies as a foundational authority reference; no Euclidean work or textual component is inferred.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "locator": "Visually read on identified image; no unique literal transcription alignment.",
+            "alignment_status": "image_only"
+          },
+          "subtype": "iconographic_label",
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        }
+      },
+      "witness_sha256": "fb73a36cdb09c89c432e6f070eed0e38a166557b539bda15015c71a6ef3fa81f"
+    },
+    "ustc-49": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit made French.",
+          "evidence": {
+            "wording": "MIS EN FRANCOIS",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 51,
+            "end_offset": 66
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit commentary.",
+          "evidence": {
+            "wording": "COMMENTEZ",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 68,
+            "end_offset": 77
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit added Poristic/Exegetic examples.",
+          "evidence": {
+            "wording": "augmentez des exemples",
+            "locator": "Visually read on identified image; no unique literal transcription alignment.",
+            "alignment_status": "image_only"
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "uncertain",
+          "rationale": "Author retains uncertainty for version1: technical Viète Zetetiques/Poristic/Exegetic/Analytic terms and treatment in numbers or lines may denote algebraic content/procedure, but this own leaf does not settle the narrow explicit-algebra reading. No certainty inferred from external knowledge of Viète.",
+          "evidence": {
+            "wording": "ZETETIQVES",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 20,
+            "end_offset": 30
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "symbolic_method": {
+          "value": "uncertain",
+          "rationale": "Author retains uncertainty for version1: technical Viète Zetetiques/Poristic/Exegetic/Analytic terms and treatment in numbers or lines may denote algebraic content/procedure, but this own leaf does not settle the narrow explicit-algebra reading. No certainty inferred from external knowledge of Viète.",
+          "evidence": {
+            "wording": "traité en Nombres\nou en Lignes",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 198,
+            "end_offset": 228
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        }
+      },
+      "witness_sha256": "40e0eb6d198948cd153965b82305ac402e4c327fd883de427172c3fc318035c7"
+    },
+    "Venice_1509": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "Euclidis",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 0,
+            "end_offset": 8
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid primary advertised work.",
+          "evidence": {
+            "wording": "Euclidis megarensis",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 0,
+            "end_offset": 19
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Campanus explicitly credited translation.",
+          "evidence": {
+            "wording": "Campano interprete fidissimo tralata",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 103,
+            "end_offset": 139
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit explanatory commentaries.",
+          "evidence": {
+            "wording": "commentariolis sane luculentis",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 595,
+            "end_offset": 625
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit emendation and geometric figure repair.",
+          "evidence": {
+            "wording": "emen-dauit",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 387,
+            "end_offset": 397
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "philological_method": {
+          "value": "yes",
+          "rationale": "Author decision: explicit comparison of defective figures in other codices and their correction is sufficient source-based figure/codex comparison. Subtype=codices_figure_comparison.",
+          "evidence": {
+            "wording": "in alijs codicibus inuerse et deformate erant",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 434,
+            "end_offset": 479
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit necessary figures added.",
+          "evidence": {
+            "wording": "multas necessarias addidit",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 518,
+            "end_offset": 544
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Lucid commentaries illuminate previously difficult passages.",
+          "evidence": {
+            "wording": "luculentis",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 615,
+            "end_offset": 625
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Author accepts the explicit codices/figure comparison as philological procedure. No express restoration-to-integrity formula; theologian/praised knowledge no institutional office. Printer quality praise excluded.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        }
+      },
+      "witness_sha256": "e6199be749620b7a90b9092afb4f667e4c21d75a4ce6b84fcb3078b7a4a1ab14"
+    },
+    "bib-12": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Author decision: printed Euclid label beneath engraved exemplar portrait counts as explicit naming. Subtype=iconographic_label.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+            "alignment_status": "image_only"
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "euclid_relation": {
+          "value": "foundational_reference",
+          "rationale": "Author decision: engraved Euclid exemplar portrait establishes foundational reference; subtype=iconographic_reference, not primary Euclid text.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+            "alignment_status": "image_only"
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Parallel Latin/French title display qualifies under author decision; subtype title_display, no whole-book bilingual promise.",
+          "evidence": {
+            "wording": "OPERA MATHEMATICA / OU / OEUVRES MATHEMATIQUES",
+            "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+            "alignment_status": "image_only"
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Own printed engraving expressly augmented/corrected; omitted retained transcription.",
+          "evidence": {
+            "wording": "Augmentée, & Corrigée",
+            "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+            "alignment_status": "image_only"
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Own engraving explicitly supplies added perspective/architecture foundations of Vredeman; image-only wording, omitted retained transcription.",
+          "evidence": {
+            "wording": "Auxquels sont aionts les fondements",
+            "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+            "alignment_status": "image_only"
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "practical_application": {
+          "value": "yes",
+          "rationale": "Architecture and fortification explicitly practical subjects.",
+          "evidence": {
+            "wording": "ARCHITECTURE, ET FORTIFICATION",
+            "locator": "Printed wording on selected leaf; no unique exact transcription alignment, so no offsets asserted.",
+            "alignment_status": "image_only"
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Main title independently read in own engraving. Other antique portraits not contributor credentials; no demonstration or symbolic procedure inferred from images. Iconographic naming resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        }
+      },
+      "witness_sha256": "f453dc5d61865e3c72472a75ad6c5ab06d7718da51a7d06b78b78ca0c4b2b038"
+    },
+    "bib-137": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit emended edition.",
+          "evidence": {
+            "wording": "emendatiorq",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 472,
+            "end_offset": 483
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit augmented edition.",
+          "evidence": {
+            "wording": "auctior",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 464,
+            "end_offset": 471
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "brevity": {
+          "value": "yes",
+          "rationale": "Explicit compendious mathematics.",
+          "evidence": {
+            "wording": "COMPENDIARIA",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 66,
+            "end_offset": 78
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "practical_application": {
+          "value": "yes",
+          "rationale": "Military/civil architecture and dialling expressly practical subjects.",
+          "evidence": {
+            "wording": "Architecturae Militaris VI",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 215,
+            "end_offset": 241
+          }
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Author decision: novices using private classes are explicitly intended audience.",
+          "evidence": {
+            "wording": "In tyronum usum",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 398,
+            "end_offset": 413
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "institutional_audience": {
+          "value": "yes",
+          "rationale": "Author decision: pro Collegiis privatis qualifies; subtype=private_classes. No identification with a specific named college inferred.",
+          "evidence": {
+            "wording": "pro Collegiis privatis",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 414,
+            "end_offset": 436
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Sturm explicitly public professor of natural philosophy/mathematics.",
+          "evidence": {
+            "wording": "Philos. Natur. & Mathem. P. P.",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 25,
+            "end_offset": 55
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "yes",
+          "rationale": "Three algebra tables explicitly listed.",
+          "evidence": {
+            "wording": "Algebraicis III",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 153,
+            "end_offset": 168
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra separate table content not procedure applied to remainder. University printer office excluded. Private instructional-group boundary resolved by author; no full-book institutional-use claim inferred.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        }
+      },
+      "witness_sha256": "07c91c4a154f71f6b954b46bcb45e1ab1745c26b08d27222c615424f6cf8f80a"
+    },
+    "bib-162": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. No biographical/book-content inference. Royal printing office not contributor credential. Understanding goal not explicit ease promise; no supplied proof, brevity or translation claim.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Author decision: infinitesimal analysis does not count as algebraic content under this version’s category definition.",
+          "evidence": {
+            "wording": "ANALYSE\nDES\nINFINIMENT PETITS",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 0,
+            "end_offset": 29
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Author decision: infinitesimal analysis targeted at curved-line understanding does not qualify as symbolic/algebraic treatment under this version’s category scope.",
+          "evidence": {
+            "wording": "Pour l’intelligence des lignes courbes",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 31,
+            "end_offset": 69
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        }
+      },
+      "witness_sha256": "fb1b40e5e667f922644c2bf9b1823a63c2d161a0b905932fa05a80727d23c4af"
+    },
+    "bib-276": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EUCLIDIS",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 82,
+            "end_offset": 90
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Commentary on Euclid Book I primary advertised mathematical text.",
+          "evidence": {
+            "wording": "IN\nPRIMUM EUCLIDIS\nElementorum librum",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 72,
+            "end_offset": 109
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit first Latin translation by Barozzi.",
+          "evidence": {
+            "wording": "in Romanâ\nlinguae venustate donati",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 385,
+            "end_offset": 419
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit Proclus commentary and supplied scholia.",
+          "evidence": {
+            "wording": "COMMENTARIORUM",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 110,
+            "end_offset": 124
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit expurgation of all errors.",
+          "evidence": {
+            "wording": "cunctis mendis expurgati",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 278,
+            "end_offset": 302
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Author decision: supplying omitted scholia/figures from a Greek codex does not identify sufficient collation or variant-reading procedure; do not equate additions with philological method.",
+          "evidence": {
+            "wording": "in græco codice omnes desiderabantur",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 329,
+            "end_offset": 365
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Author decision: supplied scholia and figures missing from Greek codex explicitly qualify as additions.",
+          "evidence": {
+            "wording": "Scholiis, & Figuris",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 304,
+            "end_offset": 323
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Limited numbered Euclidean coverage: Book I.",
+          "evidence": {
+            "wording": "PRIMUM EUCLIDIS\nElementorum librum",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 75,
+            "end_offset": 109
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Patrician and philosopher not institutional office. First Latin edition not restoration by itself; source omission/repair boundary resolved by author.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        }
+      },
+      "witness_sha256": "ba6c9d78d27606cdca1954498dcf3f25e04efeb3f62fa0a3db15a7a21bd63feb"
+    },
+    "bib-68": {
+      "author_finalized_decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Proofs explicitly now supplied to formerly unproved transmitted theorems.",
+          "evidence": {
+            "wording": "iam tandem de­\nmonstrationibus confirmata",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 169,
+            "end_offset": 210
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Previously unproved Vieta theorems now explicitly confirmed with demonstrations.",
+          "evidence": {
+            "wording": "monstrationibus confirmata",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 184,
+            "end_offset": 210
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "uncertain",
+          "rationale": "Author decision: retain uncertainty for version 1; Analyticen alone does not securely settle algebraic content here.",
+          "evidence": {
+            "wording": "ANGVLARIVM\nSECTIONVM\nANALYTICEN",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 3,
+            "end_offset": 34
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "symbolic_method": {
+          "value": "uncertain",
+          "rationale": "Author decision: retain uncertainty for version 1; angle-section Analyticen does not securely identify algebraic/symbolic procedure without further evidence.",
+          "evidence": {
+            "wording": "ANGVLARIVM\nSECTIONVM\nANALYTICEN",
+            "locator": "Printed wording visually checked on this item’s own selected leaf.",
+            "start_offset": 3,
+            "end_offset": 34
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        }
+      },
+      "witness_sha256": "9c6c1f5d9f07fb8f87c352deb27294514413a13f50b60a5ccdaa11a3256dff4d"
+    }
+  },
+  "dates": {
+    "bib-47": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "bib-47_tp.png",
+        "image_sha256": "45d35b0402e4016378ec9dba9c20238fe0cce42bc20a44bae7134add0cc6098a",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "previous_transcription": "Vsage.\nET DESCRIPTION\nDE L’HOLOMETRE.\n\nPOUR SCAVOIR MESVRER\ntoutes choses qui sont soubs l’estanduë de\nl’œil: Tant en longueur & largeur, qu’en hau­\nteur & profondeur. Inuenté par Abel Foulon\nVallet de chambre du Roy.\n\nNecessaire a ceus qui veulent promptement,\n& sans aucune subiection d’Arithmetique,\nsçauoir la distance des places, Arpanter ter­\nre, & faire Cartes topographiques.\n\nPar commandement & Priuilege du Roy.\n\nA PARIS.\n1562.\n\nChez Pierre Beguin, à l’enseigne du Trophée\nrue saint Iaques, deuant les Mathurins.\n\nOn fait les Instrumens chez maistre Pierre le compasfier,\nrue de la vieille drapperie, à l’enseigne saincte Geneuiefue.\n",
+      "previous_review": {
+        "item_id": "bib-47",
+        "year": "1561",
+        "languages": "French",
+        "source_comparison_status": "matched",
+        "witness": {
+          "source_url": "https://www.google.com/books/edition/Usaige_et_description_de_l_Holometro_pou/RsZlAAAAcAAJ",
+          "facsimile_url": "https://www.google.com/books/edition/Usaige_et_description_de_l_Holometro_pou/RsZlAAAAcAAJ",
+          "image_filename": "bib-47_tp.png",
+          "image_sha256": "45d35b0402e4016378ec9dba9c20238fe0cce42bc20a44bae7134add0cc6098a",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/bib-47",
+          "visual_method": "Whole selected leaf read directly in this session; contact display and full transcription used together, with individual enlargement when needed. Own-file SHA-256 checked.",
+          "image_redistributed": false
+        },
+        "transcription_sha256": "b78c95e064fdaf85c8385743f62a676862e2c97b92d2423af980e3362503f2ba",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "yes",
+            "rationale": "Explicit description of instrument.",
+            "evidence": {
+              "wording": "DESCRIPTION",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 10,
+              "end_offset": 21
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "addition": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "ease": {
+            "value": "yes",
+            "rationale": "Explicit prompt measurement without arithmetic prerequisite.",
+            "evidence": {
+              "wording": "promptement,\n& sans aucune subiection d’Arithmetique",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 249,
+              "end_offset": 301
+            }
+          },
+          "general_benefit": {
+            "value": "yes",
+            "rationale": "Explicit necessary work.",
+            "evidence": {
+              "wording": "Necessaire",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 219,
+              "end_offset": 229
+            }
+          },
+          "practical_application": {
+            "value": "yes",
+            "rationale": "Explicit measuring dimensions/distances, land surveying and topographical map making with holometer.",
+            "evidence": {
+              "wording": "Arpanter ter­\nre, & faire Cartes topographiques",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 335,
+              "end_offset": 382
+            }
+          },
+          "audience": {
+            "value": "yes",
+            "rationale": "Expressly those wanting measurements/surveying/maps without arithmetic.",
+            "evidence": {
+              "wording": "ceus qui veulent promptement",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 232,
+              "end_offset": 260
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "yes",
+            "rationale": "Inventor explicitly royal valet-de-chambre office.",
+            "evidence": {
+              "wording": "Vallet de chambre du Roy",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 192,
+              "end_offset": 216
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Image imprint appears1561 despite imported1562; root notified for identity/year correction, no master edit. Instrument-maker address and royal commission not dedication. No Euclid, algebraic/textual method, demonstration or additions.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "45d35b0402e4016378ec9dba9c20238fe0cce42bc20a44bae7134add0cc6098a",
+          "notes": "Both methods assessed from this own leaf; no historical marker or representative inheritance."
+        },
+        "review_date": "2026-11-22",
+        "integration_reference": "scripts/inputs/parallel_review_integration_2026-11-22.json"
+      },
+      "previous_date_decision": null,
+      "year": 1561,
+      "source_year": 1562,
+      "decision": "Author accepts selected-leaf date correction."
+    },
+    "ustc-19": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "ustc-11_tp.jpeg",
+        "image_sha256": "31d951322ce8a2868bae0793a589f8bcfcb3fd98ec78c6d2cb6a4641ed77eab8",
+        "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+      },
+      "previous_transcription": "L'ALGEBRE\nEFFECTIONS\nGeometriques, & par-\ntie de l'Exege'tique\nnombreuse de l'Illu-\nstre F. Viete.\nTraduites de Latin en Fran-\nçois, ou eſt adjouté des notes\nCommentaires,\nquantité de Problemes Ze-\nteticques.\nPar N. DVRRET, Cosmogra-\nphe ordinaire du Roy.\n\nA PARIS.\nAux depens de l'Auteur, chez le\nquel ils se vedent, & chex Cervais\nAlliott, au Palais, prés la Chapelle\nS. Michel, & chez la V. ve M.\nrez rue S. Jacques in Gloue.\nM. DC X L V.\nAne'e Premulieu in Son.\n",
+      "previous_review": {
+        "item_id": "ustc-19",
+        "year": "1644",
+        "languages": "French",
+        "source_comparison_status": "matched",
+        "witness": {
+          "image_filename": "ustc-11_tp.jpeg",
+          "image_sha256": "31d951322ce8a2868bae0793a589f8bcfcb3fd98ec78c6d2cb6a4641ed77eab8",
+          "source_url": "https://search.proquest.com/docview/2090313736",
+          "facsimile_url": "https://search.proquest.com/docview/2090313736",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/ustc-19",
+          "visual_method": "Own exact witness visually read in legible contact sheet and full transcription; enlarged individually when required. Image digest verified.",
+          "no_new_image_redistribution": true
+        },
+        "transcription_sha256": "9742c033a482710ac7e4819318527dcb3cfcdfd6fb0bac3731e94cce98198b41",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "translation": {
+            "value": "yes",
+            "rationale": "Explicit Latin-to-French translation.",
+            "evidence": {
+              "wording": "Traduites de Latin en Fran-\nçois",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 99,
+              "end_offset": 131
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "yes",
+            "rationale": "Explicit commentaries.",
+            "evidence": {
+              "wording": "Commentaires",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 158,
+              "end_offset": 170
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "addition": {
+            "value": "yes",
+            "rationale": "Explicit added notes/commentaries and zetetic problems.",
+            "evidence": {
+              "wording": "adjouté des notes",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 140,
+              "end_offset": 157
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "selection": {
+            "value": "yes",
+            "rationale": "Explicit part selection from Vieta numerical exegetic.",
+            "evidence": {
+              "wording": "par-\ntie de l'Exege'tique",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 37,
+              "end_offset": 62
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "audience": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "yes",
+            "rationale": "Durret explicit royal cosmographer.",
+            "evidence": {
+              "wording": "Cosmogra-\nphe ordinaire du Roy",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 224,
+              "end_offset": 254
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "yes",
+            "rationale": "Explicit algebra content.",
+            "evidence": {
+              "wording": "L'ALGEBRE",
+              "locator": "Printed wording visually checked on this item’s own selected leaf.",
+              "start_offset": 0,
+              "end_offset": 9
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Algebra, geometrical effects and numerical exegetic listed as works, without explicit algebraic procedure applied to exposition/proof; method no. Imprint-year discrepancy sent root, no metadata edited.",
+            "evidence": {
+              "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "31d951322ce8a2868bae0793a589f8bcfcb3fd98ec78c6d2cb6a4641ed77eab8",
+          "notes": "Both active method categories assessed directly on this leaf, not historical lexical flags."
+        },
+        "review_date": "2026-11-22",
+        "review_agent": "parallel_c",
+        "integration_reference": "scripts/inputs/parallel_review_integration_2026-11-22.json"
+      },
+      "previous_date_decision": null,
+      "year": 1644,
+      "source_year": 1645,
+      "decision": "Author accepts selected-leaf date correction."
+    },
+    "bib-111": {
+      "decision": "Retain1682; author corrected suggested1692 reading. Root enlarged imprint confirms M. DC. LXXXII. No data change."
+    }
+  },
+  "paper": {
+    "primary_evidence": "Reviewed categories, with category-specific assessed denominators; historical lexical outputs retained separately.",
+    "euclid_naming": "Use whole-leaf explicit Euclid-name measure, not opening position.",
+    "same_year_city": "Remove claimed controlled Latin advantage; retain descriptive rates.",
+    "language_period": "Use category-specific observations and named restoration examples; remove broad uniform trend.",
+    "missing_adapter_profiles": "Strasbourg_1559 and s.l_1650 author confirms unknown adapters."
+  },
+  "current_populations": {
+    "items": 822,
+    "in_comparison_1482_1705": 777,
+    "in_geography_1482_1705": 285,
+    "in_elements_representatives_1482_1705": 256
+  }
+}

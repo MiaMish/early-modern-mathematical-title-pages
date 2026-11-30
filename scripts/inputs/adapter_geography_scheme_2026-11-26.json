@@ -1,0 +1,421 @@
+{
+  "version": "adapter-profile-geography-1",
+  "date": "2026-11-26",
+  "category_id": "adapter_profile_print_extent",
+  "label": "Geographical extent of the literal adapter profile in active Elements",
+  "definition": "Bibliographic metadata-derived grouping: each active Elements item is assigned the geographical extent of its complete metadata adapter_profile_id (including explicit author-assigned uncertain or unidentified profiles) across all associated active Elements items, including reprints. Joint profiles stay joint. This is profile printing-place spread, not individual identity, textual genealogy, readership, proven circulation or a directed route.",
+  "scope": "278 active Elements items; retained reprints count separately, fixed temporary holds excluded. Other mathematical works have no assignment.",
+  "allowed_values": [
+    "single_city",
+    "single_region",
+    "two_regions",
+    "three_plus_regions",
+    "unassessed"
+  ],
+  "rules": {
+    "single_city": "Exactly one distinct known normalized printing-place ID across the profile, with no associated item missing a printing place.",
+    "single_region": "At least two distinct known printing places, all in exactly one fixed study region; no missing place.",
+    "two_regions": "At least two distinct places spanning exactly two fixed study regions; no missing place. No directed route is inferred.",
+    "three_plus_regions": "At least three fixed study regions; no missing place.",
+    "unassessed": "Missing adapter profile or any associated item missing its printing place; preserve item and reasons rather than infer a geographical class."
+  },
+  "denominators": {
+    "profiles": "All distinct nonempty complete metadata adapter_profile_id values, including explicit author assignments and the single scoped unidentified Basel profile. Joint strings remain joint; do not merge other identities or unknowns.",
+    "items": "All 278 active Elements items, including four missing a profile. Each item must have at most one distinct imported adapter profile; multiple different profiles cause validation failure rather than double-counting.",
+    "percentages": "Within profile total (119) or all-active item total (278), rounded independently to one decimal place."
+  },
+  "regional_model": "Eight fixed broad analytical study groups; all 56 active Elements places mapped explicitly by stable place ID. These are neither present-day country borders nor political boundaries dated to each imprint. Labels are broad study conventions; do not silently reuse the separate French-language table’s present-day-France definition. No claim to recover the old provisional region scheme.",
+  "regions": [
+    {
+      "region_id": "france",
+      "label": "France",
+      "definition": "Study grouping for these French printing centres; not a reconstruction of borders at each publication date."
+    },
+    {
+      "region_id": "italy",
+      "label": "Italy",
+      "definition": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "region_id": "low_countries",
+      "label": "Low Countries",
+      "definition": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "region_id": "german_lands",
+      "label": "German lands",
+      "definition": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "region_id": "england",
+      "label": "England",
+      "definition": "Study grouping of these English printing centres."
+    },
+    {
+      "region_id": "swiss_lands",
+      "label": "Swiss lands",
+      "definition": "Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705."
+    },
+    {
+      "region_id": "iberia",
+      "label": "Iberia",
+      "definition": "Broad Iberian printing geography; active places in this grouping are the listed Spanish centres."
+    },
+    {
+      "region_id": "scandinavia",
+      "label": "Scandinavia",
+      "definition": "Broad northern study grouping; Uppsala is the sole active place in this grouping."
+    }
+  ],
+  "place_regions": [
+    {
+      "place_id": "place_0197a97f9d431f70",
+      "place_name": "Florence",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_03bfe07684b6406a",
+      "place_name": "Osnabrück",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_081812eaf9a38dc5",
+      "place_name": "Ansbach",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_081df5729dc041e1",
+      "place_name": "Douai",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_09309c7f804d4a4d",
+      "place_name": "Lübeck",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_0bc21329679fa59d",
+      "place_name": "Urbino",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_1418bff78e91d842",
+      "place_name": "Oxford",
+      "region_id": "england",
+      "rationale": "Study grouping of these English printing centres."
+    },
+    {
+      "place_id": "place_161311082323ac87",
+      "place_name": "Padua",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_2032f2f8767db8fe",
+      "place_name": "Paris",
+      "region_id": "france",
+      "rationale": "Study grouping for these French printing centres; not a reconstruction of borders at each publication date."
+    },
+    {
+      "place_id": "place_21c66f1c684fc2da",
+      "place_name": "Graz",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_251e36de143906c0",
+      "place_name": "Brussels",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_280264e0b0e25bce",
+      "place_name": "Mainz",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_29f3c927ed57ab61",
+      "place_name": "Vicenza",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_2c8d33366efcc63c",
+      "place_name": "Cologne",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_2fd95429758cb7f6",
+      "place_name": "London",
+      "region_id": "england",
+      "rationale": "Study grouping of these English printing centres."
+    },
+    {
+      "place_id": "place_3205a9fac41f067f",
+      "place_name": "Amsterdam",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_37df49a3fde81854",
+      "place_name": "Ingolstadt",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_3a5487d85516b7c1",
+      "place_name": "Pisa",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_4608f473a0459978",
+      "place_name": "Würzburg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_4e671d402bbcff03",
+      "place_name": "Geneva",
+      "region_id": "swiss_lands",
+      "rationale": "Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705."
+    },
+    {
+      "place_id": "place_5616bd51e21a027c",
+      "place_name": "Le Mans",
+      "region_id": "france",
+      "rationale": "Study grouping for these French printing centres; not a reconstruction of borders at each publication date."
+    },
+    {
+      "place_id": "place_5832aef5a9f6a6d6",
+      "place_name": "Siena",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_5ec75af2b4a32ba1",
+      "place_name": "Lausanne",
+      "region_id": "swiss_lands",
+      "rationale": "Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705."
+    },
+    {
+      "place_id": "place_700d623a8572392b",
+      "place_name": "Milan",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_76fab3abc2227ee8",
+      "place_name": "Wittenberg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_79b341254a4dd285",
+      "place_name": "Uppsala",
+      "region_id": "scandinavia",
+      "rationale": "Broad northern study grouping; Uppsala is the sole active place in this grouping."
+    },
+    {
+      "place_id": "place_7a2b92ab2d5cd541",
+      "place_name": "Leipzig",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_7e7af850ce55340f",
+      "place_name": "Seville",
+      "region_id": "iberia",
+      "rationale": "Broad Iberian printing geography; active places in this grouping are the listed Spanish centres."
+    },
+    {
+      "place_id": "place_7ef484480d540b97",
+      "place_name": "Arnhem",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_81810fa93421a129",
+      "place_name": "Rotterdam",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_821aea3f9607c908",
+      "place_name": "Augsburg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_825f96d5ecdb8021",
+      "place_name": "Leiden",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_85ce38bbf244f11c",
+      "place_name": "Alcala",
+      "region_id": "iberia",
+      "rationale": "Broad Iberian printing geography; active places in this grouping are the listed Spanish centres."
+    },
+    {
+      "place_id": "place_a155812d6814063c",
+      "place_name": "Madrid",
+      "region_id": "iberia",
+      "rationale": "Broad Iberian printing geography; active places in this grouping are the listed Spanish centres."
+    },
+    {
+      "place_id": "place_a93158e39133612a",
+      "place_name": "Leuven",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_aba4380f0cdf7c6a",
+      "place_name": "Lyon",
+      "region_id": "france",
+      "rationale": "Study grouping for these French printing centres; not a reconstruction of borders at each publication date."
+    },
+    {
+      "place_id": "place_acdf3ddcba1b64b2",
+      "place_name": "Nuremberg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_b66f033c7a4bfb35",
+      "place_name": "Vienna",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_c34fbc0dd3d6a57d",
+      "place_name": "Pesaro",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_c8b7d7846a861227",
+      "place_name": "Utrecht",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_cb44cf392744d165",
+      "place_name": "Rome",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_ccfb0935d5defa3a",
+      "place_name": "Strasbourg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_d0732809d104cc18",
+      "place_name": "Bologna",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_d5b4a27282994fef",
+      "place_name": "Kiel",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_d868fedaeb7e1799",
+      "place_name": "Antwerp",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_d87bbba40456f5a5",
+      "place_name": "Bamberg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_dff939d093a51d77",
+      "place_name": "Frankfurt",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_e43f23901930a2d2",
+      "place_name": "Ferrara",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_e7bd6fbd5ec64616",
+      "place_name": "The Hague",
+      "region_id": "low_countries",
+      "rationale": "Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim."
+    },
+    {
+      "place_id": "place_ecefe9ccdcebc6a0",
+      "place_name": "Messina",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_ee8cb716aec4df76",
+      "place_name": "Cambridge",
+      "region_id": "england",
+      "rationale": "Study grouping of these English printing centres."
+    },
+    {
+      "place_id": "place_f4caef00e98759b2",
+      "place_name": "Naples",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_f7b86edd31804c39",
+      "place_name": "Hamburg",
+      "region_id": "german_lands",
+      "rationale": "Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders."
+    },
+    {
+      "place_id": "place_f97bdbdda419ba8d",
+      "place_name": "Venice",
+      "region_id": "italy",
+      "rationale": "Broad Italian printing geography; does not imply political unity."
+    },
+    {
+      "place_id": "place_faa311f00af54684",
+      "place_name": "Rouen",
+      "region_id": "france",
+      "rationale": "Study grouping for these French printing centres; not a reconstruction of borders at each publication date."
+    },
+    {
+      "place_id": "place_fb2cdf9a194b394a",
+      "place_name": "Basel",
+      "region_id": "swiss_lands",
+      "rationale": "Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705."
+    }
+  ],
+  "author_request": "this table is an old table, with old data. can you create a similar data, based on the current active dataset? ofc, if you do anything that should be recorded in the dataset, then i want you to do it - thr results must be tracable frim the dataset",
+  "author_clarification": {
+    "question": "The archived table is labelled provisional and has no reproducible region rules (for example, Clavius is “multi-region” despite the example naming only two regions). May I make the updated rows explicit as: one city; multiple cities in one broad region; exactly two broad regions; three or more broad regions? I would preserve joint adapter profiles, as the current dataset does.",
+    "answer": "Use these explicit rules and joint profiles"
+  },
+  "provenance": {
+    "annotator": "Codex agent; author approved explicit row rules and joint-profile unit. Agent-authored regional map and individual assignments are reviewable, not silently asserted to have author approval.",
+    "model": "not recorded in accessible execution metadata",
+    "reasoning_effort": "not recorded in accessible execution metadata",
+    "source_basis": "Released item_persons profiles and normalized item_places/places under active membership, plus explicit scoped author adapter assignments. The Basel placeholder is a counting group, not an identified historical person. Fixed regional mapping remains unchanged. No place, date, title-page statement or semantic annotation is copied to s.l_1650.",
+    "historical_table": "Supplied screenshot; preserved main.tex lines 389–402 in historical research archive label it provisional pending population, identity and region definitions. The new author-approved rules supersede the earlier 22 November no-regional-reconstruction restriction only for this scoped requested analysis.",
+    "adapter_assignments": "Explicit subsequent author decisions in scripts/inputs/adapter_profile_decisions_2026-11-26.json: same Josias Rihel (?) profile for Strasbourg 1538/1559; one scoped unidentified Basel Boethius 1546/1570 profile; existing Rome_1629 adapter profile only for s.l_1650. No other metadata, printing place, title wording or semantic classification is inherited."
+  }
+}

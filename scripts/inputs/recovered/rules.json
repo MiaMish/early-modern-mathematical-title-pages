@@ -1,0 +1,798 @@
+{
+  "rules": {
+    "claim_canonical_textual_identity": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "\\beucl",
+        "evclid",
+        "euclidis",
+        "elements?",
+        "elementorum",
+        "elementos?",
+        "geometr(?:ic|iae|ia|ie)",
+        "princip(?:ia|les|les?)",
+        "beginselen",
+        "first six books",
+        "six premiers livres",
+        "sei primi libri",
+        "ses eerste"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_method_demonstration_order": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "demonstr",
+        "dimostr",
+        "demonstree",
+        "method",
+        "methode",
+        "ordine",
+        "order",
+        "ordre",
+        "digesta",
+        "proof",
+        "proposition",
+        "problemes?",
+        "theorem",
+        "via regia",
+        "fundament",
+        "beginselen"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_accessibility_clarity_pedagogy": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "facil",
+        "easy",
+        "ease",
+        "plain",
+        "clai[rr]",
+        "brief",
+        "breue",
+        "breve",
+        "compend",
+        "abridg",
+        "epitom",
+        "learner",
+        "leergier",
+        "beginner",
+        "principiant",
+        "novice",
+        "youth",
+        "school",
+        "escole",
+        "college",
+        "unterricht",
+        "cognoissance",
+        "kennis"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_utility_practice_application": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "utile",
+        "utili",
+        "nuttich",
+        "useful",
+        "use ",
+        "usage",
+        "practice",
+        "practic",
+        "exercice",
+        "operation",
+        "measur",
+        "meting",
+        "landt?meter",
+        "survey",
+        "arpent",
+        "navigation",
+        "pilot",
+        "milit",
+        "fortif",
+        "commerce",
+        "merchant",
+        "wijnroeyer",
+        "architect"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_correction_revision_accuracy": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "corrig",
+        "correct",
+        "emend",
+        "revis",
+        "reveu",
+        "reueu",
+        "reueue",
+        "recognit",
+        "oversien",
+        "verbetert",
+        "amended",
+        "castigat",
+        "exact",
+        "accurat"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_augmentation_enrichment_composition": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "augment",
+        "augmente",
+        "accessit",
+        "accesser",
+        "added",
+        "addit",
+        "adiect",
+        "enrich",
+        "vermeerder",
+        "ghevoecht",
+        "bygevo",
+        "with .*tables?",
+        "avec .*tables?",
+        "tables?",
+        "tabula",
+        "notes?",
+        "comment",
+        "scholia",
+        "appendix",
+        "bound",
+        "avec",
+        "cum ",
+        "quibus",
+        "plusieurs autres"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_translation_vernacularization_transfer": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "traduc",
+        "translat",
+        "traduit",
+        "tradotti",
+        "tradotta",
+        "overgeset",
+        "vertaelt",
+        "vernacular",
+        "vulgar",
+        "fran[cç]ois",
+        "italian",
+        "italien",
+        "dutch",
+        "nederduytsch",
+        "latin",
+        "greek",
+        "graec",
+        "hebrew",
+        "chinese",
+        "espagnol",
+        "castellan"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_ancient_authority_restoration": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "ancient",
+        "antiqu",
+        "antichi",
+        "veter",
+        "graec",
+        "greek",
+        "archimed",
+        "apolloni",
+        "ptole",
+        "theodos",
+        "boethi",
+        "euclid",
+        "evclid",
+        "restitut",
+        "restored",
+        "restaur"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_novelty_modernity_invention": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "new",
+        "nieuw",
+        "nieus",
+        "nouveau",
+        "nouuel",
+        "nov[auoie]",
+        "novel",
+        "invent",
+        "modern",
+        "first time",
+        "jamais",
+        "never before",
+        "de novo"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_visual_material_aids": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "figure",
+        "figuren",
+        "figures?",
+        "figur",
+        "diagram",
+        "schema",
+        "plate",
+        "copper",
+        "kupfer",
+        "tavol",
+        "table",
+        "tabula",
+        "kaart",
+        "map",
+        "illustrat",
+        "illustra"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "claim_selection_extraction_abridgment": {
+      "fields": [
+        "action_verbs",
+        "audience",
+        "base_content",
+        "content_description",
+        "edition_details",
+        "editor_description",
+        "educational_authorities_references",
+        "elements_designation",
+        "enriched_with",
+        "bound_with",
+        "bound_with_minimal",
+        "description_of_euclid",
+        "origin_language",
+        "destination_language",
+        "references_to_euclid"
+      ],
+      "patterns": [
+        "abridg",
+        "abreg",
+        "brief",
+        "breve",
+        "epitom",
+        "compend",
+        "extract",
+        "tract",
+        "first six",
+        "six first",
+        "sei primi",
+        "ses eerste",
+        "premiers livres",
+        "choice",
+        "selected"
+      ],
+      "normalization": "lower_whitespace",
+      "source_command": "claims"
+    },
+    "aud_students_learners": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(student|studios|iuvent|jeunesse|school|schul|scol|apprent|apprentis|leer|leergier|discip|pupil|beginners|entrance|mediocri|ingenio)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_general_readers_lovers": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(lectorem|reader|leser|liefhebber|liebhaber|curieux|curiosi|tous ceux|allen|quilibet|quicumque|all men|any average|amateurs|diletta|dilettanti)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_mathematicians_scholars": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(mathematic|mathematicis|philosoph|doctes|scholars|savants|geometri\\b|geometers)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_artisans_visual_trades": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(pictor|paint|peint|maler|sculpt|scult|graveur|engraver|orfevre|goldschmid|tapissier|brodeur|dessin|disegno|bildhawer|tischler|schreiner|artisan|artefice)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_architects_builders": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(architect|architet|bawmeister|baumeister|builders|building|construction|steinmetz|mason|masons|werckmeister)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_surveyors_geometers_engineers": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(survey|landmeter|land meters|land meten|agrimensor|arpent|field|feldtmass|hydrometr|mensuration|engineer|ingenieur|ingenieurs)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_military_users": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(militar|soldier|souldier|guerre|krieg|fortif|captain|capitaine|capitani|bombard|sergent|zeug|buxen|oberst|obrist|artillery)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_merchants_commercial_users": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(merchant|mercant|mercatur|mercanti|marchand|marchandis|commerce|commercial|finances|interest|leases|annuities|weights|accompts)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_navigators_pilots": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(pilot|pilote|pilotes|marine|mer|sea|navigation|navigateurs|captaines de mer)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "aud_nobility_court_as_audience": {
+      "fields": [
+        "audience"
+      ],
+      "patterns": [
+        "\\b(noblesse|gentiluomini|gentlemen|cavaliers|courtier|courtiers)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_universities_academies_colleges": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(academ|universit|vniuersit|gymnas|college|collegio|studio|archigymnas|hooge schoole|aula|school|schul|ecole)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_jesuit": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(iesu|jesu|jesus|societ|compagnie de ies|compagnia di giesu|santo antao)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_other_religious_orders": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(ord|minim|predicator|francis|recollet|monaster|religieux|coenobio)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_royal_court_institution": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(royal academy|royal|regio|regia|king|roy|rey|majest|prince|court|catholico)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_civic_state_institution": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(senat|senatus|burger|contratacion|republic|staat|magistr|bononiae|city|ville)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_libraries_collections": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(bibliotheca|bibliotheque|library|libreria)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "inst_engineering_military_schools": {
+      "fields": [
+        "institutions"
+      ],
+      "patterns": [
+        "\\b(ingenieurs schul|ingenieur|military academy|artillery|fortification)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "role_mathematics_professor_lecturer": {
+      "fields": [
+        "editor_description"
+      ],
+      "patterns": [
+        "\\b(professeur|professor|lecteur|lectore|praelect|mathematic|math)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "role_royal_official": {
+      "fields": [
+        "editor_description"
+      ],
+      "patterns": [
+        "\\b(roy|rey|king|majest|regi|royal|mathematico de su magestad|lecteur du roy)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "role_religious_identity": {
+      "fields": [
+        "editor_description"
+      ],
+      "patterns": [
+        "\\b(iesu|jesu|jesus|societ|compagnie|ord|minim|predicator|religieux|francis)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "role_engineer_practitioner": {
+      "fields": [
+        "editor_description"
+      ],
+      "patterns": [
+        "\\b(ingenieur|engineer|hydrometr|military|architect|paintre|painter|maistre painctre|medic|physician)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "pat_royal_princely_patron": {
+      "fields": [
+        "dedicatee_name"
+      ],
+      "patterns": [
+        "\\b(roy|rey|king|queen|prince|principe|duc|duca|duke|majest|maiest|sereniss|philippo|christianvm|walliae)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "pat_noble_patron": {
+      "fields": [
+        "dedicatee_name"
+      ],
+      "patterns": [
+        "\\b(comte|conde|earle|count|noble|signor|sig |illvstr|illustr|generosum|magnificum|marquis|marchese|obrist)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "pat_ecclesiastical_patron": {
+      "fields": [
+        "dedicatee_name"
+      ],
+      "patterns": [
+        "\\b(cardinal|episcop|bishop|abbot|s r e|papa|pope|catholico)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "pat_civic_collective_patron": {
+      "fields": [
+        "dedicatee_name"
+      ],
+      "patterns": [
+        "\\b(senatus|senat|patribus|city|ville|magistr|bononiae)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": false
+    },
+    "pat_named_private_patron": {
+      "fields": [
+        "dedicatee_name"
+      ],
+      "patterns": [
+        ".+"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "social",
+      "nonempty": true
+    },
+    "jesuit_religious": {
+      "fields": [
+        "audience",
+        "institutions",
+        "editor_description",
+        "dedicatee_name"
+      ],
+      "patterns": [
+        "\\b(iesu|jesu|jesus|societ|compagnie de ies|compagnia di giesu|ord|minim|predicator|francis|recollet|religieux|monaster|collegio de santo antao)\\b"
+      ],
+      "normalization": "ascii_words",
+      "source_command": "coarse_social"
+    }
+  },
+  "historical_intellectual_patterns": {
+    "ease_clarity_accessibility": "\\b(easy|easie|facile|faciles|facili|facilior|facilem|facilement|leicht|leichte|plain|plaine|piana|breve|brief|briefue|abreg|abrege|compend|commodior|expedit|duydelijck|duidelijck|claire|claro|klar|familiar|pleasant|easier|facilite)\\b",
+    "utility_application_practice": "\\b(use|uses|usage|vsage|usus|uso|util|utile|utilitate|utilitatem|nutz|nutzbar|oeffening|vordering|pratique|practique|practice|practical|pratica|exercice|application|applicat|mensuration|measuring|misura|werk|werck|profession|necessary|necessaire|hoogh noodigh|benefit|profit)\\b",
+    "correction_revision_accuracy": "\\b(correct|corrected|corrig|ricorretta|reueue|revue|reviewed|oversien|over sien|verbeter|emend|castigat|diligent|collatio|fault|fauten|error|errors|revised|amended)\\b",
+    "augmentation_enrichment_completeness": "\\b(augment|augmented|augmente|addition|additions|addita|added|accessit|accefferunt|accesserunt|adiect|adjec|ghevoecht|gevoegh|angefug|bygevo|waer by|mitsgaders|enrich|verrijckt|vermeerder|complete|complet|plurimis|tables|register|notes|notis|commentar|schol|appendix|aenhanghsel)\\b",
+    "novelty_invention_modernity": "\\b(new|nouveau|nouvelle|noua|nova|nieuw|neue|nueva|invention|inventa|invent|jamais|never|antehac|nouiter|novis|modern|moderne|curiosissimis|notable)\\b",
+    "translation_vernacularization": "\\b(translat|translated|tradu|traduit|traduct|overgheset|overgeset|verteutscht|teutsch|deutsche|nederlandts|neerduyts|volgare|vulgar|french|francoise|latine|latinum|latinitate|graece|greek|griech|hispanice|italiaen|language|langues|sermonem)\\b",
+    "demonstration_method_order": "\\b(demonstr|method|methode|ordine|order|ratio|regle|reigle|rules|proposition|theorem|problem|geometric|geometrica|lineales|algebra|figuren|figures|schemat|doctrine|construction|reduction)\\b",
+    "ancient_restoration_humanist": "\\b(ancient|antiq|antichi|veter|prisca|restitut|restaur|greek|graece|griech|theon|hypsicles|proclus|ptolemy|apollonius|hero|theodos|archimede|archimedes|euclid|evclid|megarensis|clavij|clavio)\\b",
+    "visual_materiality_diagrams": "\\b(figure|figures|figuren|schemat|diagram|plates|copper|kupffer|aereis|effigies|illustrated|illustratur|ornatum|disegno|dessein)\\b",
+    "abridgment_contraction_selection": "\\b(abridg|abrege|abreg|contract|contracti|reduced|reduction|select|selectae|selectos|compend|brevis|brief|cortelick|kurz|epitome)\\b"
+  },
+  "normalization": {
+    "lower_whitespace": "Join nonempty source fields with ' | '; lowercase; collapse whitespace; strip outer whitespace; regex search with IGNORECASE.",
+    "ascii_words": "Join nonempty source fields with ' | '; Unicode NFKD; ASCII encode ignoring non-ASCII; lowercase; replace each run outside a-z0-9 with one space; regex search. named_private_patron instead tests nonempty normalized text."
+  },
+  "commands": {
+    "coarse_social": {
+      "line": 1116,
+      "timestamp": "2026-06-10T14:02:18.641Z",
+      "sha256": "5180adf3a32fceec17dd076ee1ff4717ad1e3efd9e26cd16ef9b2ba5003b51f2",
+      "source_excerpt": "python3 - <<'PY'\nfrom pathlib import Path\nimport pandas as pd, re, unicodedata\nroot=Path('/Users/mia/dev/personal/elements-dh')\ncomp=root/'tps_title_page_extraction_review/analysis_companion'\nder=comp/'derived_data'\nrep=pd.read_csv(der/'representative_analysis_matrix_with_values.csv', keep_default_na=False)\n\ndef norm(s):\n    s=str(s)\n    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()\n    return re.sub(r'[^a-z0-9]+',' ',s)\nfor c in ['audience','institutions','editor_description','dedicatee_name','content_description','edition_details','action_verbs','enriched_with','educational_authorities_references','elements_designation','references_to_euclid','origin_language','destination_language']:\n    if c not in rep: rep[c]=''\nrep['social_text_raw']=rep[['audience','institutions','editor_description','dedicatee_name']].apply(lambda r:' | '.join(str(x) for x in r if str(x).strip()), axis=1)\nrep['social_text']=rep['social_text_raw'].apply(norm)\n# Patterns purposely broad; this is a navigation layer, not final classification.\nsocial_patterns={\n 'students_schools': r'\\b(student|studios|iuvent|jeunesse|school|schul|scol|apprent|apprentis|leer|leergier|discip|pupil|lectorem|lector|reader|lecteur)\\b',\n 'universities_academies': r'\\b(academ|universit|vniuersit|gymnas|college|collegio|studio|archigymnas|hooge schoole|professor|lectore|praelect|aula|real aula)\\b',\n 'jesuit_religious': r'\\b(iesu|jesu|jesus|societ|compagnie de ies|compagnia di giesu|ord|minim|predicator|francis|recollet|religieux|monaster|collegio de santo antao)\\b',\n 'royal_court_patronage': r'\\b(roy|rey|king|queen|regi|regis|royal|majest|maiest|prince|principe|duc|duca|duke|cardinal|mazarin|comte|conde|eminentiss|sereniss|court|catholico|hispaniarum)\\b',\n 'civic_state': r'\\b(senat|senatus|civic|burger|city|ville|contratacion|republic|staat|magistr|patribus|bononiae)\\b',\n 'artisans_visual_trades': r'\\b(pictor|paint|peint|maler|sculpt|scult|architect|architet|graveur|engraver|orfevre|goldschmid|tapissier|brodeur|dessin|disegno|bildhawer|tischler|schreiner|steinmetz|bawmeister|maistre painctre)\\b',\n 'military': r'\\b(militar|soldier|souldier|guerre|krieg|fortif|ingenieur|engineer|captain|capitaine|capitani|bombard|sergent|zeug|buxen|buxenmeister|oberst|obrist)\\b',\n 'surveying_engineering': r'\\b(survey|landmeter|land meters|land meten|agrimensor|geometri|engineer|ingenieur|arpent|field|feldtmass|hydrometr|measuring|mensuration)\\b',\n 'merchants_commercial': r'\\b(merchant|mercant|mercatur|mercanti|marchand|marchandis|commerce|commercial|finances|interest|leases|annuities|weights|accompts)\\b',\n 'general_lovers_readers': r'\\b(lectorem|reader|leser|liefhebber|liebhaber|curieux|tous ceux|allen|quilibet|quicumque|all men|mediocri|ingenio)\\b',\n}\nfor name,pat in social_patterns.items():\n    rep[name]=rep['social_text'].str.contains(pat, regex=True, na=False)\n# Values already computed; if absent, ensure bool\nvalue_cols=['clarity_ease','utility_use','correction_revision','novelty_invention','translation_language','demonstration_method','enrichment_addition','restoration_ancient_authority','community_professional']\nfor v in value_cols:\n    rep[v]=rep[v].astype(bool)\n# Cross social x values\nrows=[]\nfor soc,pat in social_patterns.items():\n    mask=rep[soc]\n    for val in value_cols:\n        rows.append({'social_group':soc,'n':int(mask.sum()),'value':val,'count':int(rep.loc[mask,val].sum()),'pct':round(100*rep.loc[mask,val].mean(),1) if mask.sum() else 0,'overall_pct':round(100*rep[val].mean(),1),'delta':round(100*(rep.loc[mask,val].mean()-rep[val].mean()),1) if mask.sum() else 0})\nsxv=pd.DataFrame(rows).sort_values(['social_group','delta'], ascending=[True,False])\nsxv.to_csv(der/'social_group_intellectual_value_crosswalk.csv', index=False)\n# Social group by subject family prevalence\nfam_cols=['Arithmetic/Commerce','Geometry/Theory','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']\nrows=[]\nfor soc in social_patterns:\n    mask=rep[soc]\n    for fam in fam_cols:\n        rows.append({'social_group':soc,'n':int(mask.sum()),'subject_family':fam,'primary_count':int(rep.loc[mask,fam].eq('primary').sum()),'primary_pct':round(100*rep.loc[mask,fam].eq('primary').mean(),1) if mask.sum() else 0,'overall_primary_pct':round(100*rep[fam].eq('primary').mean(),1),'delta':round(100*(rep.loc[mask,fam].eq('primary').mean()-rep[fam].eq('primary').mean()),1) if mask.sum() else 0})\nsxf=pd.DataFrame(rows).sort_values(['social_group','delta'], ascending=[True,False])\nsxf.to_csv(der/'social_group_subject_family_crosswalk.csv', index=False)\n# examples per social group, prioritizing many values\nrep['value_count']=rep[value_cols].sum(axis=1)\nex=[]\nfor soc in social_patterns:\n    sub=rep[rep[soc]].copy().sort_values(['value_count','year'], ascending=[False,True]).head(10)\n    for _,r in sub.iterrows():\n        snippets=[]\n        for f in ['audience','institutions','editor_description','dedicatee_name','content_description','edition_details','action_verbs','enriched_with','educational_authorities_references','elements_designation','references_to_euclid']:\n            vv=str(r.get(f,'')).replace('\\n',' ').strip()\n            if vv: snippets.append(f'{f}: {vv[:160]}')\n        ex.append({'social_group':soc,'classification_key':r.classification_key,'year':r.year,'city':r.city,'language':r.language,'primary_classes':r.primary_classes,'values':' | '.join([v for v in value_cols if r[v]]),'evidence':' ; '.join(snippets)})\nexdf=pd.DataFrame(ex)\nexdf.to_csv(der/'social_group_examples.csv', index=False)\n# Markdown memo\ndef md_df(df, max_rows=30):\n    if len(df)==0: return '(none)'\n    df=df.head(max_rows)\n    cols=list(df.columns)\n    lines=['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']\n    for _,r in df.iterrows(): lines.append('| '+' | '.join(str(r[c]).replace('\\n',' ') for c in cols)+' |')\n    return '\\n'.join(lines)\nout=[]\nout.append('# Phase 3B Social-Intellectual Crosswalk')\nout.append('')\nout.append('Purpose: keep the analysis 50/50 social and intellectual by asking which communities are associated with which ideals of mathematical knowledge.')\nout.append('')\nout.append('## Social Groups Detected')\nout.append('')\nsg_counts=pd.Series({s:int(rep[s].sum()) for s in social_patterns}).sort_values(ascending=False).reset_index()\nsg_counts.columns=['social_group','representatives']\nout.append(md_df(sg_counts, 20))\nout.append('')\nout.append('## Social Groups And Intellectual Values')\nout.append('')\nfor soc in social_patterns:\n    top=sxv[sxv.social_group.eq(soc)].sort_values('delta', ascending=False).head(6)\n    out.append(f'### {soc}')\n    out.append('')\n    out.append(md_df(top[['value','n','pct','overall_pct','delta']], 6))\n    out.append('')\nout.append('## Social Groups And Subject Families')\nout.append('')\nfor soc in social_patterns:\n    top=sxf[sxf.social_group.eq(soc)].sort_values('delta', ascending=False).head(5)\n    out.append(f'### {soc}')\n    out.append('')\n    out.append(md_df(top[['subject_family','n','primary_pct','overall_primary_pct','delta']], 5))\n    out.append('')\nout.append('## Reading So Far')\nout.append('')\nout.append('1. Professional and practical publics are not just social labels; they are associated with promoted values such as utility, method/demonstration, correction, and enrichment.')\nout.append('2. Institutional and religious settings often connect authority and pedagogy: colleges, academies, Jesuit identities, named ancient or educational authorities, and curated additions.')\nout.append('3. Royal/court and dedicatee-heavy title pages may be a separate political-patronage layer; we should distinguish patronage from audience.')\nout.append('4. The social groups can help explain why specific intellectual ideals are foregrounded: mathematical knowledge is framed differently for students, artisans, soldiers, engineers, merchants, academies, and learned readers.')\nout.append('5. Absences matter: some Euclidean/title-identity pages have little social address, suggesting a different mode of authority centered on text, antiquity, or canonical identity.')\n(comp/'phase3b_social_intellectual_crosswalk.md').write_text('\\n'.join(out)+'\\n')\nrep.to_csv(der/'representative_analysis_matrix_social_values.csv', index=False)\nprint('\\n'.join(out[:120]))\nPY"
+    },
+    "social": {
+      "line": 1149,
+      "timestamp": "2026-06-10T14:07:27.526Z",
+      "sha256": "69b6bca1420b1d67d09b24444a9c3574f679fa93cce42024e097120970eb80b9",
+      "source_excerpt": "python3 - <<'PY'\nfrom pathlib import Path\nimport pandas as pd, re, unicodedata\nroot=Path('/Users/mia/dev/personal/elements-dh')\ncomp=root/'tps_title_page_extraction_review/analysis_companion'\nder=comp/'derived_data'\nrep=pd.read_csv(der/'representative_analysis_matrix_social_values.csv', keep_default_na=False)\nsubjects_families=['Arithmetic/Commerce','Geometry/Theory','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']\n\ndef norm(s):\n    s=str(s)\n    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()\n    return re.sub(r'[^a-z0-9]+',' ',s)\n# Evidence-specific fields\nrep['audience_text']=rep['audience'].apply(norm)\nrep['institution_text']=rep['institutions'].apply(norm)\nrep['editor_role_text']=rep['editor_description'].apply(norm)\nrep['patronage_text']=rep['dedicatee_name'].apply(norm)\nrep['all_social_text']=(rep['audience']+' | '+rep['institutions']+' | '+rep['editor_description']+' | '+rep['dedicatee_name']).apply(norm)\n# More granular social taxonomy. field limits avoid counting, e.g., a dedicatee as an audience unless intended.\naudience_patterns={\n 'students_learners': r'\\b(student|studios|iuvent|jeunesse|school|schul|scol|apprent|apprentis|leer|leergier|discip|pupil|beginners|entrance|mediocri|ingenio)\\b',\n 'general_readers_lovers': r'\\b(lectorem|reader|leser|liefhebber|liebhaber|curieux|curiosi|tous ceux|allen|quilibet|quicumque|all men|any average|amateurs|diletta|dilettanti)\\b',\n 'mathematicians_scholars': r'\\b(mathematic|mathematicis|philosoph|doctes|scholars|savants|geometri\\b|geometers)\\b',\n 'artisans_visual_trades': r'\\b(pictor|paint|peint|maler|sculpt|scult|graveur|engraver|orfevre|goldschmid|tapissier|brodeur|dessin|disegno|bildhawer|tischler|schreiner|artisan|artefice)\\b',\n 'architects_builders': r'\\b(architect|architet|bawmeister|baumeister|builders|building|construction|steinmetz|mason|masons|werckmeister)\\b',\n 'surveyors_geometers_engineers': r'\\b(survey|landmeter|land meters|land meten|agrimensor|arpent|field|feldtmass|hydrometr|mensuration|engineer|ingenieur|ingenieurs)\\b',\n 'military_users': r'\\b(militar|soldier|souldier|guerre|krieg|fortif|captain|capitaine|capitani|bombard|sergent|zeug|buxen|oberst|obrist|artillery)\\b',\n 'merchants_commercial_users': r'\\b(merchant|mercant|mercatur|mercanti|marchand|marchandis|commerce|commercial|finances|interest|leases|annuities|weights|accompts)\\b',\n 'navigators_pilots': r'\\b(pilot|pilote|pilotes|marine|mer|sea|navigation|navigateurs|captaines de mer)\\b',\n 'nobility_court_as_audience': r'\\b(noblesse|gentiluomini|gentlemen|cavaliers|courtier|courtiers)\\b',\n}\ninstitution_patterns={\n 'universities_academies_colleges': r'\\b(academ|universit|vniuersit|gymnas|college|collegio|studio|archigymnas|hooge schoole|aula|school|schul|ecole)\\b',\n 'jesuit': r'\\b(iesu|jesu|jesus|societ|compagnie de ies|compagnia di giesu|santo antao)\\b',\n 'other_religious_orders': r'\\b(ord|minim|predicator|francis|recollet|monaster|religieux|coenobio)\\b',\n 'royal_court_institution': r'\\b(royal academy|royal|regio|regia|king|roy|rey|majest|prince|court|catholico)\\b',\n 'civic_state_institution': r'\\b(senat|senatus|burger|contratacion|republic|staat|magistr|bononiae|city|ville)\\b',\n 'libraries_collections': r'\\b(bibliotheca|bibliotheque|library|libreria)\\b',\n 'engineering_military_schools': r'\\b(ingenieurs schul|ingenieur|military academy|artillery|fortification)\\b',\n}\neditor_patterns={\n 'mathematics_professor_lecturer': r'\\b(professeur|professor|lecteur|lectore|praelect|mathematic|math)\\b',\n 'royal_official': r'\\b(roy|rey|king|majest|regi|royal|mathematico de su magestad|lecteur du roy)\\b',\n 'religious_identity': r'\\b(iesu|jesu|jesus|societ|compagnie|ord|minim|predicator|religieux|francis)\\b',\n 'engineer_practitioner': r'\\b(ingenieur|engineer|hydrometr|military|architect|paintre|painter|maistre painctre|medic|physician)\\b',\n}\npatron_patterns={\n 'royal_princely_patron': r'\\b(roy|rey|king|queen|prince|principe|duc|duca|duke|majest|maiest|sereniss|philippo|christianvm|walliae)\\b',\n 'noble_patron': r'\\b(comte|conde|earle|count|noble|signor|sig |illvstr|illustr|generosum|magnificum|marquis|marchese|obrist)\\b',\n 'ecclesiastical_patron': r'\\b(cardinal|episcop|bishop|abbot|s r e|papa|pope|catholico)\\b',\n 'civic_collective_patron': r'\\b(senatus|senat|patribus|city|ville|magistr|bononiae)\\b',\n 'named_private_patron': r'.+',\n}\n# Apply patterns to fields.\nfor name,pat in audience_patterns.items(): rep['aud_'+name]=rep['audience_text'].str.contains(pat, regex=True, na=False)\nfor name,pat in institution_patterns.items(): rep['inst_'+name]=rep['institution_text'].str.contains(pat, regex=True, na=False)\nfor name,pat in editor_patterns.items(): rep['role_'+name]=rep['editor_role_text'].str.contains(pat, regex=True, na=False)\nfor name,pat in patron_patterns.items():\n    if name=='named_private_patron': rep['pat_'+name]=rep['patronage_text'].str.strip().ne('')\n    else: rep['pat_'+name]=rep['patronage_text'].str.contains(pat, regex=True, na=False)\n# Basic evidence feature counts.\nevidence_cols={'explicit_audience':'audience','institution':'institutions','editor_credential':'editor_description','dedication_patronage':'dedicatee_name'}\nevidence_counts=[]\nfor label,col in evidence_cols.items():\n    evidence_counts.append({'social_evidence_type':label,'representatives':int(rep[col].astype(str).str.strip().ne('').sum()),'pct':round(100*rep[col].astype(str).str.strip().ne('').mean(),1)})\nevidence_counts=pd.DataFrame(evidence_counts)\nevidence_counts.to_csv(der/'social_evidence_type_counts.csv', index=False)\n# Category counts\ncat_rows=[]\nfor prefix, patterns in [('aud',audience_patterns),('inst',institution_patterns),('role',editor_patterns),('pat',patron_patterns)]:\n    for name in patterns:\n        col=prefix+'_'+name\n        cat_rows.append({'dimension':prefix,'category':name,'representatives':int(rep[col].sum()),'pct':round(100*rep[col].mean(),1)})\ncat=pd.DataFrame(cat_rows).sort_values(['dimension','representatives'], ascending=[True,False])\ncat.to_csv(der/'social_taxonomy_counts.csv', index=False)\n# Cross by subject family\nrows=[]\nsocial_cols=[c for c in rep.columns if c.startswith(('aud_','inst_','role_','pat_'))]\nfor soc in social_cols:\n    mask=rep[soc].astype(bool)\n    for fam in subjects_families:\n        rows.append({'social_category':soc,'n':int(mask.sum()),'subject_family':fam,'primary_count':int(rep.loc[mask,fam].eq('primary').sum()),'primary_pct':round(100*rep.loc[mask,fam].eq('primary').mean(),1) if mask.sum() else 0,'overall_primary_pct':round(100*rep[fam].eq('primary').mean(),1),'delta':round(100*(rep.loc[mask,fam].eq('primary').mean()-rep[fam].eq('primary').mean()),1) if mask.sum() else 0})\nsubj_cross=pd.DataFrame(rows).sort_values(['social_category','delta'], ascending=[True,False])\nsubj_cross.to_csv(der/'social_taxonomy_subject_family_crosswalk.csv', index=False)\n# Cross by intellectual value\nvalue_cols=['clarity_ease','utility_use','correction_revision','novelty_invention','translation_language','demonstration_method','enrichment_addition','restoration_ancient_authority']\nrows=[]\nfor soc in social_cols:\n    mask=rep[soc].astype(bool)\n    for val in value_cols:\n        rows.append({'social_category':soc,'n':int(mask.sum()),'value':val,'count':int(rep.loc[mask,val].sum()),'pct':round(100*rep.loc[mask,val].mean(),1) if mask.sum() else 0,'overall_pct':round(100*rep[val].mean(),1),'delta':round(100*(rep.loc[mask,val].mean()-rep[val].mean()),1) if mask.sum() else 0})\nval_cross=pd.DataFrame(rows).sort_values(['social_category','delta'], ascending=[True,False])\nval_cross.to_csv(der/'social_taxonomy_intellectual_value_crosswalk.csv', index=False)\n# Examples per category, up to 8\nex=[]\nfor soc in social_cols:\n    sub=rep[rep[soc].astype(bool)].copy()\n    if sub.empty: continue\n    sub['evidence_len']=(sub['audience']+' '+sub['institutions']+' '+sub['editor_description']+' '+sub['dedicatee_name']).str.len()\n    for _,r in sub.sort_values(['evidence_len','year'], ascending=[False,True]).head(8).iterrows():\n        ev=[]\n        for f in ['audience','institutions','editor_description','dedicatee_name','primary_classes']:\n            v=str(r.get(f,'')).replace('\\n',' ').strip()\n            if v: ev.append(f'{f}: {v[:220]}')\n        ex.append({'social_category':soc,'classification_key':r.classification_key,'year':r.year,'city':r.city,'language':r.language,'evidence':' ; '.join(ev)})\nexamples=pd.DataFrame(ex)\nexamples.to_csv(der/'social_taxonomy_examples.csv', index=False)\n# Write memo.\ndef md_df(df, max_rows=30):\n    if len(df)==0: return '(none)'\n    df=df.head(max_rows)\n    cols=list(df.columns)\n    lines=['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']\n    for _,r in df.iterrows(): lines.append('| '+' | '.join(str(r[c]).replace('\\n',' ') for c in cols)+' |')\n    return '\\n'.join(lines)\nout=[]\nout.append('# Phase 4A Deep Social Topology')\nout.append('')\nout.append('This pass treats social evidence as its own object of analysis, separate from intellectual values. The categories are heuristic and meant to guide close reading.')\nout.append('')\nout.append('## Social Evidence Types')\nout.append('')\nout.append(md_df(evidence_counts, 10))\nout.append('')\nout.append('## Audience Categories')\nout.append('')\nout.append(md_df(cat[cat.dimension.eq('aud')][['category','representatives','pct']], 20))\nout.append('')\nout.append('## Institution Categories')\nout.append('')\nout.append(md_df(cat[cat.dimension.eq('inst')][['category','representatives','pct']], 20))\nout.append('')\nout.append('## Editor Credential Categories')\nout.append('')\nout.append(md_df(cat[cat.dimension.eq('role')][['category','representatives','pct']], 20))\nout.append('')\nout.append('## Patronage/Dedication Categories')\nout.append('')\nout.append(md_df(cat[cat.dimension.eq('pat')][['category','representatives','pct']], 20))\nout.append('')\nout.append('## Strong Subject-Family Associations')\nout.append('')\nfor soc in social_cols:\n    n=int(rep[soc].sum())\n    if n < 5: continue\n    top=subj_cross[subj_cross.social_category.eq(soc)].sort_values('delta', ascending=False).head(4)\n    out.append(f'### {soc} (n={n})')\n    out.append('')\n    out.append(md_df(top[['subject_family','primary_pct','overall_primary_pct','delta']], 4))\n    out.append('')\nout.append('## Preliminary Social Reading')\nout.append('')\nout.append('1. The social layer is not one thing: audience, institution, editor credential, and dedication/patronage point to different relationships.')\nout.append('2. Patronage is common and politically important, but it should not be confused with intended audience.')\nout.append('3. Explicit audiences often name practical publics: students, general readers/lovers, military users, surveyors/engineers, artisans, architects/builders, merchants, and navigators.')\nout.append('4. Institutional markers are dominated by universities/academies/colleges and religious/Jesuit contexts, which likely matter for pedagogy and authority.')\nout.append('5. Editor credentials matter socially: title pages make expertise legible through professor/lecturer, royal official, religious identity, and practitioner roles.')\nout.append('6. Next, the intellectual analysis should be deepened separately, then we can return to crossings with more confidence.')\n(comp/'phase4a_deep_social_topology.md').write_text('\\n'.join(out)+'\\n')\nrep.to_csv(der/'representative_analysis_matrix_deep_social.csv', index=False)\nprint('\\n'.join(out[:120]))\nPY"
+    },
+    "intellectual": {
+      "line": 1155,
+      "timestamp": "2026-06-10T14:08:50.211Z",
+      "sha256": "efce815f20304513419e8bfcf2bbb0c199b1c4abfa34778757d05bc8b6b398a7",
+      "source_excerpt": "python3 - <<'PY'\nfrom pathlib import Path\nimport pandas as pd, re, unicodedata\nfrom collections import Counter\nroot=Path('/Users/mia/dev/personal/elements-dh')\ncomp=root/'tps_title_page_extraction_review/analysis_companion'\nder=comp/'derived_data'\nrep=pd.read_csv(der/'representative_analysis_matrix_deep_social.csv', keep_default_na=False)\nsubjects_families=['Arithmetic/Commerce','Geometry/Theory','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']\n\ndef norm_ascii(s):\n    s=str(s)\n    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()\n    return re.sub(r'[^a-z0-9]+',' ',s).strip()\n# raw intellectual evidence fields\nintellectual_fields={\n 'identity_naming':['base_content','elements_designation'],\n 'content_definition':['content_description'],\n 'edition_transformation':['action_verbs','edition_details'],\n 'addition_composition':['enriched_with','bound_with','bound_with_minimal'],\n 'language_transfer':['origin_language','destination_language'],\n 'authority_reference':['references_to_euclid','description_of_euclid','educational_authorities_references'],\n 'pedagogical_social_bridge':['audience','institutions'],\n}\n# Evidence type counts, distinct fields and broader families.\nevidence=[]\nfor fam, fields in intellectual_fields.items():\n    has=rep[fields].apply(lambda col: col.astype(str).str.strip().ne('')).any(axis=1)\n    evidence.append({'intellectual_evidence_family':fam,'representatives':int(has.sum()),'pct':round(100*has.mean(),1)})\n    rep['has_int_'+fam]=has\nfor f in ['base_content','elements_designation','content_description','action_verbs','edition_details','enriched_with','bound_with','bound_with_minimal','origin_language','destination_language','references_to_euclid','description_of_euclid','educational_authorities_references']:\n    has=rep[f].astype(str).str.strip().ne('')\n    evidence.append({'intellectual_evidence_family':'FIELD:'+f,'representatives':int(has.sum()),'pct':round(100*has.mean(),1)})\nevidence_df=pd.DataFrame(evidence)\nevidence_df.to_csv(der/'intellectual_evidence_type_counts.csv', index=False)\n# Split action verbs and count raw + normalized.\ndef split_vals(x):\n    return [v.strip() for v in str(x).split('|') if v.strip()]\nverb_rows=[]\nfor _,r in rep.iterrows():\n    for v in split_vals(r.get('action_verbs','')):\n        verb_rows.append({'classification_key':r.classification_key,'raw_verb':v,'norm_verb':norm_ascii(v)})\nverbs=pd.DataFrame(verb_rows)\nverbs.to_csv(der/'action_verbs_split_long.csv', index=False)\nverb_counts=verbs['norm_verb'].value_counts().reset_index()\nverb_counts.columns=['norm_verb','count']\nverb_counts.to_csv(der/'action_verb_counts.csv', index=False)\n# Intellectual value patterns improved and separated from social.\nrep['int_text_raw']=rep[['action_verbs','edition_details','content_description','enriched_with','bound_with','bound_with_minimal','origin_language','destination_language','educational_authorities_references','elements_designation','references_to_euclid','description_of_euclid']].apply(lambda r:' | '.join(str(x) for x in r if str(x).strip()), axis=1)\nrep['int_text']=rep['int_text_raw'].apply(norm_ascii)\nvalue_patterns={\n 'ease_clarity_accessibility': r'\\b(easy|easie|facile|faciles|facili|facilior|facilem|facilement|leicht|leichte|plain|plaine|piana|breve|brief|briefue|abreg|abrege|compend|commodior|expedit|duydelijck|duidelijck|claire|claro|klar|familiar|pleasant|easier|facilite)\\b',\n 'utility_application_practice': r'\\b(use|uses|usage|vsage|usus|uso|util|utile|utilitate|utilitatem|nutz|nutzbar|oeffening|vordering|pratique|practique|practice|practical|pratica|exercice|application|applicat|mensuration|measuring|misura|werk|werck|profession|necessary|necessaire|hoogh noodigh|benefit|profit)\\b',\n 'correction_revision_accuracy': r'\\b(correct|corrected|corrig|ricorretta|reueue|revue|reviewed|oversien|over sien|verbeter|emend|castigat|diligent|collatio|fault|fauten|error|errors|revised|amended)\\b',\n 'augmentation_enrichment_completeness': r'\\b(augment|augmented|augmente|addition|additions|addita|added|accessit|accefferunt|accesserunt|adiect|adjec|ghevoecht|gevoegh|angefug|bygevo|waer by|mitsgaders|enrich|verrijckt|vermeerder|complete|complet|plurimis|tables|register|notes|notis|commentar|schol|appendix|aenhanghsel)\\b',\n 'novelty_invention_modernity': r'\\b(new|nouveau|nouvelle|noua|nova|nieuw|neue|nueva|invention|inventa|invent|jamais|never|antehac|nouiter|novis|modern|moderne|curiosissimis|notable)\\b',\n 'translation_vernacularization': r'\\b(translat|translated|tradu|traduit|traduct|overgheset|overgeset|verteutscht|teutsch|deutsche|nederlandts|neerduyts|volgare|vulgar|french|francoise|latine|latinum|latinitate|graece|greek|griech|hispanice|italiaen|language|langues|sermonem)\\b',\n 'demonstration_method_order': r'\\b(demonstr|method|methode|ordine|order|ratio|regle|reigle|rules|proposition|theorem|problem|geometric|geometrica|lineales|algebra|figuren|figures|schemat|doctrine|construction|reduction)\\b',\n 'ancient_restoration_humanist': r'\\b(ancient|antiq|antichi|veter|prisca|restitut|restaur|greek|graece|griech|theon|hypsicles|proclus|ptolemy|apollonius|hero|theodos|archimede|archimedes|euclid|evclid|megarensis|clavij|clavio)\\b',\n 'visual_materiality_diagrams': r'\\b(figure|figures|figuren|schemat|diagram|plates|copper|kupffer|aereis|effigies|illustrated|illustratur|ornatum|disegno|dessein)\\b',\n 'abridgment_contraction_selection': r'\\b(abridg|abrege|abreg|contract|contracti|reduced|reduction|select|selectae|selectos|compend|brevis|brief|cortelick|kurz|epitome)\\b',\n}\nfor name,pat in value_patterns.items():\n    rep['ival_'+name]=rep['int_text'].str.contains(pat, regex=True, na=False)\nvalue_cols=['ival_'+k for k in value_patterns]\n# Value counts and cross by subject family.\nval_counts=[]\nfor col in value_cols:\n    val_counts.append({'intellectual_value':col.replace('ival_',''),'representatives':int(rep[col].sum()),'pct':round(100*rep[col].mean(),1)})\nval_counts=pd.DataFrame(val_counts).sort_values('representatives', ascending=False)\nval_counts.to_csv(der/'intellectual_value_counts_deep.csv', index=False)\nrows=[]\nfor fam in subjects_families:\n    mask=rep[fam].eq('primary')\n    for col in value_cols:\n        rows.append({'subject_family':fam,'n_primary_family':int(mask.sum()),'intellectual_value':col.replace('ival_',''),'count':int(rep.loc[mask,col].sum()),'pct':round(100*rep.loc[mask,col].mean(),1) if mask.sum() else 0,'overall_pct':round(100*rep[col].mean(),1),'delta':round(100*(rep.loc[mask,col].mean()-rep[col].mean()),1) if mask.sum() else 0})\nval_by_subj=pd.DataFrame(rows).sort_values(['subject_family','delta'], ascending=[True,False])\nval_by_subj.to_csv(der/'intellectual_value_subject_family_crosswalk_deep.csv', index=False)\n# Value cooccurrences.\nco=[]\nfor _,r in rep.iterrows():\n    vals=[c.replace('ival_','') for c in value_cols if r[c]]\n    for i,a in enumerate(vals):\n        for b in vals[i+1:]:\n            co.append((a,b,r.classification_key))\nco_df=pd.DataFrame(co, columns=['value_a','value_b','classification_key']) if co else pd.DataFrame(columns=['value_a','value_b','classification_key'])\nco_counts=co_df.groupby(['value_a','value_b']).size().reset_index(name='count').sort_values('count', ascending=False)\nco_counts.to_csv(der/'intellectual_value_pair_counts.csv', index=False)\n# Absence / minimality: little intellectual claim beyond identity/imprint.\nrep['intellectual_value_count']=rep[value_cols].sum(axis=1)\nrep['intellectual_evidence_family_count']=rep[[c for c in rep.columns if c.startswith('has_int_')]].sum(axis=1)\nminimal=rep[(rep['intellectual_value_count'].eq(0)) & (rep['has_int_identity_naming'])]\nminimal[['classification_key','year','city','language','primary_classes','base_content','elements_designation','references_to_euclid']].to_csv(der/'minimal_identity_low_value_cases.csv', index=False)\n# Examples per value.\nex=[]\nfor col in value_cols:\n    val=col.replace('ival_','')\n    sub=rep[rep[col]].copy()\n    sub['evidence_len']=sub['int_text_raw'].str.len()\n    for _,r in sub.sort_values(['evidence_len','year'], ascending=[False,True]).head(10).iterrows():\n        snips=[]\n        for f in ['content_description','edition_details','action_verbs','enriched_with','bound_with_minimal','educational_authorities_references','origin_language','destination_language','elements_designation','references_to_euclid']:\n            v=str(r.get(f,'')).replace('\\n',' ').strip()\n            if v: snips.append(f'{f}: {v[:220]}')\n        ex.append({'intellectual_value':val,'classification_key':r.classification_key,'year':r.year,'city':r.city,'language':r.language,'primary_classes':r.primary_classes,'evidence':' ; '.join(snips)})\nexamples=pd.DataFrame(ex)\nexamples.to_csv(der/'intellectual_value_examples_deep.csv', index=False)\n# Action verb category counts.\nverb_cat_patterns={\n 'translation_transfer': r'\\b(translat|traduc|traduit|traduct|overgheset|overgeset|verteutscht|conuersi|done out)\\b',\n 'correction_revision': r'\\b(correct|corrig|reueu|revue|oversien|verbeter|emend|castig|review|ristamp|editio|edition)\\b',\n 'augmentation_addition': r'\\b(augment|add|adiect|access|ghevoeg|gevoegd|angefug|vermeerder|verrijckt|enrich)\\b',\n 'demonstration_explanation': r'\\b(demonstr|explain|explique|verklaer|verklaart|illustrat|confirm|docet|teaching)\\b',\n 'publication_printing': r'\\b(print|printed|published|edit|edito|gedruck|ghedruct|imprim)\\b',\n 'invention_novelty': r'\\b(invent|inventa|nouveau|new|nieuw|neue)\\b',\n 'abridgment_contraction': r'\\b(contract|abrege|abridg|reduced|compend)\\b',\n 'application_use': r'\\b(applicat|use|usus|pratique|practice)\\b',\n}\nvc=[]\nif not verbs.empty:\n    for catn,pat in verb_cat_patterns.items():\n        count=int(verbs['norm_verb'].str.contains(pat, regex=True, na=False).sum())\n        keys=int(verbs.loc[verbs['norm_verb'].str.contains(pat, regex=True, na=False),'classification_key'].nunique())\n        vc.append({'verb_category':catn,'verb_rows':count,'representatives':keys})\nverb_cat=pd.DataFrame(vc).sort_values('representatives', ascending=False)\nverb_cat.to_csv(der/'action_verb_category_counts.csv', index=False)\n# Markdown memo.\ndef md_df(df, max_rows=30):\n    if len(df)==0: return '(none)'\n    df=df.head(max_rows)\n    cols=list(df.columns)\n    lines=['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']\n    for _,r in df.iterrows(): lines.append('| '+' | '.join(str(r[c]).replace('\\n',' ') for c in cols)+' |')\n    return '\\n'.join(lines)\nout=[]\nout.append('# Phase 4B Deep Intellectual And Pedagogical Topology')\nout.append('')\nout.append('This pass treats intellectual and pedagogical claims as their own layer before crossing them again with social categories. It remains heuristic, but it is more granular than the earlier value pass.')\nout.append('')\nout.append('## Intellectual Evidence Families')\nout.append('')\nout.append(md_df(evidence_df[~evidence_df.intellectual_evidence_family.str.startswith('FIELD:')], 20))\nout.append('')\nout.append('## Individual Feature Coverage')\nout.append('')\nout.append(md_df(evidence_df[evidence_df.intellectual_evidence_family.str.startswith('FIELD:')], 30))\nout.append('')\nout.append('## Intellectual/Pedagogical Value Counts')\nout.append('')\nout.append(md_df(val_counts, 20))\nout.append('')\nout.append('## Action Verb Categories')\nout.append('')\nout.append(md_df(verb_cat, 20))\nout.append('')\nout.append('## Most Frequent Normalized Action Verbs')\nout.append('')\nout.append(md_df(verb_counts.head(25), 25))\nout.append('')\nout.append('## Value Pairings')\nout.append('')\nout.append(md_df(co_counts.head(25), 25))\nout.append('')\nout.append('## Subject Family Contrasts')\nout.append('')\nfor fam in subjects_families:\n    top=val_by_subj[val_by_subj.subject_family.eq(fam)].sort_values('delta', ascending=False).head(6)\n    out.append(f'### {fam}')\n    out.append('')\n    out.append(md_df(top[['intellectual_value','n_primary_family','pct','overall_pct','delta']], 6))\n    out.append('')\nout.append('## Absence / Suppression')\nout.append('')\nout.append(f'- Representatives with identity naming but no detected intellectual value category: {len(minimal)}')\nout.append('- These are saved in `minimal_identity_low_value_cases.csv`. They may represent sparse/canonical title pages where authority is carried by title identity rather than explicit claims of use, method, correction, or enrichment.')\nout.append('')\nout.append('## Preliminary Intellectual Reading')\nout.append('')\nout.append('1. Intellectual claims are often procedural: title pages advertise what has been done to the book or what the book enables readers to do.')\nout.append('2. The most important value families to inspect closely are utility/application, demonstration/method, correction/revision, augmentation/enrichment, translation/vernacularization, and ancient/restorative authority.')\nout.append('3. Composite books are intellectually important, not just bibliographic clutter: additions, bound-with works, tables, notes, comments, and demonstrations define what mathematical knowledge is made of.')\nout.append('4. Absence is meaningful: some title pages lean on canonical identity with few explicit pedagogical promises.')\nout.append('5. Next step: integrate the deep social topology and deep intellectual topology into a more robust argument map.')\n(comp/'phase4b_deep_intellectual_topology.md').write_text('\\n'.join(out)+'\\n')\nrep.to_csv(der/'representative_analysis_matrix_deep_intellectual.csv', index=False)\nprint('\\n'.join(out[:150]))\nPY"
+    },
+    "claims": {
+      "line": 1199,
+      "timestamp": "2026-06-10T14:12:10.504Z",
+      "sha256": "c1393d0c26e62da7b9de61a9aeafdcf8cfc53c239dad24c76896076de013fc4a",
+      "source_excerpt": "python3 - <<'PY'\nimport pandas as pd, re, itertools, textwrap\nfrom pathlib import Path\np=Path('tps_title_page_extraction_review/analysis_companion')\nd=p/'derived_data'\ndf=pd.read_csv(d/'representative_analysis_matrix_deep_intellectual.csv')\n\n# Helpers\nFIELDS = ['action_verbs','audience','base_content','content_description','edition_details','editor_description','educational_authorities_references','elements_designation','enriched_with','bound_with','bound_with_minimal','description_of_euclid','origin_language','destination_language','references_to_euclid']\nfor c in FIELDS:\n    if c not in df.columns: df[c]=''\n\ndef s(x):\n    if pd.isna(x): return ''\n    return str(x)\n\ndef norm(txt):\n    return re.sub(r'\\s+',' ',txt.lower()).strip()\n\n# richer exploration text: includes audience/institution only where pedagogical/intellectual bridge might live, but no imprint/dedicatee/publisher.\ndf['rich_claim_text_raw'] = df[FIELDS].apply(lambda r: ' | '.join([s(v) for v in r if s(v).strip() and s(v).lower()!='nan']), axis=1)\ndf['rich_claim_text'] = df['rich_claim_text_raw'].map(norm)\n\ndef has_pat(text, pats):\n    return any(re.search(p, text, flags=re.I) for p in pats)\n\nclaim_patterns = {\n    'canonical_textual_identity': [r'\\beucl', r'evclid', r'euclidis', r'elements?', r'elementorum', r'elementos?', r'geometr(?:ic|iae|ia|ie)', r'princip(?:ia|les|les?)', r'beginselen', r'first six books', r'six premiers livres', r'sei primi libri', r'ses eerste'],\n    'method_demonstration_order': [r'demonstr', r'dimostr', r'demonstree', r'method', r'methode', r'ordine', r'order', r'ordre', r'digesta', r'proof', r'proposition', r'problemes?', r'theorem', r'via regia', r'fundament', r'beginselen'],\n    'accessibility_clarity_pedagogy': [r'facil', r'easy', r'ease', r'plain', r'clai[rr]', r'brief', r'breue', r'breve', r'compend', r'abridg', r'epitom', r'learner', r'leergier', r'beginner', r'principiant', r'novice', r'youth', r'school', r'escole', r'college', r'unterricht', r'cognoissance', r'kennis'],\n    'utility_practice_application': [r'utile', r'utili', r'nuttich', r'useful', r'use ', r'usage', r'practice', r'practic', r'exercice', r'operation', r'measur', r'meting', r'landt?meter', r'survey', r'arpent', r'navigation', r'pilot', r'milit', r'fortif', r'commerce', r'merchant', r'wijnroeyer', r'architect'],\n    'correction_revision_accuracy': [r'corrig', r'correct', r'emend', r'revis', r'reveu', r'reueu', r'reueue', r'recognit', r'oversien', r'verbetert', r'amended', r'castigat', r'exact', r'accurat'],\n    'augmentation_enrichment_composition': [r'augment', r'augmente', r'accessit', r'accesser', r'added', r'addit', r'adiect', r'enrich', r'vermeerder', r'ghevoecht', r'bygevo', r'with .*tables?', r'avec .*tables?', r'tables?', r'tabula', r'notes?', r'comment', r'scholia', r'appendix', r'bound', r'avec', r'cum ', r'quibus', r'plusieurs autres'],\n    'translation_vernacularization_transfer': [r'traduc', r'translat', r'traduit', r'tradotti', r'tradotta', r'overgeset', r'vertaelt', r'vernacular', r'vulgar', r'fran[cç]ois', r'italian', r'italien', r'dutch', r'nederduytsch', r'latin', r'greek', r'graec', r'hebrew', r'chinese', r'espagnol', r'castellan'],\n    'ancient_authority_restoration': [r'ancient', r'antiqu', r'antichi', r'veter', r'graec', r'greek', r'archimed', r'apolloni', r'ptole', r'theodos', r'boethi', r'euclid', r'evclid', r'restitut', r'restored', r'restaur'],\n    'novelty_modernity_invention': [r'new', r'nieuw', r'nieus', r'nouveau', r'nouuel', r'nov[auoie]', r'novel', r'invent', r'modern', r'first time', r'jamais', r'never before', r'de novo'],\n    'visual_material_aids': [r'figure', r'figuren', r'figures?', r'figur', r'diagram', r'schema', r'plate', r'copper', r'kupfer', r'tavol', r'table', r'tabula', r'kaart', r'map', r'illustrat', r'illustra'],\n    'completeness_totality_system': [r'complete', r'complet', r'entire', r'whole', r'all .*books', r'omni[ab]', r'univers', r'tout', r'tutte', r'tutti', r'tredecim', r'libri xv', r'books? xv', r'corpus', r'system'],\n    'selection_extraction_abridgment': [r'abridg', r'abreg', r'brief', r'breve', r'epitom', r'compend', r'extract', r'tract', r'first six', r'six first', r'sei primi', r'ses eerste', r'premiers livres', r'choice', r'selected']\n}\n\nfor name,pats in claim_patterns.items():\n    df['claim_'+name] = df['rich_claim_text'].fillna('').map(lambda t, pats=pats: has_pat(t,pats))\nclaim_cols=['claim_'+k for k in claim_patterns]\ndf['rich_claim_count']=df[claim_cols].sum(axis=1)\n# Sparse/canonical modes\nsocial_cols=[c for c in df.columns if c.startswith(('aud_','inst_','role_','pat_'))]\ndf['has_any_deep_social']=df[social_cols].any(axis=1) if social_cols else False\ndf['sparse_canonical_identity']=df['claim_canonical_textual_identity'] & (df['rich_claim_count']<=2) & (~df['has_any_deep_social'])\ndf['procedural_pedagogical_identity']=df['claim_canonical_textual_identity'] & (df['rich_claim_count']>=4)\ndf['composite_workshop_book']=df['claim_augmentation_enrichment_composition'] & (df['bound_with_has'].fillna(False) | df['enriched_with_has'].fillna(False) | df['claim_visual_material_aids'])\ndf['utility_public_book']=df['claim_utility_practice_application'] & df['has_any_deep_social']\ndf['humanist_transfer_book']=df['claim_translation_vernacularization_transfer'] & df['claim_ancient_authority_restoration']\ndf['method_access_book']=df['claim_method_demonstration_order'] & df['claim_accessibility_clarity_pedagogy']\narch_cols=['sparse_canonical_identity','procedural_pedagogical_identity','composite_workshop_book','utility_public_book','humanist_transfer_book','method_access_book']\n\ndef period(y):\n    try: y=int(y)\n    except: return 'unknown'\n    if y<1550: return 'pre-1550'\n    if y<1600: return '1550-1599'\n    if y<1650: return '1600-1649'\n    if y<1700: return '1650-1699'\n    return '1700+'\ndf['period']=df['year'].map(period)\n\ndef primary_family(row):\n    fams=['Geometry/Theory','Arithmetic/Commerce','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']\n    hits=[f for f in fams if str(row.get(f,''))=='primary']\n    return ' | '.join(hits) if hits else 'No primary family'\ndf['primary_subject_family']=df.apply(primary_family,axis=1)\n\n# Save enriched matrix\ndf.to_csv(d/'representative_analysis_matrix_richer_claims.csv', index=False)\n\nN=len(df)\nclaim_counts=pd.DataFrame([{'claim_mode':c.replace('claim_',''), 'representatives':int(df[c].sum()), 'pct':round(df[c].mean()*100,1)} for c in claim_cols]).sort_values(['representatives','claim_mode'], ascending=[False,True])\nclaim_counts.to_csv(d/'rich_intellectual_claim_mode_counts.csv', index=False)\narch_counts=pd.DataFrame([{'archetype':c, 'representatives':int(df[c].sum()), 'pct':round(df[c].mean()*100,1)} for c in arch_cols]).sort_values('representatives', ascending=False)\narch_counts.to_csv(d/'rich_title_page_archetype_counts.csv', index=False)\n\n# period crosswalk\nrows=[]\nfor per,g in df.groupby('period'):\n    for c in claim_cols+arch_cols:\n        rows.append({'period':per,'n_period':len(g),'mode':c.replace('claim_',''),'count':int(g[c].sum()),'pct':round(g[c].mean()*100,1),'overall_pct':round(df[c].mean()*100,1),'delta':round((g[c].mean()-df[c].mean())*100,1)})\npd.DataFrame(rows).to_csv(d/'rich_claims_by_period.csv', index=False)\n# language top normalized first lang/group\nlang=df['language'].fillna('UNKNOWN').astype(str).str.split(',').str[0].str.strip()\ndf['language_first']=lang\nrows=[]\nfor lang,g in df.groupby('language_first'):\n    if len(g)<15: continue\n    for c in claim_cols+arch_cols:\n        rows.append({'language_first':lang,'n_language':len(g),'mode':c.replace('claim_',''),'count':int(g[c].sum()),'pct':round(g[c].mean()*100,1),'overall_pct':round(df[c].mean()*100,1),'delta':round((g[c].mean()-df[c].mean())*100,1)})\npd.DataFrame(rows).to_csv(d/'rich_claims_by_language.csv', index=False)\n# subject family crosswalk\nrows=[]\nfor fam,g in df.groupby('primary_subject_family'):\n    if len(g)<10: continue\n    for c in claim_cols+arch_cols:\n        rows.append({'primary_subject_family':fam,'n_family':len(g),'mode':c.replace('claim_',''),'count':int(g[c].sum()),'pct':round(g[c].mean()*100,1),'overall_pct':round(df[c].mean()*100,1),'delta':round((g[c].mean()-df[c].mean())*100,1)})\npd.DataFrame(rows).to_csv(d/'rich_claims_by_primary_subject_family.csv', index=False)\n# social crosswalk for selected social columns with enough n\nrows=[]\nfor sc in social_cols:\n    n=int(df[sc].sum())\n    if n<8: continue\n    g=df[df[sc]]\n    for c in claim_cols+arch_cols:\n        rows.append({'social_category':sc,'n_social':n,'mode':c.replace('claim_',''),'count':int(g[c].sum()),'pct':round(g[c].mean()*100,1),'overall_pct':round(df[c].mean()*100,1),'delta':round((g[c].mean()-df[c].mean())*100,1)})\npd.DataFrame(rows).to_csv(d/'rich_claims_by_social_category.csv', index=False)\n# absence/suppression categories\nabsence = {\n    'no_rich_claim_text': df['rich_claim_text'].fillna('').str.strip().eq(''),\n    'identity_without_claim_density': df['sparse_canonical_identity'],\n    'no_explicit_audience': ~df['audience_has'].fillna(False),\n    'no_institution': ~df['institutions_has'].fillna(False),\n    'no_editor_credential': ~df['editor_description_has'].fillna(False),\n    'no_dedication_patronage': ~df['dedicatee_name_has'].fillna(False),\n    'no_utility_practice_claim': ~df['claim_utility_practice_application'],\n    'no_accessibility_pedagogy_claim': ~df['claim_accessibility_clarity_pedagogy'],\n    'no_method_demonstration_claim': ~df['claim_method_demonstration_order'],\n    'no_correction_revision_claim': ~df['claim_correction_revision_accuracy'],\n    'no_translation_transfer_claim': ~df['claim_translation_vernacularization_transfer'],\n}\nabs_counts=pd.DataFrame([{'absence_or_suppression':k,'representatives':int(v.sum()),'pct':round(v.mean()*100,1)} for k,v in absence.items()]).sort_values('representatives',ascending=False)\nabs_counts.to_csv(d/'rich_absence_suppression_counts.csv', index=False)\n# examples: top varied examples for each claim and archetype\ndef trunc(x,n=260):\n    x=s(x).replace('\\n',' ')\n    return x[:n-1]+'…' if len(x)>n else x\nex=[]\nfor mode in claim_cols+arch_cols:\n    hits=df[df[mode]].copy()\n    if hits.empty: continue\n    # prefer examples with short text, year diversity, no duplicates\n    hits['text_len']=hits['rich_claim_text_raw'].fillna('').str.len()\n    hits=hits.sort_values(['rich_claim_count','text_len'], ascending=[False,False]).head(12)\n    for _,r in hits.iterrows():\n        ex.append({'mode':mode.replace('claim_',''), 'classification_key':r['classification_key'], 'year':r.get('year'), 'city':r.get('city'), 'language':r.get('language'), 'primary_classes':r.get('primary_classes'), 'short_title':r.get('short_title'), 'rich_claim_text_raw':trunc(r.get('rich_claim_text_raw'))})\npd.DataFrame(ex).to_csv(d/'rich_claim_mode_examples.csv', index=False)\n\n# Utilities for markdown\ndef md_table(data, cols=None, n=None):\n    if isinstance(data, pd.DataFrame):\n        dd=data.copy()\n        if n: dd=dd.head(n)\n        if cols: dd=dd[cols]\n        rows=dd.astype(str).values.tolist(); headers=list(dd.columns)\n    else:\n        return ''\n    out=['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']\n    for row in rows:\n        out.append('| '+' | '.join(row)+' |')\n    return '\\n'.join(out)\n\n# selected top deltas for memo\ndef top_delta(csv, group_col, mode_filter_prefix=None, n=14):\n    t=pd.read_csv(d/csv)\n    t=t[t['count']>0]\n    if mode_filter_prefix:\n        pass\n    return t.sort_values('delta', ascending=False).head(n)\n\nby_period=pd.read_csv(d/'rich_claims_by_period.csv')\nby_lang=pd.read_csv(d/'rich_claims_by_language.csv')\nby_fam=pd.read_csv(d/'rich_claims_by_primary_subject_family.csv')\nby_soc=pd.read_csv(d/'rich_claims_by_social_category.csv')\n\n# keep strongest positive deltas but avoid tiny/uninformative where count<5\nperiod_top=by_period[by_period['count']>=5].sort_values('delta', ascending=False).head(16)\nlang_top=by_lang[by_lang['count']>=5].sort_values('delta', ascending=False).head(16)\nfam_top=by_fam[by_fam['count']>=5].sort_values('delta', ascending=False).head(20)\nsoc_top=by_soc[by_soc['count']>=5].sort_values('delta', ascending=False).head(20)\n\nmemo=f'''# Phase 4C Deeper Social And Intellectual Paths\n\nThis pass is deliberately more interpretive than Phase 4A/4B. The earlier passes counted social evidence and intellectual value tags separately. Here I ask a stronger historical question: **what kinds of mathematical life do title pages make visible, and what kinds do they keep quiet?**\n\nImportant caveat: the richer claim modes below are heuristic reading aids. They are broader than the conservative Phase 4B value tags, so they catch more material but also need spot-checking. Use them to find patterns and cases, not as final published numbers.\n\n## Rich Intellectual Claim Modes\n\n{md_table(claim_counts)}\n\nThe first thing this changes is scale. Many title pages are not just naming texts; they are describing a procedure performed on knowledge: translating, correcting, adding, demonstrating, extracting, making useful, or fitting material to readers.\n\n## Working Archetypes\n\n{md_table(arch_counts)}\n\nThese archetypes are more useful for argument-building than a flat feature list:\n\n- **Composite workshop book**: knowledge appears as accumulated apparatus: notes, tables, additions, figures, bound-with texts, comments, practical extracts.\n- **Humanist transfer book**: ancient or authoritative knowledge is moved through language, edition, recovery, or translation.\n- **Method/access book**: value is claimed through order, demonstration, ease, clarity, or learnability.\n- **Utility public book**: intellectual value is tied to use and to a named or implied public.\n- **Sparse canonical identity**: the title page asks canonical identity to do the work; it says little about audience or pedagogical promise.\n- **Procedural pedagogical identity**: canonical identity remains important, but is surrounded by method, language, additions, use, visual aids, or correction.\n\n## Chronological Signals\n\n{md_table(period_top, n=16)}\n\nPreliminarily, this suggests that the corpus may not move simply from theory to practice. A better working hypothesis is: **the title page becomes increasingly procedural and composite**, especially around edition-making, translation, revision, added material, and practical readerships. We should test this carefully by close-reading across periods.\n\n## Language Signals\n\n{md_table(lang_top, n=16)}\n\nLanguage is not just a metadata field. It is often itself an intellectual claim. Vernacular books frequently make accessibility, usefulness, or pedagogical mediation visible; Latin can either carry scholarly authority or become part of a multilingual transfer story. Mixed-language books deserve their own close reading, because they may be where old authority and new readership meet most explicitly.\n\n## Subject-Family Signals\n\n{md_table(fam_top, n=20)}\n\nThis is where the old “base designation is stable” intuition needs revision. Geometry/Theory is not one stable title-page culture. It contains sparse canonical editions, humanist transfer books, practical/public geometries, and pedagogical method books. Meanwhile Instruments/Measurement and Arithmetic/Commerce are not merely “applied”; they are where title pages most clearly turn mathematical knowledge into procedures, tools, and publics.\n\n## Social-Intellectual Couplings\n\n{md_table(soc_top, n=20)}\n\nThis is the strongest bridge to the social path. Social markers do not just advertise status; they change the intellectual rhetoric. Royal/official, engineer/practitioner, student, military, and general-reader settings tend to pull out different claims about usefulness, demonstration, clarity, novelty, and composite apparatus. Patronage, however, has to be treated separately: it often marks protection or prestige, not necessarily readership.\n\n## Absence And Suppression\n\n{md_table(abs_counts)}\n\nAbsence may become a major argument. The corpus contains many places where title pages do **not** name an explicit audience, institution, correction, translation, utility, or method. For canonical Euclidean/Elements-like works, this silence is not necessarily emptiness. It can mean that authority is carried by author, title, textual identity, format, or the book trade rather than by explicit pedagogical promise.\n\n## Deeper Historical Claims To Test\n\n1. **Mathematical title pages do not simply classify subjects; they stage acts of transmission.** The recurring verbs and claims are about moving, correcting, ordering, augmenting, demonstrating, extracting, and applying knowledge.\n2. **The social and intellectual stories are independent but mutually explanatory.** Institutions, credentials, audiences, and patrons do not map one-to-one onto subjects; they modulate what kind of value a title page can plausibly claim.\n3. **Euclid/Elements is not a stable base designation but a mobile authority.** It can appear as canonical identity, school geometry, vernacular practical geometry, humanist recovery, or as one component in a larger apparatus.\n4. **Composite publication is an intellectual ideal, not just clutter.** Additions, tables, figures, notes, comments, and bound-with texts signal that mathematics is useful when rearranged and furnished.\n5. **Pedagogy often appears without schools.** Ease, order, demonstration, brevity, figures, and exercises can encode pedagogical ideals even when no formal student audience is named.\n6. **Some title pages suppress use and audience because they do not need them.** Sparse canonical title pages may rely on textual authority, ancient names, and edition lineage instead.\n\n## What To Inspect Next\n\n- Close-read 10-15 **sparse canonical identity** cases against 10-15 **procedural pedagogical identity** cases.\n- Separate **patronage** from **audience** in every example used for the talk.\n- Build a Euclid/Elements-specific mini-atlas: canonical Latin, vernacular practical, pedagogical, composite, and non-Euclidean “Elements” uses.\n- For each major argument, choose one ordinary example and one weird edge case. The weird cases will keep us honest.\n'''\n(p/'phase4c_deeper_social_intellectual_paths.md').write_text(memo)\n\nprint('Wrote richer matrix and memo')\nprint(d/'representative_analysis_matrix_richer_claims.csv')\nprint(p/'phase4c_deeper_social_intellectual_paths.md')\nprint(claim_counts.to_string(index=False))\nprint('\\nArchetypes')\nprint(arch_counts.to_string(index=False))\nPY"
+    },
+    "eight_way": {
+      "line": 4727,
+      "timestamp": "2026-06-13T07:48:12.168Z",
+      "sha256": "d20e0cd056e808fd6dba2f1583e867657986b366c25226961174d98d04fa1980",
+      "source_excerpt": "python3 - <<'PY'\nimport pandas as pd, re\nfrom pathlib import Path\nbase=Path('tps_title_page_extraction_review/analysis_companion')\np=base/'exploration/old_presentation_audit/non_elements_euclid_or_elements_cases.csv'\ndf=pd.read_csv(p)\ntext=(df.fillna('').astype(str).agg(' | '.join, axis=1)).str.lower()\n\ndef has(i, pats):\n    t=text.iloc[i]\n    return any(p in t for p in pats)\nroutes=[]\nfor i,row in df.iterrows():\n    pc=str(row.get('primary_classes','')).lower()\n    st=str(row.get('short_title','')).lower()\n    bc=str(row.get('base_content','')).lower()\n    ct=str(row.get('content_description','')).lower()\n    alltxt=text.iloc[i]\n    route='other Euclid/Elements reference'\n    if any(x in alltxt for x in ['practical geometry','geometria practica','pratique', 'prattica', 'feldm', 'landtm', 'survey', 'surveyor', 'agrimens', 'measuring', 'mensuration', 'abmassen', 'visieren', 'instrument']):\n        route='Euclidean practical geometry / measurement'\n    if any(x in alltxt for x in ['architecture','perspective','perspectiva','regular bodies','corporum regularium','plato', 'painter', 'maler', 'architect']):\n        route='visual/spatial arts using Euclidean geometry'\n    if any(x in alltxt for x in ['arithmetic', 'arithmetica', 'rami', 'diophant', 'algebra', 'trigonometry', 'sinuum', 'logarithm']):\n        route='mixed mathematical system with Euclidean geometry'\n    if any(x in alltxt for x in ['new geometry', 'nuova geometria', 'nova geometr', 'euclide rinnovato', 'nouveaux elemens', 'novo ordine', 'new order', 'elementa geometrica novo ordine', 'speciosae elementa']):\n        route='new/reformed Elements-like geometry'\n    if any(x in alltxt for x in ['quinto libro', 'dixiesme liure', 'tenth book', 'first book of euclid', 'premier livre d\\'euclide', 'second book', 'doctrine of proportion', 'books of euclid']):\n        route='selected Euclidean book/proposition extract'\n    if any(x in alltxt for x in ['phaenomena', 'catoptrica', 'optica', 'data', 'levi', 'ponderoso']) and 'element' in alltxt:\n        route='Euclidean corpus beyond the Elements'\n    if any(x in alltxt for x in ['euclides applicatus', 'evclides applicatvs']):\n        route='applied Euclid as encyclopedic program'\n    routes.append(route)\ndf['euclid_outside_elements_route']=routes\nprint(df['euclid_outside_elements_route'].value_counts().to_string())\n# examples by route\nfor route,sub in df.groupby('euclid_outside_elements_route'):\n    print('\\n##', route, len(sub))\n    print(sub[['classification_key','year','city','language','short_title','primary_classes']].head(12).to_string(index=False))\nout=base/'exploration/old_presentation_audit/non_elements_euclid_or_elements_cases_classified.csv'\ndf.to_csv(out,index=False)\nprint('\\nwrote',out)\nPY"
+    }
+  }
+}

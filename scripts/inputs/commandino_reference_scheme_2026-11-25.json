@@ -1,0 +1,26 @@
+{
+  "version": "commandino-reference-1",
+  "date": "2026-11-25",
+  "categories": [
+    {
+      "category_id": "has_commandino_reference",
+      "label": "Explicit Commandino reference on an Elements title page",
+      "definition": "The selected title page explicitly names Federico Commandino (including Commandini or Commandine), broadly including his own translations/commentaries, vernacularization commissioned or revised by him, source-version attributions and references concerning advertised accompanying works. This is a broad named-reference finding, not a claim that every Elements text follows his translation.",
+      "exclusions": "Unrelated generic command/Command wording; inferred influence or names only in catalogue metadata; missing title evidence.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "scope": "278 active Elements items only, including retained reprints separately and excluding fixed temporary holds. Other mathematical works are outside this pass."
+    }
+  ],
+  "rules": [
+    "Screen all 272 accepted own-item title texts after removing case, spacing, punctuation and line breaks, using broad com(m)and/kom(m)and stems; read candidates in context and check prior own-item semantic review records for additional named evidence. Search retrieves candidates; it does not automatically assign positives.",
+    "Preserve exact wording, Unicode offsets, text hashes, prior witness records and subtype for every positive. Missing selected title text is unassessed, not no.",
+    "Count bibliographic items separately, including reprints; never inherit an annotation from another item.",
+    "Link each positive to the existing Federico Commandino person: source_author for source-version claims; editor for the accompanying-work publication claim; author_presenter for title-attested translation/commentary, commissioning and revision roles. Preserve role wording; these broad relationships do not establish sole authorship of a vernacular translation.",
+    "No fresh image inspection, transcription, source witness, identity disambiguation or membership change. Individual agent readings and manuscript wording await author review."
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "date": "2026-11-21",
+  "method": "Agent source reading of the identified title leaf, using the approved pilot witnesses and two newly inspected duplicate-review witnesses. Roles are advertised textual roles, not authority identification or demonstrated biography. Bibliographic name associations not attested on the leaf remain unreviewed.",
+  "items": {
+    "Venice_1491": {
+      "roles": [
+        {
+          "preferred_name": "Boethius",
+          "relationship_type": "source_author",
+          "role_as_recorded": "Boetii",
+          "start_offset": 32,
+          "end_offset": 38,
+          "interpretation": "Named author attribution; no claim that the sparse leaf names Euclid.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Venice_1491",
+      "transcription_sha256": "3b66ae59ca1f712a535b3324a34f1e4c5ec4a9bc6c0900f13486353d3b644536",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title advertises arithmetic, geometry and music under Boethius.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category.",
+      "bibliographic_category_review": "Needs content/catalogue-level boundary review: title presentation and inherited Elements/other category do not by themselves establish equivalence. Category retained provisionally, not automatically changed from a title-name trigger."
+    },
+    "4ZSED7": {
+      "roles": [
+        {
+          "preferred_name": "Psellus",
+          "relationship_type": "source_author",
+          "role_as_recorded": "PSELLI",
+          "start_offset": 0,
+          "end_offset": 6,
+          "interpretation": "Named author of Geometria; the generic imported label Michael is not silently reconciled to a person authority.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        },
+        {
+          "preferred_name": "Christoph Meurer",
+          "relationship_type": "editor",
+          "role_as_recorded": "Edita studio\nM. Christophori Meureri",
+          "start_offset": 55,
+          "end_offset": 91,
+          "interpretation": "Editor/presenter explicitly named; not an intended audience.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/4ZSED7",
+      "transcription_sha256": "97565c86af362ac5e0bc8c2439a271b6091ca4fb7293147f9eab6308183fa74a",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title advertises Psellus’s geometry.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category.",
+      "bibliographic_category_review": "Needs content/catalogue-level boundary review: title presentation and inherited Elements/other category do not by themselves establish equivalence. Category retained provisionally, not automatically changed from a title-name trigger.",
+      "unattested_metadata_names": [
+        "Michael",
+        "Joachim Tancke",
+        "Philipp Melanchthon"
+      ]
+    },
+    "MM0YD0": {
+      "roles": [
+        {
+          "preferred_name": "Gérard Desargues",
+          "relationship_type": "adapter",
+          "role_as_recorded": "DE\nMᴿ DESARGVES\nLYONNOIS",
+          "start_offset": 32,
+          "end_offset": 56,
+          "interpretation": "Method originator advertised, distinct from Bosse’s presentation.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        },
+        {
+          "preferred_name": "Abraham Bosse",
+          "relationship_type": "author_presenter",
+          "role_as_recorded": "Par A. BOSSE",
+          "start_offset": 103,
+          "end_offset": 115,
+          "interpretation": "Printed presenter/byline; title attributes the method to Desargues.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/MM0YD0",
+      "transcription_sha256": "682862c8339cbc409cc4bbf6684d6b0bb666213f4e522c4ae6c32a1a3494773e",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title advertises stone cutting in architecture.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "9D1KT8": {
+      "roles": [
+        {
+          "preferred_name": "Lorenzo Forestani",
+          "relationship_type": "adapter",
+          "role_as_recorded": "del rev. P. Lorenzo Forestani da Pescia",
+          "start_offset": 35,
+          "end_offset": 74,
+          "interpretation": "Named author; Franciscan order affiliation is separately explicit, not Jesuit.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/9D1KT8",
+      "transcription_sha256": "6b836eb39c946078ac14ad75b052b8fc873a4dd5092533347d07040719e7dc1d",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title advertises practical arithmetic and geometry.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Basel_1550": {
+      "roles": [
+        {
+          "preferred_name": "Johannes Scheubel",
+          "relationship_type": "adapter",
+          "role_as_recorded": "AVTHORE IOANNE SCHEVBELIO",
+          "start_offset": 452,
+          "end_offset": 477,
+          "interpretation": "Named author/preparer; do not interpret professorship as book audience.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Basel_1550",
+      "transcription_sha256": "1e83a108db43412aa40614805e4b8351bdb443294eb02644ad6da66c2d5f76a7",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Brussels_1689": {
+      "roles": [
+        {
+          "preferred_name": "Jacobo Kresa",
+          "relationship_type": "adapter",
+          "role_as_recorded": "TRADVCIDOS, Y EXPLICA-DOS POR EL P. JACOBO KRESA",
+          "start_offset": 160,
+          "end_offset": 208,
+          "interpretation": "Translator and explainer; no source language inferred.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Brussels_1689",
+      "transcription_sha256": "b0609c779b6e82945e97091c9579bc60c186f3f5f05435afd44b589e8446eb90",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "D40ZCO": {
+      "roles": [
+        {
+          "preferred_name": "Heinrich Hofmann",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Heinrici Hofmanni Professoris Mathematici",
+          "start_offset": 0,
+          "end_offset": 41,
+          "interpretation": "Attribution and professorial credential; no linguistic-transfer action inferred from Teutscher alone.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/D40ZCO",
+      "transcription_sha256": "a0d2b93263e48f55d3e8dc3c7d2f420f2fa823a1f5261905d50880a006a4b17f",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category.",
+      "bibliographic_category_review": "Needs content/catalogue-level boundary review: title presentation and inherited Elements/other category do not by themselves establish equivalence. Category retained provisionally, not automatically changed from a title-name trigger."
+    },
+    "Oxford_1705": {
+      "roles": [
+        {
+          "preferred_name": "Edmund Scarburgh",
+          "relationship_type": "adapter",
+          "role_as_recorded": "By EDMUND SCARBURGH M. A.",
+          "start_offset": 133,
+          "end_offset": 158,
+          "interpretation": "Named translator/annotator in the title context; chaplaincy is not dedication.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Oxford_1705",
+      "transcription_sha256": "74582859c0e2184937587cf6d39b3a9dd9c09489bafa09470ae71f51c28301e5",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "GY5QLD": {
+      "roles": [
+        {
+          "preferred_name": "Bartolomeo Zamberti",
+          "relationship_type": "adapter",
+          "role_as_recorded": "à Bartholomaeo Veneto latinitate donata",
+          "start_offset": 119,
+          "end_offset": 158,
+          "interpretation": "Advertised Latin rendering of Theon’s exposition; bibliographic name retained without a new authority match.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/GY5QLD",
+      "transcription_sha256": "53367887c78e273a199edaeefd7248d55281936022c98e128ba86b4952c1d54e",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "London_1678": {
+      "roles": [
+        {
+          "preferred_name": "Isaac Barrow",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Operâ IS. BARROW",
+          "start_offset": 53,
+          "end_offset": 69,
+          "interpretation": "Preparer of brief demonstrations as advertised; translator status not inferred.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/London_1678",
+      "transcription_sha256": "8ebcf2a5495aa4cc532ddecc1d8bf8f2da5007e363bfe270bc1f061285bf3e6c",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Strasbourg_1570": {
+      "roles": [
+        {
+          "preferred_name": "Conrad Dasypodius",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Per Cunradum Dasypodium",
+          "start_offset": 185,
+          "end_offset": 208,
+          "interpretation": "Named presenter of Euclid/Heron text for academy use; no additional role inferred.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Strasbourg_1570",
+      "transcription_sha256": "082b9f4fb47f39f7eaf466c10aed9d6cbfe37b4c0bb5853dd9162006565219f4",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Venice_1569": {
+      "roles": [
+        {
+          "preferred_name": "Niccolò Tartaglia",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Nicolò Tartalea Brisciano",
+          "start_offset": 181,
+          "end_offset": 206,
+          "interpretation": "Named restorer/reviser and translator in surrounding title wording; specific critical method remains unassessed.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Venice_1569",
+      "transcription_sha256": "9e1b702338b563134726796b97b3bc39bda61e930d4bc5fc3843d958f555fbf7",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Paris_1578": {
+      "roles": [
+        {
+          "preferred_name": "François de Foix-Candale",
+          "relationship_type": "adapter",
+          "role_as_recorded": "AVTHORE D. Francisco Flussate Candalla",
+          "start_offset": 570,
+          "end_offset": 608,
+          "interpretation": "Author/preparer of the augmented presentation; no new authority identity asserted.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Paris_1578",
+      "transcription_sha256": "422e8b8ef9b190c9a8aa402b1bcb97a555b0e839eb07fa38b00a93721efc1ec8",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Paris_1605": {
+      "roles": [
+        {
+          "preferred_name": "Jean Errard",
+          "relationship_type": "adapter",
+          "role_as_recorded": "I. ERRARD de Bar-le-duc",
+          "start_offset": 73,
+          "end_offset": 96,
+          "interpretation": "Named translator/commentator in preceding title wording; engineer is a credential.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Paris_1605",
+      "transcription_sha256": "13d9ad7853e16409ef5f4b99dd72f79ef51c60cb97652fd6d6771b8d6e7c6110",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Paris_1654a": {
+      "roles": [
+        {
+          "preferred_name": "Georges Fournier",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Par le R. P. G. FOVRNIER",
+          "start_offset": 34,
+          "end_offset": 58,
+          "interpretation": "Named explainer in EXPLIQVEZ byline; explicit Jesuit affiliation follows.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Paris_1654a",
+      "transcription_sha256": "f3c86e2566d5fee70b518cfcc20263d0d62d3b0408183ca4256a947f160905a7",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Pesaro_1572": {
+      "roles": [
+        {
+          "preferred_name": "Federico Commandino",
+          "relationship_type": "adapter",
+          "role_as_recorded": "À FEDERICO COMMANDINO VRBINATE",
+          "start_offset": 58,
+          "end_offset": 88,
+          "interpretation": "Named translator into Latin and commentator as explicitly stated in following wording.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Pesaro_1572",
+      "transcription_sha256": "7321ac83cf319d38c80a50c4754edc63f47aca5c8a16155d58ed2d0c43554366",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Rome_1680": {
+      "roles": [
+        {
+          "preferred_name": "Vitale Giordano da Bitonto",
+          "relationship_type": "adapter",
+          "role_as_recorded": "VITALE GIORDANO\nDA BITONTO.",
+          "start_offset": 84,
+          "end_offset": 111,
+          "interpretation": "Named restorer/facilitator; lectureship is a credential, not evidence of institutional use.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Rome_1680",
+      "transcription_sha256": "f7d62bf4c7e3b9218c245b57fbb59a7249bddb6d48a8d11828fe9fbeb78b53eb",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Leiden_1607": {
+      "roles": [
+        {
+          "preferred_name": "Jan Pietersz Dou",
+          "relationship_type": "adapter",
+          "role_as_recorded": "DOOR IAN PIETERSZOON DOV",
+          "start_offset": 424,
+          "end_offset": 448,
+          "interpretation": "Named translator/explainer after Overgheset, verclaert, ende uytgheleyt.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Leiden_1607",
+      "transcription_sha256": "be0a214ccce4d2919baa64c4dfdff86a0d1b8316b47ff8f02aabb487d0217e2d",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "bib-30": {
+      "roles": [
+        {
+          "preferred_name": "Johann Ardüser",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Durch Johann Ardüsser",
+          "start_offset": 315,
+          "end_offset": 336,
+          "interpretation": "Author/preparer of handbook; municipal engineer credential does not establish an adapter lineage.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-30",
+      "transcription_sha256": "fc3c2af260fd4aa2719fcf35b364231fcdc85ff8904343e6f8044798b3b8d8ea",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the practical handbook explicitly advertises Euclidean foundations.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "ustc-27": {
+      "roles": [
+        {
+          "preferred_name": "Sieur de la Fontaine",
+          "relationship_type": "method_originator",
+          "role_as_recorded": "l'inuention du Sieur de la FONTAINE",
+          "start_offset": 516,
+          "end_offset": 551,
+          "interpretation": "Printed inventor attribution; no forename or identity with the later poet is inferred. Not a dedication.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/ustc-27",
+      "transcription_sha256": "acbf09e6a3fd62bf16308586af999a4caf6331174a95a7fdd4379586dcf82a32",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparator: mental and counter arithmetic for trade, expressly advertised on the title.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "ustc-33": {
+      "roles": [
+        {
+          "preferred_name": "Denis Henrion",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Par D. HENRION, Mathematicien.",
+          "start_offset": 143,
+          "end_offset": 173,
+          "interpretation": "Translator and augmenter in the surrounding title wording, separate from the source author.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        },
+        {
+          "preferred_name": "Robert Hues",
+          "relationship_type": "source_author",
+          "role_as_recorded": "Traduict du Latin de ROBERT HVES.",
+          "start_offset": 39,
+          "end_offset": 72,
+          "interpretation": "Author of the Latin source; Henrion is the credited translator/augmenter.",
+          "identity_scope": "Name linked within this title-leaf context; no external authority identity or textual lineage inferred."
+        }
+      ],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/ustc-33",
+      "transcription_sha256": "175552a65b13bde8d14ccccc6f778a0fee76599a218ce10ba7cdd0524066cce4",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparator: use of globes with additional operations of the proportional compass, expressly advertised on the title.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "Cologne_1564": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Cologne_1564",
+      "transcription_sha256": "b33d5c046bd10dd7d42b37f688310ee06ef5566aff2e5b4e442f413baeb7f201",
+      "inclusion_rationale": "Retain as a source-backed mathematical comparison/title-page witness: the selected title explicitly presents a Euclidean work.",
+      "inclusion_scope": "Rationale for inclusion in the mathematical research collection; not automatically a confirmation of the historical Elements/other bibliographic category."
+    },
+    "MorisS-13-4": {
+      "roles": [
+        {
+          "preferred_name": "Petrus Cazraeus",
+          "relationship_type": "interlocutor",
+          "role_as_recorded": "R. P. Petri Cazræi\nSocietatis IESV",
+          "start_offset": 112,
+          "end_offset": 146,
+          "interpretation": "Explicit Jesuit correspondent whose three letters are answered by Gassendi; not the advertised author. Jesuit mention counted by author’s named-person rule.",
+          "identity_scope": "Literal title-leaf context only; no external authority identity or biographical reconstruction."
+        }
+      ],
+      "witness_reference": "scripts/inputs/semantic_review.json#/items/MorisS-13-4",
+      "transcription_sha256": "2eb07d627f3495f50350e67e40ccc87bfa02140c7962cfc040e2927d4df50803",
+      "inclusion_rationale": "Mathematical/physical discussion of the proportion of acceleration of falling bodies, as advertised on the inspected title.",
+      "inclusion_scope": "Retained mathematical comparison; correspondence role does not imply Jesuit authorship.",
+      "bibliographic_category_review": "Other mathematical book; no Elements work advertised."
+    },
+    "bib-181": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-181",
+      "transcription_sha256": "d25a2499ca487e4b6047da1fb0306624d48cf52afd7d58b14177b1af62df20a5",
+      "inclusion_rationale": "Author retains as mathematical-education comparator: Testamentum publishes the endowed mathematics chair.",
+      "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
+      "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "bib-227": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-227",
+      "transcription_sha256": "ee8ab5d174538846c43a766a270933c5dafc7194b92000c2102f5ae4214a9020",
+      "inclusion_rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
+      "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "bib-228": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-228",
+      "transcription_sha256": "bde5b3483a02a534b170d2ae48ecae46affd5bf0eb79c886353895f5939b5687",
+      "inclusion_rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
+      "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "bib-229": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-229",
+      "transcription_sha256": "1697c60bbce522968116ebc965b9b02acabcb2cf66926d31709d26399ca2a8a5",
+      "inclusion_rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
+      "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "bib-230": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-230",
+      "transcription_sha256": "d75ec5eb6c2a19079f6584fa815d091ec480a305f18d88aaab71f221df3b61f9",
+      "inclusion_rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
+      "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "bib-231": {
+      "roles": [],
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/bib-231",
+      "transcription_sha256": "0cefaa3a59cd250485f2e90bc8c2e401ce1293770ad63051451b33ef72ed102c",
+      "inclusion_rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
+      "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
+      "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "Amsterdam_1695": {
+      "transcription_sha256": "48a16c8618d241f5b943c30010edbbe164ff1c8d3b0e5023ad9b221ff8ffc095",
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Amsterdam_1695",
+      "roles": [
+        {
+          "preferred_name": "Claas Janszen Vooght",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Geswooren Landmeeter en Leermeester",
+          "start_offset": 339,
+          "end_offset": 374,
+          "interpretation": "Explicit advertised occupation: sworn surveyor and teacher; no employing institution inferred. Author clarification in credential_scope_review_2026-11-22.json.",
+          "identity_scope": "Own title attribution matches the retained literal metadata name; no cross-person authority disambiguation."
+        }
+      ]
+    }
+  }
+}

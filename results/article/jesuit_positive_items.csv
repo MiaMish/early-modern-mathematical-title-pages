@@ -1,0 +1,91 @@
+item_id,corpus,year,language,cities,source_reference
+35H84Y,other mathematical book,1642,Latin,Bologna,scripts/inputs/semantic_review.json#/items/35H84Y/decisions/jesuit_affiliation
+3WRC2Y,other mathematical book,1649,French,Paris,scripts/inputs/semantic_review.json#/items/3WRC2Y/decisions/jesuit_affiliation
+AWKSO4,other mathematical book,1642,French,Paris,scripts/inputs/semantic_review.json#/items/AWKSO4/decisions/jesuit_affiliation
+Amsterdam_1683,Elements,1683,Latin,Amsterdam,scripts/inputs/semantic_review.json#/items/Amsterdam_1683/decisions/jesuit_affiliation
+Amsterdam_1700,Elements,1700,French,Amsterdam,scripts/inputs/semantic_review.json#/items/Amsterdam_1700/decisions/jesuit_affiliation
+Amsterdam_1701b,Elements,1701,Latin,Amsterdam,scripts/inputs/semantic_review.json#/items/Amsterdam_1701b/decisions/jesuit_affiliation
+Antwerp_1645,Elements,1645,Latin,Antwerp,scripts/inputs/semantic_review.json#/items/Antwerp_1645/decisions/jesuit_affiliation
+Antwerp_1654,Elements,1654,Latin,Antwerp,scripts/inputs/semantic_review.json#/items/Antwerp_1654/decisions/jesuit_affiliation
+Antwerp_1665,Elements,1665,Latin,Antwerp,scripts/inputs/semantic_review.json#/items/Antwerp_1665/decisions/jesuit_affiliation
+Antwerp_1672,Elements,1672,Latin,Antwerp,scripts/inputs/semantic_review.json#/items/Antwerp_1672/decisions/jesuit_affiliation
+B80KIT,other mathematical book,1653,Italian,Bologna,scripts/inputs/semantic_review.json#/items/B80KIT/decisions/jesuit_affiliation
+Bamberg_1677,Elements,1677,Latin,Bamberg,scripts/inputs/semantic_review.json#/items/Bamberg_1677/decisions/jesuit_affiliation
+Bologna_1629,Elements,1629,Latin,Bologna,scripts/inputs/semantic_review.json#/items/Bologna_1629/decisions/jesuit_affiliation
+Brussels_1689,Elements,1689,Spanish,Brussels,scripts/inputs/semantic_review.json#/items/Brussels_1689/decisions/jesuit_affiliation
+Cambridge_1665,Elements,1665,Latin,Cambridge,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/jesuit_affiliation
+Cambridge_1703,Elements,1703,Latin,Cambridge,scripts/inputs/semantic_review.json#/items/Cambridge_1703/decisions/jesuit_affiliation
+Cologne_1591,Elements,1591,Latin,Cologne,scripts/inputs/semantic_review.json#/items/Cologne_1591/decisions/jesuit_affiliation
+Cologne_1607,Elements,1607,Latin,Cologne,scripts/inputs/semantic_review.json#/items/Cologne_1607/decisions/jesuit_affiliation
+Cologne_1607a,Elements,1607,Latin,Cologne,scripts/inputs/semantic_review.json#/items/Cologne_1607a/decisions/jesuit_affiliation
+Cologne_1627,Elements,1627,Latin,Cologne,scripts/inputs/semantic_review.json#/items/Cologne_1627/decisions/jesuit_affiliation
+DMOHT7,other mathematical book,1647,French,Paris,scripts/inputs/semantic_review.json#/items/DMOHT7/decisions/jesuit_affiliation
+Douai_1620,Elements,1620,Latin,Douai,scripts/inputs/semantic_review.json#/items/Douai_1620/decisions/jesuit_affiliation
+Douai_1625,Elements,1625,Latin,Douai,scripts/inputs/semantic_review.json#/items/Douai_1625/decisions/jesuit_affiliation
+Douai_1633,Elements,1633,Latin,Douai,scripts/inputs/semantic_review.json#/items/Douai_1633/decisions/jesuit_affiliation
+EJGRZN,other mathematical book,1671,French,Paris,scripts/inputs/semantic_review.json#/items/EJGRZN/decisions/jesuit_affiliation
+Frankfurt_1607,Elements,1607,Latin,Frankfurt,scripts/inputs/semantic_review.json#/items/Frankfurt_1607/decisions/jesuit_affiliation
+Frankfurt_1654,Elements,1654,Latin,Frankfurt,scripts/inputs/semantic_review.json#/items/Frankfurt_1654/decisions/jesuit_affiliation
+Frankfurt_1674,Elements,1674,Latin,Frankfurt,scripts/inputs/semantic_review.json#/items/Frankfurt_1674/decisions/jesuit_affiliation
+GD0NV0,other mathematical book,1631,Latin,Rome,scripts/inputs/semantic_review.json#/items/GD0NV0/decisions/jesuit_affiliation
+Graz_1636,Elements,1636,Latin,Graz,scripts/inputs/semantic_review.json#/items/Graz_1636/decisions/jesuit_affiliation
+Ingolstadt_1617,Elements,1617,Latin,Ingolstadt,scripts/inputs/semantic_review.json#/items/Ingolstadt_1617/decisions/jesuit_affiliation
+Innsbruck_1634,other mathematical book,1634,Latin,Innsbruck,scripts/inputs/semantic_review.json#/items/Innsbruck_1634/decisions/jesuit_affiliation
+London_1654,Elements,1654,Latin,London,scripts/inputs/semantic_review.json#/items/London_1654/decisions/jesuit_affiliation
+London_1685a,Elements,1685,English,London,scripts/inputs/semantic_review.json#/items/London_1685a/decisions/jesuit_affiliation
+London_1696,Elements,1696,English,London,scripts/inputs/semantic_review.json#/items/London_1696/decisions/jesuit_affiliation
+London_1703,Elements,1703,English,London,scripts/inputs/semantic_review.json#/items/London_1703/decisions/jesuit_affiliation
+Lyon_1660,Elements,1660,Latin,Lyon,scripts/inputs/semantic_review.json#/items/Lyon_1660/decisions/jesuit_affiliation
+Lyon_1669,Elements,1669,Latin,Lyon,scripts/inputs/semantic_review.json#/items/Lyon_1669/decisions/jesuit_affiliation
+Lyon_1672,Elements,1672,French,Lyon,scripts/inputs/semantic_review.json#/items/Lyon_1672/decisions/jesuit_affiliation
+Lyon_1674,Elements,1674,Latin,Lyon,scripts/inputs/semantic_review.json#/items/Lyon_1674/decisions/jesuit_affiliation
+Lyon_1675,Elements,1675,Latin,Lyon,scripts/inputs/semantic_review.json#/items/Lyon_1675/decisions/jesuit_affiliation
+Lyon_1690,Elements,1690,Latin,Lyon,scripts/inputs/semantic_review.json#/items/Lyon_1690/decisions/jesuit_affiliation
+Mainz_1611_1612,Elements,1611,Latin,Mainz,scripts/inputs/semantic_review.json#/items/Mainz_1611_1612/decisions/jesuit_affiliation
+MorisS-10-1,other mathematical book,1646,Latin,Lyon,scripts/inputs/semantic_review.json#/items/MorisS-10-1/decisions/jesuit_affiliation
+MorisS-13-4,other mathematical book,1646,Latin,Paris,scripts/inputs/semantic_review.json#/items/MorisS-13-4/decisions/jesuit_affiliation
+MorisS-18-1,other mathematical book,1651,Latin,Toulouse,scripts/inputs/semantic_review.json#/items/MorisS-18-1/decisions/jesuit_affiliation
+MorisS-18-4,other mathematical book,1660,Latin,Toulouse,scripts/inputs/semantic_review.json#/items/MorisS-18-4/decisions/jesuit_affiliation
+MorisS-3-1,other mathematical book,1637,French,Reims,scripts/inputs/semantic_review.json#/items/MorisS-3-1/decisions/jesuit_affiliation
+MorisS-3-2,other mathematical book,1643,Latin,Paris,scripts/inputs/semantic_review.json#/items/MorisS-3-2/decisions/jesuit_affiliation
+MorisS-3-3,other mathematical book,1656,Latin,Dijon,scripts/inputs/semantic_review.json#/items/MorisS-3-3/decisions/jesuit_affiliation
+MorisS-3-5,other mathematical book,1660,Latin,Paris,scripts/inputs/semantic_review.json#/items/MorisS-3-5/decisions/jesuit_affiliation
+MorisS-3-6,other mathematical book,1661,Latin,Dijon,scripts/inputs/semantic_review.json#/items/MorisS-3-6/decisions/jesuit_affiliation
+N1D1J1,other mathematical book,1646,Latin,Rome,scripts/inputs/semantic_review.json#/items/N1D1J1/decisions/jesuit_affiliation
+Oxford_1685,Elements,1685,English,Oxford,scripts/inputs/semantic_review.json#/items/Oxford_1685/decisions/jesuit_affiliation
+Oxford_London_1700,Elements,1700,English,London; Oxford,scripts/inputs/semantic_review.json#/items/Oxford_London_1700/decisions/jesuit_affiliation
+Padua_1694,Elements,1694,Latin,Padua,scripts/inputs/semantic_review.json#/items/Padua_1694/decisions/jesuit_affiliation
+Paris_1643,Elements,1643,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1643/decisions/jesuit_affiliation
+Paris_1643b,Elements,1643,Latin,Paris,scripts/inputs/semantic_review.json#/items/Paris_1643b/decisions/jesuit_affiliation
+Paris_1644a,Elements,1644,Latin,Paris,scripts/inputs/semantic_review.json#/items/Paris_1644a/decisions/jesuit_affiliation
+Paris_1654,Elements,1654,Latin,Paris,scripts/inputs/semantic_review.json#/items/Paris_1654/decisions/jesuit_affiliation
+Paris_1654a,Elements,1654,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1654a/decisions/jesuit_affiliation
+Paris_1661,other mathematical book,1661,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1661/decisions/jesuit_affiliation
+Paris_1677a,Elements,1677,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1677a/decisions/jesuit_affiliation
+Paris_1682,Elements,1682,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1682/decisions/jesuit_affiliation
+Paris_1683,Elements,1683,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1683/decisions/jesuit_affiliation
+Paris_1690,Elements,1690,French,Paris,scripts/inputs/semantic_review.json#/items/Paris_1690/decisions/jesuit_affiliation
+Rome_1574,Elements,1574,Latin,Rome,scripts/inputs/semantic_review.json#/items/Rome_1574/decisions/jesuit_affiliation
+Rome_1589,Elements,1589,Latin,Rome,scripts/inputs/semantic_review.json#/items/Rome_1589/decisions/jesuit_affiliation
+Rome_1603,Elements,1603,Latin,Rome,scripts/inputs/semantic_review.json#/items/Rome_1603/decisions/jesuit_affiliation
+Rome_1629,Elements,1629,Latin,Rome,scripts/inputs/semantic_review.json#/items/Rome_1629/decisions/jesuit_affiliation
+Rome_1655,Elements,1655,Latin,Rome,scripts/inputs/semantic_review.json#/items/Rome_1655/decisions/jesuit_affiliation
+TDJC06,other mathematical book,1612,Latin,Mainz,scripts/inputs/semantic_review.json#/items/TDJC06/decisions/jesuit_affiliation
+Valencia_1673,other mathematical book,1673,Latin,Valencia,scripts/inputs/semantic_review.json#/items/Valencia_1673/decisions/jesuit_affiliation
+Venice_1603,Elements,1603,Latin,Venice,scripts/inputs/semantic_review.json#/items/Venice_1603/decisions/jesuit_affiliation
+WWE4ON,Elements,1656,Latin,Leuven,scripts/inputs/semantic_review.json#/items/WWE4ON/decisions/jesuit_affiliation
+Würzburg_1661,Elements,1661,Latin,Würzburg,scripts/inputs/semantic_review.json#/items/Würzburg_1661/decisions/jesuit_affiliation
+X2T7PY,other mathematical book,1586,Latin,Rome,scripts/inputs/semantic_review.json#/items/X2T7PY/decisions/jesuit_affiliation
+YSF4K5,other mathematical book,1613,Latin,Antwerp,scripts/inputs/semantic_review.json#/items/YSF4K5/decisions/jesuit_affiliation
+ZGOHUR,other mathematical book,1581,Latin,Rome,scripts/inputs/semantic_review.json#/items/ZGOHUR/decisions/jesuit_affiliation
+ZQA6JR,Elements,1669,Latin,Rome,scripts/inputs/semantic_review.json#/items/ZQA6JR/decisions/jesuit_affiliation
+bib-138,other mathematical book,1641,Latin,Leuven,scripts/inputs/semantic_review.json#/items/bib-138/decisions/jesuit_affiliation
+bib-145,other mathematical book,1678,Spanish,Madrid,scripts/inputs/semantic_review.json#/items/bib-145/decisions/jesuit_affiliation
+bib-146,other mathematical book,1671,Spanish,Valencia,scripts/inputs/semantic_review.json#/items/bib-146/decisions/jesuit_affiliation
+bib-51,other mathematical book,1643,French,Paris,scripts/inputs/semantic_review.json#/items/bib-51/decisions/jesuit_affiliation
+bib-54,other mathematical book,1677,French,Paris,scripts/inputs/semantic_review.json#/items/bib-54/decisions/jesuit_affiliation
+bib-6,other mathematical book,1604,Latin,Rome,scripts/inputs/semantic_review.json#/items/bib-6/decisions/jesuit_affiliation
+bib-85,other mathematical book,1685,Italian,Bologna,scripts/inputs/semantic_review.json#/items/bib-85/decisions/jesuit_affiliation
+bib-86,other mathematical book,1664,Latin,Bologna,scripts/inputs/semantic_review.json#/items/bib-86/decisions/jesuit_affiliation
+bib-95,other mathematical book,1668,Latin,Cambridge,scripts/inputs/semantic_review.json#/items/bib-95/decisions/jesuit_affiliation
+bib-96,other mathematical book,1675,Latin,Caen,scripts/inputs/semantic_review.json#/items/bib-96/decisions/jesuit_affiliation

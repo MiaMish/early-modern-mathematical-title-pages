@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-21",
+  "authorization": "Author requested handling the dataset-agent source queue, then proceeding to source-based classification; broader section 2 metadata/inclusion work deferred. Identity/inclusion issues that directly affect a reviewed page remain material.",
+  "method": "Exact title-leaf visual reading; catalogue and access searches are provenance, not substitutes for inspection. No email/contact with libraries. No membership changes. Newly fetched images retained only in development review; no new release image permissions inferred.",
+  "items": {
+    "EW54CX": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "ew54cx_tp_sntjkc.png",
+        "image_sha256": "3ac86854dc0e38310cb53cdc25402b54d2236ff926ed12476e874c24d830dac8",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Corpus-reading follow-up: image/import are Nicandrus, Disce mori, sermons on Psalm 90 (Leipzig, Lamberg, 1599), whereas retained item short title/USTC 694066 identify Soli deo gloria, a geometry/perspective extract. Work-to-item association rejected; historical text retained only in research_inputs.json. This new conflict belongs to the dataset agent, outside the human assistant’s original 37."
+      },
+      "outcome": "resolved; corrected selected title transcription/witness",
+      "witness": {
+        "source_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+        "facsimile_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+        "image_url": "https://cdn.philasearch.com/A09454/E02483/0248300042b.jpg",
+        "leaf_reference": "Reiss & Sohn auction 230, lot 383, title-leaf photograph 0248300042b.jpg",
+        "image_sha256": "356dba11cdef9a08dc1dd310e59e3cfbe02fd36e1a003d64865d6ff6d11a8b02",
+        "edition_identity": "Printed Soli Deo Gloria / Extract der Geometriae vnnd Perspectiuae and M. D. XCIX agree with Pfinzing 1599 metadata/USTC 694066; author and printing place are catalogue attribution, not printed on this selected title. Auction colophon photograph separately confirms Nürnberg / Valentin Fuhrmann.",
+        "rights_statement": "No matching-copy reuse licence established for auction photograph; not redistributed in release.",
+        "rights_metadata_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+        "review_date": "2026-11-21",
+        "redistributed": false
+      },
+      "development_image": "review/source_queue_2026-11-21/images/pfinzing-b.jpg",
+      "reason": "Printed Soli Deo Gloria / Extract der Geometriae vnnd Perspectiuae and M. D. XCIX agree with Pfinzing 1599 metadata/USTC 694066; author and printing place are catalogue attribution, not printed on this selected title. Auction colophon photograph separately confirms Nürnberg / Valentin Fuhrmann."
+    },
+    "Leiden_1615": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "Leiden_1615_tp.png",
+        "image_sha256": "6603a4575b8a7bd2f14c7fa1c9083661b1090050d170ce99b1b6dbc574414298",
+        "notes": "Earlier identity-only comparison superseded by direct imprint reading: the imported text names Excudebat Georgius Abrahami A Marcße; the inspected 1615 leaf instead reads Apud Iacobum Marcum Bibliopolam. Same title/year does not settle printing or issue identity. Both image and original import are preserved as provenance, but current text and title-page assignments are withheld pending reconciliation. Dataset-agent case, outside the original human assignment."
+      },
+      "outcome": "resolved; corrected selected title transcription/witness",
+      "witness": {
+        "source_url": "https://archive.org/details/bub_gb_QdKVWNHxlF0C/page/n4/mode/2up",
+        "facsimile_url": "https://archive.org/details/bub_gb_QdKVWNHxlF0C/page/n4/mode/2up",
+        "image_url": "https://archive.org/download/bub_gb_QdKVWNHxlF0C/bub_gb_QdKVWNHxlF0C_jp2.zip/bub_gb_QdKVWNHxlF0C_jp2/bub_gb_QdKVWNHxlF0C_0004.jp2",
+        "leaf_reference": "Exact JP2 ZIP member bub_gb_QdKVWNHxlF0C_jp2/bub_gb_QdKVWNHxlF0C_0004.jp2 (scan leaf 4, not an assumed page-label mapping)",
+        "image_sha256": "d318e8d3fe0a3e0557af6645c814bc16ea52c8ce63e2d8797941ca9e33ab3fa5",
+        "edition_identity": "Independent Rome copy prints the same Ceulen title, translation initials, Marcus imprint and 1615 date as the local Leiden-library copy. Frozen bibliographic item has no publisher assignment. Imported Georgius/Marcße wording is unsupported on the identified title; corrected to the selected Marcus leaf, without asserting equivalence of hypothetical issues.",
+        "rights_statement": "IA metadata records Public Domain Mark 1.0; fetched corroborating image not redistributed in this pass.",
+        "rights_metadata_url": "https://archive.org/metadata/bub_gb_QdKVWNHxlF0C",
+        "review_date": "2026-11-21",
+        "redistributed": false
+      },
+      "development_image": "review/source_queue_2026-11-21/images/leiden-4.jp2",
+      "reason": "Independent Rome copy prints the same Ceulen title, translation initials, Marcus imprint and 1615 date as the local Leiden-library copy. Frozen bibliographic item has no publisher assignment. Imported Georgius/Marcße wording is unsupported on the identified title; corrected to the selected Marcus leaf, without asserting equivalence of hypothetical issues."
+    },
+    "London_1661": {
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "London_1661_tp.png",
+        "image_sha256": "49a8ec699390a07cb50ccce66bc13ef43895b43bf187db49fe91c431ad0d6694",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Further imprint check: imported wording names for Richard Tomlins, Sun and Bible in Pie-corner, while inspected leaf names for George Sawbridge, Bible upon Ludgate-hill. Same work/year does not establish identical printing/issue. Withheld pending reconciliation; no substitution of the inspected imprint into the imported copy claimed. Dataset-agent case, outside original human assignment."
+      },
+      "outcome": "resolved; corrected selected title transcription/witness",
+      "witness": {
+        "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/page/n0/mode/2up",
+        "facsimile_url": "https://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/page/n0/mode/2up",
+        "image_url": "https://archive.org/download/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2.zip/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0000.jp2",
+        "leaf_reference": "Exact JP2 ZIP member bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0000.jp2 (scan leaf 0, not an assumed page-label mapping)",
+        "image_sha256": "42e4a8ea80808292495916d4b7b8c4545c9386bd263bad788bb96027cac57cdf",
+        "edition_identity": "Second IA microfilm actually prints Richard Tomlins / Sun and Bible in Pie-corner / M DC LXI, agreeing with both frozen publisher metadata and imported text. Rejected first microfilm and local image print George Sawbridge and remain distinct witnesses.",
+        "rights_statement": "Historical public-domain text; scan metadata does not supply a copy-specific reuse licence. Fetched microfilm leaf not redistributed.",
+        "rights_metadata_url": "https://archive.org/metadata/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661",
+        "review_date": "2026-11-21",
+        "redistributed": false
+      },
+      "development_image": "review/source_queue_2026-11-21/images/london-tomlins-0.jp2",
+      "reason": "Second IA microfilm actually prints Richard Tomlins / Sun and Bible in Pie-corner / M DC LXI, agreeing with both frozen publisher metadata and imported text. Rejected first microfilm and local image print George Sawbridge and remain distinct witnesses."
+    },
+    "ustc-59": {
+      "outcome": "unresolved after renewed bounded search; withhold text, retain distinct item",
+      "previous_comparison": {
+        "status": "conflicting",
+        "image_filename": "ustc-59_tp.jpeg",
+        "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
+        "notes": "Do not merge. USTC crawler record 6001925 gives Paris, Michel Daniel, 1618, Bordeaux copy; attached leaf instead visibly prints Abraham Pacard. Work/author/year match does not establish issue identity. Withhold imported Pacard text for this Daniel-associated item pending an identified matching leaf or independent resolution of catalogue error. Dataset-agent follow-up, not reassigned to the human assistant. Review: scripts/inputs/duplicate_review.json#/cases/ustc-59. Original import preserved in research_inputs.json."
+      },
+      "current_catalogue": {
+        "id": 462448,
+        "status": "Publish",
+        "status_detail": "",
+        "type": "Book",
+        "sn": "6001925",
+        "heading": null,
+        "author_role_1": null,
+        "author_name_1": "Hues, Robert",
+        "author_role_2": null,
+        "author_name_2": null,
+        "author_role_3": "",
+        "author_name_3": "",
+        "author_role_4": "",
+        "author_name_4": "",
+        "author_role_5": "",
+        "author_name_5": "",
+        "author_role_6": "",
+        "author_name_6": "",
+        "author_role_7": "",
+        "author_name_7": "",
+        "author_role_8": "",
+        "author_name_8": "",
+        "std_title": "Traicté des globes et de leur usage traduict du latin de Robert Hues et augmenté par de plusieurs nottes & operations du compas de proportion par D. Henrion, mathematicien.",
+        "std_imprint": "Paris, Michel Daniel, 1618",
+        "std_colophon": "",
+        "country": "France",
+        "region": "France",
+        "place": "Paris",
+        "printer_name_1": "Daniel, Michel",
+        "printer_name_2": "",
+        "printer_name_3": "",
+        "printer_name_4": "",
+        "year": "1618",
+        "format": "8°",
+        "pagination": "pp. [8] 184",
+        "signatures": "a4 A-L8 M4",
+        "fingerprint_LOC": "",
+        "fingerprint_STCN": "",
+        "classification_1": "Mathematics",
+        "classification_2": null,
+        "classification_3": null,
+        "classification_4": null,
+        "language_1": "French",
+        "language_2": null,
+        "language_3": null,
+        "language_4": null,
+        "female_author": 0,
+        "female_printer": 0,
+        "created_by": "",
+        "updated_by": "",
+        "created_at": null,
+        "updated_at": null
+      },
+      "copies": [
+        {
+          "id": 924697,
+          "shelfmark": "",
+          "name": "Bibliothèque municipale",
+          "city": "Bordeaux",
+          "country": "France",
+          "icon": "country-flags/fr.png"
+        }
+      ],
+      "catalogue_url": "https://www.ustc.ac.uk/editions/6001925",
+      "catalogue_response_sha256": "e27572262ed3245bbc95d08856f1e8748434e169c85eff8ae5050292b290be6e",
+      "reason": "Live USTC continues to identify Michel Daniel, Paris 1618, Bordeaux copy without shelfmark and no digitisation. General and institutional-domain searches plus exact-date IA search yielded no identified Daniel leaf. The inspected Gallica and IA/secondary leads concern Pacard. No merge or printing substitution justified.",
+      "next_evidence_needed": "Identified Bordeaux copy/title photograph or an independent catalogue correction; no library contact sent."
+    },
+    "bib-247": {
+      "outcome": "clarified di and corrected el primo by re-reading exact BEIC leaf",
+      "previous_transcription": "Chi de arte mathematiche ha piacere\nChe tengon di certeça ultimo grado\nAvanti che [ol?] quelle tenti el vado\nVogli la presente opera vedere\nPer questa lui potra certo sapere\nSe error sara nel calculo notado\nPer questa esser potra certificado\nA formar conti di tute maniere\nA merchadanti mostra vtilitade\nFara la presente opera e a fatori\nDara in far conti gran facilitade\nPer questa vederan tutti li errori\nE de i quaterni soi la veritade\nDanari acquisterano e grandi honori\nIn la patria e de fuori\nSapran far le rason de tutte gente\nPer le figure che son qui depente",
+      "transcription": "Chi de arte mathematiche ha piacere\nChe tengon di certeça el primo grado\nAvanti che di quelle tenti el vado\nVogli la presente opera vedere\nPer questa lui potra certo sapere\nSe error sara nel calculo notado\nPer questa esser potra certificado\nA formar conti di tute maniere\nA merchadanti mostra vtilitade\nFara la presente opera e a fatori\nDara in far conti gran facilitade\nPer questa vederan tutti li errori\nE de i quaterni soi la veritade\nDanari acquisterano e grandi honori\nIn la patria e de fuori\nSapran far le rason de tutte gente\nPer le figure che son qui depente",
+      "source_url": "https://preserver.beic.it/delivery/DeliveryManagerServlet?dps_pid=IE8024697",
+      "image_url": "https://preserver.beic.it/delivery/DeliveryManagerServlet?dps_func=download&dps_pid=FL8024737",
+      "leaf_reference": "BEIC FL8024737, labelled Inc.: Chi de arte matematiche ha piacere …",
+      "image_sha256": "09cc75f3d9d7ce84209065b7cb37cb84ef38a45246d27bcb66580bca549505d5",
+      "development_image": "review/source_queue_2026-11-21/images/bib247-FL8024737.jpg",
+      "qualification": "Secondary transcription of the poem in Smith’s Rara arithmetica corroborates the reading di, but its differently spelled later-edition quotation is not substituted wholesale. Printed prefatory verse remains the selected author-accepted title surrogate; no title-leaf imprint/date inferred."
+    }
+  },
+  "requests": [
+    {
+      "name": "ustc-694066",
+      "url": "https://www.ustc.ac.uk/editions/694066",
+      "final_url": "https://www.ustc.ac.uk/editions/694066",
+      "bytes": 35784
+    },
+    {
+      "name": "ustc-6001925",
+      "url": "https://www.ustc.ac.uk/editions/6001925",
+      "final_url": "https://www.ustc.ac.uk/editions/6001925",
+      "bytes": 33735
+    },
+    {
+      "name": "bvb",
+      "url": "https://bvbm1.bib-bvb.de/webclient/DeliveryManager?pid=162690&custom_att_2=simple_viewer",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "name": "pfinzing",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Soli+deo+gloria%29+AND+year%3A1599&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "final_url": "https://archive.org/advancedsearch.php?q=title%3A%28Soli+deo+gloria%29+AND+year%3A1599&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "bytes": 254
+    },
+    {
+      "name": "euclid1661",
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28Euclid%29+OR+title%3A%28Euclids%29%29+AND+year%3A1661&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "final_url": "https://archive.org/advancedsearch.php?q=%28title%3A%28Euclid%29+OR+title%3A%28Euclids%29%29+AND+year%3A1661&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "bytes": 274
+    },
+    {
+      "name": "ceulen1615",
+      "url": "https://archive.org/advancedsearch.php?q=creator%3A%28Ceulen%29+AND+year%3A1615&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "final_url": "https://archive.org/advancedsearch.php?q=creator%3A%28Ceulen%29+AND+year%3A1615&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "bytes": 831
+    },
+    {
+      "name": "hues1618",
+      "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28Hues%29+OR+creator%3A%28Henrion%29%29+AND+year%3A1618&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "final_url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28Hues%29+OR+creator%3A%28Henrion%29%29+AND+year%3A1618&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title",
+      "bytes": 277
+    }
+  ],
+  "search_results": {
+    "pfinzing": "Live USTC 694066 and catalogue copies confirmed. BVB facsimile timed out; persistent identifier had certificate-host mismatch. Auction primary title photograph and colophon photograph inspected instead.",
+    "london": "Two exact IA microfilms compared: _1661_0 is Sawbridge and rejected; _1661 is Tomlins and accepted. Frozen publisher metadata checked.",
+    "leiden": "IA Rome-copy metadata and exact scan leaf 4 visually inspected against local Leiden-library leaf; title and Marcus 1615 imprint agree.",
+    "bib247": "BEIC viewer and exact download for FL8024737 inspected; original attachment is same physical leaf.",
+    "deferred_metadata": "Broad metadata completion and corpus-inclusion review deferred by author; no record marked complete or removed merely to avoid an unresolved source."
+  }
+}

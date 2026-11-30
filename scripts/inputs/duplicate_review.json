@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-21",
+  "reviewer": "dataset agent; excludes the human assistant’s original 53 cases",
+  "cases": {
+    "ustc-27": {
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k887117s",
+      "image_filename": "ustc-27_tp.jpeg",
+      "image_sha256": "f7b5befdef69336dec62bc9fa6a14a39842d240ed04bbd784425981b54d0d385",
+      "image_redistributed": false,
+      "rights": "No unambiguous redistribution permission recorded for this copy; image inspected but not copied into package.",
+      "catalogue_identifiers": "6032117",
+      "catalogue_snapshot_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6032117",
+      "searches": [
+        {
+          "url": "https://www.ustc.ac.uk/editions/6032117",
+          "result": "Web access failed; no current catalogue claim inferred."
+        },
+        {
+          "url": "https://ustc.ac.uk/editions/6032117",
+          "result": "Web access failed; no current catalogue claim inferred."
+        }
+      ],
+      "outcome": "Same Saradin, Paris, 1632 primary title as ustc-52; both links identify the same Gallica witness and images are byte-identical. Merge research records under ustc-27."
+    },
+    "ustc-52": {
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k887117s",
+      "image_filename": "ustc-52_tp.jpeg",
+      "image_sha256": "f7b5befdef69336dec62bc9fa6a14a39842d240ed04bbd784425981b54d0d385",
+      "image_redistributed": false,
+      "rights": "No unambiguous redistribution permission recorded for this copy; image inspected but not copied into package.",
+      "catalogue_identifiers": "",
+      "catalogue_snapshot_reference": "",
+      "searches": [],
+      "outcome": "Duplicate of ustc-27; no distinct work, issue, volume or title-leaf evidence. Preserve alias and source rows."
+    },
+    "ustc-33": {
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k107841b",
+      "image_filename": "ustc-33_tp.jpeg",
+      "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
+      "image_redistributed": false,
+      "rights": "No unambiguous redistribution permission recorded for this copy; image inspected but not copied into package.",
+      "catalogue_identifiers": "6017044",
+      "catalogue_snapshot_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6017044",
+      "searches": [
+        {
+          "url": "https://www.ustc.ac.uk/editions/6017044",
+          "result": "Web access failed; no current catalogue claim inferred."
+        },
+        {
+          "url": "https://ustc.ac.uk/editions/6017044",
+          "result": "Web access failed; no current catalogue claim inferred."
+        }
+      ],
+      "outcome": "Matching Pacard title, Paris 1618. USTC crawler record 6017044 gives Pacard and copies in BnF, Mazarine and Illinois. Retain separately from catalogue-described Daniel issue."
+    },
+    "ustc-59": {
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k107841b",
+      "image_filename": "ustc-59_tp.jpeg",
+      "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
+      "image_redistributed": false,
+      "rights": "No unambiguous redistribution permission recorded for this copy; image inspected but not copied into package.",
+      "catalogue_identifiers": "6001925",
+      "catalogue_snapshot_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6001925",
+      "searches": [
+        {
+          "url": "https://www.ustc.ac.uk/editions/6001925",
+          "result": "Web access failed; no current catalogue claim inferred."
+        },
+        {
+          "url": "https://ustc.ac.uk/editions/6001925",
+          "result": "Web access failed; no current catalogue claim inferred."
+        }
+      ],
+      "outcome": "Do not merge. USTC crawler record 6001925 gives Paris, Michel Daniel, 1618, Bordeaux copy; attached leaf instead visibly prints Abraham Pacard. Work/author/year match does not establish issue identity. Withhold imported Pacard text for this Daniel-associated item pending an identified matching leaf or independent resolution of catalogue error.",
+      "additional_searches": [
+        {
+          "query": "\"Hues\" \"1618\" \"Michel Daniel\"",
+          "result": "No identified matching Daniel title leaf obtained; generic Pacard/biographical results do not resolve this issue."
+        },
+        {
+          "query": "\"Traicté des globes\" \"Bordeaux\"",
+          "result": "No identified matching Daniel title leaf obtained; generic Pacard/biographical results do not resolve this issue."
+        },
+        {
+          "query": "\"Traicté des globes\" \"6001925\"",
+          "result": "No identified matching Daniel title leaf obtained; generic Pacard/biographical results do not resolve this issue."
+        }
+      ],
+      "lead": "Bibliothèque municipale de Bordeaux copy in retained USTC 6001925 export; no shelfmark supplied. Distinction may be an issue or a catalogue error; not resolved by the Pacard scan."
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "version": "euclid-use-1",
+  "date": "2026-11-23",
+  "status": "nine functions requested by author; item readings by Codex, not independent human double coding",
+  "scope": "Active other mathematical book items with existing tp_euclid_named=yes only. Printed named portrait labels and diagram citations qualify under existing author naming policy.",
+  "unit": "Each item’s own selected title leaf; retained reprints counted separately.",
+  "namespace": "euclid_use_",
+  "allowed_values": [
+    "yes",
+    "no",
+    "uncertain",
+    "unassessed"
+  ],
+  "rules": [
+    "Functions overlap. No assignment is inherited from another edition.",
+    "No means no qualifying function supported by the available complete title text and explicitly referenced prior leaf evidence; it is not historical absence from the whole book.",
+    "Bare naming can leave all nine functions negative. Preserve unresolved interpretations and evidence limits.",
+    "This pass reads existing transcriptions and source-located review records; it does not claim new image inspection, transcription or source verification.",
+    "Every yes/uncertain requires literal wording or an explicitly attributed image-only prior record; aligned wording has Unicode code-point offsets.",
+    "Population is restricted: no rows for Elements, held records or other items not explicitly naming Euclid. Outside-scope missing rows are not negatives."
+  ],
+  "categories": [
+    {
+      "category_id": "euclid_use_authority",
+      "label": "Authority",
+      "definition": "Euclid supplies credibility or an authoritative standard.",
+      "exclusions": "Naming Euclid or drawing on him alone is insufficient. Explicit warrant, commendation, rule-following as a standard, or a labelled exemplar portrait qualifies; record iconographic subtype.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_foundation",
+      "label": "Foundation",
+      "definition": "Euclid provides principles or prerequisites for another mathematical or educational project.",
+      "exclusions": "Do not infer this from the title Elements or from a Euclidean text/commentary being the primary object. An explicit source basis or introductory role qualifies.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_methodological_model",
+      "label": "Methodological model",
+      "definition": "Euclidean proof, procedure or order is expressly adopted as a model.",
+      "exclusions": "A new method applied to Euclid is not automatically adoption of Euclid’s method. Generic demonstration claims are insufficient.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_extraction_incorporation",
+      "label": "Extraction or incorporation",
+      "definition": "Particular Euclidean books, propositions or passages are advertised as selected, drawn upon or incorporated.",
+      "exclusions": "Merely naming a book as an interpretive target is insufficient. A generic source derivation can qualify when reuse is explicit, without claiming literal verbatim copying.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_practical_foundation",
+      "label": "Practical foundation",
+      "definition": "Euclid is explicitly connected to practical geometry, measuring, surveying, arts, instruments or other applications.",
+      "exclusions": "Co-occurrence of a practical subject and an unconnected Euclid name/portrait is insufficient. Do not infer actual use.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_reorganization",
+      "label": "Reorganization",
+      "definition": "Euclidean material is explicitly rearranged or integrated into a new mathematical system, synthesis or curriculum.",
+      "exclusions": "A new title, brief method or multiple accompanying works alone is insufficient. Explicit new order, integrated synthesis or synoptic recasting qualifies.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_correction_contestation",
+      "label": "Correction or contestation",
+      "definition": "Euclid’s text, treatment or identifiable procedure is expressly corrected, challenged or replaced.",
+      "exclusions": "Correction of another text, defense of translators, or criticism of other mathematicians does not qualify automatically. Record the target.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_interpretation",
+      "label": "Interpretation",
+      "definition": "Euclid is the stated object of commentary, explanation, exposition or interpretive assistance.",
+      "exclusions": "Mere attribution, translation or proof advertisement alone is insufficient. Record when the object is commentary on Euclid rather than Euclid’s own wording.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    },
+    {
+      "category_id": "euclid_use_accompanying_work",
+      "label": "Accompanying work",
+      "definition": "A Euclidean work or separately identified Euclidean treatment is advertised as a distinct included text.",
+      "exclusions": "Record attributed_work versus derived_treatment. An appended work by another author on an unrelated topic, or a primary Euclidean text alone, does not qualify. This does not establish physical binding.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ]
+    }
+  ]
+}

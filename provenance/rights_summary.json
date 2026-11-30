@@ -1,0 +1,29 @@
+{
+  "transcription_groups": {
+    "other_import_exact_origin_not_documented": 580,
+    "explicit_new_study_transcription": 7,
+    "EiP_associated_import_exact_origin_not_proven": 196,
+    "author_verified_EiP_text": 22
+  },
+  "active_transcription_groups": {
+    "other_import_exact_origin_not_documented": 540,
+    "explicit_new_study_transcription": 7,
+    "EiP_associated_import_exact_origin_not_proven": 193,
+    "author_verified_EiP_text": 22
+  },
+  "unknown_selected_text_rights": 798,
+  "active_unknown_selected_text_rights": 755,
+  "source_copy_rights": {
+    "unclear": 1127,
+    "permitted": 111
+  },
+  "bundled_image_files": 25,
+  "validated_exact_copy_rights": 200,
+  "source_level_review": "provenance/SOURCE_RIGHTS.json",
+  "author_confirmed_import_version": "May 2025, version 2",
+  "author_confirmed_other_transcriptions": "Non-EiP title-page texts independently transcribed from historical facsimiles during the study",
+  "unresolved_source_level_questions": [
+    "USTC metadata reuse basis"
+  ],
+  "rights_inference": "Source-level licences and author provenance confirmations are explicit. Historical unknown fields are retained, not 798 separate unresolved permissions. No new image rights or blanket third-party licence inferred."
+}

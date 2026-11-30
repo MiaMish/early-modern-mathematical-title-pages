@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-22",
+  "reason": "Fill four formerly blank comparison image-digest slots from already preserved and independently inspected own-leaf review witnesses; no new source or semantic reading inferred.",
+  "items": {
+    "2BRI1Z": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      },
+      "review_witness": {
+        "source_url": "https://archive.org/details/tractecontaining00loma",
+        "facsimile_url": "https://archive.org/details/tractecontaining00loma/page/n4/mode/1up",
+        "image_filename": "2BRI1Z_getty_page4.jpg",
+        "image_sha256": "f5d5e9bef7737876b047a3741c28ff5381af41204dbfd2c993fd7281dde54ac0",
+        "review_reference": "scripts/inputs/source_comparison.json#/items/2BRI1Z",
+        "visual_method": "Whole identified title leaf read using contact display and individual images as needed; no representative inheritance.",
+        "image_redistributed": false
+      }
+    },
+    "Venice_1647": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      },
+      "review_witness": {
+        "source_url": "https://www.google.com/books/edition/Euclidis_Elementorum_libri_6/NSkQw6sAyUoC",
+        "facsimile_url": "https://www.google.com/books/edition/Euclidis_Elementorum_libri_6/NSkQw6sAyUoC",
+        "image_filename": "Venice_1647_frontispiece.png",
+        "image_sha256": "40c8112b85a54142db7ba1751f2c638d4fb4211b2b308acaf6f66144fcb25279",
+        "visual_method": "Own exact witness directly inspected in a legible contact display; enlarged individually as needed. Image digest checked. No inheritance.",
+        "image_redistributed": false,
+        "review_reference": "scripts/inputs/source_comparison.json#/items/Venice_1647"
+      }
+    },
+    "WNYVAP": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      },
+      "review_witness": {
+        "source_url": "https://archive.org/details/ned-kbn-all-00003592-001",
+        "facsimile_url": "https://archive.org/details/ned-kbn-all-00003592-001/page/n7/mode/1up",
+        "image_filename": "WNYVAP_ia_page7.jpg",
+        "image_sha256": "6d5b363176e8a7afe4f0bb22ee299c1b198143afc678e73c308dedabd7119995",
+        "visual_method": "Own exact witness directly inspected in a legible contact display; enlarged individually as needed. Image digest checked. No inheritance.",
+        "image_redistributed": false,
+        "review_reference": "scripts/inputs/source_comparison.json#/items/WNYVAP"
+      }
+    },
+    "bib-90": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "",
+        "image_sha256": "",
+        "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      },
+      "review_witness": {
+        "source_url": "https://cnum.cnam.fr/pgi/redir.php?ident=4RESPA8.1",
+        "facsimile_url": "https://cnum.cnam.fr/CGI/fpage.cgi?4RESPA8.1/1/100/97/0/0",
+        "image_filename": "bib-90_tp.png",
+        "image_sha256": "daf1ca56eab833e95d3498cac03ec905a55bbb2ff584f53b3dcc224472b4ee84",
+        "visual_method": "Own exact witness directly inspected in a legible contact display; enlarged individually as needed. Image digest checked. No inheritance.",
+        "image_redistributed": false,
+        "review_reference": "scripts/inputs/source_comparison.json#/items/bib-90"
+      }
+    }
+  }
+}

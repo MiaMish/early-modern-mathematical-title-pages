@@ -1,0 +1,630 @@
+{
+  "date": "2026-11-22",
+  "source": "Bounded consistency review of concrete wording under settled author decisions; own images reinspected.",
+  "category_patches": {
+    "Venice_1569": {
+      "previous_decisions": {
+        "philological_method": {
+          "value": "uncertain",
+          "rationale": "Two translations are named as a basis, but comparison/collation is not explicitly asserted; distinguish source plurality from a specified textual-critical operation.",
+          "evidence": {
+            "wording": "SECONDO LE DVE TRADOTTIONI",
+            "locator": "Exact item transcription span checked against title leaf.",
+            "alignment_status": "aligned",
+            "start_offset": 208,
+            "end_offset": 234
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "9a062f17d6b39874996c727086fb29e4f4483e6369a0dbf94c28e9c75415cda8",
+        "transcription_sha256": "9e1b702338b563134726796b97b3bc39bda61e930d4bc5fc3843d958f555fbf7",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "philological_method": {
+            "value": "yes",
+            "rationale": "Author-approved two-translation basis explicitly advertised as procedure for restoring Euclid’s integrity. Exact own leaf confirms wording; no inherited printing reading.",
+            "evidence": {
+              "wording": "SECONDO LE DVE TRADOTTIONI",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 208,
+              "end_offset": 234
+            }
+          }
+        }
+      }
+    },
+    "Venice_1565": {
+      "previous_decisions": {
+        "philological_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Two translations identify source versions without explicit collation/variant procedure. Not a paired-language promise. No ancient form inferred beyond explicit integrity restoration.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "e97abad09663cb8e6fb69c2436c826b205fc8d57a2e0e6b5fc70010c565e59ec",
+        "transcription_sha256": "43cabbe3a6c8c1d5336a43db39d73548678caaeb818eebcd91783fcd51839f74",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "philological_method": {
+            "value": "yes",
+            "rationale": "Author-approved two-translation basis explicitly advertised as procedure for restoring Euclid’s integrity. Exact own leaf confirms wording; no inherited printing reading.",
+            "evidence": {
+              "wording": "SECONDO LE DVE TRADOTTIONI",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 200,
+              "end_offset": 226
+            }
+          }
+        }
+      }
+    },
+    "Venice_1586": {
+      "previous_decisions": {
+        "philological_method": {
+          "value": "no",
+          "rationale": "Own complete legible printed title leaf inspected; no qualifying claim under this category. Two translations identify source versions without explicit collation/variant procedure. Not a paired-language promise. No ancient form inferred beyond explicit integrity restoration.",
+          "evidence": {
+            "locator": "Whole selected printed title leaf visually read, 22 November 2026; manuscript marks, library stamps and printer-device wording excluded."
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "4daea1ebe397d6bedf666631a9523cc1e7de17f30cd8d65c32a51bfe6d3ace4d",
+        "transcription_sha256": "e33f00d23f266f717461b0aab0af0c5bf19a1c89747543b11ec154d754e5d00b",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "philological_method": {
+            "value": "yes",
+            "rationale": "Author-approved two-translation basis explicitly advertised as procedure for restoring Euclid’s integrity. Exact own leaf confirms wording; no inherited printing reading.",
+            "evidence": {
+              "wording": "SECONDO LE DVE TRADOTTIONI",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 206,
+              "end_offset": 232
+            }
+          }
+        }
+      }
+    },
+    "Leipzig_1549": {
+      "previous_decisions": {
+        "bilingual_presentation": {
+          "value": "uncertain",
+          "rationale": "Greek and Latin title headings do not unequivocally advertise paired-language text presentation.",
+          "evidence": {
+            "wording": "Εuκλείδου στοιχείων βιβλία Eξ",
+            "start_offset": 0,
+            "end_offset": 29,
+            "locator": "Exact item transcription span checked against the identified title leaf."
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "4106450bb800544581345931e5bb99e368c704f19557c81ab7d2f11a722b640b",
+        "transcription_sha256": "5442f4d3ef22ac85481e8f8b57bd4f9c56e7f2a51daff231d046e6e891dd261b",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "bilingual_presentation": {
+            "value": "yes",
+            "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+            "evidence": {
+              "wording": "Εuκλείδου στοιχείων βιβλία Eξ. EVCLIDIS ELEMENTORVM GEOMETRICORVM LIBRI SEX",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 0,
+              "end_offset": 75
+            }
+          }
+        }
+      }
+    },
+    "Leipzig_1577": {
+      "previous_decisions": {
+        "bilingual_presentation": {
+          "value": "uncertain",
+          "rationale": "Greek title heading plus Latin heading/translation claim does not clearly promise both texts.",
+          "evidence": {
+            "wording": "Εuκλείδου στοιχείων βίβλια Eξ",
+            "start_offset": 0,
+            "end_offset": 29,
+            "locator": "Exact item transcription span checked against the identified title leaf."
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "0da772e7c6a674545dd1fbba8cbedad4767edded3b9eac0ca228e0bcf89429f7",
+        "transcription_sha256": "dabd7bf4dbff3cf2445c62afc8f709e4af8316d64dac80f355b91579f0e67fb8",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "bilingual_presentation": {
+            "value": "yes",
+            "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+            "evidence": {
+              "wording": "Εuκλείδου στοιχείων βίβλια Eξ. EVCLIDIS ELEMENTORVM GEOMETRICORVM LIBRI SEX",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 0,
+              "end_offset": 75
+            }
+          }
+        }
+      }
+    },
+    "London_1620": {
+      "previous_decisions": {
+        "bilingual_presentation": {
+          "value": "uncertain",
+          "rationale": "Greek and Latin title wording is not itself an explicit bilingual-presentation claim.",
+          "evidence": {
+            "wording": "ΕΥΚΛΕΙΔΟΥ",
+            "start_offset": 0,
+            "end_offset": 9,
+            "locator": "Exact item transcription span checked against the identified title leaf."
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "ee41e8038d90095bda1cb3318ba035c9d32b882152aac61c9d9462ce44deda0f",
+        "transcription_sha256": "5b5f5a9d0d74e1f76d1b7b0aba7b490098597fa347ecce199abd7fb495f0b33b",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "bilingual_presentation": {
+            "value": "yes",
+            "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+            "evidence": {
+              "wording": "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ἕγ. ELEMENTORVM EVCLIDIS LIBRI TREDECIM.",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 0,
+              "end_offset": 67
+            }
+          }
+        }
+      }
+    },
+    "GDC2CP": {
+      "previous_decisions": {
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Selected title scope inspected; no qualifying claim under the approved definition.",
+          "evidence": {
+            "locator": "Whole selected title leaf and imprint; exclude separate frontispiece/dedication, handwriting, stamps and printer-device slogans. "
+          }
+        }
+      },
+      "new_reading": {
+        "image_sha256": "c681d284555e62e9aad99577010e692659b80dde490a168b134cd976b10cb745",
+        "transcription_sha256": "40e064e8ac4f4c5c8292f9a84c0520c8403e16a7cacf15b11da52936a460a980",
+        "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+        "decisions": {
+          "bilingual_presentation": {
+            "value": "yes",
+            "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+            "evidence": {
+              "wording": "ΑΡΧΙΜΗΔΟΥΣ\nΠΑΝΤΑ ΣΩΖΟΜΕΝΑ.\nARCHIMEDIS OPERA\nQVAE EXTANT.",
+              "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+              "start_offset": 0,
+              "end_offset": 56
+            }
+          }
+        }
+      }
+    }
+  },
+  "transcription_repairs": {
+    "bib-171": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "bib-171_tp.png",
+        "image_sha256": "8d521f048fda9abd0bca25ccd070104bcc9c945a8099ade535250f5e413b09b5",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      },
+      "previous_transcription": "Opera Ioannis Fernelii Augn.\nhæc in se habent.\n\nQuadratum sapientiæ: continens in se septem\nartes liberales veterum.\nCirculos biblic. iiii. in quibus metaphysica\nmosaica.\nCommentaria horum.\nAd hœc / libri rubrica inferius\nsignati: necessarii sunt.\n\nGrammatica\nLogica\nRhetorica\nMonastica\nOeconomic\nPolitica\nAlcarithmus subalternus\nArithmetica\nGeometria\nPerspectiva subalterna\nMusica\nAstronomia\nGeographia\nPhysica\nMedicina subalterna\nMetaphysica\n\ndon. alex. gua. lasca. Poetc\nnouus\nboetius\nboetius\npetrus iacobi\nboetius ephemerides\nptolemeus Historiæ\ndioscorides\nbibliaum triplex\naa i.\n",
+      "previous_review": {
+        "item_id": "bib-171",
+        "year": "1515",
+        "languages": "Latin",
+        "source_comparison_status": "matched",
+        "witness": {
+          "source_url": "https://www.google.com/books/edition/Opera_Ioannis_Foenisecae_Aug_uste_n_sis/UxWGGm9pWVIC",
+          "facsimile_url": "https://www.google.com/books/edition/Opera_Ioannis_Foenisecae_Aug_uste_n_sis/UxWGGm9pWVIC",
+          "image_filename": "bib-171_tp.png",
+          "image_sha256": "8d521f048fda9abd0bca25ccd070104bcc9c945a8099ade535250f5e413b09b5",
+          "visual_method": "Own exact witness directly inspected in a legible contact display; enlarged individually as needed. Image digest checked. No inheritance.",
+          "image_redistributed": false,
+          "review_reference": "scripts/inputs/source_comparison.json#/items/bib-171"
+        },
+        "transcription_sha256": "3462c268486fb54c8a9cbcbd4ddba3e57068b5d2305b567957f47b04ca0893b1",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "yes",
+            "rationale": "Commentaries expressly advertised.",
+            "evidence": {
+              "wording": "Commentaria horum",
+              "locator": "Own identified printed title leaf, read visually with full transcription.",
+              "start_offset": 171,
+              "end_offset": 188
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "addition": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "yes",
+            "rationale": "Necessity of referenced books expressly stated.",
+            "evidence": {
+              "wording": "necessarii sunt",
+              "locator": "Own identified printed title leaf, read visually with full transcription.",
+              "start_offset": 231,
+              "end_offset": 246
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "audience": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Own leaf reads Ioannis Foenisecae, not imported Fernelii; root informed. Mathematical subjects include arithmetic/geometry/music/astronomy among liberal arts.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "8d521f048fda9abd0bca25ccd070104bcc9c945a8099ade535250f5e413b09b5",
+          "notes": "Both active methods independently assessed from own leaf under author clarifications."
+        },
+        "review_date": "2026-11-22",
+        "review_agent": "parallel_b",
+        "integration_reference": "scripts/inputs/parallel_review_integration_2026-11-22.json"
+      },
+      "old_sha256": "3462c268486fb54c8a9cbcbd4ddba3e57068b5d2305b567957f47b04ca0893b1",
+      "exact_new_text": "Opera Ioannis Foenisecae Augn.\nhæc in se habent.\n\nQuadratum sapientiæ: continens in se septem\nartes liberales veterum.\nCirculos biblic. iiii. in quibus metaphysica\nmosaica.\nCommentaria horum.\nAd hœc / libri rubrica inferius\nsignati: necessarii sunt.\n\nGrammatica\nLogica\nRhetorica\nMonastica\nOeconomic\nPolitica\nAlcarithmus subalternus\nArithmetica\nGeometria\nPerspectiva subalterna\nMusica\nAstronomia\nGeographia\nPhysica\nMedicina subalterna\nMetaphysica\n\ndon. alex. gua. lasca. Poetc\nnouus\nboetius\nboetius\npetrus iacobi\nboetius ephemerides\nptolemeus Historiæ\ndioscorides\nbibliaum triplex\naa i.\n",
+      "new_sha256": "eb90dbf887d3550c9c31840175534da4fe8a4048daa3681d5960141506fd9780",
+      "witness_sha256": "8d521f048fda9abd0bca25ccd070104bcc9c945a8099ade535250f5e413b09b5",
+      "reason": "Own printed name normalized from Fœnisecæ to Foenisecae; minimal correction only."
+    },
+    "ustc-9": {
+      "previous_comparison": {
+        "status": "matched",
+        "image_filename": "ustc-26_tp.jpeg",
+        "image_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
+        "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+      },
+      "previous_transcription": "ARITHMETIQVE\nLOGARITHMETIQVE,\nOV\nLa Construćtion & Vſage des Ta-\nbles Logarithmetiques.\nPar le moyen deſquelles, multiplication ſe\nfait par addition, diuiſion par ſou-\nſtraction, l’extraction de la racine quar-\nrée par bipartition, & de la racine cu-\nbique par tripartition, &c. Finalement la\nregle de trois, & la reſolution des trian-\ngles tant rectilignes que ſpheriques par\naddition & ſouſtraction.\nPar Edmond VVingate,\nGentil-homme Anglois.\nEn la page ſuiuante vous verrez le con-\ntenté de ce qu'naus auons adiouſté.\n\nA PARIS,\nChez MATTHIEV MONDIERE,\nen l'Iſle du Palais, ruë de Har-\nlay, aux deux Viperes.\nM. DC. XXVI.\n",
+      "previous_review": {
+        "item_id": "ustc-9",
+        "year": "1626",
+        "languages": "French",
+        "source_comparison_status": "matched",
+        "witness": {
+          "source_url": "https://search.proquest.com/docview/2090301422",
+          "facsimile_url": "https://search.proquest.com/docview/2090301422",
+          "image_filename": "ustc-26_tp.jpeg",
+          "image_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
+          "visual_method": "Own exact witness directly inspected in a legible contact display; enlarged individually as needed. Image digest checked. No inheritance.",
+          "image_redistributed": false,
+          "review_reference": "scripts/inputs/source_comparison.json#/items/ustc-9"
+        },
+        "transcription_sha256": "e41a79fed03dcd7f30eb3668d3f00a2aec3e0eaa1793986aa3dc78a4e82d291c",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "addition": {
+            "value": "yes",
+            "rationale": "Added material expressly signposted.",
+            "evidence": {
+              "wording": "auons adiouſté",
+              "locator": "Own identified printed title leaf, read visually with full transcription.",
+              "start_offset": 505,
+              "end_offset": 519
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Mathematical arithmetic/triangle tasks without external practical application.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "audience": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Logarithmic arithmetic/triangle solution numerical tabular procedure, no explicit algebraic/symbolic notation.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
+          "notes": "Both active methods independently assessed from own leaf under author clarifications."
+        },
+        "review_date": "2026-11-22",
+        "review_agent": "parallel_b",
+        "integration_reference": "scripts/inputs/parallel_review_integration_2026-11-22.json"
+      },
+      "old_sha256": "e41a79fed03dcd7f30eb3668d3f00a2aec3e0eaa1793986aa3dc78a4e82d291c",
+      "exact_new_text": "ARITHMETIQVE\nLOGARITHMETIQVE,\nOV\nLa Construćtion & Vſage des Ta-\nbles Logarithmetiques.\nPar le moyen deſquelles, multiplication ſe\nfait par addition, diuiſion par ſou-\nſtraction, l’extraction de la racine quar-\nrée par bipartition, & de la racine cu-\nbique par tripartition, &c. Finalement la\nregle de trois, & la reſolution des trian-\ngles tant rectilignes que ſpheriques par\naddition & ſouſtraction.\nPar Edmond VVingate,\nGentil-homme Anglois.\nEn la page ſuiuante vous verrez le con-\ntenté de ce qu'naus auons adiouſté.\n\nA PARIS,\nChez MELCHIOR MONDIERE,\nen l'Iſle du Palais, ruë de Har-\nlay, aux deux Viperes.\nM. DC. XXVI.\n",
+      "new_sha256": "13236dcb25f01dc31c80a2b9992971db0530939a6370c35609cd3a478c1fa0e7",
+      "witness_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
+      "reason": "Exact selected leaf prints Melchior Mondiere, not imported Matthieu."
+    }
+  }
+}

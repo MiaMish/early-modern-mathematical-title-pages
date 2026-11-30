@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-22",
+  "source": "Author answers in current research chat",
+  "populations": {
+    "previous": {
+      "items": 839,
+      "in_comparison_1482_1705": 805,
+      "in_geography_1482_1705": 286,
+      "in_elements_representatives_1482_1705": 257
+    },
+    "current": {
+      "items": 837,
+      "in_comparison_1482_1705": 803,
+      "in_geography_1482_1705": 286,
+      "in_elements_representatives_1482_1705": 257
+    },
+    "comparison_categories": {
+      "Elements": 257,
+      "other mathematical book": 546
+    }
+  },
+  "merges": [
+    {
+      "alias_id": "MorisS-14-3",
+      "item_id": "136K7I",
+      "decision_source": "Author explicitly selected merge in this research chat, 22 November 2026.",
+      "reason": "Same Girard, Invention nouvelle en l’algebre, Amsterdam, Guillaume Iansson Blaeuw, 1629; author confirms duplicate.",
+      "witness_reference": "scripts/inputs/release_followup_decisions_2026-11-22.json",
+      "membership_effect": {
+        "retained_items": -1,
+        "comparison": -1,
+        "elements_representatives": 0,
+        "elements_geography": 0
+      }
+    },
+    {
+      "alias_id": "MorisS-16-1",
+      "item_id": "ustc-26",
+      "decision_source": "Author explicitly selected merge in this research chat, 22 November 2026.",
+      "reason": "Same Henrion, Mémoires mathématiques, first volume, second edition, Paris, Fleury Bourriquant, 1623; author confirms duplicate. Does not resolve unseen volume-two history.",
+      "witness_reference": "scripts/inputs/release_followup_decisions_2026-11-22.json",
+      "membership_effect": {
+        "retained_items": -1,
+        "comparison": -1,
+        "elements_representatives": 0,
+        "elements_geography": 0
+      }
+    }
+  ],
+  "alias_evidence": {
+    "MorisS-14-3": {
+      "metadata": {
+        "author_or_editor": "Albert Girard",
+        "city": "Amsterdam",
+        "format": "",
+        "key": "MorisS-14-3",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1629"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "MorisS-14-3_tp.png",
+        "image_sha256": "f7d05f291ec5afb59652d77c75c76b603f243897c30f889c76d27c06954dd0ba",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      }
+    },
+    "MorisS-16-1": {
+      "metadata": {
+        "author_or_editor": "Denis Henrion",
+        "city": "Paris",
+        "format": "",
+        "key": "MorisS-16-1",
+        "language": "FRENCH",
+        "notes": "",
+        "short_title": "",
+        "ustc_id": "",
+        "year": "1623"
+      },
+      "source_comparison": {
+        "status": "matched",
+        "image_filename": "MorisS-16-1_tp.png",
+        "image_sha256": "2e2d20ed7663a51b691849a073ab0e9db6f997cefa33c80309cd6457692258f5",
+        "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      }
+    }
+  },
+  "scheme_clarifications": {
+    "jesuit_affiliation": "Count every explicitly named Jesuit; record the person’s role separately. Does not mean the publication’s author is a Jesuit.",
+    "MorisS-16-7": "Symbolic/algebraic method=yes; explicit interpretive target Euclid Book X is sufficient."
+  },
+  "audit_authorization": "Compare only existing candidate pairs with the same author, title and year, checking selected title/imprint. Skip same-author different-year works and volume genealogy.",
+  "zenodo_metadata_instruction": "Follow euclid-dotted-lines-dataset and Zenodo record 21346098 style and creator metadata.",
+  "prior_jesuit_category_fields": {
+    "label": "Explicit Jesuit affiliation",
+    "definition": "A contributor is explicitly attached to the Society of Jesus in the title wording.",
+    "exclusions": "R. P., religious credentials, privileges, Saints in bookseller signs, and known biography alone are insufficient."
+  },
+  "creator_decision": "Author explicitly selects Joskowicz, Mia, using prior-release v1.0.0 style and no ORCID/affiliation."
+}

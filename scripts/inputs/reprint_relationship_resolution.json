@@ -1,0 +1,967 @@
+{
+  "policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
+  "original_directed_links": 92,
+  "candidate_pairs": 53,
+  "exported_links": 51,
+  "decisions": [
+    {
+      "item_ids": [
+        "8DP4C1",
+        "Bologna_1620"
+      ],
+      "original_directions": [
+        [
+          "8DP4C1",
+          "Bologna_1620"
+        ],
+        [
+          "Bologna_1620",
+          "8DP4C1"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Bologna_1620",
+      "earlier_item_id": "8DP4C1"
+    },
+    {
+      "item_ids": [
+        "9D1KT8",
+        "bib-93"
+      ],
+      "original_directions": [
+        [
+          "bib-93",
+          "9D1KT8"
+        ]
+      ],
+      "outcome": "withheld",
+      "reason": "Superseded inferred cluster edge conflicts with author-corrected Forestani relationship9D1KT8→bib-94; do not reintroduce it by reversing."
+    },
+    {
+      "item_ids": [
+        "9D1KT8",
+        "bib-94"
+      ],
+      "original_directions": [
+        [
+          "9D1KT8",
+          "bib-94"
+        ]
+      ],
+      "outcome": "author_confirmed_same_year_exception",
+      "item_id": "9D1KT8",
+      "earlier_item_id": "bib-94"
+    },
+    {
+      "item_ids": [
+        "Amsterdam_1616",
+        "Amsterdam_1626"
+      ],
+      "original_directions": [
+        [
+          "Amsterdam_1616",
+          "Amsterdam_1626"
+        ],
+        [
+          "Amsterdam_1626",
+          "Amsterdam_1616"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Amsterdam_1626",
+      "earlier_item_id": "Amsterdam_1616"
+    },
+    {
+      "item_ids": [
+        "Basel_1537",
+        "Basel_1546"
+      ],
+      "original_directions": [
+        [
+          "Basel_1537",
+          "Basel_1546"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Basel_1546",
+      "earlier_item_id": "Basel_1537"
+    },
+    {
+      "item_ids": [
+        "Basel_1546",
+        "Basel_1558"
+      ],
+      "original_directions": [
+        [
+          "Basel_1546",
+          "Basel_1558"
+        ],
+        [
+          "Basel_1558",
+          "Basel_1546"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Basel_1558",
+      "earlier_item_id": "Basel_1546"
+    },
+    {
+      "item_ids": [
+        "Bologna_1629",
+        "Ingolstadt_1617"
+      ],
+      "original_directions": [
+        [
+          "Bologna_1629",
+          "Ingolstadt_1617"
+        ],
+        [
+          "Ingolstadt_1617",
+          "Bologna_1629"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Bologna_1629",
+      "earlier_item_id": "Ingolstadt_1617"
+    },
+    {
+      "item_ids": [
+        "Bologna_1651",
+        "Bologna_1686"
+      ],
+      "original_directions": [
+        [
+          "Bologna_1651",
+          "Bologna_1686"
+        ],
+        [
+          "Bologna_1686",
+          "Bologna_1651"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Bologna_1686",
+      "earlier_item_id": "Bologna_1651"
+    },
+    {
+      "item_ids": [
+        "Cologne_1564",
+        "Paris_1557"
+      ],
+      "original_directions": [
+        [
+          "Cologne_1564",
+          "Paris_1557"
+        ],
+        [
+          "Paris_1557",
+          "Cologne_1564"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Cologne_1564",
+      "earlier_item_id": "Paris_1557"
+    },
+    {
+      "item_ids": [
+        "Cologne_1580",
+        "Cologne_1587"
+      ],
+      "original_directions": [
+        [
+          "Cologne_1580",
+          "Cologne_1587"
+        ],
+        [
+          "Cologne_1587",
+          "Cologne_1580"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Cologne_1587",
+      "earlier_item_id": "Cologne_1580"
+    },
+    {
+      "item_ids": [
+        "Cologne_1600",
+        "Cologne_1612"
+      ],
+      "original_directions": [
+        [
+          "Cologne_1600",
+          "Cologne_1612"
+        ],
+        [
+          "Cologne_1612",
+          "Cologne_1600"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Cologne_1612",
+      "earlier_item_id": "Cologne_1600"
+    },
+    {
+      "item_ids": [
+        "Cologne_1602",
+        "Paris_1602"
+      ],
+      "original_directions": [
+        [
+          "Cologne_1602",
+          "Paris_1602"
+        ],
+        [
+          "Paris_1602",
+          "Cologne_1602"
+        ]
+      ],
+      "outcome": "same_year_metadata_convention",
+      "item_id": "Paris_1602",
+      "earlier_item_id": "Cologne_1602",
+      "completeness_scores": {
+        "Cologne_1602": 5,
+        "Paris_1602": 3
+      },
+      "meaning": "Direction chosen by metadata completeness, then item ID; no within-year chronology inferred."
+    },
+    {
+      "item_ids": [
+        "Douai_1625",
+        "Douai_1633"
+      ],
+      "original_directions": [
+        [
+          "Douai_1625",
+          "Douai_1633"
+        ],
+        [
+          "Douai_1633",
+          "Douai_1625"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Douai_1633",
+      "earlier_item_id": "Douai_1625"
+    },
+    {
+      "item_ids": [
+        "Geneva_1610",
+        "Lyon_1557"
+      ],
+      "original_directions": [
+        [
+          "Geneva_1610",
+          "Lyon_1557"
+        ],
+        [
+          "Lyon_1557",
+          "Geneva_1610"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Geneva_1610",
+      "earlier_item_id": "Lyon_1557"
+    },
+    {
+      "item_ids": [
+        "Geneva_1611",
+        "Geneva_1628"
+      ],
+      "original_directions": [
+        [
+          "Geneva_1611",
+          "Geneva_1628"
+        ],
+        [
+          "Geneva_1628",
+          "Geneva_1611"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Geneva_1628",
+      "earlier_item_id": "Geneva_1611"
+    },
+    {
+      "item_ids": [
+        "Leiden_1691",
+        "Leiden_1692"
+      ],
+      "original_directions": [
+        [
+          "Leiden_1691",
+          "Leiden_1692"
+        ],
+        [
+          "Leiden_1692",
+          "Leiden_1691"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Leiden_1692",
+      "earlier_item_id": "Leiden_1691"
+    },
+    {
+      "item_ids": [
+        "London_1678",
+        "London_1685"
+      ],
+      "original_directions": [
+        [
+          "London_1678",
+          "London_1685"
+        ],
+        [
+          "London_1685",
+          "London_1678"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "London_1685",
+      "earlier_item_id": "London_1678"
+    },
+    {
+      "item_ids": [
+        "London_1678",
+        "London_1687"
+      ],
+      "original_directions": [
+        [
+          "London_1687",
+          "London_1678"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "London_1687",
+      "earlier_item_id": "London_1678"
+    },
+    {
+      "item_ids": [
+        "Lübeck_and_Frankfurt_1699",
+        "Vienna_1694"
+      ],
+      "original_directions": [
+        [
+          "Lübeck_and_Frankfurt_1699",
+          "Vienna_1694"
+        ],
+        [
+          "Vienna_1694",
+          "Lübeck_and_Frankfurt_1699"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Lübeck_and_Frankfurt_1699",
+      "earlier_item_id": "Vienna_1694"
+    },
+    {
+      "item_ids": [
+        "Paris_1507",
+        "Paris_1511"
+      ],
+      "original_directions": [
+        [
+          "Paris_1507",
+          "Paris_1511"
+        ],
+        [
+          "Paris_1511",
+          "Paris_1507"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1511",
+      "earlier_item_id": "Paris_1507"
+    },
+    {
+      "item_ids": [
+        "Paris_1507",
+        "Paris_1516a"
+      ],
+      "original_directions": [
+        [
+          "Paris_1516a",
+          "Paris_1507"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1516a",
+      "earlier_item_id": "Paris_1507"
+    },
+    {
+      "item_ids": [
+        "Paris_1527",
+        "Paris_1531"
+      ],
+      "original_directions": [
+        [
+          "Paris_1527",
+          "Paris_1531"
+        ],
+        [
+          "Paris_1531",
+          "Paris_1527"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1531",
+      "earlier_item_id": "Paris_1527"
+    },
+    {
+      "item_ids": [
+        "Paris_1527",
+        "Paris_1534"
+      ],
+      "original_directions": [
+        [
+          "Paris_1534",
+          "Paris_1527"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1534",
+      "earlier_item_id": "Paris_1527"
+    },
+    {
+      "item_ids": [
+        "Paris_1544",
+        "Paris_1551"
+      ],
+      "original_directions": [
+        [
+          "Paris_1544",
+          "Paris_1551"
+        ],
+        [
+          "Paris_1551",
+          "Paris_1544"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1551",
+      "earlier_item_id": "Paris_1544"
+    },
+    {
+      "item_ids": [
+        "Paris_1549",
+        "Paris_1558a"
+      ],
+      "original_directions": [
+        [
+          "Paris_1549",
+          "Paris_1558a"
+        ],
+        [
+          "Paris_1558a",
+          "Paris_1549"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1558a",
+      "earlier_item_id": "Paris_1549"
+    },
+    {
+      "item_ids": [
+        "Paris_1565",
+        "Paris_1565a"
+      ],
+      "original_directions": [
+        [
+          "Paris_1565",
+          "Paris_1565a"
+        ]
+      ],
+      "outcome": "withheld",
+      "reason": "Author confirms different works: Forcadel EuclidVII–IX and Archimedes equilibrium; remove imported unrelated-work link."
+    },
+    {
+      "item_ids": [
+        "Paris_1573",
+        "Paris_1598"
+      ],
+      "original_directions": [
+        [
+          "Paris_1573",
+          "Paris_1598"
+        ],
+        [
+          "Paris_1598",
+          "Paris_1573"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1598",
+      "earlier_item_id": "Paris_1573"
+    },
+    {
+      "item_ids": [
+        "Paris_1610",
+        "Paris_1613"
+      ],
+      "original_directions": [
+        [
+          "Paris_1610",
+          "Paris_1613"
+        ],
+        [
+          "Paris_1613",
+          "Paris_1610"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1613",
+      "earlier_item_id": "Paris_1610"
+    },
+    {
+      "item_ids": [
+        "Paris_1615",
+        "Paris_1621"
+      ],
+      "original_directions": [
+        [
+          "Paris_1615",
+          "Paris_1621"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1621",
+      "earlier_item_id": "Paris_1615"
+    },
+    {
+      "item_ids": [
+        "Paris_1621",
+        "Paris_1631"
+      ],
+      "original_directions": [
+        [
+          "Paris_1621",
+          "Paris_1631"
+        ],
+        [
+          "Paris_1631",
+          "Paris_1621"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1631",
+      "earlier_item_id": "Paris_1621"
+    },
+    {
+      "item_ids": [
+        "Paris_1624",
+        "Paris_1626"
+      ],
+      "original_directions": [
+        [
+          "Paris_1624",
+          "Paris_1626"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1626",
+      "earlier_item_id": "Paris_1624"
+    },
+    {
+      "item_ids": [
+        "Paris_1624",
+        "Paris_1652"
+      ],
+      "original_directions": [
+        [
+          "Paris_1652",
+          "Paris_1624"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1652",
+      "earlier_item_id": "Paris_1624"
+    },
+    {
+      "item_ids": [
+        "Paris_1634",
+        "Paris_1644b"
+      ],
+      "original_directions": [
+        [
+          "Paris_1634",
+          "Paris_1644b"
+        ],
+        [
+          "Paris_1644b",
+          "Paris_1634"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1644b",
+      "earlier_item_id": "Paris_1634"
+    },
+    {
+      "item_ids": [
+        "Paris_1639",
+        "Paris_1644"
+      ],
+      "original_directions": [
+        [
+          "Paris_1639",
+          "Paris_1644"
+        ],
+        [
+          "Paris_1644",
+          "Paris_1639"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1644",
+      "earlier_item_id": "Paris_1639"
+    },
+    {
+      "item_ids": [
+        "Paris_1643b",
+        "Paris_1644a"
+      ],
+      "original_directions": [
+        [
+          "Paris_1643b",
+          "Paris_1644a"
+        ],
+        [
+          "Paris_1644a",
+          "Paris_1643b"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1644a",
+      "earlier_item_id": "Paris_1643b"
+    },
+    {
+      "item_ids": [
+        "Paris_1682",
+        "Paris_1683"
+      ],
+      "original_directions": [
+        [
+          "Paris_1682",
+          "Paris_1683"
+        ],
+        [
+          "Paris_1683",
+          "Paris_1682"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Paris_1683",
+      "earlier_item_id": "Paris_1682"
+    },
+    {
+      "item_ids": [
+        "Pesaro_1572",
+        "Pesaro_1619"
+      ],
+      "original_directions": [
+        [
+          "Pesaro_1572",
+          "Pesaro_1619"
+        ],
+        [
+          "Pesaro_1619",
+          "Pesaro_1572"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Pesaro_1619",
+      "earlier_item_id": "Pesaro_1572"
+    },
+    {
+      "item_ids": [
+        "Pesaro_1619a",
+        "Urbino_1575"
+      ],
+      "original_directions": [
+        [
+          "Pesaro_1619a",
+          "Urbino_1575"
+        ],
+        [
+          "Urbino_1575",
+          "Pesaro_1619a"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Pesaro_1619a",
+      "earlier_item_id": "Urbino_1575"
+    },
+    {
+      "item_ids": [
+        "Pisa_1658",
+        "Rome_1679"
+      ],
+      "original_directions": [
+        [
+          "Pisa_1658",
+          "Rome_1679"
+        ],
+        [
+          "Rome_1679",
+          "Pisa_1658"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Rome_1679",
+      "earlier_item_id": "Pisa_1658"
+    },
+    {
+      "item_ids": [
+        "Rome_1629",
+        "Rome_1655"
+      ],
+      "original_directions": [
+        [
+          "Rome_1629",
+          "Rome_1655"
+        ],
+        [
+          "Rome_1655",
+          "Rome_1629"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Rome_1655",
+      "earlier_item_id": "Rome_1629"
+    },
+    {
+      "item_ids": [
+        "Rotterdam_1647",
+        "Utrecht_1647"
+      ],
+      "original_directions": [
+        [
+          "Rotterdam_1647",
+          "Utrecht_1647"
+        ],
+        [
+          "Utrecht_1647",
+          "Rotterdam_1647"
+        ]
+      ],
+      "outcome": "same_year_metadata_convention",
+      "item_id": "Utrecht_1647",
+      "earlier_item_id": "Rotterdam_1647",
+      "completeness_scores": {
+        "Rotterdam_1647": 3,
+        "Utrecht_1647": 3
+      },
+      "meaning": "Direction chosen by metadata completeness, then item ID; no within-year chronology inferred."
+    },
+    {
+      "item_ids": [
+        "Strasbourg_1538",
+        "Strasbourg_1559"
+      ],
+      "original_directions": [
+        [
+          "Strasbourg_1559",
+          "Strasbourg_1538"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Strasbourg_1559",
+      "earlier_item_id": "Strasbourg_1538"
+    },
+    {
+      "item_ids": [
+        "Venice_1505",
+        "Venice_1510"
+      ],
+      "original_directions": [
+        [
+          "Venice_1505",
+          "Venice_1510"
+        ],
+        [
+          "Venice_1510",
+          "Venice_1505"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Venice_1510",
+      "earlier_item_id": "Venice_1505"
+    },
+    {
+      "item_ids": [
+        "Venice_1543",
+        "Venice_1565"
+      ],
+      "original_directions": [
+        [
+          "Venice_1543",
+          "Venice_1565"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Venice_1565",
+      "earlier_item_id": "Venice_1543"
+    },
+    {
+      "item_ids": [
+        "Venice_1565",
+        "Venice_1569"
+      ],
+      "original_directions": [
+        [
+          "Venice_1565",
+          "Venice_1569"
+        ],
+        [
+          "Venice_1569",
+          "Venice_1565"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Venice_1569",
+      "earlier_item_id": "Venice_1565"
+    },
+    {
+      "item_ids": [
+        "Venice_1565",
+        "Venice_1585"
+      ],
+      "original_directions": [
+        [
+          "Venice_1585",
+          "Venice_1565"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Venice_1585",
+      "earlier_item_id": "Venice_1565"
+    },
+    {
+      "item_ids": [
+        "Venice_1565",
+        "Venice_1586"
+      ],
+      "original_directions": [
+        [
+          "Venice_1586",
+          "Venice_1565"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Venice_1586",
+      "earlier_item_id": "Venice_1565"
+    },
+    {
+      "item_ids": [
+        "Wittenberg_1609",
+        "Wittenberg_1634"
+      ],
+      "original_directions": [
+        [
+          "Wittenberg_1609",
+          "Wittenberg_1634"
+        ],
+        [
+          "Wittenberg_1634",
+          "Wittenberg_1609"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Wittenberg_1634",
+      "earlier_item_id": "Wittenberg_1609"
+    },
+    {
+      "item_ids": [
+        "bib-111",
+        "bib-214"
+      ],
+      "original_directions": [
+        [
+          "bib-111",
+          "bib-214"
+        ],
+        [
+          "bib-214",
+          "bib-111"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "bib-214",
+      "earlier_item_id": "bib-111"
+    },
+    {
+      "item_ids": [
+        "bib-152",
+        "bib-39"
+      ],
+      "original_directions": [
+        [
+          "bib-152",
+          "bib-39"
+        ],
+        [
+          "bib-39",
+          "bib-152"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "bib-152",
+      "earlier_item_id": "bib-39"
+    },
+    {
+      "item_ids": [
+        "bib-2",
+        "ustc-44"
+      ],
+      "original_directions": [
+        [
+          "bib-2",
+          "ustc-44"
+        ],
+        [
+          "ustc-44",
+          "bib-2"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "ustc-44",
+      "earlier_item_id": "bib-2"
+    },
+    {
+      "item_ids": [
+        "bib-224",
+        "bib-225"
+      ],
+      "original_directions": [
+        [
+          "bib-224",
+          "bib-225"
+        ],
+        [
+          "bib-225",
+          "bib-224"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "bib-224",
+      "earlier_item_id": "bib-225"
+    },
+    {
+      "item_ids": [
+        "bib-227",
+        "bib-228"
+      ],
+      "original_directions": [
+        [
+          "bib-227",
+          "bib-228"
+        ],
+        [
+          "bib-228",
+          "bib-227"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "bib-227",
+      "earlier_item_id": "bib-228"
+    }
+  ]
+}

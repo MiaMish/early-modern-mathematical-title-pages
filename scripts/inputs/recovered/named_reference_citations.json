@@ -1,0 +1,87 @@
+{
+  "clavius_lineage_citations": {
+    "citations": {
+      "clavius1574": "Rome_1574",
+      "clavius1589": "Rome_1589",
+      "clavius1603": "Rome_1603",
+      "clavius1629": "Rome_1629",
+      "clavius-and-grienberger1629": "Rome_1629",
+      "clavius-and-grienberger1655": "Rome_1655",
+      "clavius1591": "Cologne_1591",
+      "magnien-and-gracile1607": "Cologne_1607",
+      "magnien-and-gracile1627": "Cologne_1627",
+      "clavius1607": "Frankfurt_1607",
+      "clavius1654": "Frankfurt_1654",
+      "clavius-et-al1636": "Graz_1636",
+      "van-schooten1662": "Amsterdam_1662"
+    },
+    "distinct_item_ids": [
+      "Amsterdam_1662",
+      "Cologne_1591",
+      "Cologne_1607",
+      "Cologne_1627",
+      "Frankfurt_1607",
+      "Frankfurt_1654",
+      "Graz_1636",
+      "Rome_1574",
+      "Rome_1589",
+      "Rome_1603",
+      "Rome_1629",
+      "Rome_1655"
+    ],
+    "citation_count": 13,
+    "distinct_item_count": 12,
+    "basis": "Explicit item-key comments in the current bibliography; not a new verification of the quoted historical relationship."
+  },
+  "clavius_jesuit_citations": {
+    "citations": {
+      "clavius1574": "Rome_1574",
+      "clavius1589": "Rome_1589",
+      "clavius1591": "Cologne_1591",
+      "clavius1603": "Rome_1603",
+      "clavius1607": "Frankfurt_1607",
+      "clavius1629": "Rome_1629",
+      "clavius1654": "Frankfurt_1654",
+      "clavius-and-grienberger1629": "Rome_1629",
+      "clavius-and-grienberger1655": "Rome_1655",
+      "clavius-grienberger-and-durandus1636": "Graz_1636"
+    },
+    "distinct_item_ids": [
+      "Cologne_1591",
+      "Frankfurt_1607",
+      "Frankfurt_1654",
+      "Graz_1636",
+      "Rome_1574",
+      "Rome_1589",
+      "Rome_1603",
+      "Rome_1629",
+      "Rome_1655"
+    ],
+    "citation_count": 10,
+    "distinct_item_count": 9,
+    "basis": "Explicit item-key comments in the current bibliography; not a new verification of the quoted historical relationship."
+  },
+  "commandino_citations": {
+    "citations": {
+      "briggs1620": "London_1620",
+      "leeke-and-serle1661": "London_1661",
+      "fioravanti1679": "Naples_1679",
+      "commandino-and-spacciuoli1575": "Urbino_1575",
+      "commandino1572": "Pesaro_1572",
+      "commandino-and-spacciuoli1619a": "Pesaro_1619a",
+      "commandino-and-spacciuoli1619b": "Pesaro_1619"
+    },
+    "distinct_item_ids": [
+      "London_1620",
+      "London_1661",
+      "Naples_1679",
+      "Pesaro_1572",
+      "Pesaro_1619",
+      "Pesaro_1619a",
+      "Urbino_1575"
+    ],
+    "citation_count": 7,
+    "distinct_item_count": 7,
+    "basis": "Explicit item-key comments in the current bibliography; not a new verification of the quoted historical relationship."
+  }
+}

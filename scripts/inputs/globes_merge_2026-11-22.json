@@ -1,0 +1,151 @@
+{
+  "review_date": "2026-11-22",
+  "decision_source": "Author corrects ustc-59 to USTC 6017044 and explicitly confirms ustc-59/ustc-33 are duplicates in research chat.",
+  "canonical_item": "ustc-33",
+  "retired_alias": "ustc-59",
+  "corrected_ustc_id": "6017044",
+  "superseded_ustc_id": "6001925",
+  "reason": "Both records identify Henrion/Hues, Traicté des globes, Paris, Abraham Pacard, 1618. The title-page images have identical SHA-256 e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2. The prior Daniel-associated identity resulted from the incorrect item USTC association; the author correction resolves this research item, without asserting an error in the separate Daniel catalogue record.",
+  "previous_alias_metadata": {
+    "author_or_editor": "Denis Henrion",
+    "city": "Paris",
+    "format": "",
+    "key": "ustc-59",
+    "language": "FRENCH",
+    "notes": "",
+    "short_title": "Traicté des globes et de leur usage traduict du latin de Robert Hues et augmenté par de plusieurs nottes & operations du compas de proportion par D. Henrion, mathematicien.",
+    "ustc_id": "6001925",
+    "year": "1618"
+  },
+  "previous_alias_comparison": {
+    "status": "matched",
+    "image_filename": "ustc-59_tp.jpeg",
+    "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
+    "notes": "Author corrects item USTC association from 6001925 to 6017044 and confirms duplicate of ustc-33, 22 November 2026. Identical Pacard 1618 title leaf; merged into ustc-33 with alias/source histories preserved. Prior conflict and unsuccessful Daniel search retained in scripts/inputs/globes_merge_2026-11-22.json. No error in the separate Daniel catalogue entry is asserted."
+  },
+  "previous_duplicate_review": {
+    "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k107841b",
+    "image_filename": "ustc-59_tp.jpeg",
+    "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
+    "image_redistributed": false,
+    "rights": "No unambiguous redistribution permission recorded for this copy; image inspected but not copied into package.",
+    "catalogue_identifiers": "6001925",
+    "catalogue_snapshot_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6001925",
+    "searches": [
+      {
+        "url": "https://www.ustc.ac.uk/editions/6001925",
+        "result": "Web access failed; no current catalogue claim inferred."
+      },
+      {
+        "url": "https://ustc.ac.uk/editions/6001925",
+        "result": "Web access failed; no current catalogue claim inferred."
+      }
+    ],
+    "outcome": "Do not merge. USTC crawler record 6001925 gives Paris, Michel Daniel, 1618, Bordeaux copy; attached leaf instead visibly prints Abraham Pacard. Work/author/year match does not establish issue identity. Withhold imported Pacard text for this Daniel-associated item pending an identified matching leaf or independent resolution of catalogue error.",
+    "additional_searches": [
+      {
+        "query": "\"Hues\" \"1618\" \"Michel Daniel\"",
+        "result": "No identified matching Daniel title leaf obtained; generic Pacard/biographical results do not resolve this issue."
+      },
+      {
+        "query": "\"Traicté des globes\" \"Bordeaux\"",
+        "result": "No identified matching Daniel title leaf obtained; generic Pacard/biographical results do not resolve this issue."
+      },
+      {
+        "query": "\"Traicté des globes\" \"6001925\"",
+        "result": "No identified matching Daniel title leaf obtained; generic Pacard/biographical results do not resolve this issue."
+      }
+    ],
+    "lead": "Bibliothèque municipale de Bordeaux copy in retained USTC 6001925 export; no shelfmark supplied. Distinction may be an issue or a catalogue error; not resolved by the Pacard scan."
+  },
+  "previous_source_queue_followup": {
+    "outcome": "unresolved after renewed bounded search; withhold text, retain distinct item",
+    "previous_comparison": {
+      "status": "conflicting",
+      "image_filename": "ustc-59_tp.jpeg",
+      "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
+      "notes": "Do not merge. USTC crawler record 6001925 gives Paris, Michel Daniel, 1618, Bordeaux copy; attached leaf instead visibly prints Abraham Pacard. Work/author/year match does not establish issue identity. Withhold imported Pacard text for this Daniel-associated item pending an identified matching leaf or independent resolution of catalogue error. Dataset-agent follow-up, not reassigned to the human assistant. Review: scripts/inputs/duplicate_review.json#/cases/ustc-59. Original import preserved in research_inputs.json."
+    },
+    "current_catalogue": {
+      "id": 462448,
+      "status": "Publish",
+      "status_detail": "",
+      "type": "Book",
+      "sn": "6001925",
+      "heading": null,
+      "author_role_1": null,
+      "author_name_1": "Hues, Robert",
+      "author_role_2": null,
+      "author_name_2": null,
+      "author_role_3": "",
+      "author_name_3": "",
+      "author_role_4": "",
+      "author_name_4": "",
+      "author_role_5": "",
+      "author_name_5": "",
+      "author_role_6": "",
+      "author_name_6": "",
+      "author_role_7": "",
+      "author_name_7": "",
+      "author_role_8": "",
+      "author_name_8": "",
+      "std_title": "Traicté des globes et de leur usage traduict du latin de Robert Hues et augmenté par de plusieurs nottes & operations du compas de proportion par D. Henrion, mathematicien.",
+      "std_imprint": "Paris, Michel Daniel, 1618",
+      "std_colophon": "",
+      "country": "France",
+      "region": "France",
+      "place": "Paris",
+      "printer_name_1": "Daniel, Michel",
+      "printer_name_2": "",
+      "printer_name_3": "",
+      "printer_name_4": "",
+      "year": "1618",
+      "format": "8°",
+      "pagination": "pp. [8] 184",
+      "signatures": "a4 A-L8 M4",
+      "fingerprint_LOC": "",
+      "fingerprint_STCN": "",
+      "classification_1": "Mathematics",
+      "classification_2": null,
+      "classification_3": null,
+      "classification_4": null,
+      "language_1": "French",
+      "language_2": null,
+      "language_3": null,
+      "language_4": null,
+      "female_author": 0,
+      "female_printer": 0,
+      "created_by": "",
+      "updated_by": "",
+      "created_at": null,
+      "updated_at": null
+    },
+    "copies": [
+      {
+        "id": 924697,
+        "shelfmark": "",
+        "name": "Bibliothèque municipale",
+        "city": "Bordeaux",
+        "country": "France",
+        "icon": "country-flags/fr.png"
+      }
+    ],
+    "catalogue_url": "https://www.ustc.ac.uk/editions/6001925",
+    "catalogue_response_sha256": "e27572262ed3245bbc95d08856f1e8748434e169c85eff8ae5050292b290be6e",
+    "reason": "Live USTC continues to identify Michel Daniel, Paris 1618, Bordeaux copy without shelfmark and no digitisation. General and institutional-domain searches plus exact-date IA search yielded no identified Daniel leaf. The inspected Gallica and IA/secondary leads concern Pacard. No merge or printing substitution justified.",
+    "next_evidence_needed": "Identified Bordeaux copy/title photograph or an independent catalogue correction; no library contact sent."
+  },
+  "previous_populations": {
+    "items": 840,
+    "in_comparison_1482_1705": 808,
+    "in_geography_1482_1705": 288,
+    "in_elements_representatives_1482_1705": 259
+  },
+  "existing_review_preserved": "scripts/inputs/semantic_review.json#/items/ustc-33",
+  "populations": {
+    "items": 839,
+    "in_comparison_1482_1705": 807,
+    "in_geography_1482_1705": 288,
+    "in_elements_representatives_1482_1705": 259
+  }
+}

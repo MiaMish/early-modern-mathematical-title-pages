@@ -1,0 +1,334 @@
+{
+  "version": "approved-1",
+  "date": "2026-11-21",
+  "status": "author-approved; item-level application in progress",
+  "unit": "Each item’s own identified primary title leaf; general and component titles kept distinct.",
+  "policy_decisions": {
+    "source": "Author replies in current dataset chat, 21 November 2026",
+    "overlapping_categories": true,
+    "brevity_separate_from_selection": true,
+    "restoration_claim_separate_from_philological_method": true,
+    "practical_application_requires_task_or_use": true
+  },
+  "method": [
+    "Read the whole identified leaf before semantic decisions; use supporting wording and an exact witness.",
+    "yes means this leaf explicitly supports the interpretation; no means the entire legible leaf was checked for this category and no qualifying claim found; uncertain means a genuine interpretive/legibility doubt; unassessed means no decision yet.",
+    "Every positive needs wording and a short semantic rationale; lexical alignment verifies location only.",
+    "Record category-specific assessed denominators (yes + no; uncertain reported separately) and evidence eligibility. Do not use all 845 as a denominator by default.",
+    "Published book category, named ancient authority, personal credential, dedication and institutional audience remain distinct.",
+    "Named references are recorded as role-labelled persons rather than counts of undifferentiated names.",
+    "No automatic representative inheritance. No corpus-wide classifier or forced eight-way summary is introduced."
+  ],
+  "categories": [
+    {
+      "category_id": "euclid_named",
+      "label": "Explicit Euclid identity",
+      "definition": "Euclid is explicitly named in printed wording.",
+      "exclusions": "Generic geometry, elements, principles, or a historical subject assignment is insufficient.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "euclid_relation",
+      "label": "Advertised relationship to Euclid",
+      "definition": "Code the relation advertised on this title leaf, independently of bibliographic inclusion.",
+      "exclusions": "No inherited representative-group relation; do not force every named Euclid into a single work genre.",
+      "allowed_values": [
+        "primary_work",
+        "named_component",
+        "foundational_reference",
+        "polemical_reference",
+        "none",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "translation",
+      "label": "Explicit linguistic transfer",
+      "definition": "Wording claims translating or rendering text into another language; record languages only when supplied.",
+      "exclusions": "A vernacular label or Graece et Latine alone does not assert translation.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "bilingual_presentation",
+      "label": "Advertised bilingual presentation",
+      "definition": "Two languages are explicitly paired as presentation languages.",
+      "exclusions": "Does not itself establish a translation action or a translation source.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "commentary_explanation",
+      "label": "Commentary or explanation",
+      "definition": "Commentary, scholia, exposition, explanation or annotations are advertised.",
+      "exclusions": "A new demonstration need not be commentary; retain both when both are stated.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "correction",
+      "label": "Correction or revision",
+      "definition": "The page claims correction, revision, removal of errors or equivalent repair.",
+      "exclusions": "A new edition or reprint alone is insufficient; restorations may also qualify when repair is explicit.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "restoration_claim",
+      "label": "Advertised restoration",
+      "definition": "Printed wording explicitly presents restoration, restitution or return to integrity/ancient form.",
+      "exclusions": "Ancient authorship or the word Euclid alone does not establish restoration. This is a claim, not proof of method.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "philological_method",
+      "label": "Advertised philological restoration method",
+      "definition": "The page specifies manuscript comparison, textual collation, variants, or another identifiable textual-critical procedure.",
+      "exclusions": "Restituto, antiqui, authorial intention or damage over time without a specified procedure is insufficient.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": true,
+      "publication_policy": "All values unassessed; omit category from published counts until positive examples and a further decision establish a usable method."
+    },
+    {
+      "category_id": "addition",
+      "label": "Advertised additions",
+      "definition": "The page says material was added, newly appended, supplemented or enlarged.",
+      "exclusions": "Multiple contents alone do not imply an addition to a prior state.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "demonstration",
+      "label": "Advertised demonstrations",
+      "definition": "Demonstrations or proofs are explicitly advertised.",
+      "exclusions": "Do not infer a new proof from demonstrati; novelty requires its own wording.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "brevity",
+      "label": "Brief presentation",
+      "definition": "The wording promises brevity or compact presentation.",
+      "exclusions": "Do not infer textual abridgment or omitted propositions solely from breviter/kürtzest.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "selection",
+      "label": "Selection or extraction",
+      "definition": "Wording explicitly selects/extracts content or limits numbered Euclidean book coverage. Record the subtype in the rationale.",
+      "exclusions": "Do not treat brevity alone as selection; limited book coverage does not prove shortened propositions.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "ease",
+      "label": "Clarity or ease",
+      "definition": "Explicit claim of clarity, ease, intelligibility or facilitation.",
+      "exclusions": "Simple explanation verbs alone do not establish an ease claim.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "general_benefit",
+      "label": "General benefit",
+      "definition": "Benefit, usefulness, learning advantage or utility is claimed without necessarily naming an operation.",
+      "exclusions": "Keep distinct from practical application and from actual readership.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "practical_application",
+      "label": "Advertised task or application",
+      "definition": "Named professional task, operational use, or expressly practical mathematical subject; record the task.",
+      "exclusions": "General benefit, easy understanding, an adapter being an engineer, or a dedication to a soldier is insufficient.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "audience",
+      "label": "Expressly addressed audience",
+      "definition": "A beneficiary or intended reader/user group is explicitly addressed.",
+      "exclusions": "A named translator, commentator, dedicatee or professional credential alone is not an audience.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "institutional_audience",
+      "label": "Institution as intended user",
+      "definition": "An institution/community is explicitly the intended user, e.g. in usum Academiae.",
+      "exclusions": "A professorship or affiliation supplies a credential, not evidence of institutional audience.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "institutional_credential",
+      "label": "Adapter institutional credential",
+      "definition": "A named contributor is presented through an institutional office or affiliation.",
+      "exclusions": "Do not infer the book was used there or written for its students.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "jesuit_affiliation",
+      "label": "Explicit Jesuit affiliation",
+      "definition": "A contributor is explicitly attached to the Society of Jesus in the title wording.",
+      "exclusions": "R. P., religious credentials, privileges, Saints in bookseller signs, and known biography alone are insufficient.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "other_religious_credential",
+      "label": "Other explicit religious credential",
+      "definition": "Explicit non-Jesuit order membership or ecclesiastical office of a contributor; retain wording.",
+      "exclusions": "Do not equate every R. P. with an identified order; licensing formulae are not contributor credentials.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "dedication",
+      "label": "Printed dedication",
+      "definition": "A person or collective is explicitly addressed as dedicatee on the title leaf.",
+      "exclusions": "This does not prove financial patronage or private status; printed credentials do not themselves create a dedication.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "algebraic_content",
+      "label": "Algebra advertised as content",
+      "definition": "Algebra, its rules or a named algebraic treatise is advertised.",
+      "exclusions": "Do not infer that the Euclidean demonstrations use symbolic algebra.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": false
+    },
+    {
+      "category_id": "symbolic_method",
+      "label": "Explicit symbolic/algebraic treatment",
+      "definition": "The wording expressly connects signs, symbols or algebraic procedures to the mathematical exposition/demonstrations.",
+      "exclusions": "Algebra listed as another content, numeral examples, or absence of letter labels alone is insufficient.",
+      "allowed_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "unassessed"
+      ],
+      "provisional": true,
+      "publication_policy": "All values unassessed; omit category from published counts until positive examples and a further decision establish a usable method."
+    }
+  ],
+  "coverage_limitations": [
+    "Purposive 20-item pilot; not an estimate of category prevalence or coding reliability. Latin, Italian, French, Spanish, German, Dutch and English; Greek appears in bilingual presentation. No matching Chinese title leaf has been accepted, so Chinese decisions remain unassessed.",
+    "No positive example of a specified philological collation method or explicit symbolic demonstration method is claimed in this pilot. A larger extension must test those definitions before counts are used.",
+    "One reviewer/agent; author definition choices do not constitute an independent second reading of all assignments."
+  ],
+  "approval_source": "Author approved the 20-case pilot and retained both narrow method categories provisionally in this research chat, 21 November 2026."
+}

@@ -1,0 +1,53 @@
+{
+  "version": "ancient-scholar-authority-1",
+  "date": "2026-11-27",
+  "category_id": "tp_ancient_scholar_authority",
+  "label": "Invocation of ancient or Byzantine scholarly authority",
+  "definition": "The selected title leaf explicitly invokes an ancient Greek, Roman, late-antique or Byzantine scholar, or an expressly ancient collective of scholars, as an intellectual authority: advertised reliance on their commentary, scholia, ordering, method, definition or demonstrative standard; explicit praise of their intellectual standing; an attributed mathematical maxim or scholarly lineage that legitimises the advertised subject; or a named exemplar/precise proposition warrant already documented on that same title leaf. Bare names alone do not qualify.",
+  "inclusions": [
+    "Explicit reliance on named ancient commentary/exposition or anonymous scholia explicitly called ancient, as confirmed by the author.",
+    "Euclid himself can qualify through praise, normative reliance, proof warrant or a named exemplar; mere authorship of an edition does not.",
+    "Mathematical praise epigrams and attributed maxims qualify when they directly legitimate the advertised mathematical subject, not unrelated decorative mottos.",
+    "An advertised named portrait qualifies as an explicit exemplar claim; existing own-item image-only readings may be reused with their exact prior witness/reference, without claiming new image inspection."
+  ],
+  "exclusions": [
+    "Bare ancient author names, work titles and lists of appended works; an ancient work explained by a modern commentator alone.",
+    "Greek/Latin language labels or a translation from Greek alone; old exemplars/manuscripts without a scholarly appeal; restoration alone.",
+    "Ancient objects, history, architecture styles, coins or chronological age alone; a mythological figure or saint alone.",
+    "Modern scholars, Renaissance humanists and medieval Western/Arabic scholars are not made ancient by Latinised names. References to them alone do not qualify.",
+    "An explicit criticism or claimed superiority over ancient scholars is not a positive appeal to their authority, unless a separate qualifying appeal occurs.",
+    "An unidentified scholar is uncertain if the title does not securely establish an eligible ancient/Byzantine identity. No modern nationality or separate Greek/Roman/Byzantine census is inferred."
+  ],
+  "scope": "775 active items (278 Elements, 497 other mathematical books), retained reprints separate, fixed temporary holds excluded. Existing accepted title coverage only; 13 items without accepted usable witnesses remain unassessed.",
+  "allowed_values": [
+    "yes",
+    "no",
+    "uncertain",
+    "unassessed"
+  ],
+  "uncertainty": "Assessed ambiguity of authority function, identity or retained wording; distinguish from missing source coverage.",
+  "denominator": "Binary rates use yes/(yes+no), with uncertain and unassessed reported separately; a secondary all-assessed rate may be labelled explicitly.",
+  "author_request": "please create a new category for invoking the authority of ancient scholars, such as Byzantine, Roman and Greek scholars. - add it to the schema categories and preform the check on the full active corpus.",
+  "clarification": {
+    "question": "For the new ancient-authority category, should explicit reliance on an ancient commentary or exposition—such as “according to Theon” or “with Proclus’s commentary”—count as invoking authority? Simple author names and book lists would remain excluded.",
+    "answer": "Yes; include advertised scholarly reliance"
+  },
+  "promotion_authorization": "The author explicitly requested addition to schema and assessment of the full active corpus in this chat. Authored first in research, checked in isolation and deliberately promoted with methods/provenance. Individual agent readings remain reviewable and are not claimed as independent human coding.",
+  "provenance": {
+    "annotated_by": "Codex agent; author requested category and confirmed commentary reliance; author item-level review pending",
+    "annotation_model": "not recorded in accessible execution metadata",
+    "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+    "new_image_inspection": false,
+    "new_transcriptions": false
+  },
+  "identification_references": [
+    {
+      "subject": "Psellus as a Byzantine scholar",
+      "url": "https://www.treccani.it/enciclopedia/michele-psello/"
+    },
+    {
+      "subject": "Barlaam as a medieval Greek-speaking scholar",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb13549924x"
+    }
+  ]
+}

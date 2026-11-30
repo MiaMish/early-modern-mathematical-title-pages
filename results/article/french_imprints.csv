@@ -1,0 +1,53 @@
+item_id,corpus,year,language,cities,outside_france,inclusive_french_n
+Amsterdam_1697,Elements,1697,French,Amsterdam,True,52
+Amsterdam_1700,Elements,1700,French,Amsterdam,True,52
+Geneva_1611,Elements,1611,French,Geneva,True,52
+Geneva_1628,Elements,1628,French,Geneva,True,52
+Lausanne_1683,Elements,1683,French,Lausanne,True,52
+Le_Mans_1663,Elements,1663,French,Le Mans,False,52
+Lyon_1645,Elements,1645,French,Lyon,False,52
+Lyon_1646,Elements,1646,French,Lyon,False,52
+Lyon_1672,Elements,1672,French,Lyon,False,52
+Paris_1564,Elements,1564,French,Paris,False,52
+Paris_1565,Elements,1565,French,Paris,False,52
+Paris_1566a,Elements,1566,French,Paris,False,52
+Paris_1566b,Elements,1566,French,Paris,False,52
+Paris_1598a,Elements,1598,French,Paris,False,52
+Paris_1605,Elements,1605,French,Paris,False,52
+Paris_1609,Elements,1609,French,Paris,False,52
+Paris_1610,Elements,1610,French,Paris,False,52
+Paris_1613,Elements,1613,French,Paris,False,52
+Paris_1615,Elements,1615,French,Paris,False,52
+Paris_1621,Elements,1621,French,Paris,False,52
+Paris_1622,Elements,1622,"French, Latin",Paris,False,52
+Paris_1623,Elements,1623,French,Paris,False,52
+Paris_1624,Elements,1624,French,Paris,False,52
+Paris_1629,Elements,1629,French,Paris,False,52
+Paris_1630,Elements,1630,French,Paris,False,52
+Paris_1631,Elements,1631,French,Paris,False,52
+Paris_1632,Elements,1632,French,Paris,False,52
+Paris_1632a,Elements,1632,French,Paris,False,52
+Paris_1634,Elements,1634,"French, Latin",Paris,False,52
+Paris_1639,Elements,1639,French,Paris,False,52
+Paris_1640,Elements,1640,French,Paris,False,52
+Paris_1643,Elements,1643,French,Paris,False,52
+Paris_1644,Elements,1644,French,Paris,False,52
+Paris_1644b,Elements,1644,"French, Latin",Paris,False,52
+Paris_1652,Elements,1652,French,Paris,False,52
+Paris_1654a,Elements,1654,French,Paris,False,52
+Paris_1667,Elements,1667,French,Paris,False,52
+Paris_1675,Elements,1675,French,Paris,False,52
+Paris_1677a,Elements,1677,French,Paris,False,52
+Paris_1682,Elements,1682,French,Paris,False,52
+Paris_1682a,Elements,1682,French,Paris,False,52
+Paris_1683,Elements,1683,French,Paris,False,52
+Paris_1685,Elements,1685,French,Paris,False,52
+Paris_1690,Elements,1690,French,Paris,False,52
+Paris_1693,Elements,1693,French,Paris,False,52
+Paris_1697,Elements,1697,"French, Latin",Paris,False,52
+Rouen_1649,Elements,1649,French,Rouen,False,52
+Rouen_1676,Elements,1676,French,Rouen,False,52
+Rouen_and_Paris_1677,Elements,1677,French,Paris; Rouen,False,52
+Rouen_and_Paris_1683,Elements,1683,French,Paris; Rouen,False,52
+Rouen_and_Paris_1685,Elements,1685,French,Paris; Rouen,False,52
+The_Hague_1690,Elements,1690,French,The Hague,True,52

@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-23",
+  "authorization": "Author explicitly requested adding the nine overlapping Euclid-use functions, restricted to other mathematical works actually mentioning Euclid.",
+  "research_origin": "research/data/euclid-use/ and research/results/euclid-use/",
+  "promotion_review": "Exact 52-item scope, nine decisions each, quote offsets, four prior image-only cases, uncertainty, and preservation of the original core reviewed classifications checked before isolated release build.",
+  "human_review_status": "Agent readings; author item-level and manuscript review pending. Approval of categories is not independent human verification of decisions.",
+  "previous_release_freeze": {
+    "version": "v1.0.0",
+    "date": "2026-11-23",
+    "status": "frozen_for_author_review",
+    "title": "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education",
+    "creator": [
+      {
+        "name": "Joskowicz, Mia"
+      }
+    ],
+    "publication_authorized": false,
+    "memberships_reference": "scripts/inputs/release_population_freeze.json",
+    "source_policy_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json",
+    "reviewed_source_counts": {
+      "image_inspected": 740,
+      "author_verified_eip_text": 22,
+      "full23_category_reviews": 762,
+      "outside_verified_text_scope": 43
+    },
+    "input_sha256": {
+      "curation.json": "96ef6e2653de2ab687c8425b288211e6f85f79bad776400c3838ddd5ba7fd78e",
+      "item_merges.json": "588045d2a2b5242b8a973eaf239af4819de1d2598dc59adf24ac00a94b0198bf",
+      "semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
+      "approved_classification_scheme.json": "8c25140b108b1297d57e339efe5535038f0deb7a1d1aa455fed3160d7489a333",
+      "source_comparison.json": "b989c287dcf0ba9e9e7f8c151d246ecca92e7f7cb8092ef335d4cee5d4330bfb",
+      "illustration_review_2026-11-23.json": "f746d03bbe8078591408d2570ed94b21acb932e67981944a85f8d1dff0e5864c"
+    },
+    "manuscript_source_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
+    "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications.",
+    "credential_scope_reference": "scripts/inputs/credential_scope_review_2026-11-22.json",
+    "relationship_policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
+    "model_scope": "11 populated research tables; duplicate corrections remain JSON provenance. No person authority-link or regional scaffolding. Suspected reprint direction follows author-approved year/completeness policy.",
+    "scope_revision_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json",
+    "text_verification_followup_reference": "scripts/inputs/eip_text_verification_followup_2026-11-23.json",
+    "nonmathematical_exclusion_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json",
+    "item_counting_policy_reference": "scripts/inputs/item_counting_policy_2026-11-23.json",
+    "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+    "active_corpus_counts": {
+      "total": 775,
+      "Elements": 278,
+      "other_mathematics": 497,
+      "Elements_geography": 278
+    },
+    "illustration_review_reference": "scripts/inputs/illustration_review_2026-11-23.json"
+  },
+  "expected_items": 52,
+  "expected_decisions": 468,
+  "active_corpus_counts_unchanged": {
+    "Elements": 278,
+    "other_mathematical": 497,
+    "total": 775
+  },
+  "new_image_inspection": false
+}

@@ -1,0 +1,452 @@
+{
+  "date": "2026-11-22",
+  "authorization": "Author authorized bounded existing same-title/year duplicate audit; each pair independently inspected by assigned reviewer and root.",
+  "cases": {
+    "ustc-38": {
+      "canonical_item": "ustc-9",
+      "reason": "Same Wingate Arithmetique logarithmetique, Paris, Melchior Mondiere, 1626; same physical leaf/stamps.",
+      "witnesses": {
+        "ustc-38": {
+          "status": "matched",
+          "image_filename": "ustc-38_tp.jpeg",
+          "image_sha256": "fc42686af49c4400a4ce2ad11b78a491106db879394c150daff13db27e7e9ceb",
+          "notes": "Full distributed transcription rechecked after contact-sheet triage: title and printed imprint agree. Apparent discrepancy in abbreviated sheet caption was not present in the full text."
+        },
+        "ustc-9": {
+          "status": "matched",
+          "image_filename": "ustc-26_tp.jpeg",
+          "image_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
+          "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+        }
+      },
+      "archived_semantic_review": {
+        "item_id": "ustc-38",
+        "year": "1626",
+        "languages": "French",
+        "source_comparison_status": "matched",
+        "witness": {
+          "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k8702145v",
+          "facsimile_url": "https://gallica.bnf.fr/ark:/12148/bpt6k8702145v",
+          "image_filename": "ustc-38_tp.jpeg",
+          "image_sha256": "fc42686af49c4400a4ce2ad11b78a491106db879394c150daff13db27e7e9ceb",
+          "visual_method": "Own exact witness directly inspected in a legible contact display; enlarged individually as needed. Image digest checked. No inheritance.",
+          "image_redistributed": false,
+          "review_reference": "scripts/inputs/source_comparison.json#/items/ustc-38"
+        },
+        "transcription_sha256": "f554031db9a3e173ecfd091695cfa09f6c641125e0f52fbd616f348c840a2e07",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "translation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "addition": {
+            "value": "yes",
+            "rationale": "Textual addition signpost counted, arithmetic addition operation separately excluded.",
+            "evidence": {
+              "wording": "auons adiouſté",
+              "locator": "Own identified printed title leaf, read visually with full transcription.",
+              "start_offset": 503,
+              "end_offset": 517
+            }
+          },
+          "demonstration": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "selection": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Arithmetic and triangle solutions mathematical tasks without practical external application.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "audience": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole own identified legible leaf inspected; no qualifying claim for this category. ",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Logarithmic conversion of arithmetic operations/triangle solutions expressly numerical tabular procedure, not algebraic/symbolic method.",
+            "evidence": {
+              "locator": "Whole identified primary printed title leaf inspected, 22 November 2026; manuscript annotations, library marks, device motto and incidental frame labels excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "fc42686af49c4400a4ce2ad11b78a491106db879394c150daff13db27e7e9ceb",
+          "notes": "Both active methods independently assessed from own leaf under author clarifications."
+        },
+        "review_date": "2026-11-22",
+        "review_agent": "parallel_b",
+        "integration_reference": "scripts/inputs/parallel_review_integration_2026-11-22.json"
+      }
+    },
+    "ustc-31": {
+      "canonical_item": "ustc-2",
+      "reason": "Same Tartaglia/Gosselin Arithmetique, premiere partie, Paris, Adrian Perier, 1613; same physical leaf/manuscript marks.",
+      "witnesses": {
+        "ustc-31": {
+          "status": "matched",
+          "image_filename": "ustc-31_tp.jpeg",
+          "image_sha256": "783afac3c611639b5cc564a53c20dee4b7f6b421ce28967e5b5f1dcd155ac399",
+          "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+        },
+        "ustc-2": {
+          "status": "matched",
+          "image_filename": "ustc-12_tp.jpeg",
+          "image_sha256": "55c3347de9d76ecd06c4942da76959b5c53a3ecc1437a7c5481fd5488f89d1ea",
+          "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+        }
+      },
+      "archived_semantic_review": {
+        "item_id": "ustc-31",
+        "year": "1613",
+        "languages": "French",
+        "source_comparison_status": "matched",
+        "witness": {
+          "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k87026608",
+          "facsimile_url": "https://gallica.bnf.fr/ark:/12148/bpt6k87026608",
+          "image_filename": "ustc-31_tp.jpeg",
+          "image_sha256": "783afac3c611639b5cc564a53c20dee4b7f6b421ce28967e5b5f1dcd155ac399",
+          "review_reference": "scripts/inputs/source_comparison.json#/items/ustc-31",
+          "visual_method": "Whole selected leaf read directly in this session; contact display and full transcription used together, with individual enlargement when needed. Own-file SHA-256 checked.",
+          "image_redistributed": false
+        },
+        "transcription_sha256": "3257f47ebb65376a20937afd0ee3a16611770528191e012ed7c0f6bedeebe319",
+        "decisions": {
+          "euclid_named": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "euclid_relation": {
+            "value": "none",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "translation": {
+            "value": "yes",
+            "rationale": "Explicit Italian to French transfer.",
+            "evidence": {
+              "wording": "traduite d'Italien en François",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 174,
+              "end_offset": 204
+            }
+          },
+          "bilingual_presentation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "commentary_explanation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "correction": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "restoration_claim": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "philological_method": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "addition": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "demonstration": {
+            "value": "yes",
+            "rationale": "Explicit all mathematical demonstrations.",
+            "evidence": {
+              "wording": "toutes les démonstrations Mathematiques",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 243,
+              "end_offset": 282
+            }
+          },
+          "brevity": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "selection": {
+            "value": "yes",
+            "rationale": "Explicit compiled/collected arithmetic from Tartaglia.",
+            "evidence": {
+              "wording": "Recueillie",
+              "locator": "Printed wording on this item’s own inspected title leaf.",
+              "start_offset": 161,
+              "end_offset": 171
+            }
+          },
+          "ease": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "general_benefit": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "practical_application": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "audience": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "institutional_audience": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "institutional_credential": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "jesuit_affiliation": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "other_religious_credential": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "dedication": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "algebraic_content": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          },
+          "symbolic_method": {
+            "value": "no",
+            "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own selected image read independently; duplicate candidate ustc-2 sent root, no inherited classification. Inventions included without added/appended wording; prince of practitioners honorific not office or intended audience. No Euclid/algebra/method/ease/benefit.",
+            "evidence": {
+              "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+            }
+          }
+        },
+        "method_review": {
+          "scheme_version": "approved-2",
+          "date": "2026-11-22",
+          "image_sha256": "783afac3c611639b5cc564a53c20dee4b7f6b421ce28967e5b5f1dcd155ac399",
+          "notes": "Both methods assessed from this own leaf; no historical marker or representative inheritance."
+        },
+        "review_date": "2026-11-22",
+        "integration_reference": "scripts/inputs/parallel_review_integration_2026-11-22.json"
+      },
+      "archived_metadata_corrections": {
+        "format": "Octavo",
+        "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6010179",
+        "note": " Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown."
+      },
+      "archived_catalogue_inclusion_reviews": {
+        "rationale": "Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics;Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",
+        "ustc_id": "6010179",
+        "source_reference": "scripts/inputs/catalogue_metadata_snapshot.json#/records/6010179",
+        "review_scope": "Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit."
+      }
+    }
+  },
+  "previous_populations": {
+    "items": 824,
+    "in_comparison_1482_1705": 791,
+    "in_geography_1482_1705": 285,
+    "in_elements_representatives_1482_1705": 256
+  },
+  "current_populations": {
+    "items": 822,
+    "in_comparison_1482_1705": 789,
+    "in_geography_1482_1705": 285,
+    "in_elements_representatives_1482_1705": 256
+  }
+}

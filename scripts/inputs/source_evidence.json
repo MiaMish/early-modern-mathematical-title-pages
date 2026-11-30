@@ -1,0 +1,342 @@
+{
+  "review_date": "2026-11-21",
+  "method": "Visual reading of specified title-page images by the dataset preparation assistant, with author decisions explicitly identified. Newly transcribed long s is normalized to s; handwritten ownership marks and printer-device lettering are excluded. Not a diplomatic or independent second-reader review.",
+  "items": {
+    "Venice_1491": {
+      "title_page_status": "printed",
+      "source_id": "source_e129e19fa1dd9c21",
+      "source_url": "https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up",
+      "facsimile_url": "https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up",
+      "holding_institution": "Boston Public Library, Rare Books Department",
+      "shelfmark": "Q.403.7 FOLIO",
+      "image_path": "sources/images/Venice_1491.png",
+      "image_rights_statement": "Public Domain Mark 1.0",
+      "image_rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Internet Archive item metadata explicitly records licenseurl http://creativecommons.org/publicdomain/mark/1.0/. Source URL identified by the author; supplied image copied unchanged.",
+      "rights_metadata_url": "https://archive.org/metadata/arithmeticageome00boet",
+      "transcription": "Arithmetica Geometria et Musica Boetii",
+      "transcription_method": "visual transcription from the author-supplied image; long s normalized; manuscript additions excluded",
+      "has_illustration": "no",
+      "notes": "Undated printed title leaf. Author supplied the image and identified this source. The Boston copy comprises the mathematical section of the Opera and is catalogued as 1492, from its colophon; the wider Opera has parts dated 1491 and 1492. Item year 1491 is retained by author instruction, not inferred from this title page. Bleed-through is not title-page illustration.",
+      "image_sha256": "c7c95e8bc651f65d1a561981cdb69fb633cde5bf8cf441436cc3167d21a7b82d",
+      "source_image_filename": "Venice_1491.png"
+    },
+    "4ZSED7": {
+      "title_page_status": "printed",
+      "source_url": "https://doi.org/10.11588/diglit.30520",
+      "facsimile_url": "https://digi.ub.uni-heidelberg.de/diglit/michael1589/0005",
+      "holding_institution": "Universitätsbibliothek Heidelberg",
+      "shelfmark": "B 5679 RES",
+      "image_path": "sources/images/4ZSED7.jpg",
+      "image_rights_statement": "Public Domain Mark 1.0",
+      "image_rights_url": "https://creativecommons.org/publicdomain/mark/1.0/deed.de",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Explicit Public Domain Mark in the holding library's IIIF manifest; holding institution credited. Image copied unchanged.",
+      "rights_metadata_url": "https://digi.ub.uni-heidelberg.de/diglit/iiif/michael1589/manifest.json",
+      "transcription": "PSELLI\nPhilosophi & Mathemati-\nci clarissimi\nGEOMETRIA\nEdita studio\nM. Christophori Meureri,\nMathematum Professoris publici\nin Academia Lipsiensi.\n1589\nDioclet. & Maximian. Impp.\nArtem Geometriae discere atque ex-\nercere, publicè interest.\nHAEREDES IOHANNIS STEIN-\nMANNI IMPRIMEBANT.",
+      "transcription_method": "visual transcription of printed title page; long s normalized; typographic letter spacing collapsed",
+      "has_illustration": "no",
+      "notes": "Printed date is arranged as 15 and 89 on either side of the printer's device and linearized as 1589. Printer's device and manuscript annotations excluded from textual transcription and illustration coding.",
+      "image_sha256": "d2f37482a2e1ab81d5094b2ba4952d9ba950a4e2ec91030d422bb786eb70b3c7",
+      "source_image_filename": "4ZSED7.jpg"
+    },
+    "MM0YD0": {
+      "title_page_status": "printed",
+      "source_url": "https://doi.org/10.3931/e-rara-28475",
+      "facsimile_url": "https://www.e-rara.ch/zut/content/pageview/9068444",
+      "holding_institution": "ETH-Bibliothek Zürich",
+      "shelfmark": "Rar 7004",
+      "image_path": "sources/images/MM0YD0.jpg",
+      "image_rights_statement": "Public Domain Mark",
+      "image_rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Explicit Public Domain Mark on the e-rara bibliographic source record. Credit: Desargues/Bosse, Paris 1643, ETH-Bibliothek Zürich, Rar 7004, DOI 10.3931/e-rara-28475. Image copied unchanged.",
+      "rights_metadata_url": "https://www.e-rara.ch/zut/content/titleinfo/9068436",
+      "transcription": "LA\nPRATIQVE\nDV TRAIT\nA PREVVES,\nDE\nMᴿ DESARGVES\nLYONNOIS,\nPour la Coupe des Pierres\nen l'Architecture.\nPar A. BOSSE, Graueur en Taille\nDouce, en l'Isle du Palais, à la Roze\nRouge, deuant la Megisserie.\nA PARIS,\nDe l'Imprimerie de PIERRE DES-HAYES,\nRuë de la Harpe; à la Roze Rouge.\nM. DC. XLIII.\nAVEC PRIVILEGE.",
+      "transcription_method": "visual transcription of printed title page; long s normalized; typographic letter spacing collapsed",
+      "has_illustration": "no",
+      "notes": "Printed title page selected; the separate engraved frontispiece is not substituted for it. Manuscript ownership inscription excluded. Small typographic ornament excluded from illustration coding.",
+      "image_sha256": "2c353c60f98e534e34ee481026cf02826c44447f97622d2c59a4ad521ab0fa3e",
+      "source_image_filename": "MM0YD0.jpg"
+    },
+    "Venice_1647": {
+      "title_page_status": "printed",
+      "source_id": "source_712dffc354706857",
+      "source_url": "https://www.google.com/books/edition/Euclidis_Elementorum_libri_6/NSkQw6sAyUoC",
+      "facsimile_url": "https://www.google.com/books/edition/Euclidis_Elementorum_libri_6/NSkQw6sAyUoC",
+      "transcription": "EVCLIDIS\nELEMENTORVM\nLibri\nVI.\nVenetijs\nApud Turinum\nMDCXXXXVII",
+      "transcription_method": "visual transcription from local Venice_1647_frontispiece.png; typographic letter spacing collapsed",
+      "has_illustration": "yes",
+      "notes": "The local file named frontispiece is an engraved title page with integral title and imprint, accepted as title-page evidence. A mathematician with compass and landscape are depicted. Image redistribution permission is not established; no image is distributed."
+    },
+    "bib-174": {
+      "title_page_status": "absent",
+      "notes": "Author reports that this book has no title page, 22 November 2026. Supersedes the earlier permission to analyse an unavailable handwritten substitute."
+    },
+    "s.l_1650": {
+      "title_page_status": "absent",
+      "notes": "Author decision, supported by source metadata: the sole known Dresden copy lacks a title page. Retained as a bibliographic record; its supplied heading is not a title-page substitute and is excluded from title-page transcription, segmentation and semantic classifications."
+    },
+    "2BRI1Z": {
+      "title_page_status": "printed",
+      "source_url": "https://archive.org/details/tractecontaining00loma",
+      "facsimile_url": "https://archive.org/details/tractecontaining00loma/page/n4/mode/1up",
+      "holding_institution": "Getty Research Institute",
+      "transcription": "IO. PAOLO LOMAZZO.\nA\nTRACTE CONTAI-\nNING THE ARTES\nof curious Paintinge Caruinge &\nBuildinge\nwritten first in Italian by Io:\nPaul Lomatius painter of Milan\nAND ENGLISHED by\nR:H student in Physik\nIn the handes of the skilfull shall\nthe worke be approued\nEccl: 9:19.",
+      "transcription_method": "visual transcription of engraved title page; long s normalized; typographic letter spacing collapsed",
+      "has_illustration": "yes",
+      "notes": "Engraved title page with named portrait of Lomazzo above the main title, portrait of Haydock below, allegorical figures and pictorial scenes. The portrait caption above the title is transcribed first. Manuscript ownership inscription excluded. No printed date or place occurs on this page; no colophon text supplied as title-page imprint. Image redistribution permission has not been established; no image is distributed."
+    },
+    "bib-90": {
+      "title_page_status": "printed",
+      "source_url": "https://cnum.cnam.fr/pgi/redir.php?ident=4RESPA8.1",
+      "facsimile_url": "https://cnum.cnam.fr/CGI/fpage.cgi?4RESPA8.1/1/100/97/0/0",
+      "holding_institution": "Conservatoire national des arts et métiers, bibliothèque",
+      "shelfmark": "4 Pa 8 (P.1) Res",
+      "transcription": "LA\nPRATIQVE VNIVER-\nSELLE DE GEOMETRIE DE IAC-\nQVES CHAVVET CHAMPENOIS, PROFES-\nseur & Lecteur ordinaire és Mathematiques, en\nl'Vniuersité de Paris, contenant l'explication de\nson Cosmometre & de tous instrumens Geome-\ntriques, auec les figures & demonstrations tres-\nvtiles & necessaires pour l'intelligence d'iceux.\nA haut & puissant Seigneur Messire Anné d'Anglu-\nre, Gentil-homme ordinaire de la chambre du Roy,\nCapitaine de cent cheuaux legers, Barõ de Boursaut\n& Giury en Argonne, Beauuais, Nesle, Aygreuille,\n&c.\nA PARIS,\nCes exemplaires sont imprimez par Henry Thierry, & se vendent\nau mont S. Hilaire, à l'enseigne du Chaudron.\n1585.\nAuec Priuilege du Roy.",
+      "transcription_method": "visual transcription from local bib-90_tp.png; long s normalized; nasal abbreviation retained with tilde",
+      "has_illustration": "yes",
+      "notes": "Title and imprint checked in local image; same work and imprint identified in the CNAM catalogue. Landscape/instrument scene qualifies as illustration. The local image has not been demonstrated to originate from the CNAM copy; source-copy identity remains unverified. Image redistribution permission has not been established; no image is distributed."
+    },
+    "WNYVAP": {
+      "title_page_status": "printed",
+      "source_url": "https://archive.org/details/ned-kbn-all-00003592-001",
+      "facsimile_url": "https://archive.org/details/ned-kbn-all-00003592-001/page/n7/mode/1up",
+      "holding_institution": "Koninklijke Bibliotheek, Nationale bibliotheek van Nederland",
+      "shelfmark": "235 C 41",
+      "image_rights_statement": "Early European Books, Copyright © 2011 ProQuest LLC. Images reproduced by courtesy of Koninklijke Bibliotheek, Den Haag.",
+      "image_redistribution_status": "unclear",
+      "rights_basis": "Copyright notice on the scan; no redistribution permission established. Image not distributed.",
+      "rights_metadata_url": "https://archive.org/metadata/ned-kbn-all-00003592-001",
+      "transcription": "TABLES\nDES SINVS, TAN-\nGENTES, & SECANTES\nSELON LE RAID DE\n100000 PARTIES.\nAvec la Trigonometrie tant plane que Spherique\nd'une Methode plus succincte, & d'une ma-\nniere plus facile que jamais auparavant: Où\nse trouvent aussi plusieurs autres Tables, &\nRegles necessaires, & nouvelles de la mesme\nmatiere, & finalement des Operations Arith-\nmetiques secretes, incogneues jusques à pre-\nsent.\nPar\nALBERT GIRARD, Mathematicien.\nSeconde Edition.\nA LA HAYE,\nChez IACOB ELSEVIR, 1629.\nAvec Privilege.",
+      "transcription_method": "visual transcription of printed title page; long s normalized; typographic letter spacing collapsed",
+      "has_illustration": "no",
+      "notes": "Second-edition statement and 1629 Hague imprint read from the title page. Printer device and manuscript ownership additions excluded. Archive scan page numbering differs from the original scan leaf numbering; the inspected title is returned by the public page/n7.jpg endpoint. No image redistributed.",
+      "examined_image_sha256": "6d5b363176e8a7afe4f0bb22ee299c1b198143afc678e73c308dedabd7119995"
+    },
+    "Venice_1482": {
+      "title_page_status": "absent",
+      "notes": "Author decision: retained as a bibliographic record without a title page; opening Book I heading, text, diagrams and colophon material are not analysed as title-page substitutes."
+    },
+    "Leiden_1607": {
+      "title_page_status": "printed",
+      "source_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+      "facsimile_url": "https://www.e-rara.ch/zut/content/pageview/3282391",
+      "holding_institution": "ETH-Bibliothek Zürich",
+      "shelfmark": "Rar 5386: 1",
+      "image_rights_statement": "Public Domain Mark 1.0",
+      "image_rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Explicit Public Domain Mark in the witness metadata; image not redistributed.",
+      "rights_metadata_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+      "notes": "Dou, six books; title, advertised operations, translator/surveyor, Leiden, Orlers and 1607 all agree. Minor typography not exhaustively proofread. Exact inspected leaf and image hash: scripts/inputs/source_comparison.json#/items/Leiden_1607/witness. No image redistributed."
+    },
+    "bib-30": {
+      "title_page_status": "printed",
+      "source_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+      "facsimile_url": "https://www.e-rara.ch/zuz/content/pageview/3220277",
+      "holding_institution": "Zentralbibliothek Zürich",
+      "shelfmark": "Rx 159",
+      "image_rights_statement": "Public Domain Mark 1.0",
+      "image_rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Explicit Public Domain Mark in the witness metadata; image not redistributed.",
+      "rights_metadata_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+      "notes": "Ardüser, XII books; engraved primary title, Zürich, Bodmer and 1627 agree. Imported text truncated after audience; expanded from inspected leaf, with normalized line breaks, long s and typographic variants; manuscript notes and device motto excluded. Exact inspected leaf and image hash: scripts/inputs/source_comparison.json#/items/bib-30/witness. No image redistributed."
+    },
+    "MorisS-3-1": {
+      "title_page_status": "printed",
+      "source_url": "https://archive.org/details/abregdesprecep00bill",
+      "facsimile_url": "https://archive.org/details/abregdesprecep00bill/page/n3/mode/1up",
+      "holding_institution": "Thomas Fisher Rare Book Library, University of Toronto",
+      "shelfmark": "",
+      "image_rights_statement": "unknown",
+      "image_rights_url": "",
+      "image_redistribution_status": "unclear",
+      "rights_basis": "No explicit image redistribution licence found in inspected item metadata; image not redistributed.",
+      "rights_metadata_url": "https://archive.org/metadata/abregdesprecep00bill",
+      "notes": "Billy, Abrégé des préceptes d’algèbre; Reims, François Bernard, 1637 agree. Imported catalogue-style abbreviation expanded from title leaf, including explicit Jesuit affiliation. Long s and line breaks normalized; handwriting/device lettering excluded. Exact inspected leaf and image hash: scripts/inputs/source_comparison.json#/items/MorisS-3-1/witness. No image redistributed."
+    },
+    "Valencia_1673": {
+      "title_page_status": "printed",
+      "source_url": "https://archive.org/details/bub_gb_VYbU8cK4QRQC",
+      "facsimile_url": "https://archive.org/details/bub_gb_VYbU8cK4QRQC/page/n0/mode/1up",
+      "holding_institution": "Biblioteca Nazionale Centrale di Roma",
+      "shelfmark": "",
+      "image_rights_statement": "Public Domain Mark 1.0",
+      "image_rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Explicit Public Domain Mark in the witness metadata; image not redistributed.",
+      "rights_metadata_url": "https://archive.org/metadata/bub_gb_VYbU8cK4QRQC",
+      "notes": "Zaragoza, Euclides novo-antiquus; SECUNDA EDITIO, Valentiae, Villagrasa and M.DC.LXXIII agree. Attribution, institutional credentials and dedication agree. Ownership marks excluded; not a diplomatic proofread. Exact inspected leaf and image hash: scripts/inputs/source_comparison.json#/items/Valencia_1673/witness. No image redistributed."
+    },
+    "Oxford_1705": {
+      "title_page_status": "printed",
+      "source_url": "https://archive.org/details/b30452806",
+      "facsimile_url": "https://archive.org/details/b30452806/page/n7/mode/1up",
+      "holding_institution": "Wellcome Library",
+      "shelfmark": "",
+      "image_rights_statement": "Public Domain Mark 1.0",
+      "image_rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "image_redistribution_status": "permitted",
+      "rights_basis": "Explicit Public Domain Mark in the witness metadata; image not redistributed.",
+      "rights_metadata_url": "https://archive.org/metadata/b30452806",
+      "notes": "Scarburgh, full primary title after the half-title: Oxford, Theater, 1705 agree. Catalogue-style ellipsis expanded from inspected leaf; reading also agrees with already inspected F2WVY3. Candidate duplicate documented without changing membership. Leaf 5 is only the half-title; leaf 7 establishes the full title/imprint. Exact inspected leaf and image hash: scripts/inputs/source_comparison.json#/items/Oxford_1705/witness. No image redistributed. Author-approved duplicate merge retains the previously bundled, permitted F2WVY3 JPEG under Oxford_1705. Both images show the same number 86895 and printed title/imprint; exact fetched JP2 is not redistributed. F2WVY3 remains an alias, not another item.",
+      "image_path": "sources/images/F2WVY3.jpg",
+      "image_sha256": "a49b37a73d5df6ded7921a45f53db77ecc31b8a26499a8ecd7616a0085ca0cfc",
+      "source_image_filename": "F2WVY3_tp_1.jpg"
+    },
+    "Amsterdam_1652": {
+      "source_url": "https://www.google.com/books/edition/Antiquae_musicae_auctores_septem/QdsPAAAAQAAJ",
+      "facsimile_url": "https://www.google.com/books/edition/Antiquae_musicae_auctores_septem/QdsPAAAAQAAJ",
+      "source_image_filename": "Amsterdam_1652.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "bib-247": {
+      "source_url": "https://preserver.beic.it/delivery/DeliveryManagerServlet?dps_pid=IE8024697",
+      "facsimile_url": "https://preserver.beic.it/delivery/DeliveryManagerServlet?dps_pid=IE8024697",
+      "source_image_filename": "bib-247.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "Bamberg_1677": {
+      "source_url": "https://archive.org/details/bub_gb_UDk1xrrkLVEC/page/n5/mode/2up",
+      "facsimile_url": "https://archive.org/details/bub_gb_UDk1xrrkLVEC/page/n5/mode/2up",
+      "source_image_filename": "Bamberg_1677.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "144JC3": {
+      "source_url": "https://www.google.co.il/books/edition/Della_nuoua_geometria_di_Franc_Patrici_l/1xNCFO3RMKQC?gbpv=0",
+      "facsimile_url": "https://www.google.co.il/books/edition/Della_nuoua_geometria_di_Franc_Patrici_l/1xNCFO3RMKQC?gbpv=0",
+      "source_image_filename": "144JC3.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "GDC2CP": {
+      "source_url": "https://www.google.com/books/edition/Archim%C4%93dous_Panta_s%C5%8Dzomena_Archimedis/tOBkmZ9YdOUC",
+      "facsimile_url": "https://www.google.com/books/edition/Archim%C4%93dous_Panta_s%C5%8Dzomena_Archimedis/tOBkmZ9YdOUC",
+      "source_image_filename": "GDC2CP.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "GDIHEX": {
+      "source_url": "https://www.google.co.il/books/edition/Pratica_di_fabricar_scene_e_machine_ne_t/GOyf4I_SRC4C?hl=en&gbpv=1&dq=Pratica+di+fabricar+scene&pg=RA1-PA16&printsec=frontcover",
+      "facsimile_url": "https://www.google.co.il/books/edition/Pratica_di_fabricar_scene_e_machine_ne_t/GOyf4I_SRC4C?hl=en&gbpv=1&dq=Pratica+di+fabricar+scene&pg=RA1-PA16&printsec=frontcover",
+      "source_image_filename": "GDIHEX.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "Lyon_1674": {
+      "source_url": "https://www.google.co.il/books/edition/R_P_Claudii_Francisci_Milliet_Dechales_C/DRK0jeu5uesC?gbpv=1",
+      "facsimile_url": "https://www.google.co.il/books/edition/R_P_Claudii_Francisci_Milliet_Dechales_C/DRK0jeu5uesC?gbpv=1",
+      "source_image_filename": "Lyon_1674.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "Lyon_1690": {
+      "source_url": "https://www.google.com/books/edition/_/iFVFAAAAcAAJ?gbpv=1",
+      "facsimile_url": "https://www.google.com/books/edition/_/iFVFAAAAcAAJ?gbpv=1",
+      "source_image_filename": "Lyon_1690.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "MorisS-4-2": {
+      "source_url": "https://www.google.com/books/edition/La_maniere_universelle_de_Mr_Desargues_p/IQJfAAAAcAAJ?gbpv=1",
+      "facsimile_url": "https://www.google.com/books/edition/La_maniere_universelle_de_Mr_Desargues_p/IQJfAAAAcAAJ?gbpv=1",
+      "source_image_filename": "MorisS-4-2.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "MorisS-21-6": {
+      "source_url": "https://www.google.com/books/edition/Les_Preludes_de_l_harmonie_vniverselle_o/zOU2mAAvev0C?gbpv=1",
+      "facsimile_url": "https://www.google.com/books/edition/Les_Preludes_de_l_harmonie_vniverselle_o/zOU2mAAvev0C?gbpv=1",
+      "source_image_filename": "MorisS-21-6.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "ZQIHYL": {
+      "source_url": "https://books.google.co.il/books?id=ggJlAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+      "facsimile_url": "https://books.google.co.il/books?id=ggJlAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+      "source_image_filename": "ZQIHYL.png",
+      "title_page_status": "printed",
+      "notes": "Author-supplied replacement title leaf, visually inspected 21 November 2026. Exact attachment hash and superseded review are recorded in scripts/inputs/research_assistant_findings.json. Supplied source URL is the assistant’s provenance assertion; source-copy rights have not been independently cleared. Image retained in development review only."
+    },
+    "EW54CX": {
+      "source_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+      "facsimile_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+      "title_page_status": "printed",
+      "notes": "Selected matching witness from dataset-agent source queue review, 21 November 2026. Printed Soli Deo Gloria / Extract der Geometriae vnnd Perspectiuae and M. D. XCIX agree with Pfinzing 1599 metadata/USTC 694066; author and printing place are catalogue attribution, not printed on this selected title. Auction colophon photograph separately confirms Nürnberg / Valentin Fuhrmann. This is a new identified witness, not proof of the physical copy originally used by the imported text."
+    },
+    "Leiden_1615": {
+      "source_url": "https://archive.org/details/bub_gb_QdKVWNHxlF0C/page/n4/mode/2up",
+      "facsimile_url": "https://archive.org/details/bub_gb_QdKVWNHxlF0C/page/n4/mode/2up",
+      "title_page_status": "printed",
+      "notes": "Selected matching witness from dataset-agent source queue review, 21 November 2026. Independent Rome copy prints the same Ceulen title, translation initials, Marcus imprint and 1615 date as the local Leiden-library copy. Frozen bibliographic item has no publisher assignment. Imported Georgius/Marcße wording is unsupported on the identified title; corrected to the selected Marcus leaf, without asserting equivalence of hypothetical issues. This is a new identified witness, not proof of the physical copy originally used by the imported text.",
+      "has_illustration": "yes"
+    },
+    "London_1661": {
+      "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/page/n0/mode/2up",
+      "facsimile_url": "https://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/page/n0/mode/2up",
+      "title_page_status": "printed",
+      "notes": "Selected matching witness from dataset-agent source queue review, 21 November 2026. Second IA microfilm actually prints Richard Tomlins / Sun and Bible in Pie-corner / M DC LXI, agreeing with both frozen publisher metadata and imported text. Rejected first microfilm and local image print George Sawbridge and remain distinct witnesses. This is a new identified witness, not proof of the physical copy originally used by the imported text."
+    },
+    "DDUZGF": {
+      "title_page_status": "printed",
+      "source_url": "https://archive.org/details/ita-bnc-in1-00000520-001/page/n13/mode/2up",
+      "facsimile_url": "https://archive.org/details/ita-bnc-in1-00000520-001/page/n13/mode/2up",
+      "source_image_filename": "DDUZGF.png",
+      "image_redistribution_status": "unclear",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. Printed heading only; no printed imprint or date. Manuscript annotations excluded; item dating remains bibliographic metadata."
+    },
+    "HFRLRC": {
+      "title_page_status": "printed",
+      "source_url": "https://www.google.co.il/books/edition/Onderwijsinge_in_de_perspective_conste/crlmAAAAcAAJ?hl=en&gbpv=1&dq=Onderwijsinge+in+de+perspective+conste&pg=PP7&printsec=frontcover",
+      "facsimile_url": "https://www.google.co.il/books/edition/Onderwijsinge_in_de_perspective_conste/crlmAAAAcAAJ?hl=en&gbpv=1&dq=Onderwijsinge+in+de+perspective+conste&pg=PP7&printsec=frontcover",
+      "source_image_filename": "HFRLRC.png",
+      "image_redistribution_status": "unclear",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. "
+    },
+    "VQDBOK": {
+      "title_page_status": "printed",
+      "source_url": "https://www.google.co.il/books/edition/Examen_du_livre_des_recreations_mathemat/NwMOAAAAQAAJ?hl=en&gbpv=1&dq=Examen+du+livre+des+Recreations+mathematiques&pg=PA1&printsec=frontcover",
+      "facsimile_url": "https://www.google.co.il/books/edition/Examen_du_livre_des_recreations_mathemat/NwMOAAAAQAAJ?hl=en&gbpv=1&dq=Examen+du+livre+des+Recreations+mathematiques&pg=PA1&printsec=frontcover",
+      "source_image_filename": "VQDBOK.png",
+      "image_redistribution_status": "unclear",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. "
+    },
+    "Frankfurt_1506": {
+      "title_page_status": "printed",
+      "source_url": "https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN769046347",
+      "facsimile_url": "https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN769046347",
+      "source_image_filename": "Frankfurt_1506.png",
+      "image_redistribution_status": "unclear",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. Printed title block accepted; handwritten 1506 is excluded from transcription and is not a printed imprint. Supersedes the imported question-mark placeholder and unrelated Euclid suspicion."
+    },
+    "ustc-23": {
+      "title_page_status": "printed",
+      "source_url": "https://www.proquest.com/docview/2090304769?sourcetype=Books&imgSeq=8",
+      "facsimile_url": "https://www.proquest.com/docview/2090304769?sourcetype=Books&imgSeq=8",
+      "source_image_filename": "ustc-23.png",
+      "image_redistribution_status": "unclear",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. "
+    },
+    "70Q8M8": {
+      "title_page_status": "absent",
+      "notes": "Author reports that this book has no title page, 22 November 2026."
+    },
+    "OT231L": {
+      "title_page_status": "absent",
+      "notes": "Author reports that this book has no title page, 22 November 2026."
+    }
+  },
+  "source_image_exclusions": {
+    "GDC2CP_tp_1.jpeg": "Wrong work: image shows Grandi/Andreini, Elementi geometrici, Florence 1747 printing (MDCCXLVII); item and transcription are Archimedes/Rivault, Paris 1615. Source URL retained as an access lead, not proof of image origin.",
+    "Cambridge_1665_tp_alt.jpeg": "Dedication to Nicolas Fouquet rather than the title page; not used as title-page image or evidence of the 1665 Cambridge imprint.",
+    "ustc-5_tp.jpeg": "Wrong work: image shows Mydorge's Examen du livre des Recreations mathematiques, rather than Mersenne's Questions, 1634. Not assigned to the separate 1638 Mydorge item without checking its imprint.",
+    "ew54cx_tp_sntjkc.png": "Wrong work: Nicandrus Disce mori sermons; replaced by identified Pfinzing 1599 title witness. Prior association preserved in source_queue_followup.json.",
+    "London_1661_tp.png": "Sawbridge issue; frozen item publisher and accepted new matching witness identify Tomlins. Do not use this image as proof of the Tomlins title."
+  }
+}

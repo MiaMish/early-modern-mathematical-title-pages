@@ -1,0 +1,13 @@
+{
+  "corpus_tables.py": {
+    "origin": "build_current_corpus_tables.py",
+    "sha256": "061312c18be78d8d0c0db8cbe73166441c90fe96ce49d9114937673b6ac52c87",
+    "changes": "Dataset-relative inputs; configurable output; provenance filename; no statistical change."
+  },
+  "logistic_fit.py": {
+    "origin": "analyze_editorial_priorities.py::fit",
+    "source_file_sha256": "12f879ba8a93c3d205c50bc1d8a0f43e30d28690805cf9cfff5ba1521ae7b615",
+    "original_function_sha256": "8d7de6adcfd017134f0bc3fd5878a3b595f6082a110cca8f4c1d41b89d50a9f7",
+    "changes": "Export coefficients, standard errors and coefficient intervals already computed by the original fit; estimator, optimiser and covariance unchanged."
+  }
+}
