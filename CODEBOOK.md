@@ -64,7 +64,7 @@ Permitted values vary by category and are specified in `classification_scheme.cs
 
 Textual offsets are zero-based Unicode code-point offsets in the distributed transcriptions. The start offset is inclusive and the end offset is exclusive.
 
-The annotation review status distinguishes documented source readings from imported or historical interpretations. A status of `reviewed` does not necessarily indicate individual verification by the author. See [annotation methodology](provenance/METHODS.md).
+Annotation methods and category groups distinguish source readings from imported or historical interpretations. See [annotation methodology](provenance/METHODS.md) for the extent of human oversight and verification.
 
 ## Analytical categories
 
@@ -95,9 +95,9 @@ Descriptive proportions may include uncertain classifications in the denominator
 
 ## Historical classifications
 
-The dataset also retains classifications produced during earlier stages of the research, including lexical and heuristic classifications and representative-level groupings. These are distinguished from the subsequent source-reviewed classifications through their category identifiers, methods and review status.
+The dataset also retains classifications produced during earlier stages of the research, including lexical and heuristic classifications and representative-level groupings. These are distinguished from the subsequent source-reviewed classifications through their category identifiers and methods.
 
-Historical annotation populations may differ from the current analytical corpus. Category definitions, methods and review status distinguish these layers. See [annotation methodology](provenance/METHODS.md).
+Historical annotation populations may differ from the current analytical corpus. Category definitions and methods distinguish these layers. See [annotation methodology](provenance/METHODS.md).
 
 ## Related documentation
 
@@ -193,12 +193,11 @@ Primary key: `segment_id`.
 | `text` | Literal substring of the distributed transcription. Historical joined phrases are split and only uniquely aligned spans are exported; semantic category remains unverified unless separately reviewed. |
 | `start_offset` | Zero-based inclusive Unicode code-point offset in the distributed transcription; always supplied for exported spans. |
 | `end_offset` | Zero-based exclusive offset in that transcription; Python Unicode code-point indexing. |
-| `review_status` | retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### annotations.csv
 
-Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; method and review_status distinguish their evidence.
+Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; methods and category groups distinguish their evidence.
 
 Primary key: `annotation_id`.
 
@@ -209,7 +208,6 @@ Primary key: `annotation_id`.
 | `category_id` | Identifier defined in classification_scheme.csv. |
 | `value` | Category-specific value; explicit no differs from missing annotation or unknown. |
 | `method` | How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review. |
-| `review_status` | retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### annotation_evidence.csv
@@ -278,7 +276,6 @@ Primary key: `item_id`, `person_id`, `relationship_type`.
 | `adapter_profile_id` | Literal joint author/editor grouping identifier; not an established textual genealogy. |
 | `adapter_profile_label` | Complete frozen author/editor string defining the literal grouping. |
 | `evidence_segment_id` | Explicit supporting segment, when established; no heuristic evidence attribution. |
-| `review_status` | retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### places.csv
