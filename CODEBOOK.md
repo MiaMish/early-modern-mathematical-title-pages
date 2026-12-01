@@ -64,7 +64,7 @@ Permitted values vary by category and are specified in `classification_scheme.cs
 
 Textual offsets are zero-based Unicode code-point offsets in the distributed transcriptions. The start offset is inclusive and the end offset is exclusive.
 
-Annotation methods and category groups distinguish source readings from imported or historical interpretations. See [annotation methodology](provenance/METHODS.md) for the extent of human oversight and verification.
+Annotation methods and category groups distinguish source readings from imported or historical interpretations.
 
 ## Analytical categories
 
@@ -90,7 +90,6 @@ Categories are not necessarily mutually exclusive, and multiple classifications 
 ## Related documentation
 
 - [README.md](README.md) — dataset overview and access.
-- [provenance/METHODS.md](provenance/METHODS.md) — annotation procedures and limitations.
 - [LICENSE.md](LICENSE.md) — rights and licensing.
 - [datapackage.json](datapackage.json) — machine-readable data schemas.
 

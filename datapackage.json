@@ -32,11 +32,6 @@
       "hash": "sha256:cc97a2c4ff7723a1f25179dc7c18f676fa84191bbb36ea7d0061acaf3c102559"
     },
     {
-      "path": "provenance/METHODS.md",
-      "bytes": 3723,
-      "hash": "sha256:57c32df9887f99b42d45f20f7e7e6a70d71d7e28e273d9eefca57157cced1dc1"
-    },
-    {
       "path": "provenance/SOURCE_RIGHTS.md",
       "bytes": 2604,
       "hash": "sha256:f362afe7e30b24bc08cfcebe222962379db71936068f4031104c706459af1c6f"
@@ -5163,6 +5158,5 @@
         ]
       }
     }
-  ],
-  "x-provenance": "provenance/METHODS.md"
+  ]
 }

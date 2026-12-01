@@ -40,7 +40,7 @@ The title-page texts were analysed using an iterative, LLM-assisted procedure. T
 
 The categories are not mutually exclusive. Negative, uncertain and unassessed classifications are recorded separately. The analysis concerns the presentation of mathematical works on their title pages rather than their actual contents or use.
 
-See the [codebook](CODEBOOK.md) for category definitions and the [methodological documentation](provenance/METHODS.md) for the annotation procedures, extent of human review and methodological limitations.
+See the [codebook](CODEBOOK.md) for category definitions.
 
 ## File integrity
 
