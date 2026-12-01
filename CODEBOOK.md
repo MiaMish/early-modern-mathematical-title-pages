@@ -2,67 +2,112 @@
 
 **Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications**
 
-Mia Joskowicz · Version 1.0.0.
+Mia Joskowicz · Version 1.0.0
 
-## Corpus and units
+## Corpus
 
-The release stores 805 bibliographical records. The active analytical corpus contains 762 items: 272 Elements adaptations and 490 other mathematical works. The 30 fixed holds and 13 full-transcription exclusions remain stored but are outside current analytical denominators. All active items have accepted full own-item title-page transcriptions. Reprints count separately.
+The dataset contains 805 bibliographical records, of which 762 were included in the analysis: 272 adaptations of Euclid’s *Elements* and 490 other mathematical works. Reprints are counted separately.
 
-Select `in_comparison_1482_1705=yes` in `data/annotations.csv` and join to `data/items.csv` by `item_id`. The legacy identifiers `in_elements_representatives_1482_1705` and `in_geography_1482_1705` select the 272 active Elements items; their names do not impose historical representative filtering. Memberships overlap and must not be added.
+Corpus membership is recorded in `data/annotations.csv`. The following categories identify the principal analytical populations:
 
-## Tables, identifiers and relationships
+| Category | Items |
+|---|---:|
+| `in_comparison_1482_1705` | 762 |
+| `in_elements_representatives_1482_1705` | 272 |
+| `in_geography_1482_1705` | 272 |
 
-`items.csv` identifies bibliographical units; `title_pages.csv` has one selected title-page record per item. `title_page_sources.csv` records multiple source-copy witnesses, not additional analytical items. `persons.csv` and `places.csv` use literal normalized metadata labels rather than complete authority disambiguation; their links are in `item_persons.csv` and `item_places.csv`.
+Items belonging to a population have the value `yes`. The latter two category identifiers retain their historical names but refer to the current corpus of *Elements* adaptations. The populations overlap.
 
-`annotations.csv` contains item/category decisions. `segments.csv` contains literal transcription spans and `annotation_evidence.csv` links those spans to decisions. `classification_scheme.csv` defines each `category_id`, allowed values, decision rules, coverage and annotation provenance. Former-to-canonical identifiers and duplicate corrections remain in `scripts/inputs/item_merges.json`.
+The 43 records excluded from the analysis are retained in the dataset.
 
-## Values, missing data and review
+## Data structure
 
-CSV is UTF-8 with a header row. Read identifiers as text. Empty cells are missing; absent annotations are not negative findings. Allowed field values are shown below; category-specific values are JSON arrays in `classification_scheme.csv`. `yes`, `no`, `uncertain`, `unknown` and `unassessed` are distinct where allowed: uncertainty is an assessed interpretive ambiguity; unassessed means no qualifying assessment. For illustration presence, `image unavailable` is an explicit gallery state and blank means not assessed.
+The dataset consists of eleven linked CSV tables.
 
-`reviewed` records a documented source reading and can denote agent review under author-approved rules. It does not imply individual author verification or independent human double coding. `retained_unverified` identifies historical interpretations; `unreviewed` identifies imported/unassessed associations. See each source reference and annotation attribution. Offsets are zero-based Unicode code points, inclusive at `start_offset` and exclusive at `end_offset`, in the distributed transcription.
+| Table | Contents |
+|---|---|
+| `items.csv` | Bibliographical records |
+| `title_pages.csv` | Selected title pages and transcriptions |
+| `title_page_sources.csv` | Source copies and associated rights information |
+| `persons.csv` | Personal names |
+| `places.csv` | Printing places |
+| `item_persons.csv` | Relationships between items and persons |
+| `item_places.csv` | Relationships between items and places |
+| `classification_scheme.csv` | Analytical categories and their definitions |
+| `annotations.csv` | Item-level classifications |
+| `segments.csv` | Textual segments extracted from transcriptions |
+| `annotation_evidence.csv` | Relationships between classifications and supporting textual segments |
 
-Coverage counts are not prevalence denominators. `coverage_items` counts recorded assessed decisions (including uncertainty, excluding unassessed) or exported-span presence within `coverage_scope`; `coverage_total` counts eligible items. Binary rates generally use yes/(yes+no), whereas specified article tables use all eligible items. See [analytical methods](analysis/METHODS.md).
+Bibliographical records are identified by `item_id`. Each item has one selected title-page record but may have several source-copy records.
 
-## Current categories and analytical scope
+Personal names and printing places are derived from normalised bibliographical metadata. Person identifiers do not constitute a fully disambiguated authority file.
 
-The 23-category `tp_` core scheme records own-item source readings. Extensions use their explicit scopes; missing rows outside scope are not negative. The complete definitions, exclusions, allowed values and attribution are in [classification_scheme.csv](data/classification_scheme.csv). The following scopes describe current coverage, not the larger populations retained in dated review inputs.
+The primary and foreign keys of each table are listed in the table reference below. Machine-readable schemas are provided in [datapackage.json](datapackage.json).
 
-### Euclid-use functions
+## Values and conventions
 
-Nine overlapping `euclid_use_` functions cover the 52 active other-mathematical items explicitly naming Euclid. Authority, foundation, methodological model, extraction/incorporation, practical foundation, reorganization, correction/contestation, interpretation and accompanying work remain distinct. A bare name alone does not establish authority; uncertainty remains separate.
+All CSV files are encoded in UTF-8 and include column headers. Identifiers should be read as text.
 
-### Explicit Elements book coverage
+Empty cells indicate missing values. An absent annotation should not be interpreted as a negative classification.
 
-`tp_book_coverage_explicit` covers the 272 active Elements items. It records an explicit count, numbered book or identifiable range of Elements books advertised on the selected leaf. It measures advertised coverage rather than complete book contents; unrelated book counts, volume numbers and catalogue-only descriptions do not qualify. Definitions and accepted item-specific clarifications are in `scripts/inputs/book_coverage_scheme_2026-11-24.json`.
+Where applicable, the following values are distinguished:
 
-### Clavius and Commandino references
+| Value | Meaning |
+|---|---|
+| `yes` | Positive classification |
+| `no` | Negative classification |
+| `uncertain` | Classification could not be determined with sufficient confidence |
+| `unknown` | Information is unknown |
+| `unassessed` | No assessment was recorded |
 
-`has_clavius_reference` and `has_commandino_reference` cover the 272 active Elements items and include own editions and advertised accompanying works. The narrower `tp_clavius_source_following` records explicit source-use claims. These categories are separate from book coverage and do not by themselves establish that the main Elements text follows the named scholar.
+Permitted values vary by category and are specified in `classification_scheme.csv`.
 
-### Explanatory role and ancient scholarly authority
+Textual offsets are zero-based Unicode code-point offsets in the distributed transcriptions. The start offset is inclusive and the end offset is exclusive.
 
-`tp_adapter_explanatory_role` covers the 272 active Elements items. It includes explanation, commentary, scholia and related exposition associated with an early modern adapter, including credited source adapters; it does not assert originality or count explain verbs. Of 78 positive decisions, 69 target Elements material directly; nine target other material on the selected leaf. `tp_ancient_scholar_authority` covers all 762 active items and records explicit scholarly praise, reliance, warrants or exemplars involving ancient/Byzantine scholarship; bare names, work lists and language labels alone do not qualify.
+The annotation review status distinguishes documented source readings from imported or historical interpretations. A status of `reviewed` does not necessarily indicate individual verification by the author. See [annotation methodology](provenance/METHODS.md).
 
-### Adapter printing geography
+## Analytical categories
 
-`adapter_profile_print_extent` uses the complete joint metadata adapter profile across 272 active Elements items (115 profiles). `adapter_person_print_extents` instead pools existing person-ID associations across profiles; it is a separate supplement. Fixed study regions are neither modern countries nor dated sovereignties. Missing places leave full extent unassessed; they are not inferred. Joint-profile grouping and model clustering have distinct documented definitions.
+The complete category definitions, classification criteria, permitted values, coverage and annotation provenance are provided in [classification_scheme.csv](data/classification_scheme.csv).
 
-### Institutional credentials and affiliations
+The 23 core title-page categories are identified by the prefix `tp_`. Additional categories address specific historical questions and may apply to smaller populations.
 
-`tp_institutional_credential` and `tp_jesuit_affiliation` use advertised title-page wording, not inferred biography. Contributor scope includes credited early-modern source authors and accompanying-work contributors where defined. Six overlapping `credential_type_` categories cover the 312 credential-positive items (137 Elements / 175 other mathematics): academic/educational, learned/artistic society or academy, religious/ecclesiastical, court/household, civic/public administration and military/naval. Uncertain types are not positives; outside-scope absence is not a negative. Conditional credential tables use fixed 137/175/312 denominators; the article's language tables have separately documented denominators.
+### Category coverage
 
-## Historical classifications and provenance
+| Categories | Scope |
+|---|---|
+| `euclid_use_*` | 52 other mathematical works explicitly naming Euclid |
+| `tp_book_coverage_explicit` | 272 *Elements* adaptations |
+| `has_clavius_reference` | 272 *Elements* adaptations |
+| `has_commandino_reference` | 272 *Elements* adaptations |
+| `tp_adapter_explanatory_role` | 272 *Elements* adaptations |
+| `tp_ancient_scholar_authority` | 762 items |
+| `adapter_profile_print_extent` | 272 *Elements* adaptations, grouped into 115 adapter profiles |
+| `credential_type_*` | 312 items with institutional credentials, including 137 *Elements* adaptations |
 
-Retained lexical/heuristic markers and the provisional eight-way typology are distinct from source-reviewed classifications. Original representative-level rules can aggregate reprint groups and can be broader than their labels. Their replay preserves 30,856 historical decisions and the 78-item historical typology; those are historical validation populations, not current corpus counts. Missing historical decisions are not filled from another edition. Historical novelty is a keyword marker rather than a source-reviewed innovation census.
+Categories are not necessarily mutually exclusive. Missing classifications outside a category's scope do not constitute negative findings.
 
-Dated extension inputs retain earlier 278-Elements/775-item populations. Current coverage is in the released classification dictionary; current results are in `results/article/`. [Development history](provenance/DEVELOPMENT_HISTORY.md) preserves the superseded numerical summaries, corrections and methodological decisions. `provenance/REFERENCES.csv` identifies historical attachment references whose bytes are not distributed.
+### Coverage and denominators
 
-## Source rights and reproducibility
+The fields `coverage_items`, `coverage_total` and `coverage_scope` describe the extent of recorded annotations. They do not necessarily define the denominators used in the article.
 
-Images and transcription origins are copy-specific. A bundled image or matched title identity does not prove a full diplomatic proofread or original physical-copy provenance. Historical unknown rights fields are interpreted alongside [source-group provenance](provenance/RIGHTS_REVIEW.md). Original research contributions are CC BY 4.0; code is MIT; EiP version-2 imports retain CC BY-NC 4.0 and BnF descriptive metadata retains Etalab attribution. USTC metadata is acknowledged and retained on the author-directed basis in `provenance/SOURCE_RIGHTS.json`; no licence or copyright status is assigned to it.
+Descriptive proportions may include uncertain classifications in the denominator, whereas binary statistical models exclude them. Category-specific denominators and filtering procedures are documented in [analysis/METHODS.md](analysis/METHODS.md).
 
-`python3 scripts/check_standalone.py` validates and reconstructs from frozen inputs using only the standard library. `python3 analysis/reproduce.py` reproduces the article analyses using NumPy, SciPy and Matplotlib. Neither regenerates the original LLM-assisted annotation execution. [Annotation provenance](provenance/METHODS.md) distinguishes agent readings, author oversight and individually verified decisions. [Analysis methods](analysis/METHODS.md) define filters, denominators, clustering and the separate seven-test and historical 15-test correction families.
+## Historical classifications
+
+The dataset also retains classifications produced during earlier stages of the research, including lexical and heuristic classifications and representative-level groupings. These are distinguished from the subsequent source-reviewed classifications through their category identifiers, methods and review status.
+
+Historical annotation populations may differ from the current analytical corpus. Their definitions and original inputs are retained for methodological documentation and dataset reconstruction.
+
+See [development history](provenance/DEVELOPMENT_HISTORY.md) and [annotation methodology](provenance/METHODS.md).
+
+## Related documentation
+
+- [README.md](README.md) — dataset overview and reproduction instructions.
+- [analysis/METHODS.md](analysis/METHODS.md) — quantitative methods and analytical definitions.
+- [provenance/METHODS.md](provenance/METHODS.md) — annotation procedures and provenance.
+- [LICENSE.md](LICENSE.md) — rights and licensing.
+- [datapackage.json](datapackage.json) — machine-readable data schemas.
 
 ## Table reference
 

@@ -2,50 +2,86 @@
 
 **Mia Joskowicz · Version 1.0.0**
 
-This dataset accompanies *Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education*. It documents how early modern mathematical title pages advertised editorial interventions, scholarly authority, institutional affiliations and educational purposes.
+## Overview
 
-## Scope and data access
+The dataset contains bibliographical metadata, title-page transcriptions and semantic classifications of early modern mathematical books published between 1482 and 1705. The classifications concern the designation of the work, editorial practices, references to scholarly authorities, institutional affiliations, intended audiences and stated intellectual and educational aims.
 
-The package stores **805 bibliographical records**, with **762 active analytical items: 272 adaptations of Euclid’s Elements and 490 other mathematical works**, dated 1482–1705. The 43 inactive records remain stored. Reprints count separately. Active membership is `in_comparison_1482_1705=yes` in `data/annotations.csv`, joined to `data/items.csv` by `item_id`.
+The corpus comprises 762 title pages of works published in 91 cities and nine languages.
 
-Browse [data/](data/) or download/clone this repository. Tables are UTF-8 CSV; identifiers should be read as text. Start with [items.csv](data/items.csv), [the codebook](CODEBOOK.md) and [datapackage.json](datapackage.json), which defines schemas, keys and missing values. Texts are in [sources/transcriptions/](sources/transcriptions/); image and text paths are recorded in `data/title_pages.csv`.
+| Corpus | Title pages |
+|---|---:|
+| Adaptations of Euclid’s *Elements* | 272 |
+| Other mathematical works | 490 |
+| **Total** | **762** |
 
-| Location | Contents |
+An additional 43 bibliographical records excluded from the analysis are retained in the dataset, along with documentation of their exclusion.
+
+
+The dataset and analytical software accompany the research project *Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education*.
+
+## Repository contents
+
+| Directory | Contents |
 |---|---|
-| [data/](data/) | Eleven linked tables of items, sources, people, places, classifications, annotations, segments and evidence. |
-| [sources/](sources/) | 792 retained transcriptions and 25 permitted matching-copy images. File totals differ from active-corpus totals. |
-| [scripts/](scripts/) | Reconstruction and validation software with frozen inputs, schemes, prompts and corrections. |
-| [analysis/](analysis/README.md) | Article analysis software, methods, dependencies and the 53-entry reproducibility inventory. |
-| [results/article/](results/article/) | Article tables, numerical data, chart, model results and supporting record inventories. |
-| [results/credentials/](results/credentials/) | Supplementary credential tables with separately documented denominators. |
-| [provenance/](provenance/METHODS.md) | Annotation attribution, historical decisions, source acknowledgements and rights inventories. |
-| [validation/](validation/README.md) | Dataset and article verification records. |
+| [data/](data/) | Bibliographical metadata, analytical categories, classifications and textual evidence |
+| [sources/](sources/) | Title-page transcriptions and digital facsimiles where redistribution is permitted |
+| [scripts/](scripts/) | Dataset reconstruction and validation software and inputs |
+| [analysis/](analysis/) | Scripts and documentation for reproducing the article’s quantitative analyses |
+| [results/](results/) | Tables, figures and statistical results |
+| [provenance/](provenance/) | Sources, annotation procedures, methodological decisions and rights documentation |
+| [validation/](validation/) | Dataset validation and reproducibility records |
 
-## Reproduce
+## Accessing the data
 
-From the repository root, using Python 3.10 or newer:
+The data are organised into eleven linked CSV tables (UTF-8). Their fields and relationships are documented in the [codebook](CODEBOOK.md) and the machine-readable [data package](datapackage.json).
+
+The principal tables are [items.csv](data/items.csv) and [annotations.csv](data/annotations.csv). Transcriptions are available in [sources/transcriptions/](sources/transcriptions/).
+
+To select the 762 items analysed in the article, filter the annotations by `in_comparison_1482_1705=yes` and join the records to `items.csv` using `item_id`. Reprints are counted separately.
+
+## Methodology
+
+The title-page texts were analysed using an iterative, LLM-assisted procedure. The analytical categories were defined and refined by the author. LLMs were used to identify, extract and classify textual elements according to these categories, with human oversight and correction.
+
+The categories are not mutually exclusive. Negative, uncertain and unassessed classifications are recorded separately. The analysis concerns the presentation of mathematical works on their title pages rather than their actual contents or use.
+
+See the [codebook](CODEBOOK.md) for category definitions and the [methodological documentation](provenance/METHODS.md) for the annotation procedures, extent of human review and methodological limitations.
+
+## Reproducibility
+
+The repository includes software for reconstructing the dataset from the retained annotation inputs and reproducing the article’s quantitative analyses.
+
+Both procedures require Python 3.10 or newer and should be run from the repository root.
+
+**Dataset reconstruction and validation**
 
 ```sh
-# Dataset reconstruction and validation: standard library only.
 python3 scripts/check_standalone.py
+```
 
-# Article tables, descriptive statistics, chart and statistical models.
+**Article analyses**
+
+```sh
 python3 -m pip install -r analysis/requirements.txt
 python3 analysis/reproduce.py --output /path/to/temporary-results
 ```
 
-The first command validates the package and tests an isolated byte-identical rebuild from frozen inputs, refreshing validation records and checksums. The second uses NumPy, SciPy and Matplotlib, checks results against the bundled references and writes to the chosen directory. See [analysis instructions](analysis/README.md) and [analytical methods](analysis/METHODS.md) for scopes, denominators, clustering and multiple-comparison corrections. Neither workflow needs the research repository, external APIs or LLM services after dependencies are installed.
+Neither procedure requires access to the original research repository, external APIs or LLM services. Dataset reconstruction uses the retained annotation decisions rather than repeating the original LLM-assisted analysis.
 
-## Interpretation and limitations
+Further details are provided in the [analysis instructions](analysis/README.md) and [analytical methods](analysis/METHODS.md).
 
-Agents made item-specific readings under author-defined or approved rules, with author oversight, corrections and specified resolutions. Review status does **not** imply individual author verification of every classification or independent human double coding. Frozen annotation inputs support reconstruction of the release; the complete original LLM-assisted annotation execution context was not preserved.
+## Citation
 
-Categories overlap. Missing, negative, uncertain and unassessed values are distinct; denominators depend on category and analytical purpose. Current source-reviewed classifications are separate from retained historical keyword/heuristic measures. Title pages document advertised presentation, rather than actual readership, teaching, circulation or complete book contents. Source-copy matching and sparse/repeated textual evidence impose further limits described in [the codebook](CODEBOOK.md) and methods.
+Joskowicz, Mia. *Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications*. Version 1.0.0, 2026.
 
-## Citation, acknowledgements and licensing
+See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
 
-Cite Mia Joskowicz, *Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications*, version 1.0.0; machine-readable details are in [CITATION.cff](CITATION.cff). [SHA256SUMS](SHA256SUMS) records file fixity.
+## Sources and licensing
 
-Original research contributions and study transcriptions are **CC BY 4.0**; software is **MIT**. Imported Euclid in Print release-2 material retains **CC BY-NC 4.0** conditions; BnF descriptive metadata retains **Etalab Open Licence** attribution. Image rights are copy-specific. See [LICENSE.md](LICENSE.md) and [source rights](provenance/RIGHTS_REVIEW.md) for scopes and attribution.
+Bibliographical and textual sources include [Euclid in Print](https://zenodo.org/records/4269490), the [Universal Short Title Catalogue (USTC), University of St Andrews](https://www.ustc.ac.uk/) and the [Bibliothèque nationale de France catalog](https://catalogue.bnf.fr/index.do). Individual sources and their identifiers are recorded in the dataset.
 
-This dataset uses bibliographical metadata from the [Universal Short Title Catalogue (USTC), University of St Andrews](https://www.ustc.ac.uk/). Source identifiers, URLs and frozen snapshot provenance are retained.
+Original research contributions and transcriptions produced for this study are licensed under **CC BY 4.0**. The software is distributed under the **MIT licence**.
+
+Imported material from *Euclid in Print* (release 2) retains its CC BY-NC 4.0 conditions. BnF descriptive metadata is subject to the Etalab Open Licence. Rights for digital facsimiles are recorded individually.
+
+See [LICENSE.md](LICENSE.md) and the [source rights documentation](provenance/SOURCE_RIGHTS.md) for details.
