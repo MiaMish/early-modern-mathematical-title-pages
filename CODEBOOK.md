@@ -22,27 +22,27 @@ The 43 records excluded from the analysis are retained in the dataset.
 
 ## Data structure
 
-The dataset consists of eleven linked CSV tables.
+The dataset is organised into eleven interrelated CSV tables containing bibliographical metadata, title-page transcriptions, source documentation and analytical classifications.
 
 | Table | Contents |
 |---|---|
-| `items.csv` | Bibliographical records |
-| `title_pages.csv` | Selected title pages and transcriptions |
-| `title_page_sources.csv` | Source copies and associated rights information |
-| `persons.csv` | Personal names |
-| `places.csv` | Printing places |
-| `item_persons.csv` | Relationships between items and persons |
-| `item_places.csv` | Relationships between items and places |
+| `items.csv` | Bibliographical records of the works and editions included in the dataset |
+| `title_pages.csv` | Selected title pages and their transcriptions |
+| `title_page_sources.csv` | Sources of title-page facsimiles and associated rights information |
+| `persons.csv` | Persons associated with bibliographical records |
+| `places.csv` | Normalised places of publication |
+| `item_persons.csv` | Relationships between bibliographical records and persons |
+| `item_places.csv` | Relationships between bibliographical records and places |
 | `classification_scheme.csv` | Analytical categories and their definitions |
-| `annotations.csv` | Item-level classifications |
-| `segments.csv` | Textual segments extracted from transcriptions |
-| `annotation_evidence.csv` | Relationships between classifications and supporting textual segments |
+| `annotations.csv` | Classifications assigned to individual items |
+| `segments.csv` | Textual segments extracted from title-page transcriptions |
+| `annotation_evidence.csv` | Relationships between classifications and the textual evidence supporting them |
 
-Bibliographical records are identified by `item_id`. Each item has one selected title-page record but may have several source-copy records.
+The bibliographical record constitutes the central unit of the dataset and is uniquely identified by `item_id`. Each item is associated with one selected title-page record and may be associated with multiple source records.
 
-Personal names and printing places are derived from normalised bibliographical metadata. Person identifiers do not constitute a fully disambiguated authority file.
+Analytical classifications are linked to the categories defined in the classification scheme and, where applicable, to the textual segments supporting them. A textual segment may support multiple classifications, and a classification may draw on multiple textual segments.
 
-The primary and foreign keys of each table are listed in the table reference below. Machine-readable schemas are provided in [datapackage.json](datapackage.json).
+The primary and foreign keys of each table are documented in the table reference below. Machine-readable table schemas are provided in [datapackage.json](datapackage.json).
 
 ## Values and conventions
 
@@ -68,24 +68,24 @@ Annotation methods and category groups distinguish source readings from imported
 
 ## Analytical categories
 
-The complete category definitions, classification criteria, permitted values, coverage and annotation provenance are provided in [classification_scheme.csv](data/classification_scheme.csv).
+The category definitions, classification criteria, permitted values, scope and annotation provenance are documented in [classification_scheme.csv](data/classification_scheme.csv).
 
-The 23 core title-page categories are identified by the prefix `tp_`. Additional categories address specific historical questions and may apply to smaller populations.
+The classification scheme comprises 23 core categories for title-page analysis, identified by the prefix `tp_`, as well as additional categories addressing specific historical questions. Some categories apply to the entire corpus, while others are restricted to subsets of items.
 
 ### Category coverage
 
 | Categories | Scope |
 |---|---|
 | `euclid_use_*` | 52 other mathematical works explicitly naming Euclid |
-| `tp_book_coverage_explicit` | 272 *Elements* adaptations |
-| `has_clavius_reference` | 272 *Elements* adaptations |
-| `has_commandino_reference` | 272 *Elements* adaptations |
-| `tp_adapter_explanatory_role` | 272 *Elements* adaptations |
+| `tp_book_coverage_explicit` | 272 adaptations of the *Elements* |
+| `has_clavius_reference` | 272 adaptations of the *Elements* |
+| `has_commandino_reference` | 272 adaptations of the *Elements* |
+| `tp_adapter_explanatory_role` | 272 adaptations of the *Elements* |
 | `tp_ancient_scholar_authority` | 762 items |
-| `adapter_profile_print_extent` | 272 *Elements* adaptations, grouped into 115 adapter profiles |
-| `credential_type_*` | 312 items with institutional credentials, including 137 *Elements* adaptations |
+| `adapter_profile_print_extent` | 272 adaptations of the *Elements*, grouped into 115 adapter profiles |
+| `credential_type_*` | 312 items mentioning institutional credentials, including 137 adaptations of the *Elements* |
 
-Categories are not necessarily mutually exclusive. Missing classifications outside a category's scope do not constitute negative findings.
+Categories are not necessarily mutually exclusive, and multiple classifications may be assigned to the same item. The absence of a classification for an item outside the scope of a category should not be interpreted as a negative classification.
 
 ## Related documentation
 
