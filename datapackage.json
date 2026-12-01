@@ -1,9 +1,15 @@
 {
   "profile": "tabular-data-package",
-  "name": "framing-communities-of-learning-title-pages",
-  "title": "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education",
-  "version": "v1.0.0",
-  "description": "Layered companion research dataset restricted to 1482–1705, with documented author curation and separately identified primary-evidence imports.",
+  "name": "early-modern-mathematical-title-pages",
+  "title": "Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications",
+  "contributors": [
+    {
+      "title": "Mia Joskowicz",
+      "role": "author"
+    }
+  ],
+  "version": "1.0.0",
+  "description": "Transcriptions, metadata and semantic classifications of early modern mathematical title pages, 1482–1705; 805 stored records and 762 active analytical items.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -16,7 +22,7 @@
     "path": "LICENSES/MIT.txt"
   },
   "x-rights-scope": "CC BY 4.0 covers the research team's data, documentation and classifications; MIT covers code. Third-party media and source material retain their separately recorded rights.",
-  "x-status": "frozen_for_author_review",
+  "x-status": "release",
   "x-snapshot-date": "2026-11-21",
   "x-provenance": "scripts/inputs/provenance.json",
   "x-assets": [
@@ -4547,13 +4553,13 @@
     },
     {
       "path": "analysis/METHODS.md",
-      "bytes": 10377,
-      "hash": "sha256:3821b0d9e1fc3d37181e14528fb43c4c09827c66735c6b4e3f1344ae9e1c8d45"
+      "bytes": 10170,
+      "hash": "sha256:2d82579e3fa847fabfa0c1cbfe7a3c3add4bcb9a461edd960bf8744840db6c7b"
     },
     {
       "path": "analysis/README.md",
-      "bytes": 2718,
-      "hash": "sha256:1834b2f3c85437403d8137cb3ecdca96ad946c48cb6264617441baa57e5916fa"
+      "bytes": 2686,
+      "hash": "sha256:238a29c8ea69f80e8b814b2797360b04a0dfd6faacf23cd6cb6bf1a2827b2609"
     },
     {
       "path": "analysis/check_results.py",
@@ -4641,19 +4647,24 @@
       "hash": "sha256:910142bae61835e4f429e466785bcfdb407fbad9267dfedc599fa6eea157b0fa"
     },
     {
+      "path": "provenance/DEVELOPMENT_HISTORY.md",
+      "bytes": 54419,
+      "hash": "sha256:f6624409b3fcaf794ad72e80c125ebd84f41edae605afb37516a9933e44a4104"
+    },
+    {
       "path": "provenance/FACSIMILE_RIGHTS.csv",
       "bytes": 495113,
       "hash": "sha256:f8af19a1549da19c905714f331e0ff1f7d962dc8378864c92e6623ef45f0fd76"
     },
     {
       "path": "provenance/METHODS.md",
-      "bytes": 4277,
-      "hash": "sha256:16221b7ef7535626270c075cd285c79cce015279d24bd680f7722bb959724307"
+      "bytes": 4308,
+      "hash": "sha256:347b26c973616ddb8435daf7ccc53ca1b947dd4092f51668ee18d05a3d5aa906"
     },
     {
       "path": "provenance/PUBLICATION_METADATA.md",
-      "bytes": 1596,
-      "hash": "sha256:213d543a2b9f4c0fdb5ab8aaad85e1879ce6d332a7dfaf048bbbe53feccce65f"
+      "bytes": 1308,
+      "hash": "sha256:c69ceb1da1603bdaeb65f4bd17e8d8c7061b95c536c21d39a3d87b6fc2ccd28c"
     },
     {
       "path": "provenance/REFERENCES.csv",
@@ -4662,8 +4673,8 @@
     },
     {
       "path": "provenance/RIGHTS_REVIEW.md",
-      "bytes": 4924,
-      "hash": "sha256:6ca936403714b43c855e2777f74bf64583b6bbfac0ffcd150fdc79ac9e5d7972"
+      "bytes": 4494,
+      "hash": "sha256:457ef66e7942bfd330a57c5c661f7094cc6303cb3bc25c42ea726b6531523b9c"
     },
     {
       "path": "provenance/SOURCE_RIGHTS.json",
@@ -4818,7 +4829,7 @@
     {
       "path": "results/article/input_manifest.json",
       "bytes": 104673,
-      "hash": "sha256:ecf0f030d1841077e8ce80c044ead6ac6a3e6583a3e17632f629a576dedc32ee"
+      "hash": "sha256:85fa946e24b24b7125719f1d0983a416be6950e505794276c7e758cf4a1bfcba"
     },
     {
       "path": "results/article/jesuit_positive_items.csv",
@@ -4933,7 +4944,7 @@
       "bytes": 176174,
       "hash": "sha256:c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
       "x-row-count": 805,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5044,7 +5055,7 @@
       "bytes": 852469,
       "hash": "sha256:4989f8d3968cd5a773bcd108ec6bb7e1d9d1e13f863cfaabb6bf08dc9cfad9fb",
       "x-row-count": 805,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5223,7 +5234,7 @@
       "bytes": 377747,
       "hash": "sha256:74825d286667de0ec8d059f8ef34a07c13db18dfc6064cf810c015163717ddeb",
       "x-row-count": 1238,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5333,7 +5344,7 @@
       "bytes": 3787406,
       "hash": "sha256:c8f24b3611bdfaa5aed192a6c84556377a7377285e6d6265d42ba4fde533474a",
       "x-row-count": 12848,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5439,7 +5450,7 @@
       "bytes": 13484694,
       "hash": "sha256:618cd88ad07715d4a6ba7b21305475e416e276c07e0bcc9e6564ad73190e7e5b",
       "x-row-count": 55528,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5535,7 +5546,7 @@
       "bytes": 378973,
       "hash": "sha256:96a15cd4178ef286f364a5103c8dfb11403f77a34c590c17088266527a01c3e3",
       "x-row-count": 8238,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5598,7 +5609,7 @@
       "bytes": 155350,
       "hash": "sha256:2b10c6d0b0c52ad46f0f587dbeae9a26e4aea3ec9828deea089c6c5e5ba327cf",
       "x-row-count": 129,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5763,7 +5774,7 @@
       "bytes": 44550,
       "hash": "sha256:0c3d50bdaf94db03c1602377b3f65666a38fb1bc921955b11f28774749ab3777",
       "x-row-count": 372,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5804,7 +5815,7 @@
       "bytes": 235099,
       "hash": "sha256:15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e",
       "x-row-count": 902,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5934,7 +5945,7 @@
       "bytes": 13481,
       "hash": "sha256:b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
       "x-row-count": 94,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {
@@ -5975,7 +5986,7 @@
       "bytes": 88704,
       "hash": "sha256:4d9dd362d90774b41444227b206c85106ffaea389b4bf35db2d90f7d2535dd89",
       "x-row-count": 812,
-      "x-status": "frozen_for_author_review",
+      "x-status": "release",
       "schema": {
         "fields": [
           {

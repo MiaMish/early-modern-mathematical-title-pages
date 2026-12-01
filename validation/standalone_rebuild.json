@@ -1,6 +1,6 @@
 {
   "scope": "Current dataset folder only; no manuscript, agent archive, original checkout or network dependency.",
-  "version": "v1.0.0",
+  "version": "1.0.0",
   "dataset_validation": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.",
   "isolated_validation": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.",
   "standalone_byte_identical": true,

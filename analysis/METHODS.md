@@ -4,7 +4,7 @@
 
 Select released annotations `in_comparison_1482_1705=yes` and join by `item_id`. There are 762 active items: 272 with `bibliographic_category=Elements` and 490 other mathematical works. All 805 stored records remain distributed. The fixed 30 holds and 13 full-transcription exclusions do not enter any current item denominator. Reprints count separately. Do not apply historical representative filtering. Missing rows outside an extension's scope are not negative findings.
 
-The original review JSONs retain their dated populations as provenance. Current analyses use released decisions; they do not overlay historical readings. The 53-entry inventory records the article source locations and category mappings as audited on 30 November 2026. Repeated abstract/conclusion totals are covered by the same calculation, rather than treated as independent measurements.
+The original review JSONs retain their dated populations as provenance. Current analyses use released decisions; they do not overlay historical readings. The 53-entry inventory records the article source locations and category mappings as recorded on 30 November 2026. Repeated abstract/conclusion totals are covered by the same calculation, rather than treated as independent measurements.
 
 ## Descriptive results
 
@@ -42,7 +42,7 @@ The main family contains exactly seven **Elements** indicators: restoration, phi
 
 `supplementary_original_family_models.csv` retains the earlier wider family: the seven indicators plus historical `claim_novelty_modernity_invention`, in each corpus. The all-negative other-mathematics philological outcome is not estimable, so BH pools 15 estimable tests among 16 displayed models. This family is not merged into the seven-indicator family. Current active membership is used, and the original historical reference coefficients/p-values are independently checked; the fitted binary samples/results survive exclusion of unassessed records.
 
-The novelty measure is a retained historical keyword/representative-feature marker, not a source-reviewed semantic census of innovation. It covers only its observed historical input subset (Elements binary N=243), not all 272 Elements. Its original predicates and representative inputs remain bundled in `scripts/inputs/recovered/` and are validated by dataset reconstruction. A significant temporal association cannot repair the heuristic's semantic limits. Manuscript presentation of novelty remains the author's decision.
+The novelty measure is a retained historical keyword/representative-feature marker, not a source-reviewed semantic census of innovation. It covers only its observed historical input subset (Elements binary N=243), not all 272 Elements. Its original predicates and representative inputs remain bundled in `scripts/inputs/recovered/` and are validated by dataset reconstruction. A significant temporal association cannot repair the heuristic's semantic limits.
 
 All trends concern selected surviving title-page formulations. They do not measure layout prominence, reader demand, actual pedagogical ease, textual fidelity, circulation or causes. Nonsignificance is not proof of no change. Sparse positives and repeated textual families limit inference.
 
@@ -50,4 +50,4 @@ All trends concern selected surviving title-page formulations. They do not measu
 
 Reference model CSVs preserve the original fitted results and both original correction families. The manuscript's 80 credential-table count cells and explicit percentages are separately frozen as expected values; selected adapter example dates have their own reference. These are small necessary numerical verification inputs, not new annotations. The reproduction checker compares counts/cells exactly and model values within rtol 1e-7, atol 1e-9.
 
-Illustrative facsimiles have a source/rights index; their restricted bytes are not necessary for numerical reproduction. External historical production estimates remain literature claims. Advertised numbers in close readings are source statements, not independent book-content counts. The author explicitly confirmed Pacioli's 129 figures on 30 November 2026; the manuscript's former 139 was corrected to 129. The source-review note retains that correction history. No transcription or classification changed.
+Illustrative facsimiles have a source/rights index; their restricted bytes are not necessary for numerical reproduction. External historical production estimates remain literature claims. Advertised numbers in close readings are source statements, not independent book-content counts. Source-number correction history is retained in `inputs/source_review_notes.json`.

@@ -418,7 +418,7 @@ def main():
                 require(text[evidence['start_offset']:evidence['end_offset']] == evidence['wording'], 'Semantic evidence span differs: ' + key + '/' + cid)
     if (ROOT / 'scripts/inputs/release_freeze.json').exists():
         release = json.loads((ROOT / 'scripts/inputs/release_freeze.json').read_text())
-        require(package['version']==release['version'], 'Package version differs from frozen release')
+        require(package['version'].removeprefix('v')==release['version'].removeprefix('v'), 'Package version differs from frozen release')
         for name, expected_digest in release['input_sha256'].items():
             require(hashlib.sha256((ROOT/'scripts/inputs'/name).read_bytes()).hexdigest()==expected_digest, 'Frozen release input changed: ' + name)
         eligible = {k for k,p in title_pages.items() if p['source_comparison_status'] in {'matched','corrected','author_verified_text'}}

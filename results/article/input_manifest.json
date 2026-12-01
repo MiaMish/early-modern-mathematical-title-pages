@@ -1,7 +1,7 @@
 {
   "inputs_sha256": {
-    "analysis/METHODS.md": "3821b0d9e1fc3d37181e14528fb43c4c09827c66735c6b4e3f1344ae9e1c8d45",
-    "analysis/README.md": "1834b2f3c85437403d8137cb3ecdca96ad946c48cb6264617441baa57e5916fa",
+    "analysis/METHODS.md": "2d82579e3fa847fabfa0c1cbfe7a3c3add4bcb9a461edd960bf8744840db6c7b",
+    "analysis/README.md": "238a29c8ea69f80e8b814b2797360b04a0dfd6faacf23cd6cb6bf1a2827b2609",
     "analysis/check_results.py": "bc0ecae285380b7de9cef06d0dc09f4b3d52ed6510abc7e644d4aaba6df0a05e",
     "analysis/common.py": "1cc9da19f9bcd4dd92fb6898cd7c92852f6c19895dbb251eda1ad447c2b4f086",
     "analysis/corpus_tables.py": "94ec9ea0db10f732e607bb35db22ec30cc6e76a3edcba81d507f5a2586b90e15",
@@ -40,7 +40,7 @@
     "scripts/audit_publication_provenance.py": "60881f875c8f6757de01267619e4cf3b2ce291f31abbba9f5142f8a8dd28c2a9",
     "scripts/audit_semantic_coverage.py": "811686d9c54ca290cd1e404b28b557849d3c90ada2f4fc4c78141d997a44db54",
     "scripts/book_coverage.py": "bd71322a7f9fd459622f0f922dcf8ac5d7d2701e2b4e189d4e3f6d7c5aa91ad0",
-    "scripts/build_dataset.py": "52f18b597276cf9a12f89bb3f6e5f2d0f06f733c12a55f00fa80d9a9238ad9fe",
+    "scripts/build_dataset.py": "d023e29fa66f70b92983d1d5624bda0fe1163ec4939984bac8a4c2b15be1b30f",
     "scripts/check_standalone.py": "556eae26438a13b0c5048bc9c0f1c6a41426cea62f7c5934ae8e680f68523ac8",
     "scripts/clavius_following.py": "ff72ebd0cc8368a1b250a382f56fed9b88b4df61acfee0a3b47432d546eeaf0d",
     "scripts/commandino_reference.py": "e1ea403486e9273d08cee6b85d0cf44cd35837e073818f5406bad874555311d3",
@@ -133,7 +133,7 @@
     "scripts/inputs/ustc_verification.json": "20680ff46fdfc804e95250937af64237e6b8e5816319649aa51f6f64535d0aca",
     "scripts/model.py": "2584ebc777fb9860cfedb2c32517d2d374aa7f183f9d05688a5458f94b0c754b",
     "scripts/publication_files.py": "b8ef69ea786f890405dca45cd388c3bfc0e4eb089f0dd3d15d61608c4461507c",
-    "scripts/validate_dataset.py": "502d81658b923b6feed66ae28bd4d51cf2284cf670c35ca16b6b3e01b861985b",
+    "scripts/validate_dataset.py": "f50d18f6483e168c084d7d8fd2cd25c98e913a1c0c54f58e32dc462a35d795f0",
     "sources/transcriptions/0CKY65.txt": "1ff47c873f23a7c3d715fc42e6c49c996996c67fc97ab4d915d94e85a09b4bb1",
     "sources/transcriptions/0NKS71.txt": "e648abae50dd88c294fa3712e485aa77491909c010ca0caff44383a79d79d06c",
     "sources/transcriptions/10AUQ5.txt": "44faa34c8f80888bcb50abee9f0722d1d5f28dfacc10c9c4311142815bcc0d40",

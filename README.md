@@ -1,58 +1,51 @@
-# Title-page companion dataset
+# Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications
 
-This package accompanies **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**, by Mia Joskowicz. Version **v1.0.0** is prepared for publication in the private [publication repository](https://github.com/MiaMish/early-modern-mathematical-title-pages); no DOI or publication date is claimed.
+**Mia Joskowicz · Version 1.0.0**
 
-## Corpus and contents
+This dataset accompanies *Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education*. It documents how early modern mathematical title pages advertised editorial interventions, scholarly authority, institutional affiliations and educational purposes.
 
-The active analytical corpus contains **762 items: 272 adaptations of the Elements and 490 other mathematical works**, dated 1482–1705. Reprints count separately. The package stores **805 bibliographic records**, including 30 fixed temporary holds and 13 separately authorised exclusions outside every current corpus count, rate, comparison and printing-geography analysis. Those 43 records remain preserved. Reinstatement requires an explicit recorded decision.
+## Scope and data access
 
-Membership is `in_comparison_1482_1705=yes` in `data/annotations.csv`, joined to `data/items.csv`. Exact exclusion lists and counting decisions are bundled in `scripts/inputs/`. Legacy membership category names containing “representatives” do not impose historical representative filtering on the current corpus.
+The package stores **805 bibliographical records**, with **762 active analytical items: 272 adaptations of Euclid’s Elements and 490 other mathematical works**, dated 1482–1705. The 43 inactive records remain stored. Reprints count separately. Active membership is `in_comparison_1482_1705=yes` in `data/annotations.csv`, joined to `data/items.csv` by `item_id`.
+
+Browse [data/](data/) or download/clone this repository. Tables are UTF-8 CSV; identifiers should be read as text. Start with [items.csv](data/items.csv), [the codebook](CODEBOOK.md) and [datapackage.json](datapackage.json), which defines schemas, keys and missing values. Texts are in [sources/transcriptions/](sources/transcriptions/); image and text paths are recorded in `data/title_pages.csv`.
 
 | Location | Contents |
 |---|---|
-| `data/` | Eleven linked CSV tables: items, title pages, copy-specific sources, people/places and relationships, classification dictionary, annotations, literal segments and evidence links. |
-| `sources/` | 792 retained transcription files and 25 permitted matching-copy images. File totals are not active-corpus totals; some imported texts concern inactive records. |
-| `CODEBOOK.md`, `datapackage.json` | Definitions, schemas, keys, coverage and checksums. |
-| `scripts/`, `scripts/inputs/` | Standard-library reconstruction/validation code, frozen readings, schemes, prompts, author decisions and correction provenance. |
-| `analysis/` | Standalone article-analysis software, methods, dependencies and the 53-entry claim checklist. |
-| `results/article/` | Reproduced article tables, numerical data, chart, models, record inventories and reference checks. |
-| `results/credentials/` | Existing supplementary credential tables with their separately documented denominators. |
-| `provenance/` | Annotation/reconstruction limits, historical reference index, extracted author-resolution crosswalk and rights-review inventories. |
-| `validation/` | Current dataset validation, semantic coverage and isolated reconstruction records. |
+| [data/](data/) | Eleven linked tables of items, sources, people, places, classifications, annotations, segments and evidence. |
+| [sources/](sources/) | 792 retained transcriptions and 25 permitted matching-copy images. File totals differ from active-corpus totals. |
+| [scripts/](scripts/) | Reconstruction and validation software with frozen inputs, schemes, prompts and corrections. |
+| [analysis/](analysis/README.md) | Article analysis software, methods, dependencies and the 53-entry reproducibility inventory. |
+| [results/article/](results/article/) | Article tables, numerical data, chart, model results and supporting record inventories. |
+| [results/credentials/](results/credentials/) | Supplementary credential tables with separately documented denominators. |
+| [provenance/](provenance/METHODS.md) | Annotation attribution, historical decisions, source acknowledgements and rights inventories. |
+| [validation/](validation/README.md) | Dataset and article verification records. |
 
 ## Reproduce
 
-Two distinct workflows are supported from this directory:
+From the repository root, using Python 3.10 or newer:
 
 ```sh
-# 1. Validate and test reconstruction from bundled frozen inputs (stdlib only).
+# Dataset reconstruction and validation: standard library only.
 python3 scripts/check_standalone.py
 
-# 2. Install analysis dependencies, then reproduce and check article results.
+# Article tables, descriptive statistics, chart and statistical models.
 python3 -m pip install -r analysis/requirements.txt
-python3 analysis/reproduce.py
+python3 analysis/reproduce.py --output /path/to/temporary-results
 ```
 
-Python 3.10 or newer is required. Dataset reconstruction uses only the standard library. Article analysis uses NumPy, SciPy and Matplotlib. The standalone checker refreshes validation reports and `SHA256SUMS`; `python3 scripts/validate_dataset.py` performs validation alone. `python3 scripts/build_dataset.py` regenerates tables/documentation from frozen inputs. Analysis defaults to `results/article/`; use `--output /path/to/temporary-results` to preserve distributed outputs. [Analysis instructions](analysis/README.md) and [methods](analysis/METHODS.md) document all scopes, filters, denominators, clustering, correction families and expected results.
+The first command validates the package and tests an isolated byte-identical rebuild from frozen inputs, refreshing validation records and checksums. The second uses NumPy, SciPy and Matplotlib, checks results against the bundled references and writes to the chosen directory. See [analysis instructions](analysis/README.md) and [analytical methods](analysis/METHODS.md) for scopes, denominators, clustering and multiple-comparison corrections. Neither workflow needs the research repository, external APIs or LLM services after dependencies are installed.
 
-Both workflows operate without the research/manuscript repositories, external APIs, unpublished archives or LLM services. Reproduction begins with frozen annotation decisions. The complete original LLM-assisted annotation execution context was not preserved and is not claimed to be regenerable.
+## Interpretation and limitations
 
-## Interpretation and review
+Agents made item-specific readings under author-defined or approved rules, with author oversight, corrections and specified resolutions. Review status does **not** imply individual author verification of every classification or independent human double coding. Frozen annotation inputs support reconstruction of the release; the complete original LLM-assisted annotation execution context was not preserved.
 
-Core review covers all 762 active accepted title texts: 740 image-based readings and 22 author-verified EiP texts without local images. Agents made item-specific readings under author-defined/approved rules; the author supplied oversight, corrections and specified resolutions. This is not independent human double coding or individual author verification of every agent interpretation. Author verification of a transcription is distinct from semantic review and redistribution permission.
+Categories overlap. Missing, negative, uncertain and unassessed values are distinct; denominators depend on category and analytical purpose. Current source-reviewed classifications are separate from retained historical keyword/heuristic measures. Title pages document advertised presentation, rather than actual readership, teaching, circulation or complete book contents. Source-copy matching and sparse/repeated textual evidence impose further limits described in [the codebook](CODEBOOK.md) and methods.
 
-Categories overlap. Missing scope, unavailable sources, uncertain readings and negative decisions are distinct. Binary rates use category-specific yes+no denominators; some descriptive tables instead use all assessed or all eligible pages. Credential types include source authors and accompanying-work contributors where defined. Metadata profiles/identities and study regions have the limits stated in the methods. Title pages show advertised presentation, not actual readership, teaching, circulation or complete contents.
+## Citation, acknowledgements and licensing
 
-Historical lexical/heuristic classifications retain their original definitions and provenance. They are separate from source-reviewed semantic readings. Historical novelty is a keyword marker, not a reviewed innovation census, and its original exploratory correction family is published separately from the seven reviewed Elements tests. Dated historical populations are not current corpus denominators.
+Cite Mia Joskowicz, *Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications*, version 1.0.0; machine-readable details are in [CITATION.cff](CITATION.cff). [SHA256SUMS](SHA256SUMS) records file fixity.
 
-Numerical article results reproduce against the frozen references. Illustrative facsimiles and externally cited historical claims are source-indexed separately. The author confirmed Pacioli's 129 figures and the manuscript was corrected accordingly. The retained wording and classifications are unchanged; this source-number issue is resolved.
+Original research contributions and study transcriptions are **CC BY 4.0**; software is **MIT**. Imported Euclid in Print release-2 material retains **CC BY-NC 4.0** conditions; BnF descriptive metadata retains **Etalab Open Licence** attribution. Image rights are copy-specific. See [LICENSE.md](LICENSE.md) and [source rights](provenance/RIGHTS_REVIEW.md) for scopes and attribution.
 
-## Provenance, rights and citation
-
-Necessary historical schemes, readings, recovered prompts, author corrections and methodological decisions remain bundled. Detailed history is in `CHANGELOG.md` and dated provenance. Original historical attachment paths do not imply their bytes are distributed; [provenance methods](provenance/METHODS.md) and `provenance/REFERENCES.csv` identify that boundary.
-
-Original research contributions and independently produced study transcriptions are CC BY 4.0; code is MIT. Imported **Euclid in Print, release 2 (May 2025)** material retains **CC BY-NC 4.0** conditions. BnF descriptive metadata uses the **Etalab Open Licence** with source attribution. Only 25 matching-copy permitted images are bundled; image rights remain separate. This dataset uses bibliographical metadata from the [Universal Short Title Catalogue (USTC), University of St Andrews](https://www.ustc.ac.uk/), acknowledged with retained source identifiers and provenance. The focused [rights review](provenance/RIGHTS_REVIEW.md) records source-level bases and the author’s decision to retain this metadata. Historical unknown fields remain as provenance, not hundreds of individual permissions questions. No blanket licence clears third-party imports.
-
-Use `CITATION.cff` for citation details and `SHA256SUMS` for fixity. `zenodo-metadata.json` prepares deposit metadata; `.zenodo.json` provides matching GitHub-release metadata. Neither constitutes a published deposit. Add an assigned DOI and actual date only when publication occurs.
-
-See [RELEASING.md](RELEASING.md) for private-repository checks and the explicit steps to publish version 1.0.0 later. No public release or Zenodo deposit has been created.
+This dataset uses bibliographical metadata from the [Universal Short Title Catalogue (USTC), University of St Andrews](https://www.ustc.ac.uk/). Source identifiers, URLs and frozen snapshot provenance are retained.
