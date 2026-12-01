@@ -1,17 +1,33 @@
-cff-version: 1.2.0
-message: "Please cite this dataset using the metadata below. Code is MIT; third-party source rights remain separate."
+cff-version: "1.2.0"
+message: "Please cite this dataset using the metadata below."
 type: dataset
 title: "Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications"
 authors:
   - family-names: Joskowicz
     given-names: Mia
 version: "1.0.0"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24724057"
 license: CC-BY-4.0
 keywords:
   - Euclid
+  - Elements
+  - history of mathematics
+  - early modern
   - title pages
-  - early modern mathematics
-  - mathematical education
   - book history
-abstract: "Transcriptions, bibliographical metadata and semantic classifications of mathematical title pages dated 1482–1705, accompanying Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education. The package stores 805 records, including 762 active analytical items, with frozen annotation inputs and standalone reconstruction and article analyses. Original contributions are CC BY 4.0; software is MIT; third-party conditions remain separate."
-url: "https://github.com/MiaMish/early-modern-mathematical-title-pages"
+  - digital humanities
+  - history of science
+  - mathematical education
+abstract: >-
+  Transcriptions, bibliographical metadata, source-copy records
+  and semantic classifications of mathematical title pages dated
+  1482–1705, accompanying Framing Communities of Learning:
+  Title Pages of Euclid’s Elements and Early Modern Mathematical
+  Education. The dataset contains 805 bibliographical records,
+  including 762 items constituting the analytical corpus.
+  Original research contributions are CC BY 4.0; software is MIT;
+  third-party materials retain their respective rights and
+  licensing conditions.
+url: "https://doi.org/10.5281/zenodo.24724057"
+repository-code: "https://github.com/MiaMish/early-modern-mathematical-title-pages"

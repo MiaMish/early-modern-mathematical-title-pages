@@ -1,5 +1,7 @@
 # Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24724057.svg)](https://doi.org/10.5281/zenodo.24724057)
+
 **Mia Joskowicz · Version 1.0.0**
 
 ## Overview
@@ -48,7 +50,9 @@ See the [codebook](CODEBOOK.md) for category definitions.
 
 ## Citation
 
-Joskowicz, Mia. *Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications*. Version 1.0.0, 2026.
+Joskowicz, Mia. 2026. *Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications*. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24724057.
+
+The archived release is available on [Zenodo](https://doi.org/10.5281/zenodo.24724057).
 
 See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
 
