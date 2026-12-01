@@ -87,12 +87,6 @@ The 23 core title-page categories are identified by the prefix `tp_`. Additional
 
 Categories are not necessarily mutually exclusive. Missing classifications outside a category's scope do not constitute negative findings.
 
-### Coverage and denominators
-
-The fields `coverage_items`, `coverage_total` and `coverage_scope` describe the extent of recorded annotations. They do not necessarily define the denominators used in the article.
-
-Descriptive proportions may include uncertain classifications in the denominator, whereas binary statistical models exclude them. The article reports its statistical denominators. For dataset reuse, determine the assessed population from each category’s scope and recorded values.
-
 ## Historical classifications
 
 The dataset also retains classifications produced during earlier stages of the research, including lexical and heuristic classifications and representative-level groupings. These are distinguished from the subsequent source-reviewed classifications through their category identifiers and methods.
