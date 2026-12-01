@@ -33,8 +33,8 @@
     },
     {
       "path": "provenance/METHODS.md",
-      "bytes": 3998,
-      "hash": "sha256:027b2b83e91a599ad3c822191010ed89a1259925f3dc2d356c77ec2e4dfb1c62"
+      "bytes": 3723,
+      "hash": "sha256:57c32df9887f99b42d45f20f7e7e6a70d71d7e28e273d9eefca57157cced1dc1"
     },
     {
       "path": "provenance/SOURCE_RIGHTS.md",
@@ -4534,10 +4534,10 @@
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 1173998,
-      "hash": "sha256:7ed847cb877efb399bf505c0520b67e69834e9304d053619c8ce5bcf0494949b",
-      "x-row-count": 12848,
+      "description": "Literal title-page wording supporting current classifications and contributor attributions.",
+      "bytes": 409026,
+      "hash": "sha256:5f7f7728aa351948c875db4b4d673ecf1f2639d923ba9d41e7d8f7078b5b0f81",
+      "x-row-count": 4211,
       "x-status": "release",
       "schema": {
         "fields": [
@@ -4567,7 +4567,7 @@
           {
             "name": "text",
             "type": "string",
-            "description": "Literal substring of the distributed transcription. Historical joined phrases are split and only uniquely aligned spans are exported; semantic category remains unverified unless separately reviewed."
+            "description": "Literal substring of the distributed transcription, located by the recorded start and end offsets."
           },
           {
             "name": "start_offset",
@@ -4623,10 +4623,10 @@
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; methods and category groups distinguish their evidence.",
-      "bytes": 8830834,
-      "hash": "sha256:6230f20e8b5a3ac2175e62df4ad122fd084a7b3d0963168b5cdc612e8fbf4675",
-      "x-row-count": 55528,
+      "description": "Current item-level classifications, bibliographical inclusion rationales, geography classifications and corpus memberships.",
+      "bytes": 6427310,
+      "hash": "sha256:e9cc30d8361a9751034d3fa2c0666d73be96def11cfe29fb7e06d6c323093c88",
+      "x-row-count": 25292,
       "x-status": "release",
       "schema": {
         "fields": [
@@ -4656,7 +4656,7 @@
           {
             "name": "method",
             "type": "string",
-            "description": "How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review."
+            "description": "How a decision was obtained: item-specific source reading, scoped semantic classification, bibliographical metadata, derived geography or corpus membership. Catalogue subject provenance is not visual title-page review."
           },
           {
             "name": "notes",
@@ -4702,10 +4702,10 @@
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 378973,
-      "hash": "sha256:96a15cd4178ef286f364a5103c8dfb11403f77a34c590c17088266527a01c3e3",
-      "x-row-count": 8238,
+      "description": "Links from current item-level classifications to literal supporting title-page wording.",
+      "bytes": 192535,
+      "hash": "sha256:e1b20b396baae823af2bb834252879ce6d09127dff31764cbb065f3ab3e8960f",
+      "x-row-count": 4185,
       "x-status": "release",
       "schema": {
         "fields": [
@@ -4766,9 +4766,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical, bibliographic-geography and analysis-membership definitions.",
-      "bytes": 137970,
-      "hash": "sha256:7ee308f973f2f08cde183d4bca9ed91156dd3e39d113b3b22732ab321adb0f7c",
-      "x-row-count": 129,
+      "bytes": 64570,
+      "hash": "sha256:70cf1581420e8b2a9cf94fc1fb212eb1d7c4918f634fed929437b65d6c467211",
+      "x-row-count": 53,
       "x-status": "release",
       "schema": {
         "fields": [
@@ -4783,7 +4783,7 @@
           {
             "name": "category_group",
             "type": "string",
-            "description": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, bibliographic_geography, or analysis_membership."
+            "description": "Category family: source_reviewed, named_references, segmentation, bibliographic_geography, bibliographic_provenance or analysis_membership."
           },
           {
             "name": "annotation_performed",
@@ -4841,7 +4841,7 @@
           {
             "name": "coverage_scope",
             "type": "string",
-            "description": "Population used for coverage: active corpus by default, 52-item Euclid-use scope, active Elements for catalogue inclusion basis, or active retained historical eight-way input items. Not a prevalence denominator."
+            "description": "Category-specific assessment population, such as the active corpus, active Elements items or the 52-item Euclid-use scope. Not a prevalence denominator."
           },
           {
             "name": "coverage_basis",
@@ -4889,7 +4889,7 @@
           {
             "name": "decision_rule",
             "type": "string",
-            "description": "Operational rule or explicit retained-input boundary; no claim to a missing historical tagging algorithm."
+            "description": "Operational classification rule, including scope, exclusions and evidence requirements."
           }
         ],
         "missingValues": [

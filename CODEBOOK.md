@@ -87,12 +87,6 @@ The 23 core title-page categories are identified by the prefix `tp_`. Additional
 
 Categories are not necessarily mutually exclusive. Missing classifications outside a category's scope do not constitute negative findings.
 
-## Historical classifications
-
-The dataset also retains classifications produced during earlier stages of the research, including lexical and heuristic classifications and representative-level groupings. These are distinguished from the subsequent source-reviewed classifications through their category identifiers and methods.
-
-Historical annotation populations may differ from the current analytical corpus. Category definitions and methods distinguish these layers. See [annotation methodology](provenance/METHODS.md).
-
 ## Related documentation
 
 - [README.md](README.md) — dataset overview and access.
@@ -174,7 +168,7 @@ Primary key: `source_id`.
 
 ### segments.csv
 
-Selected extracted textual features, not a reconstructed reading sequence.
+Literal title-page wording supporting current classifications and contributor attributions.
 
 Primary key: `segment_id`.
 
@@ -184,14 +178,14 @@ Primary key: `segment_id`.
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `segment_order` | Established reading order, if available; not inferred from feature-column order. |
 | `category_id` | Identifier defined in classification_scheme.csv. |
-| `text` | Literal substring of the distributed transcription. Historical joined phrases are split and only uniquely aligned spans are exported; semantic category remains unverified unless separately reviewed. |
+| `text` | Literal substring of the distributed transcription, located by the recorded start and end offsets. |
 | `start_offset` | Zero-based inclusive Unicode code-point offset in the distributed transcription; always supplied for exported spans. |
 | `end_offset` | Zero-based exclusive offset in that transcription; Python Unicode code-point indexing. |
 | `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### annotations.csv
 
-Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; methods and category groups distinguish their evidence.
+Current item-level classifications, bibliographical inclusion rationales, geography classifications and corpus memberships.
 
 Primary key: `annotation_id`.
 
@@ -201,12 +195,12 @@ Primary key: `annotation_id`.
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `category_id` | Identifier defined in classification_scheme.csv. |
 | `value` | Category-specific value; explicit no differs from missing annotation or unknown. |
-| `method` | How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review. |
+| `method` | How a decision was obtained: item-specific source reading, scoped semantic classification, bibliographical metadata, derived geography or corpus membership. Catalogue subject provenance is not visual title-page review. |
 | `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### annotation_evidence.csv
 
-Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.
+Links from current item-level classifications to literal supporting title-page wording.
 
 Primary key: `annotation_id`, `segment_id`.
 
@@ -224,7 +218,7 @@ Primary key: `category_id`.
 | Field | Description |
 |---|---|
 | `category_id` | Identifier defined in classification_scheme.csv. |
-| `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, bibliographic_geography, or analysis_membership. |
+| `category_group` | Category family: source_reviewed, named_references, segmentation, bibliographic_geography, bibliographic_provenance or analysis_membership. |
 | `annotation_performed` | yes = an assessment or literal segment is recorded in the distributed tables; not_documented = no such record (not proof annotation never occurred). An unassessed placeholder is not a performed decision. |
 | `annotated_by` | Recoverable annotator, agent or computational process; uncertainty and mixed attribution are explicit. See annotation_provenance_reference. |
 | `annotation_when` | Documented annotation date/period, or not recovered. Snapshot dates are explicitly distinguished from annotation dates; no file modification times are used. |
@@ -233,14 +227,14 @@ Primary key: `category_id`.
 | `coverage_status` | full = every item in coverage_scope has a recorded decision/span; partial = some scoped items lack records; unpopulated = no performed assessment/span recorded under this category. No claim about analytical usage or complete segment review. |
 | `coverage_items` | Distinct scoped items with recorded decisions (including uncertainty, excluding unassessed) or exported segments, according to coverage_basis. Held items are not counted. |
 | `coverage_total` | Explicit number of eligible items in coverage_scope. General categories use the 762 active corpus items; scoped exceptions are documented. |
-| `coverage_scope` | Population used for coverage: active corpus by default, 52-item Euclid-use scope, active Elements for catalogue inclusion basis, or active retained historical eight-way input items. Not a prevalence denominator. |
+| `coverage_scope` | Category-specific assessment population, such as the active corpus, active Elements items or the 52-item Euclid-use scope. Not a prevalence denominator. |
 | `coverage_basis` | For item categories: recorded assessed decisions. For segmentation: exported-span presence only; no negative decisions or whole-leaf completeness inferred. |
 | `label` | Human-readable category name. |
 | `definition` | Meaning and scope of the category. |
 | `applies_to` | segment for segmentation categories; item for annotations. |
 | `value_type` | text, boolean, or enum; booleans use yes/no/unknown. |
 | `allowed_values` | JSON array of permitted values, or [] for unrestricted text. |
-| `decision_rule` | Operational rule or explicit retained-input boundary; no claim to a missing historical tagging algorithm. |
+| `decision_rule` | Operational classification rule, including scope, exclusions and evidence requirements. |
 
 ### persons.csv
 
