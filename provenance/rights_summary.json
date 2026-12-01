@@ -22,8 +22,8 @@
   "source_level_review": "provenance/SOURCE_RIGHTS.json",
   "author_confirmed_import_version": "May 2025, version 2",
   "author_confirmed_other_transcriptions": "Non-EiP title-page texts independently transcribed from historical facsimiles during the study",
-  "unresolved_source_level_questions": [
-    "USTC metadata reuse basis"
-  ],
+  "ustc_metadata_disposition": "retained_by_author_decision_with_acknowledgement",
+  "ustc_acknowledgement": "This dataset uses bibliographical metadata from the Universal Short Title Catalogue (USTC), University of St Andrews (https://www.ustc.ac.uk/). Source identifiers, URLs and frozen snapshot provenance are retained.",
+  "unresolved_source_level_questions": [],
   "rights_inference": "Source-level licences and author provenance confirmations are explicit. Historical unknown fields are retained, not 798 separate unresolved permissions. No new image rights or blanket third-party licence inferred."
 }

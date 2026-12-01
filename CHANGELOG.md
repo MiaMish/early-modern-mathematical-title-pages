@@ -1,5 +1,10 @@
 # Changelog
 
+## 1 December 2026 — USTC acknowledgement
+
+- Author approves continued inclusion of selected USTC metadata with acknowledgement of the Universal Short Title Catalogue, University of St Andrews. Closed the source-level author decision without assigning a licence or copyright status to that metadata. Source records, transcriptions, classifications and corpus membership are unchanged; repository visibility remains private pending a separate instruction.
+
+
 ## 30 November 2026 — private publication export and focused rights review
 
 - Exported this curated package as the root of a private publication repository with fresh history; no working-repository history, caches, virtual environments, OS metadata or internal research tree is part of the export. Added a public release workflow and a shared export/fixity file policy that excludes Git metadata.

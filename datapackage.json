@@ -4647,13 +4647,13 @@
     },
     {
       "path": "provenance/METHODS.md",
-      "bytes": 4131,
-      "hash": "sha256:b3174539ffe1c80ed9b05a9bbe02336e5364325fc3a2e242754593b8db85c3de"
+      "bytes": 4277,
+      "hash": "sha256:16221b7ef7535626270c075cd285c79cce015279d24bd680f7722bb959724307"
     },
     {
       "path": "provenance/PUBLICATION_METADATA.md",
-      "bytes": 1544,
-      "hash": "sha256:440f3f81c8330260c94ba285431fab86aaee9fcef61626554196179e807ed881"
+      "bytes": 1596,
+      "hash": "sha256:213d543a2b9f4c0fdb5ab8aaad85e1879ce6d332a7dfaf048bbbe53feccce65f"
     },
     {
       "path": "provenance/REFERENCES.csv",
@@ -4662,13 +4662,13 @@
     },
     {
       "path": "provenance/RIGHTS_REVIEW.md",
-      "bytes": 5213,
-      "hash": "sha256:b870d69370121af2f7c4268a6d7ca896fc4ed4339946f89172bba60d12fdff34"
+      "bytes": 4924,
+      "hash": "sha256:6ca936403714b43c855e2777f74bf64583b6bbfac0ffcd150fdc79ac9e5d7972"
     },
     {
       "path": "provenance/SOURCE_RIGHTS.json",
-      "bytes": 3996,
-      "hash": "sha256:be2244f77f5bee873431eb83e08842e96165d6783d41495e1073ff35d59ae4fc"
+      "bytes": 4053,
+      "hash": "sha256:323688dc9e38f6852bd5b931f8e405fcd7571e2756d714188890ee0519d9a1e0"
     },
     {
       "path": "provenance/TRANSCRIPTION_RIGHTS.csv",
@@ -4687,8 +4687,8 @@
     },
     {
       "path": "provenance/rights_summary.json",
-      "bytes": 1255,
-      "hash": "sha256:b0ed10cd1c9515fe65cb5ab3ee4bb926bce6aa54a679c304530d7751d5a9c951"
+      "bytes": 1546,
+      "hash": "sha256:d49d6dacfa7338df576743fa7b0b4fbf4620582f14dc0936074f72b74d4a2c54"
     },
     {
       "path": "results/article/adapter_profile_items.csv",

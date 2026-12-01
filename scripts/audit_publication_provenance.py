@@ -86,7 +86,9 @@ def main():
         source_level_review='provenance/SOURCE_RIGHTS.json',
         author_confirmed_import_version=source_review['author_confirmations']['euclid_in_print_version'],
         author_confirmed_other_transcriptions=source_review['author_confirmations']['other_transcriptions'],
-        unresolved_source_level_questions=['USTC metadata reuse basis'],
+        ustc_metadata_disposition=source_review['ustc']['status'],
+        ustc_acknowledgement=source_review['ustc']['acknowledgement'],
+        unresolved_source_level_questions=[],
         rights_inference='Source-level licences and author provenance confirmations are explicit. Historical unknown fields are retained, not 798 separate unresolved permissions. No new image rights or blanket third-party licence inferred.')
     (ROOT / 'provenance/rights_summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(json.dumps(summary, indent=2))

@@ -36,14 +36,13 @@
   },
   "ustc": {
     "operator": "Universal Short Title Catalogue, University of St Andrews",
-    "urls_checked": [
-      "https://www.ustc.ac.uk/",
-      "https://www.ustc.ac.uk/about",
-      "https://www.st-andrews.ac.uk/terms/"
-    ],
-    "finding": "USTC states free access but no explicit metadata redistribution licence was found in its about page, site routes or displayed application terms/footer. JavaScript library MIT notices apply to software, not catalogue metadata. General University terms reserve rights, but their precise application to the selected USTC extract is not assumed.",
-    "status": "unresolved_source_level_reuse_basis",
-    "decision_needed": "Confirm an existing USTC reuse agreement or obtain source-level confirmation for the selected catalogue snapshot and derivative metadata before public release. No external message sent."
+    "url": "https://www.ustc.ac.uk/",
+    "acknowledgement": "This dataset uses bibliographical metadata from the Universal Short Title Catalogue (USTC), University of St Andrews (https://www.ustc.ac.uk/). Source identifiers, URLs and frozen snapshot provenance are retained.",
+    "status": "retained_by_author_decision_with_acknowledgement",
+    "author_decision_date": "2026-12-01",
+    "author_decision": "Treat integration of the selected USTC metadata as acceptable; retain it with acknowledgement and without assigning a licence or copyright status.",
+    "decision_source": "Author instruction in publication-export chat, 1 December 2026",
+    "scope": "Selected frozen catalogue snapshot, catalogue-review evidence and USTC-derived bibliographical fields; no substantive records altered."
   },
   "independent_transcriptions": {
     "basis": "Author confirms non-EiP texts independently transcribed during the study from historical facsimiles.",
@@ -54,5 +53,6 @@
     "source": "elements-dh/ocrflow/store/items_metadata/shelfmarks.csv",
     "sha256": "c30d7d262a1ffd1ff2e651be86885c04c832b31758931c74df57512ba1794bde",
     "policy": "Only exact source-copy matches on item ID, volume, scan URL, image filename and shelfmark; no permission transfer across copies. No new images bundled."
-  }
+  },
+  "updated": "2026-12-01"
 }

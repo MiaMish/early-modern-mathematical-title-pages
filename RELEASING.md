@@ -1,6 +1,6 @@
 # Future publication workflow
 
-This repository is the curated publication package, with a fresh Git history. It is **private** during rights review. Version 1.0.0 is prepared, not published: no GitHub release or Zenodo deposit has been created and no DOI or actual publication date has been assigned by this preparation work.
+This repository is the curated publication package, with a fresh Git history. It is **private** pending a separate publication instruction. Version 1.0.0 is prepared, not published: no GitHub release or Zenodo deposit has been created and no DOI or actual publication date has been assigned by this preparation work.
 
 ## Verify a candidate
 
@@ -17,7 +17,7 @@ When preparing a later version, update this package from the reviewed preparatio
 
 ## Publish version 1.0.0 — only after a separate instruction
 
-1. **Resolve the single USTC metadata reuse question** in `provenance/RIGHTS_REVIEW.md` and record the disposition. Preserve EiP release-2 CC BY-NC 4.0 conditions, BnF Etalab attribution and copy-specific image rights; the original-research CC BY / code MIT split is not a blanket relicensing grant.
+1. Retain the USTC metadata acknowledgement and the author’s recorded inclusion decision in `provenance/RIGHTS_REVIEW.md`. Preserve EiP release-2 CC BY-NC 4.0 conditions, BnF Etalab attribution and copy-specific image rights; the original-research CC BY / code MIT split is not a blanket relicensing grant.
 2. Confirm manuscript qualifications and the exact candidate commit. The Pacioli count is already author-confirmed as 129. Re-run both checks above, review checksums and commit the final package. Keep `CITATION.cff`, `.zenodo.json` and `zenodo-metadata.json` consistent at version `v1.0.0`. Do not invent a DOI or publication date in advance.
 3. On the author's explicit publication instruction, **make the repository public**. No visibility change is part of the current preparation.
 4. Sign into Zenodo with the linked GitHub account. In the account's GitHub settings, **Sync now**, find `MiaMish/early-modern-mathematical-title-pages`, and enable it for Zenodo. Do this before creating the release. Both metadata files exist; Zenodo uses `.zenodo.json` in preference to `CITATION.cff` for its GitHub integration.
