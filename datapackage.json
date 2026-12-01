@@ -33,8 +33,8 @@
     },
     {
       "path": "provenance/METHODS.md",
-      "bytes": 3417,
-      "hash": "sha256:439640d187cda117f6bb9e4a867371de99f26d9e4299fe746b4fff04c5150f8b"
+      "bytes": 3998,
+      "hash": "sha256:027b2b83e91a599ad3c822191010ed89a1259925f3dc2d356c77ec2e4dfb1c62"
     },
     {
       "path": "provenance/SOURCE_RIGHTS.md",
@@ -4140,8 +4140,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Included bibliographic items; item is a neutral research unit.",
-      "bytes": 164822,
-      "hash": "sha256:f6b822180e02f96e742c6fe5fe699fdc19099a0cc7f8fc8d2ca56deadc65d6f8",
+      "bytes": 140510,
+      "hash": "sha256:e013427d0783f1638dffc2bc682a4049715b16560af087cf73b7c4726ed7447d",
       "x-row-count": 805,
       "x-status": "release",
       "schema": {
@@ -4220,7 +4220,7 @@
           {
             "name": "notes",
             "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
+            "description": "Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded."
           }
         ],
         "missingValues": [
@@ -4251,8 +4251,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "One title-page record per item; selected image and transcription access.",
-      "bytes": 733239,
-      "hash": "sha256:dcc14a60ed86b7e70bf1f54dd651f4b72a341230a3b31ca74415a23b7f5b9b62",
+      "bytes": 411053,
+      "hash": "sha256:03440d04b613c7453df28d7f0dac8f8902462d6d7c87274d83673c9169d3f5e8",
       "x-row-count": 805,
       "x-status": "release",
       "schema": {
@@ -4394,7 +4394,7 @@
           {
             "name": "notes",
             "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
+            "description": "Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded."
           }
         ],
         "missingValues": [
@@ -4425,8 +4425,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "All retained source-copy references and their individual image rights.",
-      "bytes": 376944,
-      "hash": "sha256:b69f38b325b9f1464dd0da6179b6308d9bea23b2e34da59aa3a7513a96b8a728",
+      "bytes": 372889,
+      "hash": "sha256:cd6a40a0772e9f108163f2bfe5eff2d12d90dac88c98834c619eb62f2c33355a",
       "x-row-count": 1238,
       "x-status": "release",
       "schema": {
@@ -4504,7 +4504,7 @@
           {
             "name": "notes",
             "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
+            "description": "Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded."
           }
         ],
         "missingValues": [
@@ -4535,8 +4535,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 2748519,
-      "hash": "sha256:99f1eb7f8b1daf817592eb4b4ecebfcc1ca8f459958e34f94caa2abe59e5d0fe",
+      "bytes": 1173998,
+      "hash": "sha256:7ed847cb877efb399bf505c0520b67e69834e9304d053619c8ce5bcf0494949b",
       "x-row-count": 12848,
       "x-status": "release",
       "schema": {
@@ -4582,7 +4582,7 @@
           {
             "name": "notes",
             "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
+            "description": "Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded."
           }
         ],
         "missingValues": [
@@ -4624,8 +4624,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; methods and category groups distinguish their evidence.",
-      "bytes": 8944290,
-      "hash": "sha256:201e71dd53d9ecbe351c5009a4e866dfc2a96220680018fcc25bee24270861d3",
+      "bytes": 8830834,
+      "hash": "sha256:6230f20e8b5a3ac2175e62df4ad122fd084a7b3d0963168b5cdc612e8fbf4675",
       "x-row-count": 55528,
       "x-status": "release",
       "schema": {
@@ -4661,7 +4661,7 @@
           {
             "name": "notes",
             "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
+            "description": "Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded."
           }
         ],
         "missingValues": [
@@ -4908,8 +4908,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Literal bibliographic name identities and explicitly labelled anonymous grouping placeholders; authority disambiguation is incomplete.",
-      "bytes": 44550,
-      "hash": "sha256:0c3d50bdaf94db03c1602377b3f65666a38fb1bc921955b11f28774749ab3777",
+      "bytes": 15511,
+      "hash": "sha256:ba776c750fd7c660ab75696bb0338640004f57e083e6a3e08b408c91210f13a7",
       "x-row-count": 372,
       "x-status": "release",
       "schema": {
@@ -4926,11 +4926,6 @@
             "name": "preferred_name",
             "type": "string",
             "description": "Retained bibliographic person name or normalized printing-place name; author-approved Florence and Leuven aliases are applied."
-          },
-          {
-            "name": "identification_note",
-            "type": "string",
-            "description": "Identification basis and limits, where necessary."
           }
         ],
         "missingValues": [
@@ -4949,8 +4944,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Bibliographic person relationships and literal adapter-profile groupings.",
-      "bytes": 176744,
-      "hash": "sha256:464186a8c579bc9a3bc48165db3074de847fb533b452d124b56909b613975c89",
+      "bytes": 111089,
+      "hash": "sha256:bc5c5818508dab9ee454996825fd0231ab9717ac38247a087b14cf9ae5c6c732",
       "x-row-count": 902,
       "x-status": "release",
       "schema": {
@@ -5007,7 +5002,7 @@
           {
             "name": "notes",
             "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
+            "description": "Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded."
           }
         ],
         "missingValues": [
@@ -5062,8 +5057,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Distinct printing-place labels from frozen metadata.",
-      "bytes": 13481,
-      "hash": "sha256:b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
+      "bytes": 2933,
+      "hash": "sha256:0dea9adcb7b8a01bfb08ea0cad60d36363f3a0d0a02473024e45447922089360",
       "x-row-count": 94,
       "x-status": "release",
       "schema": {
@@ -5080,11 +5075,6 @@
             "name": "preferred_name",
             "type": "string",
             "description": "Retained bibliographic person name or normalized printing-place name; author-approved Florence and Leuven aliases are applied."
-          },
-          {
-            "name": "identification_note",
-            "type": "string",
-            "description": "Identification basis and limits, where necessary."
           }
         ],
         "missingValues": [
@@ -5103,8 +5093,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Printing places attributed to items in frozen metadata.",
-      "bytes": 45652,
-      "hash": "sha256:533230986cb83202fee26dd53f13183708cd491d9d1a175717cb95fb38bf36d5",
+      "bytes": 44834,
+      "hash": "sha256:2472150ba78d4adc962f5f5d958a11a089317991f2d62deda4002141a9a1b1c8",
       "x-row-count": 812,
       "x-status": "release",
       "schema": {
@@ -5137,11 +5127,6 @@
             "name": "place_as_recorded",
             "type": "string",
             "description": "Printing-place token retained from frozen item metadata."
-          },
-          {
-            "name": "notes",
-            "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
           }
         ],
         "missingValues": [

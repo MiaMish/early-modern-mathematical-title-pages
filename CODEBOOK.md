@@ -126,7 +126,7 @@ Primary key: `item_id`.
 | `languages` | Comma-separated normalized bibliographic language names; not title-page language-transfer claims. |
 | `elements_books` | Book coverage as retained in frozen Elements metadata, without silently revising it. |
 | `suspected_reprint_of` | Suspected reprint/predecessor candidate from retained source links or explicit two-member clusters. Later year points to earlier year; equal-year direction uses known author confirmation, otherwise metadata completeness and a stable ID tie-break. Same-year direction does not establish chronology; no verified textual genealogy is claimed. See reprint_relationship_policy_2026-11-22.json and the resolution audit. Blank does not establish independence. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+| `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### title_pages.csv
 
@@ -154,7 +154,7 @@ Primary key: `item_id`.
 | `rights_basis` | Basis for interpreting recorded image rights; source metadata rather than a fresh institutional permission. |
 | `rights_checked_date` | Date recorded rights metadata was interpreted; not the date a source website was independently audited. |
 | `transcription_rights_statement` | Recorded transcription rights; unknown where none were supplied. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+| `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### title_page_sources.csv
 
@@ -176,7 +176,7 @@ Primary key: `source_id`.
 | `image_redistribution_status` | permitted/not_permitted/unclear for this package; restrictive or ambiguous statements are not automatically cleared. |
 | `rights_basis` | Basis for interpreting recorded image rights; source metadata rather than a fresh institutional permission. |
 | `rights_checked_date` | Date recorded rights metadata was interpreted; not the date a source website was independently audited. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+| `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### segments.csv
 
@@ -193,7 +193,7 @@ Primary key: `segment_id`.
 | `text` | Literal substring of the distributed transcription. Historical joined phrases are split and only uniquely aligned spans are exported; semantic category remains unverified unless separately reviewed. |
 | `start_offset` | Zero-based inclusive Unicode code-point offset in the distributed transcription; always supplied for exported spans. |
 | `end_offset` | Zero-based exclusive offset in that transcription; Python Unicode code-point indexing. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+| `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### annotations.csv
 
@@ -208,7 +208,7 @@ Primary key: `annotation_id`.
 | `category_id` | Identifier defined in classification_scheme.csv. |
 | `value` | Category-specific value; explicit no differs from missing annotation or unknown. |
 | `method` | How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+| `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### annotation_evidence.csv
 
@@ -258,7 +258,6 @@ Primary key: `person_id`.
 |---|---|
 | `person_id` | Stable identifier derived from a literal normalized bibliographic name. |
 | `preferred_name` | Retained bibliographic person name or normalized printing-place name; author-approved Florence and Leuven aliases are applied. |
-| `identification_note` | Identification basis and limits, where necessary. |
 
 ### item_persons.csv
 
@@ -276,7 +275,7 @@ Primary key: `item_id`, `person_id`, `relationship_type`.
 | `adapter_profile_id` | Literal joint author/editor grouping identifier; not an established textual genealogy. |
 | `adapter_profile_label` | Complete frozen author/editor string defining the literal grouping. |
 | `evidence_segment_id` | Explicit supporting segment, when established; no heuristic evidence attribution. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+| `notes` | Item-specific bibliographical, source or interpretive qualifications; blank when no additional note is recorded. |
 
 ### places.csv
 
@@ -288,7 +287,6 @@ Primary key: `place_id`.
 |---|---|
 | `place_id` | Stable identifier for a distinct retained printing-place label. |
 | `preferred_name` | Retained bibliographic person name or normalized printing-place name; author-approved Florence and Leuven aliases are applied. |
-| `identification_note` | Identification basis and limits, where necessary. |
 
 ### item_places.csv
 
@@ -302,5 +300,4 @@ Primary key: `item_id`, `place_id`, `relationship_type`.
 | `place_id` | Stable identifier for a distinct retained printing-place label. |
 | `relationship_type` | adapter for imported author/editor associations, or a source-supported source_author, editor, author_presenter or method_originator role; printing_place for places. Role wording and evidence distinguish attested roles from unreviewed associations. |
 | `place_as_recorded` | Printing-place token retained from frozen item metadata. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
