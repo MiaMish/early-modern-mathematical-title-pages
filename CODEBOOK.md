@@ -68,6 +68,8 @@ Annotation methods and category groups distinguish source readings from imported
 
 ## Analytical categories
 
+The analytical categories were defined and refined by the author. Large language models (LLMs) were used to identify, extract and classify title-page wording according to these categories, with human oversight and corrections.
+
 The category definitions, classification criteria, permitted values, scope and annotation provenance are documented in [classification_scheme.csv](data/classification_scheme.csv).
 
 The classification scheme comprises 23 core categories for title-page analysis, identified by the prefix `tp_`, as well as additional categories addressing specific historical questions. Some categories apply to the entire corpus, while others are restricted to subsets of items.
