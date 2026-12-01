@@ -2,9 +2,7 @@
 
 ## Original research materials
 
-Unless otherwise stated, the original research data, classifications, transcriptions and documentation are licensed under the [Creative Commons Attribution 4.0 International Licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). This includes original research materials retained in `scripts/inputs/`.
-
-Software and source code are licensed under the MIT Licence.
+Unless otherwise stated, the original research data, classifications, transcriptions and documentation are licensed under the [Creative Commons Attribution 4.0 International Licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 The full licence texts are available in [LICENSES/](LICENSES/).
 
@@ -51,4 +49,4 @@ The transcriptions are not necessarily diplomatic and do not necessarily derive 
 
 ## Further documentation
 
-Source-specific rights statements, attribution requirements and provenance are documented in [provenance/RIGHTS_REVIEW.md](provenance/SOURCE_RIGHTS.md) and [provenance/SOURCE_RIGHTS.json](provenance/SOURCE_RIGHTS.json).
+Source-specific rights statements, attribution requirements and provenance are documented in [provenance/SOURCE_RIGHTS.md](provenance/SOURCE_RIGHTS.md) and the item-level [transcription licence inventory](provenance/TRANSCRIPTION_RIGHTS.csv).
